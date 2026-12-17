@@ -1,0 +1,8350 @@
+{
+ "AFG": {
+  "cca3": "AFG",
+  "cca2": "AF",
+  "name": "Afghanistan",
+  "official_name": "Islamic Republic of Afghanistan",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "capital": [
+   "Kabul"
+  ],
+  "capital_coord": [
+   34.5328,
+   69.1658
+  ],
+  "capital_qid": "Q5838",
+  "currencies": [
+   {
+    "code": "AFN",
+    "name": "Afghan afghani",
+    "symbol": "؋"
+   }
+  ],
+  "population": 41454761,
+  "population_year": 2023,
+  "area_km2": 652230,
+  "latlng": [
+   33,
+   65
+  ],
+  "borders": [
+   "IRN",
+   "PAK",
+   "TKM",
+   "UZB",
+   "TJK",
+   "CHN"
+  ],
+  "languages": [
+   "Pashto",
+   "Dari",
+   "Balochi",
+   "Nuristani",
+   "Pamir",
+   "Pashayi",
+   "Uzbek",
+   "Arabic",
+   "Turkmen"
+  ],
+  "flag_emoji": "🇦🇫",
+  "wikidata": "Q889",
+  "wiki_title": "Afghanistan"
+ },
+ "AGO": {
+  "cca3": "AGO",
+  "cca2": "AO",
+  "name": "Angola",
+  "official_name": "Republic of Angola",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": [
+   "Luanda"
+  ],
+  "capital_coord": [
+   -8.815,
+   13.23
+  ],
+  "capital_qid": "Q3897",
+  "currencies": [
+   {
+    "code": "AOA",
+    "name": "Angolan kwanza",
+    "symbol": "Kz"
+   }
+  ],
+  "population": 36749906,
+  "population_year": 2023,
+  "area_km2": 1246700,
+  "latlng": [
+   -12.5,
+   18.5
+  ],
+  "borders": [
+   "COG",
+   "COD",
+   "ZMB",
+   "NAM"
+  ],
+  "languages": [
+   "Portuguese"
+  ],
+  "flag_emoji": "🇦🇴",
+  "wikidata": "Q916",
+  "wiki_title": "Angola"
+ },
+ "ALB": {
+  "cca3": "ALB",
+  "cca2": "AL",
+  "name": "Albania",
+  "official_name": "Republic of Albania",
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "capital": [
+   "Tirana"
+  ],
+  "capital_coord": [
+   41.3283,
+   19.8181
+  ],
+  "capital_qid": "Q19689",
+  "currencies": [
+   {
+    "code": "ALL",
+    "name": "Albanian lek",
+    "symbol": "L"
+   }
+  ],
+  "population": 2811655,
+  "population_year": 2023,
+  "area_km2": 28748,
+  "latlng": [
+   41,
+   20
+  ],
+  "borders": [
+   "MNE",
+   "GRC",
+   "MKD",
+   "UNK"
+  ],
+  "languages": [
+   "Albanian"
+  ],
+  "flag_emoji": "🇦🇱",
+  "wikidata": "Q222",
+  "wiki_title": "Albania"
+ },
+ "AND": {
+  "cca3": "AND",
+  "cca2": "AD",
+  "name": "Andorra",
+  "official_name": "Principality of Andorra",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": [
+   "Andorra la Vella"
+  ],
+  "capital_coord": [
+   42.5072,
+   1.5222
+  ],
+  "capital_qid": "Q1863",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 89752,
+  "population_year": 2026,
+  "area_km2": 468,
+  "latlng": [
+   42.5,
+   1.5
+  ],
+  "borders": [
+   "FRA",
+   "ESP"
+  ],
+  "languages": [
+   "Catalan"
+  ],
+  "flag_emoji": "🇦🇩",
+  "wikidata": "Q228",
+  "wiki_title": "Andorra"
+ },
+ "ARE": {
+  "cca3": "ARE",
+  "cca2": "AE",
+  "name": "United Arab Emirates",
+  "official_name": "United Arab Emirates",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": [
+   "Abu Dhabi"
+  ],
+  "capital_coord": [
+   24.4511,
+   54.3969
+  ],
+  "capital_qid": "Q1519",
+  "currencies": [
+   {
+    "code": "AED",
+    "name": "United Arab Emirates dirham",
+    "symbol": "د.إ"
+   }
+  ],
+  "population": 9890400,
+  "population_year": 2020,
+  "area_km2": 83600,
+  "latlng": [
+   24,
+   54
+  ],
+  "borders": [
+   "OMN",
+   "SAU"
+  ],
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇦🇪",
+  "wikidata": "Q878",
+  "wiki_title": "United Arab Emirates"
+ },
+ "ARG": {
+  "cca3": "ARG",
+  "cca2": "AR",
+  "name": "Argentina",
+  "official_name": "Argentine Republic",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Buenos Aires"
+  ],
+  "capital_coord": [
+   -34.5997,
+   -58.3819
+  ],
+  "capital_qid": "Q1486",
+  "currencies": [
+   {
+    "code": "ARS",
+    "name": "Argentine peso",
+    "symbol": "$"
+   }
+  ],
+  "population": 47327407,
+  "population_year": 2022,
+  "area_km2": 2780400,
+  "latlng": [
+   -34,
+   -64
+  ],
+  "borders": [
+   "BOL",
+   "BRA",
+   "CHL",
+   "PRY",
+   "URY"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇦🇷",
+  "wikidata": "Q414",
+  "wiki_title": "Argentina"
+ },
+ "ARM": {
+  "cca3": "ARM",
+  "cca2": "AM",
+  "name": "Armenia",
+  "official_name": "Republic of Armenia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": [
+   "Yerevan"
+  ],
+  "capital_coord": [
+   40.1814,
+   44.5144
+  ],
+  "capital_qid": "Q1953",
+  "currencies": [
+   {
+    "code": "AMD",
+    "name": "Armenian dram",
+    "symbol": "֏"
+   }
+  ],
+  "population": 2930450,
+  "population_year": 2017,
+  "area_km2": 29743,
+  "latlng": [
+   40,
+   45
+  ],
+  "borders": [
+   "AZE",
+   "GEO",
+   "IRN",
+   "TUR"
+  ],
+  "languages": [
+   "Armenian"
+  ],
+  "flag_emoji": "🇦🇲",
+  "wikidata": "Q399",
+  "wiki_title": "Armenia"
+ },
+ "ATG": {
+  "cca3": "ATG",
+  "cca2": "AG",
+  "name": "Antigua and Barbuda",
+  "official_name": "Antigua and Barbuda",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": [
+   "Saint John's"
+  ],
+  "capital_coord": [
+   17.1211,
+   -61.8447
+  ],
+  "capital_qid": "Q36262",
+  "currencies": [
+   {
+    "code": "XCD",
+    "name": "Eastern Caribbean dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 101489,
+  "population_year": 2023,
+  "area_km2": 442,
+  "latlng": [
+   17.05,
+   -61.8
+  ],
+  "borders": [],
+  "languages": [
+   "English",
+   "Spanish"
+  ],
+  "flag_emoji": "🇦🇬",
+  "wikidata": "Q781",
+  "wiki_title": "Antigua and Barbuda"
+ },
+ "AUS": {
+  "cca3": "AUS",
+  "cca2": "AU",
+  "name": "Australia",
+  "official_name": "Commonwealth of Australia",
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "capital": [
+   "Canberra"
+  ],
+  "capital_coord": [
+   -35.2931,
+   149.1269
+  ],
+  "capital_qid": "Q3114",
+  "currencies": [
+   {
+    "code": "AUD",
+    "name": "Australian dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 27614411,
+  "population_year": 2025,
+  "area_km2": 7692024,
+  "latlng": [
+   -27,
+   133
+  ],
+  "borders": [],
+  "languages": [
+   "Australian English",
+   "Auslan",
+   "English"
+  ],
+  "flag_emoji": "🇦🇺",
+  "wikidata": "Q408",
+  "wiki_title": "Australia"
+ },
+ "AUT": {
+  "cca3": "AUT",
+  "cca2": "AT",
+  "name": "Austria",
+  "official_name": "Republic of Austria",
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "capital": [
+   "Vienna"
+  ],
+  "capital_coord": [
+   48.2083,
+   16.3725
+  ],
+  "capital_qid": "Q1741",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 8979894,
+  "population_year": 2022,
+  "area_km2": 83871,
+  "latlng": [
+   47.33333333,
+   13.33333333
+  ],
+  "borders": [
+   "CZE",
+   "DEU",
+   "HUN",
+   "ITA",
+   "LIE",
+   "SVK",
+   "SVN",
+   "CHE"
+  ],
+  "languages": [
+   "German",
+   "Austrian Sign Language"
+  ],
+  "flag_emoji": "🇦🇹",
+  "wikidata": "Q40",
+  "wiki_title": "Austria"
+ },
+ "AZE": {
+  "cca3": "AZE",
+  "cca2": "AZ",
+  "name": "Azerbaijan",
+  "official_name": "Republic of Azerbaijan",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": [
+   "Baku"
+  ],
+  "capital_coord": [
+   40.3667,
+   49.8352
+  ],
+  "capital_qid": "Q9248",
+  "currencies": [
+   {
+    "code": "AZN",
+    "name": "Azerbaijani manat",
+    "symbol": "₼"
+   }
+  ],
+  "population": 10180770,
+  "population_year": 2023,
+  "area_km2": 86600,
+  "latlng": [
+   40.5,
+   47.5
+  ],
+  "borders": [
+   "ARM",
+   "GEO",
+   "IRN",
+   "RUS",
+   "TUR"
+  ],
+  "languages": [
+   "Azerbaijani",
+   "Azerbaijani Sign Language"
+  ],
+  "flag_emoji": "🇦🇿",
+  "wikidata": "Q227",
+  "wiki_title": "Azerbaijan"
+ },
+ "BDI": {
+  "cca3": "BDI",
+  "cca2": "BI",
+  "name": "Burundi",
+  "official_name": "Republic of Burundi",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": [
+   "Gitega"
+  ],
+  "capital_coord": [
+   -3.4283,
+   29.925
+  ],
+  "capital_qid": "Q167551",
+  "currencies": [
+   {
+    "code": "BIF",
+    "name": "Burundian franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 13689450,
+  "population_year": 2023,
+  "area_km2": 27834,
+  "latlng": [
+   -3.5,
+   30
+  ],
+  "borders": [
+   "COD",
+   "RWA",
+   "TZA"
+  ],
+  "languages": [
+   "Kirundi",
+   "French",
+   "English"
+  ],
+  "flag_emoji": "🇧🇮",
+  "wikidata": "Q967",
+  "wiki_title": "Burundi"
+ },
+ "BEL": {
+  "cca3": "BEL",
+  "cca2": "BE",
+  "name": "Belgium",
+  "official_name": "Kingdom of Belgium",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "capital": [
+   "Brussels"
+  ],
+  "capital_coord": [
+   50.8467,
+   4.3517
+  ],
+  "capital_qid": "Q239",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 11825551,
+  "population_year": 2025,
+  "area_km2": 30528,
+  "latlng": [
+   50.83333333,
+   4
+  ],
+  "borders": [
+   "FRA",
+   "DEU",
+   "LUX",
+   "NLD"
+  ],
+  "languages": [
+   "Dutch",
+   "French",
+   "German"
+  ],
+  "flag_emoji": "🇧🇪",
+  "wikidata": "Q31",
+  "wiki_title": "Belgium"
+ },
+ "BEN": {
+  "cca3": "BEN",
+  "cca2": "BJ",
+  "name": "Benin",
+  "official_name": "Republic of Benin",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": [
+   "Porto-Novo"
+  ],
+  "capital_coord": [
+   6.4833,
+   2.6167
+  ],
+  "capital_qid": "Q3799",
+  "currencies": [
+   {
+    "code": "XOF",
+    "name": "West African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 14111034,
+  "population_year": 2023,
+  "area_km2": 112622,
+  "latlng": [
+   9.5,
+   2.25
+  ],
+  "borders": [
+   "BFA",
+   "NER",
+   "NGA",
+   "TGO"
+  ],
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇧🇯",
+  "wikidata": "Q962",
+  "wiki_title": "Benin"
+ },
+ "BFA": {
+  "cca3": "BFA",
+  "cca2": "BF",
+  "name": "Burkina Faso",
+  "official_name": "Burkina Faso",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": [
+   "Ouagadougou"
+  ],
+  "capital_coord": [
+   12.3686,
+   -1.5275
+  ],
+  "capital_qid": "Q3777",
+  "currencies": [
+   {
+    "code": "XOF",
+    "name": "West African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 23025776,
+  "population_year": 2023,
+  "area_km2": 272967,
+  "latlng": [
+   13,
+   -2
+  ],
+  "borders": [
+   "BEN",
+   "CIV",
+   "GHA",
+   "MLI",
+   "NER",
+   "TGO"
+  ],
+  "languages": [
+   "Mooré",
+   "Bissa",
+   "Dioula"
+  ],
+  "flag_emoji": "🇧🇫",
+  "wikidata": "Q965",
+  "wiki_title": "Burkina Faso"
+ },
+ "BGD": {
+  "cca3": "BGD",
+  "cca2": "BD",
+  "name": "Bangladesh",
+  "official_name": "People's Republic of Bangladesh",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "capital": [
+   "Dhaka"
+  ],
+  "capital_coord": [
+   23.7289,
+   90.3944
+  ],
+  "capital_qid": "Q1354",
+  "currencies": [
+   {
+    "code": "BDT",
+    "name": "Bangladeshi taka",
+    "symbol": "৳"
+   }
+  ],
+  "population": 171466990,
+  "population_year": 2023,
+  "area_km2": 147570,
+  "latlng": [
+   24,
+   90
+  ],
+  "borders": [
+   "MMR",
+   "IND"
+  ],
+  "languages": [
+   "Bangla"
+  ],
+  "flag_emoji": "🇧🇩",
+  "wikidata": "Q902",
+  "wiki_title": "Bangladesh"
+ },
+ "BGR": {
+  "cca3": "BGR",
+  "cca2": "BG",
+  "name": "Bulgaria",
+  "official_name": "Republic of Bulgaria",
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "capital": [
+   "Sofia"
+  ],
+  "capital_coord": [
+   42.6979,
+   23.3217
+  ],
+  "capital_qid": "Q472",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 6423207,
+  "population_year": 2025,
+  "area_km2": 110879,
+  "latlng": [
+   43,
+   25
+  ],
+  "borders": [
+   "GRC",
+   "MKD",
+   "ROU",
+   "SRB",
+   "TUR"
+  ],
+  "languages": [
+   "Bulgarian"
+  ],
+  "flag_emoji": "🇧🇬",
+  "wikidata": "Q219",
+  "wiki_title": "Bulgaria"
+ },
+ "BHR": {
+  "cca3": "BHR",
+  "cca2": "BH",
+  "name": "Bahrain",
+  "official_name": "Kingdom of Bahrain",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": [
+   "Manama"
+  ],
+  "capital_coord": [
+   26.2167,
+   50.5833
+  ],
+  "capital_qid": "Q3882",
+  "currencies": [
+   {
+    "code": "BHD",
+    "name": "Bahraini dinar",
+    "symbol": "د.ب"
+   }
+  ],
+  "population": 1569666,
+  "population_year": 2023,
+  "area_km2": 765,
+  "latlng": [
+   26,
+   50.55
+  ],
+  "borders": [],
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇧🇭",
+  "wikidata": "Q398",
+  "wiki_title": "Bahrain"
+ },
+ "BHS": {
+  "cca3": "BHS",
+  "cca2": "BS",
+  "name": "Bahamas",
+  "official_name": "Commonwealth of the Bahamas",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": [
+   "Nassau"
+  ],
+  "capital_coord": [
+   25.0781,
+   -77.3386
+  ],
+  "capital_qid": "Q2467",
+  "currencies": [
+   {
+    "code": "BSD",
+    "name": "Bahamian dollar",
+    "symbol": "$"
+   },
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 399440,
+  "population_year": 2023,
+  "area_km2": 13943,
+  "latlng": [
+   24.25,
+   -76
+  ],
+  "borders": [],
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇧🇸",
+  "wikidata": "Q778",
+  "wiki_title": "The Bahamas"
+ },
+ "BIH": {
+  "cca3": "BIH",
+  "cca2": "BA",
+  "name": "Bosnia and Herzegovina",
+  "official_name": "Bosnia and Herzegovina",
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "capital": [
+   "Sarajevo"
+  ],
+  "capital_coord": [
+   43.8564,
+   18.4131
+  ],
+  "capital_qid": "Q11194",
+  "currencies": [
+   {
+    "code": "BAM",
+    "name": "Bosnia and Herzegovina convertible mark",
+    "symbol": "KM"
+   }
+  ],
+  "population": 3816459,
+  "population_year": 2022,
+  "area_km2": 51209,
+  "latlng": [
+   44,
+   18
+  ],
+  "borders": [
+   "HRV",
+   "MNE",
+   "SRB"
+  ],
+  "languages": [
+   "Bosnian",
+   "Croatian",
+   "Serbian"
+  ],
+  "flag_emoji": "🇧🇦",
+  "wikidata": "Q225",
+  "wiki_title": "Bosnia and Herzegovina"
+ },
+ "BLR": {
+  "cca3": "BLR",
+  "cca2": "BY",
+  "name": "Belarus",
+  "official_name": "Republic of Belarus",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "capital": [
+   "Minsk"
+  ],
+  "capital_coord": [
+   53.9022,
+   27.5618
+  ],
+  "capital_qid": "Q2280",
+  "currencies": [
+   {
+    "code": "BYN",
+    "name": "Belarusian ruble",
+    "symbol": "Br"
+   }
+  ],
+  "population": 9056080,
+  "population_year": 2026,
+  "area_km2": 207600,
+  "latlng": [
+   53,
+   28
+  ],
+  "borders": [
+   "LVA",
+   "LTU",
+   "POL",
+   "RUS",
+   "UKR"
+  ],
+  "languages": [
+   "Belarusian",
+   "Russian"
+  ],
+  "flag_emoji": "🇧🇾",
+  "wikidata": "Q184",
+  "wiki_title": "Belarus"
+ },
+ "BLZ": {
+  "cca3": "BLZ",
+  "cca2": "BZ",
+  "name": "Belize",
+  "official_name": "Belize",
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": [
+   "Belmopan"
+  ],
+  "capital_coord": [
+   17.25,
+   -88.7675
+  ],
+  "capital_qid": "Q3043",
+  "currencies": [
+   {
+    "code": "BZD",
+    "name": "Belize dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 411106,
+  "population_year": 2023,
+  "area_km2": 22966,
+  "latlng": [
+   17.25,
+   -88.75
+  ],
+  "borders": [
+   "GTM",
+   "MEX"
+  ],
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇧🇿",
+  "wikidata": "Q242",
+  "wiki_title": "Belize"
+ },
+ "BOL": {
+  "cca3": "BOL",
+  "cca2": "BO",
+  "name": "Bolivia",
+  "official_name": "Plurinational State of Bolivia",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Sucre"
+  ],
+  "capital_coord": [
+   -19.0475,
+   -65.26
+  ],
+  "capital_qid": "Q2907",
+  "currencies": [
+   {
+    "code": "BOB",
+    "name": "Bolivian boliviano",
+    "symbol": "Bs."
+   }
+  ],
+  "population": 12244159,
+  "population_year": 2023,
+  "area_km2": 1098581,
+  "latlng": [
+   -17,
+   -65
+  ],
+  "borders": [
+   "ARG",
+   "BRA",
+   "CHL",
+   "PRY",
+   "PER"
+  ],
+  "languages": [
+   "Spanish",
+   "Aymara",
+   "Quechua",
+   "Guarani"
+  ],
+  "flag_emoji": "🇧🇴",
+  "wikidata": "Q750",
+  "wiki_title": "Bolivia"
+ },
+ "BRA": {
+  "cca3": "BRA",
+  "cca2": "BR",
+  "name": "Brazil",
+  "official_name": "Federative Republic of Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Brasília"
+  ],
+  "capital_coord": [
+   -15.7939,
+   -47.8828
+  ],
+  "capital_qid": "Q2844",
+  "currencies": [
+   {
+    "code": "BRL",
+    "name": "Brazilian real",
+    "symbol": "R$"
+   }
+  ],
+  "population": 214211951,
+  "population_year": 2026,
+  "area_km2": 8515767,
+  "latlng": [
+   -10,
+   -55
+  ],
+  "borders": [
+   "ARG",
+   "BOL",
+   "COL",
+   "GUF",
+   "GUY",
+   "PRY",
+   "PER",
+   "SUR",
+   "URY",
+   "VEN"
+  ],
+  "languages": [
+   "Brazilian Sign Language",
+   "Portuguese"
+  ],
+  "flag_emoji": "🇧🇷",
+  "wikidata": "Q155",
+  "wiki_title": "Brazil"
+ },
+ "BRB": {
+  "cca3": "BRB",
+  "cca2": "BB",
+  "name": "Barbados",
+  "official_name": "Barbados",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": [
+   "Bridgetown"
+  ],
+  "capital_coord": [
+   13.0975,
+   -59.6167
+  ],
+  "capital_qid": "Q36168",
+  "currencies": [
+   {
+    "code": "BBD",
+    "name": "Barbadian dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 303431,
+  "population_year": 2023,
+  "area_km2": 430,
+  "latlng": [
+   13.16666666,
+   -59.53333333
+  ],
+  "borders": [],
+  "languages": [
+   "English",
+   "Bajan Creole"
+  ],
+  "flag_emoji": "🇧🇧",
+  "wikidata": "Q244",
+  "wiki_title": "Barbados"
+ },
+ "BRN": {
+  "cca3": "BRN",
+  "cca2": "BN",
+  "name": "Brunei",
+  "official_name": "Nation of Brunei, Abode of Peace",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": [
+   "Bandar Seri Begawan"
+  ],
+  "capital_coord": [
+   4.9167,
+   114.9167
+  ],
+  "capital_qid": "Q9279",
+  "currencies": [
+   {
+    "code": "BND",
+    "name": "Brunei dollar",
+    "symbol": "$"
+   },
+   {
+    "code": "SGD",
+    "name": "Singapore dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 458949,
+  "population_year": 2023,
+  "area_km2": 5765,
+  "latlng": [
+   4.5,
+   114.66666666
+  ],
+  "borders": [
+   "MYS"
+  ],
+  "languages": [
+   "Malay",
+   "British English"
+  ],
+  "flag_emoji": "🇧🇳",
+  "wikidata": "Q921",
+  "wiki_title": "Brunei"
+ },
+ "BTN": {
+  "cca3": "BTN",
+  "cca2": "BT",
+  "name": "Bhutan",
+  "official_name": "Kingdom of Bhutan",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "capital": [
+   "Thimphu"
+  ],
+  "capital_coord": [
+   27.4714,
+   89.6337
+  ],
+  "capital_qid": "Q9270",
+  "currencies": [
+   {
+    "code": "BTN",
+    "name": "Bhutanese ngultrum",
+    "symbol": "Nu."
+   },
+   {
+    "code": "INR",
+    "name": "Indian rupee",
+    "symbol": "₹"
+   }
+  ],
+  "population": 787424,
+  "population_year": 2023,
+  "area_km2": 38394,
+  "latlng": [
+   27.5,
+   90.5
+  ],
+  "borders": [
+   "CHN",
+   "IND"
+  ],
+  "languages": [
+   "Dzongkha"
+  ],
+  "flag_emoji": "🇧🇹",
+  "wikidata": "Q917",
+  "wiki_title": "Bhutan"
+ },
+ "BWA": {
+  "cca3": "BWA",
+  "cca2": "BW",
+  "name": "Botswana",
+  "official_name": "Republic of Botswana",
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "capital": [
+   "Gaborone"
+  ],
+  "capital_coord": [
+   -24.6569,
+   25.9086
+  ],
+  "capital_qid": "Q3919",
+  "currencies": [
+   {
+    "code": "BWP",
+    "name": "Botswana pula",
+    "symbol": "P"
+   }
+  ],
+  "population": 2480244,
+  "population_year": 2023,
+  "area_km2": 582000,
+  "latlng": [
+   -22,
+   24
+  ],
+  "borders": [
+   "NAM",
+   "ZAF",
+   "ZMB",
+   "ZWE"
+  ],
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇧🇼",
+  "wikidata": "Q963",
+  "wiki_title": "Botswana"
+ },
+ "CAF": {
+  "cca3": "CAF",
+  "cca2": "CF",
+  "name": "Central African Republic",
+  "official_name": "Central African Republic",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": [
+   "Bangui"
+  ],
+  "capital_coord": [
+   4.3732,
+   18.5628
+  ],
+  "capital_qid": "Q3832",
+  "currencies": [
+   {
+    "code": "XAF",
+    "name": "Central African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 5152421,
+  "population_year": 2023,
+  "area_km2": 622984,
+  "latlng": [
+   7,
+   21
+  ],
+  "borders": [
+   "CMR",
+   "TCD",
+   "COD",
+   "COG",
+   "SSD",
+   "SDN"
+  ],
+  "languages": [
+   "French",
+   "Sango"
+  ],
+  "flag_emoji": "🇨🇫",
+  "wikidata": "Q929",
+  "wiki_title": "Central African Republic"
+ },
+ "CAN": {
+  "cca3": "CAN",
+  "cca2": "CA",
+  "name": "Canada",
+  "official_name": "Canada",
+  "region": "Americas",
+  "subregion": "North America",
+  "capital": [
+   "Ottawa"
+  ],
+  "capital_coord": [
+   45.4247,
+   -75.695
+  ],
+  "capital_qid": "Q1930",
+  "currencies": [
+   {
+    "code": "CAD",
+    "name": "Canadian dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 36991981,
+  "population_year": 2021,
+  "area_km2": 9984670,
+  "latlng": [
+   60,
+   -95
+  ],
+  "borders": [
+   "USA"
+  ],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "flag_emoji": "🇨🇦",
+  "wikidata": "Q16",
+  "wiki_title": "Canada"
+ },
+ "CHE": {
+  "cca3": "CHE",
+  "cca2": "CH",
+  "name": "Switzerland",
+  "official_name": "Swiss Confederation",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "capital": [
+   "Bern"
+  ],
+  "capital_coord": [
+   46.948,
+   7.4474
+  ],
+  "capital_qid": "Q70",
+  "currencies": [
+   {
+    "code": "CHF",
+    "name": "Swiss franc",
+    "symbol": "Fr."
+   }
+  ],
+  "population": 9104063,
+  "population_year": 2025,
+  "area_km2": 41284,
+  "latlng": [
+   47,
+   8
+  ],
+  "borders": [
+   "AUT",
+   "FRA",
+   "ITA",
+   "LIE",
+   "DEU"
+  ],
+  "languages": [
+   "German",
+   "Italian",
+   "French",
+   "Romansh"
+  ],
+  "flag_emoji": "🇨🇭",
+  "wikidata": "Q39",
+  "wiki_title": "Switzerland"
+ },
+ "CHL": {
+  "cca3": "CHL",
+  "cca2": "CL",
+  "name": "Chile",
+  "official_name": "Republic of Chile",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Santiago"
+  ],
+  "capital_coord": [
+   -33.4375,
+   -70.65
+  ],
+  "capital_qid": "Q2887",
+  "currencies": [
+   {
+    "code": "CLP",
+    "name": "Chilean peso",
+    "symbol": "$"
+   }
+  ],
+  "population": 19458000,
+  "population_year": 2021,
+  "area_km2": 756102,
+  "latlng": [
+   -30,
+   -71
+  ],
+  "borders": [
+   "ARG",
+   "BOL",
+   "PER"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇨🇱",
+  "wikidata": "Q298",
+  "wiki_title": "Chile"
+ },
+ "CHN": {
+  "cca3": "CHN",
+  "cca2": "CN",
+  "name": "China",
+  "official_name": "People's Republic of China",
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "capital": [
+   "Beijing"
+  ],
+  "capital_coord": [
+   39.904,
+   116.4075
+  ],
+  "capital_qid": "Q956",
+  "currencies": [
+   {
+    "code": "CNY",
+    "name": "Chinese yuan",
+    "symbol": "¥"
+   }
+  ],
+  "population": 1404890000,
+  "population_year": 2025,
+  "area_km2": 9706961,
+  "latlng": [
+   35,
+   105
+  ],
+  "borders": [
+   "AFG",
+   "BTN",
+   "MMR",
+   "HKG",
+   "IND",
+   "KAZ",
+   "NPL",
+   "PRK",
+   "KGZ",
+   "LAO",
+   "MAC",
+   "MNG",
+   "PAK",
+   "RUS",
+   "TJK",
+   "VNM"
+  ],
+  "languages": [
+   "Standard Chinese",
+   "Chinese",
+   "languages of China",
+   "Putonghua"
+  ],
+  "flag_emoji": "🇨🇳",
+  "wikidata": "Q148",
+  "wiki_title": "China"
+ },
+ "CIV": {
+  "cca3": "CIV",
+  "cca2": "CI",
+  "name": "Ivory Coast",
+  "official_name": "Republic of Côte d'Ivoire",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": [
+   "Yamoussoukro"
+  ],
+  "capital_coord": [
+   6.8161,
+   -5.2742
+  ],
+  "capital_qid": "Q3768",
+  "currencies": [
+   {
+    "code": "XOF",
+    "name": "West African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 31165654,
+  "population_year": 2023,
+  "area_km2": 322463,
+  "latlng": [
+   8,
+   -5
+  ],
+  "borders": [
+   "BFA",
+   "GHA",
+   "GIN",
+   "LBR",
+   "MLI"
+  ],
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇨🇮",
+  "wikidata": "Q1008",
+  "wiki_title": "Ivory Coast"
+ },
+ "CMR": {
+  "cca3": "CMR",
+  "cca2": "CM",
+  "name": "Cameroon",
+  "official_name": "Republic of Cameroon",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": [
+   "Yaoundé"
+  ],
+  "capital_coord": [
+   3.8578,
+   11.5181
+  ],
+  "capital_qid": "Q3808",
+  "currencies": [
+   {
+    "code": "XAF",
+    "name": "Central African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 28372687,
+  "population_year": 2023,
+  "area_km2": 475442,
+  "latlng": [
+   6,
+   12
+  ],
+  "borders": [
+   "CAF",
+   "TCD",
+   "COG",
+   "GNQ",
+   "GAB",
+   "NGA"
+  ],
+  "languages": [
+   "French",
+   "English"
+  ],
+  "flag_emoji": "🇨🇲",
+  "wikidata": "Q1009",
+  "wiki_title": "Cameroon"
+ },
+ "COD": {
+  "cca3": "COD",
+  "cca2": "CD",
+  "name": "DR Congo",
+  "official_name": "Democratic Republic of the Congo",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": [
+   "Kinshasa"
+  ],
+  "capital_coord": [
+   -4.3219,
+   15.3119
+  ],
+  "capital_qid": "Q3838",
+  "currencies": [
+   {
+    "code": "CDF",
+    "name": "Congolese franc",
+    "symbol": "FC"
+   }
+  ],
+  "population": 105789731,
+  "population_year": 2023,
+  "area_km2": 2344858,
+  "latlng": [
+   0,
+   25
+  ],
+  "borders": [
+   "AGO",
+   "BDI",
+   "CAF",
+   "COG",
+   "RWA",
+   "SSD",
+   "TZA",
+   "UGA",
+   "ZMB"
+  ],
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇨🇩",
+  "wikidata": "Q974",
+  "wiki_title": "Democratic Republic of the Congo"
+ },
+ "COG": {
+  "cca3": "COG",
+  "cca2": "CG",
+  "name": "Congo",
+  "official_name": "Republic of the Congo",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": [
+   "Brazzaville"
+  ],
+  "capital_coord": [
+   -4.2694,
+   15.2711
+  ],
+  "capital_qid": "Q3844",
+  "currencies": [
+   {
+    "code": "XAF",
+    "name": "Central African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 6142180,
+  "population_year": 2023,
+  "area_km2": 342000,
+  "latlng": [
+   -1,
+   15
+  ],
+  "borders": [
+   "AGO",
+   "CMR",
+   "CAF",
+   "COD",
+   "GAB"
+  ],
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇨🇬",
+  "wikidata": "Q971",
+  "wiki_title": "Congo"
+ },
+ "COL": {
+  "cca3": "COL",
+  "cca2": "CO",
+  "name": "Colombia",
+  "official_name": "Republic of Colombia",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Bogotá"
+  ],
+  "capital_coord": [
+   4.6097,
+   -74.0817
+  ],
+  "capital_qid": "Q2841",
+  "currencies": [
+   {
+    "code": "COP",
+    "name": "Colombian peso",
+    "symbol": "$"
+   }
+  ],
+  "population": 52321152,
+  "population_year": 2023,
+  "area_km2": 1141748,
+  "latlng": [
+   4,
+   -72
+  ],
+  "borders": [
+   "BRA",
+   "ECU",
+   "PAN",
+   "PER",
+   "VEN"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇨🇴",
+  "wikidata": "Q739",
+  "wiki_title": "Colombia"
+ },
+ "COM": {
+  "cca3": "COM",
+  "cca2": "KM",
+  "name": "Comoros",
+  "official_name": "Union of the Comoros",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": [
+   "Moroni"
+  ],
+  "capital_coord": [
+   -11.7036,
+   43.2536
+  ],
+  "capital_qid": "Q3901",
+  "currencies": [
+   {
+    "code": "KMF",
+    "name": "Comorian franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 902348,
+  "population_year": 2022,
+  "area_km2": 1862,
+  "latlng": [
+   -12.16666666,
+   44.25
+  ],
+  "borders": [],
+  "languages": [
+   "Comorian",
+   "Arabic",
+   "French"
+  ],
+  "flag_emoji": "🇰🇲",
+  "wikidata": "Q970",
+  "wiki_title": "Comoros"
+ },
+ "CPV": {
+  "cca3": "CPV",
+  "cca2": "CV",
+  "name": "Cape Verde",
+  "official_name": "Republic of Cabo Verde",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": [
+   "Praia"
+  ],
+  "capital_coord": [
+   14.9177,
+   -23.5092
+  ],
+  "capital_qid": "Q3751",
+  "currencies": [
+   {
+    "code": "CVE",
+    "name": "Cape Verdean escudo",
+    "symbol": "Esc"
+   }
+  ],
+  "population": 555988,
+  "population_year": 2020,
+  "area_km2": 4033,
+  "latlng": [
+   16,
+   -24
+  ],
+  "borders": [],
+  "languages": [
+   "Portuguese",
+   "Cape Verdean Creole"
+  ],
+  "flag_emoji": "🇨🇻",
+  "wikidata": "Q1011",
+  "wiki_title": "Cape Verde"
+ },
+ "CRI": {
+  "cca3": "CRI",
+  "cca2": "CR",
+  "name": "Costa Rica",
+  "official_name": "Republic of Costa Rica",
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": [
+   "San José"
+  ],
+  "capital_coord": [
+   9.9327,
+   -84.0796
+  ],
+  "capital_qid": "Q3070",
+  "currencies": [
+   {
+    "code": "CRC",
+    "name": "Costa Rican colón",
+    "symbol": "₡"
+   }
+  ],
+  "population": 5265575,
+  "population_year": 2024,
+  "area_km2": 51100,
+  "latlng": [
+   10,
+   -84
+  ],
+  "borders": [
+   "NIC",
+   "PAN"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇨🇷",
+  "wikidata": "Q800",
+  "wiki_title": "Costa Rica"
+ },
+ "CUB": {
+  "cca3": "CUB",
+  "cca2": "CU",
+  "name": "Cuba",
+  "official_name": "Republic of Cuba",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": [
+   "Havana"
+  ],
+  "capital_coord": [
+   23.1367,
+   -82.3589
+  ],
+  "capital_qid": "Q1563",
+  "currencies": [
+   {
+    "code": "CUP",
+    "name": "Cuban peso",
+    "symbol": "$"
+   }
+  ],
+  "population": 10985974,
+  "population_year": 2023,
+  "area_km2": 109884,
+  "latlng": [
+   21.5,
+   -80
+  ],
+  "borders": [],
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇨🇺",
+  "wikidata": "Q241",
+  "wiki_title": "Cuba"
+ },
+ "CYP": {
+  "cca3": "CYP",
+  "cca2": "CY",
+  "name": "Cyprus",
+  "official_name": "Republic of Cyprus",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": [
+   "Nicosia"
+  ],
+  "capital_coord": [
+   35.1725,
+   33.365
+  ],
+  "capital_qid": "Q3856",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 1344976,
+  "population_year": 2023,
+  "area_km2": 9251,
+  "latlng": [
+   35,
+   33
+  ],
+  "borders": [],
+  "languages": [
+   "Modern Greek",
+   "Turkish"
+  ],
+  "flag_emoji": "🇨🇾",
+  "wikidata": "Q229",
+  "wiki_title": "Cyprus"
+ },
+ "CZE": {
+  "cca3": "CZE",
+  "cca2": "CZ",
+  "name": "Czechia",
+  "official_name": "Czech Republic",
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "capital": [
+   "Prague"
+  ],
+  "capital_coord": [
+   50.0875,
+   14.4214
+  ],
+  "capital_qid": "Q1085",
+  "currencies": [
+   {
+    "code": "CZK",
+    "name": "Czech koruna",
+    "symbol": "Kč"
+   }
+  ],
+  "population": 10909500,
+  "population_year": 2025,
+  "area_km2": 78865,
+  "latlng": [
+   49.75,
+   15.5
+  ],
+  "borders": [
+   "AUT",
+   "DEU",
+   "POL",
+   "SVK"
+  ],
+  "languages": [
+   "Czech"
+  ],
+  "flag_emoji": "🇨🇿",
+  "wikidata": "Q213",
+  "wiki_title": "Czech Republic"
+ },
+ "DEU": {
+  "cca3": "DEU",
+  "cca2": "DE",
+  "name": "Germany",
+  "official_name": "Federal Republic of Germany",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "capital": [
+   "Berlin"
+  ],
+  "capital_coord": [
+   52.5167,
+   13.3833
+  ],
+  "capital_qid": "Q64",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 83467117,
+  "population_year": 2025,
+  "area_km2": 357114,
+  "latlng": [
+   51,
+   9
+  ],
+  "borders": [
+   "AUT",
+   "BEL",
+   "CZE",
+   "DNK",
+   "FRA",
+   "LUX",
+   "NLD",
+   "POL",
+   "CHE"
+  ],
+  "languages": [
+   "German"
+  ],
+  "flag_emoji": "🇩🇪",
+  "wikidata": "Q183",
+  "wiki_title": "Germany"
+ },
+ "DJI": {
+  "cca3": "DJI",
+  "cca2": "DJ",
+  "name": "Djibouti",
+  "official_name": "Republic of Djibouti",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": [
+   "Djibouti"
+  ],
+  "capital_coord": [
+   11.595,
+   43.1481
+  ],
+  "capital_qid": "Q3604",
+  "currencies": [
+   {
+    "code": "DJF",
+    "name": "Djiboutian franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 1152944,
+  "population_year": 2023,
+  "area_km2": 23200,
+  "latlng": [
+   11.5,
+   43
+  ],
+  "borders": [
+   "ERI",
+   "ETH",
+   "SOM"
+  ],
+  "languages": [
+   "French",
+   "Arabic"
+  ],
+  "flag_emoji": "🇩🇯",
+  "wikidata": "Q977",
+  "wiki_title": "Djibouti"
+ },
+ "DMA": {
+  "cca3": "DMA",
+  "cca2": "DM",
+  "name": "Dominica",
+  "official_name": "Commonwealth of Dominica",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": [
+   "Roseau"
+  ],
+  "capital_coord": [
+   15.3,
+   -61.3833
+  ],
+  "capital_qid": "Q36281",
+  "currencies": [
+   {
+    "code": "XCD",
+    "name": "Eastern Caribbean dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 74656,
+  "population_year": 2023,
+  "area_km2": 751,
+  "latlng": [
+   15.41666666,
+   -61.33333333
+  ],
+  "borders": [],
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇩🇲",
+  "wikidata": "Q784",
+  "wiki_title": "Dominica"
+ },
+ "DNK": {
+  "cca3": "DNK",
+  "cca2": "DK",
+  "name": "Denmark",
+  "official_name": "Kingdom of Denmark",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": [
+   "Copenhagen"
+  ],
+  "capital_coord": [
+   55.6761,
+   12.5689
+  ],
+  "capital_qid": "Q1748",
+  "currencies": [
+   {
+    "code": "DKK",
+    "name": "Danish krone",
+    "symbol": "kr"
+   }
+  ],
+  "population": 5822863,
+  "population_year": 2020,
+  "area_km2": 43094,
+  "latlng": [
+   56,
+   10
+  ],
+  "borders": [
+   "DEU"
+  ],
+  "languages": [
+   "Danish"
+  ],
+  "flag_emoji": "🇩🇰",
+  "wikidata": "Q35",
+  "wiki_title": "Denmark"
+ },
+ "DOM": {
+  "cca3": "DOM",
+  "cca2": "DO",
+  "name": "Dominican Republic",
+  "official_name": "Dominican Republic",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": [
+   "Santo Domingo"
+  ],
+  "capital_coord": [
+   18.4625,
+   -69.9361
+  ],
+  "capital_qid": "Q34820",
+  "currencies": [
+   {
+    "code": "DOP",
+    "name": "Dominican peso",
+    "symbol": "$"
+   }
+  ],
+  "population": 10760028,
+  "population_year": 2022,
+  "area_km2": 48671,
+  "latlng": [
+   19,
+   -70.66666666
+  ],
+  "borders": [
+   "HTI"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇩🇴",
+  "wikidata": "Q786",
+  "wiki_title": "Dominican Republic"
+ },
+ "DZA": {
+  "cca3": "DZA",
+  "cca2": "DZ",
+  "name": "Algeria",
+  "official_name": "People's Democratic Republic of Algeria",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "capital": [
+   "Algiers"
+  ],
+  "capital_coord": [
+   36.7764,
+   3.0586
+  ],
+  "capital_qid": "Q3561",
+  "currencies": [
+   {
+    "code": "DZD",
+    "name": "Algerian dinar",
+    "symbol": "د.ج"
+   }
+  ],
+  "population": 46164219,
+  "population_year": 2023,
+  "area_km2": 2381741,
+  "latlng": [
+   28,
+   3
+  ],
+  "borders": [
+   "TUN",
+   "LBY",
+   "NER",
+   "ESH",
+   "MRT",
+   "MLI",
+   "MAR"
+  ],
+  "languages": [
+   "Arabic",
+   "Standard Algerian Berber"
+  ],
+  "flag_emoji": "🇩🇿",
+  "wikidata": "Q262",
+  "wiki_title": "Algeria"
+ },
+ "ECU": {
+  "cca3": "ECU",
+  "cca2": "EC",
+  "name": "Ecuador",
+  "official_name": "Republic of Ecuador",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Quito"
+  ],
+  "capital_coord": [
+   -0.22,
+   -78.5125
+  ],
+  "capital_qid": "Q2900",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 16938986,
+  "population_year": 2022,
+  "area_km2": 276841,
+  "latlng": [
+   -2,
+   -77.5
+  ],
+  "borders": [
+   "COL",
+   "PER"
+  ],
+  "languages": [
+   "Spanish",
+   "Northern Quichua",
+   "Shuar"
+  ],
+  "flag_emoji": "🇪🇨",
+  "wikidata": "Q736",
+  "wiki_title": "Ecuador"
+ },
+ "EGY": {
+  "cca3": "EGY",
+  "cca2": "EG",
+  "name": "Egypt",
+  "official_name": "Arab Republic of Egypt",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "capital": [
+   "Cairo"
+  ],
+  "capital_coord": [
+   30.0444,
+   31.2358
+  ],
+  "capital_qid": "Q85",
+  "currencies": [
+   {
+    "code": "EGP",
+    "name": "Egyptian pound",
+    "symbol": "£"
+   }
+  ],
+  "population": 114535772,
+  "population_year": 2023,
+  "area_km2": 1002450,
+  "latlng": [
+   27,
+   30
+  ],
+  "borders": [
+   "ISR",
+   "LBY",
+   "PSE",
+   "SDN"
+  ],
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇪🇬",
+  "wikidata": "Q79",
+  "wiki_title": "Egypt"
+ },
+ "ERI": {
+  "cca3": "ERI",
+  "cca2": "ER",
+  "name": "Eritrea",
+  "official_name": "State of Eritrea",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": [
+   "Asmara"
+  ],
+  "capital_coord": [
+   15.3333,
+   38.9167
+  ],
+  "capital_qid": "Q3642",
+  "currencies": [
+   {
+    "code": "ERN",
+    "name": "Eritrean nakfa",
+    "symbol": "Nfk"
+   }
+  ],
+  "population": 3497000,
+  "population_year": 2019,
+  "area_km2": 117600,
+  "latlng": [
+   15,
+   39
+  ],
+  "borders": [
+   "DJI",
+   "ETH",
+   "SDN"
+  ],
+  "languages": [
+   "Tigrinya",
+   "Arabic",
+   "English"
+  ],
+  "flag_emoji": "🇪🇷",
+  "wikidata": "Q986",
+  "wiki_title": "Eritrea"
+ },
+ "ESP": {
+  "cca3": "ESP",
+  "cca2": "ES",
+  "name": "Spain",
+  "official_name": "Kingdom of Spain",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": [
+   "Madrid"
+  ],
+  "capital_coord": [
+   40.4169,
+   -3.7033
+  ],
+  "capital_qid": "Q2807",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 48592909,
+  "population_year": 2024,
+  "area_km2": 505992,
+  "latlng": [
+   40,
+   -4
+  ],
+  "borders": [
+   "AND",
+   "FRA",
+   "GIB",
+   "PRT",
+   "MAR"
+  ],
+  "languages": [
+   "Spanish",
+   "Galician",
+   "Basque",
+   "Catalan",
+   "Occitan"
+  ],
+  "flag_emoji": "🇪🇸",
+  "wikidata": "Q29",
+  "wiki_title": "Spain"
+ },
+ "EST": {
+  "cca3": "EST",
+  "cca2": "EE",
+  "name": "Estonia",
+  "official_name": "Republic of Estonia",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": [
+   "Tallinn"
+  ],
+  "capital_coord": [
+   59.4372,
+   24.745
+  ],
+  "capital_qid": "Q1770",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 1369995,
+  "population_year": 2025,
+  "area_km2": 45227,
+  "latlng": [
+   59,
+   26
+  ],
+  "borders": [
+   "LVA",
+   "RUS"
+  ],
+  "languages": [
+   "Estonian"
+  ],
+  "flag_emoji": "🇪🇪",
+  "wikidata": "Q191",
+  "wiki_title": "Estonia"
+ },
+ "ETH": {
+  "cca3": "ETH",
+  "cca2": "ET",
+  "name": "Ethiopia",
+  "official_name": "Federal Democratic Republic of Ethiopia",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": [
+   "Addis Ababa"
+  ],
+  "capital_coord": [
+   9.0358,
+   38.7525
+  ],
+  "capital_qid": "Q3624",
+  "currencies": [
+   {
+    "code": "ETB",
+    "name": "Ethiopian birr",
+    "symbol": "Br"
+   }
+  ],
+  "population": 128691692,
+  "population_year": 2023,
+  "area_km2": 1104300,
+  "latlng": [
+   8,
+   38
+  ],
+  "borders": [
+   "DJI",
+   "ERI",
+   "KEN",
+   "SOM",
+   "SSD",
+   "SDN"
+  ],
+  "languages": [
+   "Amharic"
+  ],
+  "flag_emoji": "🇪🇹",
+  "wikidata": "Q115",
+  "wiki_title": "Ethiopia"
+ },
+ "FIN": {
+  "cca3": "FIN",
+  "cca2": "FI",
+  "name": "Finland",
+  "official_name": "Republic of Finland",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": [
+   "Helsinki"
+  ],
+  "capital_coord": [
+   60.1708,
+   24.9375
+  ],
+  "capital_qid": "Q1757",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 5652881,
+  "population_year": 2025,
+  "area_km2": 338424,
+  "latlng": [
+   64,
+   26
+  ],
+  "borders": [
+   "NOR",
+   "SWE",
+   "RUS"
+  ],
+  "languages": [
+   "Finnish",
+   "Swedish"
+  ],
+  "flag_emoji": "🇫🇮",
+  "wikidata": "Q33",
+  "wiki_title": "Finland"
+ },
+ "FJI": {
+  "cca3": "FJI",
+  "cca2": "FJ",
+  "name": "Fiji",
+  "official_name": "Republic of Fiji",
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "capital": [
+   "Suva"
+  ],
+  "capital_coord": [
+   -18.1267,
+   178.44
+  ],
+  "capital_qid": "Q38807",
+  "currencies": [
+   {
+    "code": "FJD",
+    "name": "Fijian dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 926276,
+  "population_year": 2018,
+  "area_km2": 18272,
+  "latlng": [
+   -18,
+   175
+  ],
+  "borders": [],
+  "languages": [
+   "English",
+   "Fijian",
+   "Fiji Hindi"
+  ],
+  "flag_emoji": "🇫🇯",
+  "wikidata": "Q712",
+  "wiki_title": "Fiji"
+ },
+ "FRA": {
+  "cca3": "FRA",
+  "cca2": "FR",
+  "name": "France",
+  "official_name": "French Republic",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "capital": [
+   "Paris"
+  ],
+  "capital_coord": [
+   48.8567,
+   2.3522
+  ],
+  "capital_qid": "Q90",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 68605616,
+  "population_year": 2025,
+  "area_km2": 551695,
+  "latlng": [
+   46,
+   2
+  ],
+  "borders": [
+   "AND",
+   "BEL",
+   "DEU",
+   "ITA",
+   "LUX",
+   "MCO",
+   "ESP",
+   "CHE"
+  ],
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇫🇷",
+  "wikidata": "Q142",
+  "wiki_title": "France"
+ },
+ "FSM": {
+  "cca3": "FSM",
+  "cca2": "FM",
+  "name": "Micronesia",
+  "official_name": "Federated States of Micronesia",
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "capital": [
+   "Palikir"
+  ],
+  "capital_coord": [
+   6.9178,
+   158.185
+  ],
+  "capital_qid": "Q42751",
+  "currencies": [
+   {
+    "code": "",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 75817,
+  "population_year": 2023,
+  "area_km2": 702,
+  "latlng": [
+   6.91666666,
+   158.25
+  ],
+  "borders": [],
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇫🇲",
+  "wikidata": "Q702",
+  "wiki_title": "Federated States of Micronesia"
+ },
+ "GAB": {
+  "cca3": "GAB",
+  "cca2": "GA",
+  "name": "Gabon",
+  "official_name": "Gabonese Republic",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": [
+   "Libreville"
+  ],
+  "capital_coord": [
+   0.4078,
+   9.4403
+  ],
+  "capital_qid": "Q3825",
+  "currencies": [
+   {
+    "code": "XAF",
+    "name": "Central African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 2025137,
+  "population_year": 2017,
+  "area_km2": 267668,
+  "latlng": [
+   -1,
+   11.75
+  ],
+  "borders": [
+   "CMR",
+   "COG",
+   "GNQ"
+  ],
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇬🇦",
+  "wikidata": "Q1000",
+  "wiki_title": "Gabon"
+ },
+ "GBR": {
+  "cca3": "GBR",
+  "cca2": "GB",
+  "name": "United Kingdom",
+  "official_name": "United Kingdom of Great Britain and Northern Ireland",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": [
+   "London"
+  ],
+  "capital_coord": [
+   51.5072,
+   -0.1275
+  ],
+  "capital_qid": "Q84",
+  "currencies": [
+   {
+    "code": "GBP",
+    "name": "British pound",
+    "symbol": "£"
+   }
+  ],
+  "population": 67326569,
+  "population_year": 2021,
+  "area_km2": 242900,
+  "latlng": [
+   54,
+   -2
+  ],
+  "borders": [
+   "IRL"
+  ],
+  "languages": [
+   "English",
+   "Welsh",
+   "Scottish Gaelic",
+   "Scots",
+   "Cornish",
+   "Irish",
+   "Ulster Scots",
+   "British Sign Language"
+  ],
+  "flag_emoji": "🇬🇧",
+  "wikidata": "Q145",
+  "wiki_title": "United Kingdom"
+ },
+ "GEO": {
+  "cca3": "GEO",
+  "cca2": "GE",
+  "name": "Georgia",
+  "official_name": "Georgia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": [
+   "Tbilisi"
+  ],
+  "capital_coord": [
+   41.7225,
+   44.7925
+  ],
+  "capital_qid": "Q994",
+  "currencies": [
+   {
+    "code": "GEL",
+    "name": "lari",
+    "symbol": "₾"
+   }
+  ],
+  "population": 3929581,
+  "population_year": 2024,
+  "area_km2": 69700,
+  "latlng": [
+   42,
+   43.5
+  ],
+  "borders": [
+   "ARM",
+   "AZE",
+   "RUS",
+   "TUR"
+  ],
+  "languages": [
+   "Georgian",
+   "Abkhaz"
+  ],
+  "flag_emoji": "🇬🇪",
+  "wikidata": "Q230",
+  "wiki_title": "Georgia (country)"
+ },
+ "GHA": {
+  "cca3": "GHA",
+  "cca2": "GH",
+  "name": "Ghana",
+  "official_name": "Republic of Ghana",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": [
+   "Accra"
+  ],
+  "capital_coord": [
+   5.556,
+   -0.1969
+  ],
+  "capital_qid": "Q3761",
+  "currencies": [
+   {
+    "code": "GHS",
+    "name": "Ghanaian cedi",
+    "symbol": "₵"
+   }
+  ],
+  "population": 32833031,
+  "population_year": 2021,
+  "area_km2": 238533,
+  "latlng": [
+   8,
+   -2
+  ],
+  "borders": [
+   "BFA",
+   "CIV",
+   "TGO"
+  ],
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇬🇭",
+  "wikidata": "Q117",
+  "wiki_title": "Ghana"
+ },
+ "GIN": {
+  "cca3": "GIN",
+  "cca2": "GN",
+  "name": "Guinea",
+  "official_name": "Republic of Guinea",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": [
+   "Conakry"
+  ],
+  "capital_coord": [
+   9.5092,
+   -13.7122
+  ],
+  "capital_qid": "Q3733",
+  "currencies": [
+   {
+    "code": "GNF",
+    "name": "Guinean franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 17521167,
+  "population_year": 2025,
+  "area_km2": 245857,
+  "latlng": [
+   11,
+   -10
+  ],
+  "borders": [
+   "CIV",
+   "GNB",
+   "LBR",
+   "MLI",
+   "SEN",
+   "SLE"
+  ],
+  "languages": [
+   "French",
+   "languages of Guinea"
+  ],
+  "flag_emoji": "🇬🇳",
+  "wikidata": "Q1006",
+  "wiki_title": "Guinea"
+ },
+ "GMB": {
+  "cca3": "GMB",
+  "cca2": "GM",
+  "name": "Gambia",
+  "official_name": "Republic of the Gambia",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": [
+   "Banjul"
+  ],
+  "capital_coord": [
+   13.4531,
+   -16.5775
+  ],
+  "capital_qid": "Q3726",
+  "currencies": [
+   {
+    "code": "GMD",
+    "name": "dalasi",
+    "symbol": "D"
+   }
+  ],
+  "population": 2639916,
+  "population_year": 2021,
+  "area_km2": 10689,
+  "latlng": [
+   13.46666666,
+   -16.56666666
+  ],
+  "borders": [
+   "SEN"
+  ],
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇬🇲",
+  "wikidata": "Q1005",
+  "wiki_title": "The Gambia"
+ },
+ "GNB": {
+  "cca3": "GNB",
+  "cca2": "GW",
+  "name": "Guinea-Bissau",
+  "official_name": "Republic of Guinea-Bissau",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": [
+   "Bissau"
+  ],
+  "capital_coord": [
+   11.86,
+   -15.5833
+  ],
+  "capital_qid": "Q3739",
+  "currencies": [
+   {
+    "code": "XOF",
+    "name": "West African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 1861283,
+  "population_year": 2017,
+  "area_km2": 36125,
+  "latlng": [
+   12,
+   -15
+  ],
+  "borders": [
+   "GIN",
+   "SEN"
+  ],
+  "languages": [
+   "Portuguese"
+  ],
+  "flag_emoji": "🇬🇼",
+  "wikidata": "Q1007",
+  "wiki_title": "Guinea-Bissau"
+ },
+ "GNQ": {
+  "cca3": "GNQ",
+  "cca2": "GQ",
+  "name": "Equatorial Guinea",
+  "official_name": "Republic of Equatorial Guinea",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": [
+   "Ciudad de la Paz"
+  ],
+  "capital_coord": [
+   1.5917,
+   10.8222
+  ],
+  "capital_qid": "Q1140136",
+  "currencies": [
+   {
+    "code": "XAF",
+    "name": "Central African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 1847549,
+  "population_year": 2023,
+  "area_km2": 28051,
+  "latlng": [
+   2,
+   10
+  ],
+  "borders": [
+   "CMR",
+   "GAB"
+  ],
+  "languages": [
+   "Spanish",
+   "French",
+   "Portuguese"
+  ],
+  "flag_emoji": "🇬🇶",
+  "wikidata": "Q983",
+  "wiki_title": "Equatorial Guinea"
+ },
+ "GRC": {
+  "cca3": "GRC",
+  "cca2": "GR",
+  "name": "Greece",
+  "official_name": "Hellenic Republic",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": [
+   "Athens"
+  ],
+  "capital_coord": [
+   37.9842,
+   23.7281
+  ],
+  "capital_qid": "Q1524",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 10482487,
+  "population_year": 2021,
+  "area_km2": 131990,
+  "latlng": [
+   39,
+   22
+  ],
+  "borders": [
+   "ALB",
+   "BGR",
+   "TUR",
+   "MKD"
+  ],
+  "languages": [
+   "Greek",
+   "Demotic Greek",
+   "Modern Greek"
+  ],
+  "flag_emoji": "🇬🇷",
+  "wikidata": "Q41",
+  "wiki_title": "Greece"
+ },
+ "GRD": {
+  "cca3": "GRD",
+  "cca2": "GD",
+  "name": "Grenada",
+  "official_name": "Grenada",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": [
+   "St. George's"
+  ],
+  "capital_coord": [
+   12.0525,
+   -61.7531
+  ],
+  "capital_qid": "Q41547",
+  "currencies": [
+   {
+    "code": "XCD",
+    "name": "Eastern Caribbean dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 114299,
+  "population_year": 2023,
+  "area_km2": 344,
+  "latlng": [
+   12.11666666,
+   -61.66666666
+  ],
+  "borders": [],
+  "languages": [
+   "English",
+   "Grenadian Creole English"
+  ],
+  "flag_emoji": "🇬🇩",
+  "wikidata": "Q769",
+  "wiki_title": "Grenada"
+ },
+ "GTM": {
+  "cca3": "GTM",
+  "cca2": "GT",
+  "name": "Guatemala",
+  "official_name": "Republic of Guatemala",
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": [
+   "Guatemala City"
+  ],
+  "capital_coord": [
+   14.6417,
+   -90.5133
+  ],
+  "capital_qid": "Q1555",
+  "currencies": [
+   {
+    "code": "GTQ",
+    "name": "Guatemalan quetzal",
+    "symbol": "Q"
+   }
+  ],
+  "population": 17263239,
+  "population_year": 2018,
+  "area_km2": 108889,
+  "latlng": [
+   15.5,
+   -90.25
+  ],
+  "borders": [
+   "BLZ",
+   "SLV",
+   "HND",
+   "MEX"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇬🇹",
+  "wikidata": "Q774",
+  "wiki_title": "Guatemala"
+ },
+ "GUY": {
+  "cca3": "GUY",
+  "cca2": "GY",
+  "name": "Guyana",
+  "official_name": "Co-operative Republic of Guyana",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Georgetown"
+  ],
+  "capital_coord": [
+   6.8058,
+   -58.1508
+  ],
+  "capital_qid": "Q10717",
+  "currencies": [
+   {
+    "code": "GYD",
+    "name": "Guyanese dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 878674,
+  "population_year": 2022,
+  "area_km2": 214969,
+  "latlng": [
+   5,
+   -59
+  ],
+  "borders": [
+   "BRA",
+   "SUR",
+   "VEN"
+  ],
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇬🇾",
+  "wikidata": "Q734",
+  "wiki_title": "Guyana"
+ },
+ "HND": {
+  "cca3": "HND",
+  "cca2": "HN",
+  "name": "Honduras",
+  "official_name": "Republic of Honduras",
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": [
+   "Tegucigalpa"
+  ],
+  "capital_coord": [
+   14.1058,
+   -87.2047
+  ],
+  "capital_qid": "Q3238",
+  "currencies": [
+   {
+    "code": "HNL",
+    "name": "Honduran lempira",
+    "symbol": "L"
+   }
+  ],
+  "population": 8303771,
+  "population_year": 2013,
+  "area_km2": 112492,
+  "latlng": [
+   15,
+   -86.5
+  ],
+  "borders": [
+   "GTM",
+   "SLV",
+   "NIC"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇭🇳",
+  "wikidata": "Q783",
+  "wiki_title": "Honduras"
+ },
+ "HRV": {
+  "cca3": "HRV",
+  "cca2": "HR",
+  "name": "Croatia",
+  "official_name": "Republic of Croatia",
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "capital": [
+   "Zagreb"
+  ],
+  "capital_coord": [
+   45.8131,
+   15.9772
+  ],
+  "capital_qid": "Q1435",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 3871833,
+  "population_year": 2021,
+  "area_km2": 56594,
+  "latlng": [
+   45.16666666,
+   15.5
+  ],
+  "borders": [
+   "BIH",
+   "HUN",
+   "MNE",
+   "SRB",
+   "SVN"
+  ],
+  "languages": [
+   "Croatian"
+  ],
+  "flag_emoji": "🇭🇷",
+  "wikidata": "Q224",
+  "wiki_title": "Croatia"
+ },
+ "HTI": {
+  "cca3": "HTI",
+  "cca2": "HT",
+  "name": "Haiti",
+  "official_name": "Republic of Haiti",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": [
+   "Port-au-Prince"
+  ],
+  "capital_coord": [
+   18.5469,
+   -72.3403
+  ],
+  "capital_qid": "Q34261",
+  "currencies": [
+   {
+    "code": "HTG",
+    "name": "Haitian gourde",
+    "symbol": "G"
+   }
+  ],
+  "population": 10981229,
+  "population_year": 2017,
+  "area_km2": 27750,
+  "latlng": [
+   19,
+   -72.41666666
+  ],
+  "borders": [
+   "DOM"
+  ],
+  "languages": [
+   "French",
+   "Haitian Creole"
+  ],
+  "flag_emoji": "🇭🇹",
+  "wikidata": "Q790",
+  "wiki_title": "Haiti"
+ },
+ "HUN": {
+  "cca3": "HUN",
+  "cca2": "HU",
+  "name": "Hungary",
+  "official_name": "Hungary",
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "capital": [
+   "Budapest"
+  ],
+  "capital_coord": [
+   47.4983,
+   19.0408
+  ],
+  "capital_qid": "Q1781",
+  "currencies": [
+   {
+    "code": "HUF",
+    "name": "Hungarian forint",
+    "symbol": "Ft"
+   }
+  ],
+  "population": 9603634,
+  "population_year": 2022,
+  "area_km2": 93028,
+  "latlng": [
+   47,
+   20
+  ],
+  "borders": [
+   "AUT",
+   "HRV",
+   "ROU",
+   "SRB",
+   "SVK",
+   "SVN",
+   "UKR"
+  ],
+  "languages": [
+   "Hungarian"
+  ],
+  "flag_emoji": "🇭🇺",
+  "wikidata": "Q28",
+  "wiki_title": "Hungary"
+ },
+ "IDN": {
+  "cca3": "IDN",
+  "cca2": "ID",
+  "name": "Indonesia",
+  "official_name": "Republic of Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": [
+   "Jakarta"
+  ],
+  "capital_coord": [
+   -6.1753,
+   106.8269
+  ],
+  "capital_qid": "Q3630",
+  "currencies": [
+   {
+    "code": "IDR",
+    "name": "Indonesian rupiah",
+    "symbol": "Rp"
+   }
+  ],
+  "population": 275439000,
+  "population_year": 2021,
+  "area_km2": 1904569,
+  "latlng": [
+   -5,
+   120
+  ],
+  "borders": [
+   "TLS",
+   "MYS",
+   "PNG"
+  ],
+  "languages": [
+   "Indonesian"
+  ],
+  "flag_emoji": "🇮🇩",
+  "wikidata": "Q252",
+  "wiki_title": "Indonesia"
+ },
+ "IND": {
+  "cca3": "IND",
+  "cca2": "IN",
+  "name": "India",
+  "official_name": "Republic of India",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "capital": [
+   "New Delhi"
+  ],
+  "capital_coord": [
+   28.6139,
+   77.2089
+  ],
+  "capital_qid": "Q987",
+  "currencies": [
+   {
+    "code": "INR",
+    "name": "Indian rupee",
+    "symbol": "₹"
+   }
+  ],
+  "population": 1326093247,
+  "population_year": 2020,
+  "area_km2": 3287590,
+  "latlng": [
+   20,
+   77
+  ],
+  "borders": [
+   "BGD",
+   "BTN",
+   "MMR",
+   "CHN",
+   "NPL",
+   "PAK"
+  ],
+  "languages": [
+   "Hindi",
+   "English"
+  ],
+  "flag_emoji": "🇮🇳",
+  "wikidata": "Q668",
+  "wiki_title": "India"
+ },
+ "IRL": {
+  "cca3": "IRL",
+  "cca2": "IE",
+  "name": "Ireland",
+  "official_name": "Republic of Ireland",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": [
+   "Dublin"
+  ],
+  "capital_coord": [
+   53.3497,
+   -6.2603
+  ],
+  "capital_qid": "Q1761",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 5149139,
+  "population_year": 2022,
+  "area_km2": 70273,
+  "latlng": [
+   53,
+   -8
+  ],
+  "borders": [
+   "GBR"
+  ],
+  "languages": [
+   "Irish",
+   "English"
+  ],
+  "flag_emoji": "🇮🇪",
+  "wikidata": "Q27",
+  "wiki_title": "Republic of Ireland"
+ },
+ "IRN": {
+  "cca3": "IRN",
+  "cca2": "IR",
+  "name": "Iran",
+  "official_name": "Islamic Republic of Iran",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "capital": [
+   "Tehran"
+  ],
+  "capital_coord": [
+   35.6889,
+   51.3897
+  ],
+  "capital_qid": "Q3616",
+  "currencies": [
+   {
+    "code": "IRR",
+    "name": "Iranian rial",
+    "symbol": "﷼"
+   }
+  ],
+  "population": 92417700,
+  "population_year": 2025,
+  "area_km2": 1648195,
+  "latlng": [
+   32,
+   53
+  ],
+  "borders": [
+   "AFG",
+   "ARM",
+   "AZE",
+   "IRQ",
+   "PAK",
+   "TUR",
+   "TKM"
+  ],
+  "languages": [
+   "Persian"
+  ],
+  "flag_emoji": "🇮🇷",
+  "wikidata": "Q794",
+  "wiki_title": "Iran"
+ },
+ "IRQ": {
+  "cca3": "IRQ",
+  "cca2": "IQ",
+  "name": "Iraq",
+  "official_name": "Republic of Iraq",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": [
+   "Baghdad"
+  ],
+  "capital_coord": [
+   33.3153,
+   44.3661
+  ],
+  "capital_qid": "Q1530",
+  "currencies": [
+   {
+    "code": "IQD",
+    "name": "Iraqi dinar",
+    "symbol": "د.ع"
+   }
+  ],
+  "population": 38274618,
+  "population_year": 2017,
+  "area_km2": 438317,
+  "latlng": [
+   33,
+   44
+  ],
+  "borders": [
+   "IRN",
+   "JOR",
+   "KWT",
+   "SAU",
+   "SYR",
+   "TUR"
+  ],
+  "languages": [
+   "Arabic",
+   "Kurdish language"
+  ],
+  "flag_emoji": "🇮🇶",
+  "wikidata": "Q796",
+  "wiki_title": "Iraq"
+ },
+ "ISL": {
+  "cca3": "ISL",
+  "cca2": "IS",
+  "name": "Iceland",
+  "official_name": "Iceland",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": [
+   "Reykjavik"
+  ],
+  "capital_coord": [
+   64.1475,
+   -21.935
+  ],
+  "capital_qid": "Q1764",
+  "currencies": [
+   {
+    "code": "ISK",
+    "name": "Icelandic króna",
+    "symbol": "kr"
+   }
+  ],
+  "population": 364260,
+  "population_year": 2019,
+  "area_km2": 103000,
+  "latlng": [
+   65,
+   -18
+  ],
+  "borders": [],
+  "languages": [
+   "Icelandic"
+  ],
+  "flag_emoji": "🇮🇸",
+  "wikidata": "Q189",
+  "wiki_title": "Iceland"
+ },
+ "ISR": {
+  "cca3": "ISR",
+  "cca2": "IL",
+  "name": "Israel",
+  "official_name": "State of Israel",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": [
+   "Jerusalem"
+  ],
+  "capital_coord": [
+   31.7767,
+   35.2342
+  ],
+  "capital_qid": "Q1218",
+  "currencies": [
+   {
+    "code": "ILS",
+    "name": "Israeli new shekel",
+    "symbol": "₪"
+   }
+  ],
+  "population": 9840000,
+  "population_year": 2023,
+  "area_km2": 20770,
+  "latlng": [
+   31.47,
+   35.13
+  ],
+  "borders": [
+   "EGY",
+   "JOR",
+   "LBN",
+   "PSE",
+   "SYR"
+  ],
+  "languages": [
+   "Hebrew",
+   "Arabic"
+  ],
+  "flag_emoji": "🇮🇱",
+  "wikidata": "Q801",
+  "wiki_title": "Israel"
+ },
+ "ITA": {
+  "cca3": "ITA",
+  "cca2": "IT",
+  "name": "Italy",
+  "official_name": "Italian Republic",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": [
+   "Rome"
+  ],
+  "capital_coord": [
+   41.8931,
+   12.4828
+  ],
+  "capital_qid": "Q220",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 58850717,
+  "population_year": 2023,
+  "area_km2": 301336,
+  "latlng": [
+   42.83333333,
+   12.83333333
+  ],
+  "borders": [
+   "AUT",
+   "FRA",
+   "SMR",
+   "SVN",
+   "CHE",
+   "VAT"
+  ],
+  "languages": [
+   "Italian"
+  ],
+  "flag_emoji": "🇮🇹",
+  "wikidata": "Q38",
+  "wiki_title": "Italy"
+ },
+ "JAM": {
+  "cca3": "JAM",
+  "cca2": "JM",
+  "name": "Jamaica",
+  "official_name": "Jamaica",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": [
+   "Kingston"
+  ],
+  "capital_coord": [
+   17.9714,
+   -76.7931
+  ],
+  "capital_qid": "Q34692",
+  "currencies": [
+   {
+    "code": "JMD",
+    "name": "Jamaican dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 2697983,
+  "population_year": 2011,
+  "area_km2": 10991,
+  "latlng": [
+   18.25,
+   -77.5
+  ],
+  "borders": [],
+  "languages": [
+   "English",
+   "Jamaican Patois"
+  ],
+  "flag_emoji": "🇯🇲",
+  "wikidata": "Q766",
+  "wiki_title": "Jamaica"
+ },
+ "JOR": {
+  "cca3": "JOR",
+  "cca2": "JO",
+  "name": "Jordan",
+  "official_name": "Hashemite Kingdom of Jordan",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": [
+   "Amman"
+  ],
+  "capital_coord": [
+   31.95,
+   35.9333
+  ],
+  "capital_qid": "Q3805",
+  "currencies": [
+   {
+    "code": "JOD",
+    "name": "Jordanian dinar",
+    "symbol": "د.ا"
+   }
+  ],
+  "population": 10428241,
+  "population_year": 2019,
+  "area_km2": 89342,
+  "latlng": [
+   31,
+   36
+  ],
+  "borders": [
+   "IRQ",
+   "ISR",
+   "PSE",
+   "SAU",
+   "SYR"
+  ],
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇯🇴",
+  "wikidata": "Q810",
+  "wiki_title": "Jordan"
+ },
+ "JPN": {
+  "cca3": "JPN",
+  "cca2": "JP",
+  "name": "Japan",
+  "official_name": "Japan",
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "capital": [
+   "Tokyo"
+  ],
+  "capital_coord": [
+   35.6894,
+   139.6917
+  ],
+  "capital_qid": "Q1490",
+  "currencies": [
+   {
+    "code": "JPY",
+    "name": "Japanese yen",
+    "symbol": "¥"
+   }
+  ],
+  "population": 123802000,
+  "population_year": 2024,
+  "area_km2": 377930,
+  "latlng": [
+   36,
+   138
+  ],
+  "borders": [],
+  "languages": [
+   "Japanese"
+  ],
+  "flag_emoji": "🇯🇵",
+  "wikidata": "Q17",
+  "wiki_title": "Japan"
+ },
+ "KAZ": {
+  "cca3": "KAZ",
+  "cca2": "KZ",
+  "name": "Kazakhstan",
+  "official_name": "Republic of Kazakhstan",
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "capital": [
+   "Astana"
+  ],
+  "capital_coord": [
+   51.1333,
+   71.4333
+  ],
+  "capital_qid": "Q1520",
+  "currencies": [
+   {
+    "code": "KZT",
+    "name": "Kazakhstani tenge",
+    "symbol": "₸"
+   }
+  ],
+  "population": 20139914,
+  "population_year": 2024,
+  "area_km2": 2724900,
+  "latlng": [
+   48,
+   68
+  ],
+  "borders": [
+   "CHN",
+   "KGZ",
+   "RUS",
+   "TKM",
+   "UZB"
+  ],
+  "languages": [
+   "Kazakh",
+   "Russian"
+  ],
+  "flag_emoji": "🇰🇿",
+  "wikidata": "Q232",
+  "wiki_title": "Kazakhstan"
+ },
+ "KEN": {
+  "cca3": "KEN",
+  "cca2": "KE",
+  "name": "Kenya",
+  "official_name": "Republic of Kenya",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": [
+   "Nairobi"
+  ],
+  "capital_coord": [
+   -1.2864,
+   36.8172
+  ],
+  "capital_qid": "Q3870",
+  "currencies": [
+   {
+    "code": "KES",
+    "name": "Kenyan shilling",
+    "symbol": "Sh"
+   }
+  ],
+  "population": 48468138,
+  "population_year": 2017,
+  "area_km2": 580367,
+  "latlng": [
+   1,
+   38
+  ],
+  "borders": [
+   "ETH",
+   "SOM",
+   "SSD",
+   "TZA",
+   "UGA"
+  ],
+  "languages": [
+   "Swahili",
+   "English"
+  ],
+  "flag_emoji": "🇰🇪",
+  "wikidata": "Q114",
+  "wiki_title": "Kenya"
+ },
+ "KGZ": {
+  "cca3": "KGZ",
+  "cca2": "KG",
+  "name": "Kyrgyzstan",
+  "official_name": "Kyrgyz Republic",
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "capital": [
+   "Bishkek"
+  ],
+  "capital_coord": [
+   42.8667,
+   74.5667
+  ],
+  "capital_qid": "Q9361",
+  "currencies": [
+   {
+    "code": "KGS",
+    "name": "Kyrgyzstani som",
+    "symbol": "с"
+   }
+  ],
+  "population": 7281800,
+  "population_year": 2025,
+  "area_km2": 199951,
+  "latlng": [
+   41,
+   75
+  ],
+  "borders": [
+   "CHN",
+   "KAZ",
+   "TJK",
+   "UZB"
+  ],
+  "languages": [
+   "Russian",
+   "Kyrgyz"
+  ],
+  "flag_emoji": "🇰🇬",
+  "wikidata": "Q813",
+  "wiki_title": "Kyrgyzstan"
+ },
+ "KHM": {
+  "cca3": "KHM",
+  "cca2": "KH",
+  "name": "Cambodia",
+  "official_name": "Kingdom of Cambodia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": [
+   "Phnom Penh"
+  ],
+  "capital_coord": [
+   11.5696,
+   104.921
+  ],
+  "capital_qid": "Q1850",
+  "currencies": [
+   {
+    "code": "KHR",
+    "name": "Cambodian riel",
+    "symbol": "៛"
+   },
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 17423880,
+  "population_year": 2023,
+  "area_km2": 181035,
+  "latlng": [
+   13,
+   105
+  ],
+  "borders": [
+   "LAO",
+   "THA",
+   "VNM"
+  ],
+  "languages": [
+   "Khmer"
+  ],
+  "flag_emoji": "🇰🇭",
+  "wikidata": "Q424",
+  "wiki_title": "Cambodia"
+ },
+ "KIR": {
+  "cca3": "KIR",
+  "cca2": "KI",
+  "name": "Kiribati",
+  "official_name": "Independent and Sovereign Republic of Kiribati",
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "capital": [
+   "South Tarawa"
+  ],
+  "capital_coord": [
+   1.3333,
+   172.9667
+  ],
+  "capital_qid": "Q131233",
+  "currencies": [
+   {
+    "code": "AUD",
+    "name": "Australian dollar",
+    "symbol": "$"
+   },
+   {
+    "code": "KID",
+    "name": "Kiribati dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 134518,
+  "population_year": 2024,
+  "area_km2": 811,
+  "latlng": [
+   1.41666666,
+   173
+  ],
+  "borders": [],
+  "languages": [
+   "English",
+   "Gilbertese"
+  ],
+  "flag_emoji": "🇰🇮",
+  "wikidata": "Q710",
+  "wiki_title": "Kiribati"
+ },
+ "KNA": {
+  "cca3": "KNA",
+  "cca2": "KN",
+  "name": "Saint Kitts and Nevis",
+  "official_name": "Federation of Saint Christopher and Nevis",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": [
+   "Basseterre"
+  ],
+  "capital_coord": [
+   17.2983,
+   -62.7342
+  ],
+  "capital_qid": "Q41295",
+  "currencies": [
+   {
+    "code": "XCD",
+    "name": "Eastern Caribbean dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 46922,
+  "population_year": 2025,
+  "area_km2": 261,
+  "latlng": [
+   17.33333333,
+   -62.75
+  ],
+  "borders": [],
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇰🇳",
+  "wikidata": "Q763",
+  "wiki_title": "Saint Kitts and Nevis"
+ },
+ "KOR": {
+  "cca3": "KOR",
+  "cca2": "KR",
+  "name": "South Korea",
+  "official_name": "Republic of Korea",
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "capital": [
+   "Seoul"
+  ],
+  "capital_coord": [
+   37.56,
+   126.99
+  ],
+  "capital_qid": "Q8684",
+  "currencies": [
+   {
+    "code": "KRW",
+    "name": "South Korean won",
+    "symbol": "₩"
+   }
+  ],
+  "population": 51466201,
+  "population_year": 2017,
+  "area_km2": 100210,
+  "latlng": [
+   37,
+   127.5
+  ],
+  "borders": [
+   "PRK"
+  ],
+  "languages": [
+   "Korean",
+   "Korean Sign Language"
+  ],
+  "flag_emoji": "🇰🇷",
+  "wikidata": "Q884",
+  "wiki_title": "South Korea"
+ },
+ "KWT": {
+  "cca3": "KWT",
+  "cca2": "KW",
+  "name": "Kuwait",
+  "official_name": "State of Kuwait",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": [
+   "Kuwait City"
+  ],
+  "capital_coord": [
+   29.375,
+   47.98
+  ],
+  "capital_qid": "Q35178",
+  "currencies": [
+   {
+    "code": "KWD",
+    "name": "Kuwaiti dinar",
+    "symbol": "د.ك"
+   }
+  ],
+  "population": 4464000,
+  "population_year": 2020,
+  "area_km2": 17818,
+  "latlng": [
+   29.5,
+   45.75
+  ],
+  "borders": [
+   "IRQ",
+   "SAU"
+  ],
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇰🇼",
+  "wikidata": "Q817",
+  "wiki_title": "Kuwait"
+ },
+ "LAO": {
+  "cca3": "LAO",
+  "cca2": "LA",
+  "name": "Laos",
+  "official_name": "Lao People's Democratic Republic",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": [
+   "Vientiane"
+  ],
+  "capital_coord": [
+   17.98,
+   102.63
+  ],
+  "capital_qid": "Q9326",
+  "currencies": [
+   {
+    "code": "LAK",
+    "name": "Lao kip",
+    "symbol": "₭"
+   }
+  ],
+  "population": 6858160,
+  "population_year": 2017,
+  "area_km2": 236800,
+  "latlng": [
+   18,
+   105
+  ],
+  "borders": [
+   "MMR",
+   "KHM",
+   "CHN",
+   "THA",
+   "VNM"
+  ],
+  "languages": [
+   "Lao"
+  ],
+  "flag_emoji": "🇱🇦",
+  "wikidata": "Q819",
+  "wiki_title": "Laos"
+ },
+ "LBN": {
+  "cca3": "LBN",
+  "cca2": "LB",
+  "name": "Lebanon",
+  "official_name": "Lebanese Republic",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": [
+   "Beirut"
+  ],
+  "capital_coord": [
+   33.8869,
+   35.5131
+  ],
+  "capital_qid": "Q3820",
+  "currencies": [
+   {
+    "code": "LBP",
+    "name": "Lebanese pound",
+    "symbol": "ل.ل"
+   }
+  ],
+  "population": 6100075,
+  "population_year": 2018,
+  "area_km2": 10452,
+  "latlng": [
+   33.83333333,
+   35.83333333
+  ],
+  "borders": [
+   "ISR",
+   "SYR"
+  ],
+  "languages": [
+   "Arabic",
+   "French"
+  ],
+  "flag_emoji": "🇱🇧",
+  "wikidata": "Q822",
+  "wiki_title": "Lebanon"
+ },
+ "LBR": {
+  "cca3": "LBR",
+  "cca2": "LR",
+  "name": "Liberia",
+  "official_name": "Republic of Liberia",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": [
+   "Monrovia"
+  ],
+  "capital_coord": [
+   6.3106,
+   -10.8047
+  ],
+  "capital_qid": "Q3748",
+  "currencies": [
+   {
+    "code": "LRD",
+    "name": "Liberian dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 5214030,
+  "population_year": 2021,
+  "area_km2": 111369,
+  "latlng": [
+   6.5,
+   -9.5
+  ],
+  "borders": [
+   "GIN",
+   "CIV",
+   "SLE"
+  ],
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇱🇷",
+  "wikidata": "Q1014",
+  "wiki_title": "Liberia"
+ },
+ "LBY": {
+  "cca3": "LBY",
+  "cca2": "LY",
+  "name": "Libya",
+  "official_name": "State of Libya",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "capital": [
+   "Tripoli"
+  ],
+  "capital_coord": [
+   32.8875,
+   13.1875
+  ],
+  "capital_qid": "Q3579",
+  "currencies": [
+   {
+    "code": "LYD",
+    "name": "Libyan dinar",
+    "symbol": "د.ل"
+   }
+  ],
+  "population": 7381023,
+  "population_year": 2024,
+  "area_km2": 1759540,
+  "latlng": [
+   25,
+   17
+  ],
+  "borders": [
+   "DZA",
+   "TCD",
+   "EGY",
+   "NER",
+   "SDN",
+   "TUN"
+  ],
+  "languages": [
+   "Arabic",
+   "Modern Standard Arabic"
+  ],
+  "flag_emoji": "🇱🇾",
+  "wikidata": "Q1016",
+  "wiki_title": "Libya"
+ },
+ "LCA": {
+  "cca3": "LCA",
+  "cca2": "LC",
+  "name": "Saint Lucia",
+  "official_name": "Saint Lucia",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": [
+   "Castries"
+  ],
+  "capital_coord": [
+   14.0108,
+   -60.9894
+  ],
+  "capital_qid": "Q41699",
+  "currencies": [
+   {
+    "code": "XCD",
+    "name": "Eastern Caribbean dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 167591,
+  "population_year": 2023,
+  "area_km2": 616,
+  "latlng": [
+   13.88333333,
+   -60.96666666
+  ],
+  "borders": [],
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇱🇨",
+  "wikidata": "Q760",
+  "wiki_title": "Saint Lucia"
+ },
+ "LIE": {
+  "cca3": "LIE",
+  "cca2": "LI",
+  "name": "Liechtenstein",
+  "official_name": "Principality of Liechtenstein",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "capital": [
+   "Vaduz"
+  ],
+  "capital_coord": [
+   47.1406,
+   9.5222
+  ],
+  "capital_qid": "Q1844",
+  "currencies": [
+   {
+    "code": "CHF",
+    "name": "Swiss franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 37922,
+  "population_year": 2017,
+  "area_km2": 160,
+  "latlng": [
+   47.26666666,
+   9.53333333
+  ],
+  "borders": [
+   "AUT",
+   "CHE"
+  ],
+  "languages": [
+   "German"
+  ],
+  "flag_emoji": "🇱🇮",
+  "wikidata": "Q347",
+  "wiki_title": "Liechtenstein"
+ },
+ "LKA": {
+  "cca3": "LKA",
+  "cca2": "LK",
+  "name": "Sri Lanka",
+  "official_name": "Democratic Socialist Republic of Sri Lanka",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "capital": [
+   "Colombo"
+  ],
+  "capital_coord": [
+   6.9,
+   79.9164
+  ],
+  "capital_qid": "Q41963",
+  "currencies": [
+   {
+    "code": "LKR",
+    "name": "Sri Lankan rupee",
+    "symbol": "Rs රු"
+   }
+  ],
+  "population": 21444000,
+  "population_year": 2017,
+  "area_km2": 65610,
+  "latlng": [
+   7,
+   81
+  ],
+  "borders": [],
+  "languages": [
+   "Sinhala",
+   "Tamil"
+  ],
+  "flag_emoji": "🇱🇰",
+  "wikidata": "Q854",
+  "wiki_title": "Sri Lanka"
+ },
+ "LSO": {
+  "cca3": "LSO",
+  "cca2": "LS",
+  "name": "Lesotho",
+  "official_name": "Kingdom of Lesotho",
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "capital": [
+   "Maseru"
+  ],
+  "capital_coord": [
+   -29.31,
+   27.48
+  ],
+  "capital_qid": "Q3909",
+  "currencies": [
+   {
+    "code": "LSL",
+    "name": "Lesotho loti",
+    "symbol": "L"
+   },
+   {
+    "code": "ZAR",
+    "name": "South African rand",
+    "symbol": "R"
+   }
+  ],
+  "population": 2007201,
+  "population_year": 2016,
+  "area_km2": 30355,
+  "latlng": [
+   -29.5,
+   28.5
+  ],
+  "borders": [
+   "ZAF"
+  ],
+  "languages": [
+   "English",
+   "Sesotho"
+  ],
+  "flag_emoji": "🇱🇸",
+  "wikidata": "Q1013",
+  "wiki_title": "Lesotho"
+ },
+ "LTU": {
+  "cca3": "LTU",
+  "cca2": "LT",
+  "name": "Lithuania",
+  "official_name": "Republic of Lithuania",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": [
+   "Vilnius"
+  ],
+  "capital_coord": [
+   54.6872,
+   25.28
+  ],
+  "capital_qid": "Q216",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 2860002,
+  "population_year": 2023,
+  "area_km2": 65300,
+  "latlng": [
+   56,
+   24
+  ],
+  "borders": [
+   "BLR",
+   "LVA",
+   "POL",
+   "RUS"
+  ],
+  "languages": [
+   "Lithuanian"
+  ],
+  "flag_emoji": "🇱🇹",
+  "wikidata": "Q37",
+  "wiki_title": "Lithuania"
+ },
+ "LUX": {
+  "cca3": "LUX",
+  "cca2": "LU",
+  "name": "Luxembourg",
+  "official_name": "Grand Duchy of Luxembourg",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "capital": [
+   "Luxembourg"
+  ],
+  "capital_coord": [
+   49.6114,
+   6.13
+  ],
+  "capital_qid": "Q1842",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 690959,
+  "population_year": 2026,
+  "area_km2": 2586,
+  "latlng": [
+   49.75,
+   6.16666666
+  ],
+  "borders": [
+   "BEL",
+   "FRA",
+   "DEU"
+  ],
+  "languages": [
+   "Luxembourgish",
+   "French",
+   "German"
+  ],
+  "flag_emoji": "🇱🇺",
+  "wikidata": "Q32",
+  "wiki_title": "Luxembourg"
+ },
+ "LVA": {
+  "cca3": "LVA",
+  "cca2": "LV",
+  "name": "Latvia",
+  "official_name": "Republic of Latvia",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": [
+   "Riga"
+  ],
+  "capital_coord": [
+   56.9475,
+   24.1069
+  ],
+  "capital_qid": "Q1773",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 1845096,
+  "population_year": 2026,
+  "area_km2": 64559,
+  "latlng": [
+   57,
+   25
+  ],
+  "borders": [
+   "BLR",
+   "EST",
+   "LTU",
+   "RUS"
+  ],
+  "languages": [
+   "Latvian"
+  ],
+  "flag_emoji": "🇱🇻",
+  "wikidata": "Q211",
+  "wiki_title": "Latvia"
+ },
+ "MAR": {
+  "cca3": "MAR",
+  "cca2": "MA",
+  "name": "Morocco",
+  "official_name": "Kingdom of Morocco",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "capital": [
+   "Rabat"
+  ],
+  "capital_coord": [
+   34.0211,
+   -6.8414
+  ],
+  "capital_qid": "Q3551",
+  "currencies": [
+   {
+    "code": "MAD",
+    "name": "Moroccan dirham",
+    "symbol": "د.م."
+   }
+  ],
+  "population": 36828330,
+  "population_year": 2024,
+  "area_km2": 446550,
+  "latlng": [
+   32,
+   -5
+  ],
+  "borders": [
+   "DZA",
+   "ESH",
+   "ESP"
+  ],
+  "languages": [
+   "Arabic",
+   "Standard Moroccan Tamazight"
+  ],
+  "flag_emoji": "🇲🇦",
+  "wikidata": "Q1028",
+  "wiki_title": "Morocco"
+ },
+ "MCO": {
+  "cca3": "MCO",
+  "cca2": "MC",
+  "name": "Monaco",
+  "official_name": "Principality of Monaco",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "capital": [
+   "Monaco"
+  ],
+  "capital_coord": [
+   43.7311,
+   7.42
+  ],
+  "capital_qid": "Q235",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 38857,
+  "population_year": 2025,
+  "area_km2": 2.02,
+  "latlng": [
+   43.73333333,
+   7.4
+  ],
+  "borders": [
+   "FRA"
+  ],
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇲🇨",
+  "wikidata": "Q235",
+  "wiki_title": "Monaco"
+ },
+ "MDA": {
+  "cca3": "MDA",
+  "cca2": "MD",
+  "name": "Moldova",
+  "official_name": "Republic of Moldova",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "capital": [
+   "Chișinău"
+  ],
+  "capital_coord": [
+   47.0228,
+   28.8353
+  ],
+  "capital_qid": "Q21197",
+  "currencies": [
+   {
+    "code": "MDL",
+    "name": "Moldovan leu",
+    "symbol": "L"
+   }
+  ],
+  "population": 2409207,
+  "population_year": 2024,
+  "area_km2": 33846,
+  "latlng": [
+   47,
+   29
+  ],
+  "borders": [
+   "ROU",
+   "UKR"
+  ],
+  "languages": [
+   "Moldovan",
+   "Romanian"
+  ],
+  "flag_emoji": "🇲🇩",
+  "wikidata": "Q217",
+  "wiki_title": "Moldova"
+ },
+ "MDG": {
+  "cca3": "MDG",
+  "cca2": "MG",
+  "name": "Madagascar",
+  "official_name": "Republic of Madagascar",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": [
+   "Antananarivo"
+  ],
+  "capital_coord": [
+   -18.91,
+   47.525
+  ],
+  "capital_qid": "Q3915",
+  "currencies": [
+   {
+    "code": "MGA",
+    "name": "Malagasy ariary",
+    "symbol": "Ar"
+   }
+  ],
+  "population": 31964956,
+  "population_year": 2024,
+  "area_km2": 587041,
+  "latlng": [
+   -20,
+   47
+  ],
+  "borders": [],
+  "languages": [
+   "Malagasy",
+   "French"
+  ],
+  "flag_emoji": "🇲🇬",
+  "wikidata": "Q1019",
+  "wiki_title": "Madagascar"
+ },
+ "MDV": {
+  "cca3": "MDV",
+  "cca2": "MV",
+  "name": "Maldives",
+  "official_name": "Republic of the Maldives",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "capital": [
+   "Malé"
+  ],
+  "capital_coord": [
+   4.175,
+   73.5083
+  ],
+  "capital_qid": "Q9347",
+  "currencies": [
+   {
+    "code": "MVR",
+    "name": "Maldivian rufiyaa",
+    "symbol": ".ރ"
+   }
+  ],
+  "population": 436330,
+  "population_year": 2017,
+  "area_km2": 300,
+  "latlng": [
+   3.25,
+   73
+  ],
+  "borders": [],
+  "languages": [
+   "Maldivian"
+  ],
+  "flag_emoji": "🇲🇻",
+  "wikidata": "Q826",
+  "wiki_title": "Maldives"
+ },
+ "MEX": {
+  "cca3": "MEX",
+  "cca2": "MX",
+  "name": "Mexico",
+  "official_name": "United Mexican States",
+  "region": "Americas",
+  "subregion": "North America",
+  "capital": [
+   "Mexico City"
+  ],
+  "capital_coord": [
+   19.3538,
+   -99.1359
+  ],
+  "capital_qid": "Q1489",
+  "currencies": [
+   {
+    "code": "MXN",
+    "name": "Mexican peso",
+    "symbol": "$"
+   }
+  ],
+  "population": 132274416,
+  "population_year": 2024,
+  "area_km2": 1964375,
+  "latlng": [
+   23,
+   -102
+  ],
+  "borders": [
+   "BLZ",
+   "GTM",
+   "USA"
+  ],
+  "languages": [
+   "Spanish",
+   "Nahuatl",
+   "Yucatec Maya"
+  ],
+  "flag_emoji": "🇲🇽",
+  "wikidata": "Q96",
+  "wiki_title": "Mexico"
+ },
+ "MHL": {
+  "cca3": "MHL",
+  "cca2": "MH",
+  "name": "Marshall Islands",
+  "official_name": "Republic of the Marshall Islands",
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "capital": [
+   "Majuro"
+  ],
+  "capital_coord": [
+   7.0918,
+   171.3802
+  ],
+  "capital_qid": "Q12919",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 53127,
+  "population_year": 2017,
+  "area_km2": 181,
+  "latlng": [
+   9,
+   168
+  ],
+  "borders": [],
+  "languages": [
+   "English",
+   "Marshallese"
+  ],
+  "flag_emoji": "🇲🇭",
+  "wikidata": "Q709",
+  "wiki_title": "Marshall Islands"
+ },
+ "MKD": {
+  "cca3": "MKD",
+  "cca2": "MK",
+  "name": "North Macedonia",
+  "official_name": "Republic of North Macedonia",
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "capital": [
+   "Skopje"
+  ],
+  "capital_coord": [
+   41.9961,
+   21.4317
+  ],
+  "capital_qid": "Q384",
+  "currencies": [
+   {
+    "code": "MKD",
+    "name": "denar",
+    "symbol": "den"
+   }
+  ],
+  "population": 1836713,
+  "population_year": 2021,
+  "area_km2": 25713,
+  "latlng": [
+   41.83333333,
+   22
+  ],
+  "borders": [
+   "ALB",
+   "BGR",
+   "GRC",
+   "UNK",
+   "SRB"
+  ],
+  "languages": [
+   "Macedonian",
+   "Albanian"
+  ],
+  "flag_emoji": "🇲🇰",
+  "wikidata": "Q221",
+  "wiki_title": "North Macedonia"
+ },
+ "MLI": {
+  "cca3": "MLI",
+  "cca2": "ML",
+  "name": "Mali",
+  "official_name": "Republic of Mali",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": [
+   "Bamako"
+  ],
+  "capital_coord": [
+   12.6458,
+   -7.9922
+  ],
+  "capital_qid": "Q3703",
+  "currencies": [
+   {
+    "code": "XOF",
+    "name": "West African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 22395489,
+  "population_year": 2022,
+  "area_km2": 1240192,
+  "latlng": [
+   17,
+   -4
+  ],
+  "borders": [
+   "DZA",
+   "BFA",
+   "GIN",
+   "CIV",
+   "MRT",
+   "NER",
+   "SEN"
+  ],
+  "languages": [
+   "Bambara",
+   "Bobo",
+   "Bozo",
+   "Dogon",
+   "Fula",
+   "Hassaniya Arabic",
+   "Kassonke",
+   "Maninka",
+   "Minyanka",
+   "Senufo",
+   "Songhay",
+   "Soninke",
+   "Tamasheq"
+  ],
+  "flag_emoji": "🇲🇱",
+  "wikidata": "Q912",
+  "wiki_title": "Mali"
+ },
+ "MLT": {
+  "cca3": "MLT",
+  "cca2": "MT",
+  "name": "Malta",
+  "official_name": "Republic of Malta",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": [
+   "Valletta"
+  ],
+  "capital_coord": [
+   35.8978,
+   14.5125
+  ],
+  "capital_qid": "Q23800",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 553214,
+  "population_year": 2023,
+  "area_km2": 316,
+  "latlng": [
+   35.83333333,
+   14.58333333
+  ],
+  "borders": [],
+  "languages": [
+   "Maltese",
+   "English"
+  ],
+  "flag_emoji": "🇲🇹",
+  "wikidata": "Q233",
+  "wiki_title": "Malta"
+ },
+ "MMR": {
+  "cca3": "MMR",
+  "cca2": "MM",
+  "name": "Myanmar",
+  "official_name": "Republic of the Union of Myanmar",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": [
+   "Naypyidaw"
+  ],
+  "capital_coord": [
+   19.7475,
+   96.115
+  ],
+  "capital_qid": "Q37400",
+  "currencies": [
+   {
+    "code": "MMK",
+    "name": "Burmese kyat",
+    "symbol": "Ks"
+   }
+  ],
+  "population": 53370609,
+  "population_year": 2017,
+  "area_km2": 676578,
+  "latlng": [
+   22,
+   98
+  ],
+  "borders": [
+   "BGD",
+   "CHN",
+   "IND",
+   "LAO",
+   "THA"
+  ],
+  "languages": [
+   "Burmese"
+  ],
+  "flag_emoji": "🇲🇲",
+  "wikidata": "Q836",
+  "wiki_title": "Myanmar"
+ },
+ "MNE": {
+  "cca3": "MNE",
+  "cca2": "ME",
+  "name": "Montenegro",
+  "official_name": "Montenegro",
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "capital": [
+   "Podgorica"
+  ],
+  "capital_coord": [
+   42.4414,
+   19.2628
+  ],
+  "capital_qid": "Q23564",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 617213,
+  "population_year": 2022,
+  "area_km2": 13812,
+  "latlng": [
+   42.5,
+   19.3
+  ],
+  "borders": [
+   "ALB",
+   "BIH",
+   "HRV",
+   "UNK",
+   "SRB"
+  ],
+  "languages": [
+   "Montenegrin",
+   "Serbian",
+   "Croatian",
+   "Bosnian",
+   "Albanian"
+  ],
+  "flag_emoji": "🇲🇪",
+  "wikidata": "Q236",
+  "wiki_title": "Montenegro"
+ },
+ "MNG": {
+  "cca3": "MNG",
+  "cca2": "MN",
+  "name": "Mongolia",
+  "official_name": "Mongolia",
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "capital": [
+   "Ulan Bator"
+  ],
+  "capital_coord": [
+   47.9214,
+   106.9055
+  ],
+  "capital_qid": "Q23430",
+  "currencies": [
+   {
+    "code": "MNT",
+    "name": "Mongolian tögrög",
+    "symbol": "₮"
+   }
+  ],
+  "population": 3409939,
+  "population_year": 2021,
+  "area_km2": 1564110,
+  "latlng": [
+   46,
+   105
+  ],
+  "borders": [
+   "CHN",
+   "RUS"
+  ],
+  "languages": [
+   "Mongolian"
+  ],
+  "flag_emoji": "🇲🇳",
+  "wikidata": "Q711",
+  "wiki_title": "Mongolia"
+ },
+ "MOZ": {
+  "cca3": "MOZ",
+  "cca2": "MZ",
+  "name": "Mozambique",
+  "official_name": "Republic of Mozambique",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": [
+   "Maputo"
+  ],
+  "capital_coord": [
+   -25.9689,
+   32.5733
+  ],
+  "capital_qid": "Q3889",
+  "currencies": [
+   {
+    "code": "MZN",
+    "name": "Mozambican metical",
+    "symbol": "MT"
+   }
+  ],
+  "population": 29668834,
+  "population_year": 2017,
+  "area_km2": 801590,
+  "latlng": [
+   -18.25,
+   35
+  ],
+  "borders": [
+   "MWI",
+   "ZAF",
+   "SWZ",
+   "TZA",
+   "ZMB",
+   "ZWE"
+  ],
+  "languages": [
+   "Portuguese"
+  ],
+  "flag_emoji": "🇲🇿",
+  "wikidata": "Q1029",
+  "wiki_title": "Mozambique"
+ },
+ "MRT": {
+  "cca3": "MRT",
+  "cca2": "MR",
+  "name": "Mauritania",
+  "official_name": "Islamic Republic of Mauritania",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": [
+   "Nouakchott"
+  ],
+  "capital_coord": [
+   18.0858,
+   -15.9785
+  ],
+  "capital_qid": "Q3688",
+  "currencies": [
+   {
+    "code": "MRU",
+    "name": "Mauritanian ouguiya",
+    "symbol": "UM"
+   }
+  ],
+  "population": 4736139,
+  "population_year": 2022,
+  "area_km2": 1030700,
+  "latlng": [
+   20,
+   -12
+  ],
+  "borders": [
+   "DZA",
+   "MLI",
+   "SEN",
+   "ESH"
+  ],
+  "languages": [
+   "Arabic",
+   "French"
+  ],
+  "flag_emoji": "🇲🇷",
+  "wikidata": "Q1025",
+  "wiki_title": "Mauritania"
+ },
+ "MUS": {
+  "cca3": "MUS",
+  "cca2": "MU",
+  "name": "Mauritius",
+  "official_name": "Republic of Mauritius",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": [
+   "Port Louis"
+  ],
+  "capital_coord": [
+   -20.1619,
+   57.4989
+  ],
+  "capital_qid": "Q3929",
+  "currencies": [
+   {
+    "code": "MUR",
+    "name": "Mauritian rupee",
+    "symbol": "₨"
+   }
+  ],
+  "population": 1264613,
+  "population_year": 2017,
+  "area_km2": 2040,
+  "latlng": [
+   -20.28333333,
+   57.55
+  ],
+  "borders": [],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "flag_emoji": "🇲🇺",
+  "wikidata": "Q1027",
+  "wiki_title": "Mauritius"
+ },
+ "MWI": {
+  "cca3": "MWI",
+  "cca2": "MW",
+  "name": "Malawi",
+  "official_name": "Republic of Malawi",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": [
+   "Lilongwe"
+  ],
+  "capital_coord": [
+   -13.9864,
+   33.7681
+  ],
+  "capital_qid": "Q3876",
+  "currencies": [
+   {
+    "code": "MWK",
+    "name": "Malawian kwacha",
+    "symbol": "MK"
+   }
+  ],
+  "population": 17563749,
+  "population_year": 2018,
+  "area_km2": 118484,
+  "latlng": [
+   -13.5,
+   34
+  ],
+  "borders": [
+   "MOZ",
+   "TZA",
+   "ZMB"
+  ],
+  "languages": [
+   "English",
+   "Chewa",
+   "Tumbuka"
+  ],
+  "flag_emoji": "🇲🇼",
+  "wikidata": "Q1020",
+  "wiki_title": "Malawi"
+ },
+ "MYS": {
+  "cca3": "MYS",
+  "cca2": "MY",
+  "name": "Malaysia",
+  "official_name": "Malaysia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": [
+   "Kuala Lumpur"
+  ],
+  "capital_coord": [
+   3.1478,
+   101.6953
+  ],
+  "capital_qid": "Q1865",
+  "currencies": [
+   {
+    "code": "MYR",
+    "name": "Malaysian ringgit",
+    "symbol": "RM"
+   }
+  ],
+  "population": 34231700,
+  "population_year": 2025,
+  "area_km2": 330803,
+  "latlng": [
+   2.5,
+   112.5
+  ],
+  "borders": [
+   "BRN",
+   "IDN",
+   "THA"
+  ],
+  "languages": [
+   "Malay"
+  ],
+  "flag_emoji": "🇲🇾",
+  "wikidata": "Q833",
+  "wiki_title": "Malaysia"
+ },
+ "NAM": {
+  "cca3": "NAM",
+  "cca2": "NA",
+  "name": "Namibia",
+  "official_name": "Republic of Namibia",
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "capital": [
+   "Windhoek"
+  ],
+  "capital_coord": [
+   -22.57,
+   17.0836
+  ],
+  "capital_qid": "Q3935",
+  "currencies": [
+   {
+    "code": "NAD",
+    "name": "Namibian dollar",
+    "symbol": "$"
+   },
+   {
+    "code": "ZAR",
+    "name": "South African rand",
+    "symbol": "R"
+   }
+  ],
+  "population": 2533794,
+  "population_year": 2017,
+  "area_km2": 825615,
+  "latlng": [
+   -22,
+   17
+  ],
+  "borders": [
+   "AGO",
+   "BWA",
+   "ZAF",
+   "ZMB"
+  ],
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇳🇦",
+  "wikidata": "Q1030",
+  "wiki_title": "Namibia"
+ },
+ "NER": {
+  "cca3": "NER",
+  "cca2": "NE",
+  "name": "Niger",
+  "official_name": "Republic of Niger",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": [
+   "Niamey"
+  ],
+  "capital_coord": [
+   13.515,
+   2.1175
+  ],
+  "capital_qid": "Q3674",
+  "currencies": [
+   {
+    "code": "XOF",
+    "name": "West African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 21477348,
+  "population_year": 2017,
+  "area_km2": 1267000,
+  "latlng": [
+   16,
+   8
+  ],
+  "borders": [
+   "DZA",
+   "BEN",
+   "BFA",
+   "TCD",
+   "LBY",
+   "MLI",
+   "NGA"
+  ],
+  "languages": [
+   "Hausa"
+  ],
+  "flag_emoji": "🇳🇪",
+  "wikidata": "Q1032",
+  "wiki_title": "Niger"
+ },
+ "NGA": {
+  "cca3": "NGA",
+  "cca2": "NG",
+  "name": "Nigeria",
+  "official_name": "Federal Republic of Nigeria",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": [
+   "Abuja"
+  ],
+  "capital_coord": [
+   9.0556,
+   7.4914
+  ],
+  "capital_qid": "Q3787",
+  "currencies": [
+   {
+    "code": "NGN",
+    "name": "Nigerian naira",
+    "symbol": "₦"
+   }
+  ],
+  "population": 211400708,
+  "population_year": 2021,
+  "area_km2": 923768,
+  "latlng": [
+   10,
+   8
+  ],
+  "borders": [
+   "BEN",
+   "CMR",
+   "TCD",
+   "NER"
+  ],
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇳🇬",
+  "wikidata": "Q1033",
+  "wiki_title": "Nigeria"
+ },
+ "NIC": {
+  "cca3": "NIC",
+  "cca2": "NI",
+  "name": "Nicaragua",
+  "official_name": "Republic of Nicaragua",
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": [
+   "Managua"
+  ],
+  "capital_coord": [
+   12.1547,
+   -86.2737
+  ],
+  "capital_qid": "Q131546626",
+  "currencies": [
+   {
+    "code": "NIO",
+    "name": "Nicaraguan córdoba",
+    "symbol": "C$"
+   }
+  ],
+  "population": 5142098,
+  "population_year": 2005,
+  "area_km2": 130373,
+  "latlng": [
+   13,
+   -85
+  ],
+  "borders": [
+   "CRI",
+   "HND"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇳🇮",
+  "wikidata": "Q811",
+  "wiki_title": "Nicaragua"
+ },
+ "NLD": {
+  "cca3": "NLD",
+  "cca2": "NL",
+  "name": "Netherlands",
+  "official_name": "Kingdom of the Netherlands",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "capital": [
+   "Amsterdam"
+  ],
+  "capital_coord": [
+   52.3667,
+   4.8833
+  ],
+  "capital_qid": "Q727",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 17942942,
+  "population_year": 2024,
+  "area_km2": 41850,
+  "latlng": [
+   52.5,
+   5.75
+  ],
+  "borders": [
+   "BEL",
+   "DEU"
+  ],
+  "languages": [
+   "Dutch",
+   "West Frisian",
+   "Papiamento",
+   "English",
+   "Dutch Sign Language"
+  ],
+  "flag_emoji": "🇳🇱",
+  "wikidata": "Q55",
+  "wiki_title": "Netherlands"
+ },
+ "NOR": {
+  "cca3": "NOR",
+  "cca2": "NO",
+  "name": "Norway",
+  "official_name": "Kingdom of Norway",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": [
+   "Oslo"
+  ],
+  "capital_coord": [
+   59.9133,
+   10.7389
+  ],
+  "capital_qid": "Q585",
+  "currencies": [
+   {
+    "code": "NOK",
+    "name": "Norwegian krone",
+    "symbol": "kr"
+   }
+  ],
+  "population": 5627400,
+  "population_year": 2026,
+  "area_km2": 323802,
+  "latlng": [
+   62,
+   10
+  ],
+  "borders": [
+   "FIN",
+   "SWE",
+   "RUS"
+  ],
+  "languages": [
+   "Bokmål",
+   "Sámi",
+   "Nynorsk",
+   "Norwegian"
+  ],
+  "flag_emoji": "🇳🇴",
+  "wikidata": "Q20",
+  "wiki_title": "Norway"
+ },
+ "NPL": {
+  "cca3": "NPL",
+  "cca2": "NP",
+  "name": "Nepal",
+  "official_name": "Federal Democratic Republic of Nepal",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "capital": [
+   "Kathmandu"
+  ],
+  "capital_coord": [
+   27.71,
+   85.32
+  ],
+  "capital_qid": "Q3037",
+  "currencies": [
+   {
+    "code": "NPR",
+    "name": "Nepalese rupee",
+    "symbol": "₨"
+   }
+  ],
+  "population": 29164578,
+  "population_year": 2021,
+  "area_km2": 147181,
+  "latlng": [
+   28,
+   84
+  ],
+  "borders": [
+   "CHN",
+   "IND"
+  ],
+  "languages": [
+   "Nepali"
+  ],
+  "flag_emoji": "🇳🇵",
+  "wikidata": "Q837",
+  "wiki_title": "Nepal"
+ },
+ "NRU": {
+  "cca3": "NRU",
+  "cca2": "NR",
+  "name": "Nauru",
+  "official_name": "Republic of Nauru",
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "capital": [
+   "Yaren"
+  ],
+  "capital_coord": [
+   -0.5477,
+   166.9209
+  ],
+  "capital_qid": "Q31026",
+  "currencies": [
+   {
+    "code": "AUD",
+    "name": "Australian dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 13650,
+  "population_year": 2017,
+  "area_km2": 21,
+  "latlng": [
+   -0.53333333,
+   166.91666666
+  ],
+  "borders": [],
+  "languages": [
+   "Nauruan",
+   "English"
+  ],
+  "flag_emoji": "🇳🇷",
+  "wikidata": "Q697",
+  "wiki_title": "Nauru"
+ },
+ "NZL": {
+  "cca3": "NZL",
+  "cca2": "NZ",
+  "name": "New Zealand",
+  "official_name": "New Zealand",
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "capital": [
+   "Wellington"
+  ],
+  "capital_coord": [
+   -41.2889,
+   174.7772
+  ],
+  "capital_qid": "Q23661",
+  "currencies": [
+   {
+    "code": "NZD",
+    "name": "New Zealand dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 5307800,
+  "population_year": 2024,
+  "area_km2": 270467,
+  "latlng": [
+   -41,
+   174
+  ],
+  "borders": [],
+  "languages": [
+   "Māori",
+   "New Zealand Sign Language",
+   "English"
+  ],
+  "flag_emoji": "🇳🇿",
+  "wikidata": "Q664",
+  "wiki_title": "New Zealand"
+ },
+ "OMN": {
+  "cca3": "OMN",
+  "cca2": "OM",
+  "name": "Oman",
+  "official_name": "Sultanate of Oman",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": [
+   "Muscat"
+  ],
+  "capital_coord": [
+   23.6139,
+   58.5922
+  ],
+  "capital_qid": "Q3826",
+  "currencies": [
+   {
+    "code": "OMR",
+    "name": "Omani rial",
+    "symbol": "ر.ع."
+   }
+  ],
+  "population": 4829480,
+  "population_year": 2018,
+  "area_km2": 309500,
+  "latlng": [
+   21,
+   57
+  ],
+  "borders": [
+   "SAU",
+   "ARE",
+   "YEM"
+  ],
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇴🇲",
+  "wikidata": "Q842",
+  "wiki_title": "Oman"
+ },
+ "PAK": {
+  "cca3": "PAK",
+  "cca2": "PK",
+  "name": "Pakistan",
+  "official_name": "Islamic Republic of Pakistan",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "capital": [
+   "Islamabad"
+  ],
+  "capital_coord": [
+   33.6989,
+   73.0369
+  ],
+  "capital_qid": "Q1362",
+  "currencies": [
+   {
+    "code": "PKR",
+    "name": "Pakistani rupee",
+    "symbol": "₨"
+   }
+  ],
+  "population": 255219554,
+  "population_year": 2025,
+  "area_km2": 881912,
+  "latlng": [
+   30,
+   70
+  ],
+  "borders": [
+   "AFG",
+   "CHN",
+   "IND",
+   "IRN"
+  ],
+  "languages": [
+   "English",
+   "Urdu"
+  ],
+  "flag_emoji": "🇵🇰",
+  "wikidata": "Q843",
+  "wiki_title": "Pakistan"
+ },
+ "PAN": {
+  "cca3": "PAN",
+  "cca2": "PA",
+  "name": "Panama",
+  "official_name": "Republic of Panama",
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": [
+   "Panama City"
+  ],
+  "capital_coord": [
+   8.9711,
+   -79.5347
+  ],
+  "capital_qid": "Q3306",
+  "currencies": [
+   {
+    "code": "PAB",
+    "name": "Panamanian balboa",
+    "symbol": "B/."
+   },
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 4570133,
+  "population_year": 2025,
+  "area_km2": 75417,
+  "latlng": [
+   9,
+   -80
+  ],
+  "borders": [
+   "COL",
+   "CRI"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇵🇦",
+  "wikidata": "Q804",
+  "wiki_title": "Panama"
+ },
+ "PER": {
+  "cca3": "PER",
+  "cca2": "PE",
+  "name": "Peru",
+  "official_name": "Republic of Peru",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Lima"
+  ],
+  "capital_coord": [
+   -12.06,
+   -77.0375
+  ],
+  "capital_qid": "Q2868",
+  "currencies": [
+   {
+    "code": "PEN",
+    "name": "Peruvian sol",
+    "symbol": "S/."
+   }
+  ],
+  "population": 34157732,
+  "population_year": 2025,
+  "area_km2": 1285216,
+  "latlng": [
+   -10,
+   -76
+  ],
+  "borders": [
+   "BOL",
+   "BRA",
+   "CHL",
+   "COL",
+   "ECU"
+  ],
+  "languages": [
+   "Spanish",
+   "Aymara",
+   "Quechua"
+  ],
+  "flag_emoji": "🇵🇪",
+  "wikidata": "Q419",
+  "wiki_title": "Peru"
+ },
+ "PHL": {
+  "cca3": "PHL",
+  "cca2": "PH",
+  "name": "Philippines",
+  "official_name": "Republic of the Philippines",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": [
+   "Manila"
+  ],
+  "capital_coord": [
+   14.5958,
+   120.9772
+  ],
+  "capital_qid": "Q1461",
+  "currencies": [
+   {
+    "code": "PHP",
+    "name": "Philippine peso",
+    "symbol": "₱"
+   }
+  ],
+  "population": 112729484,
+  "population_year": 2024,
+  "area_km2": 342353,
+  "latlng": [
+   13,
+   122
+  ],
+  "borders": [],
+  "languages": [
+   "Filipino",
+   "English",
+   "Taglish"
+  ],
+  "flag_emoji": "🇵🇭",
+  "wikidata": "Q928",
+  "wiki_title": "Philippines"
+ },
+ "PLW": {
+  "cca3": "PLW",
+  "cca2": "PW",
+  "name": "Palau",
+  "official_name": "Republic of Palau",
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "capital": [
+   "Ngerulmud"
+  ],
+  "capital_coord": [
+   7.5006,
+   134.6242
+  ],
+  "capital_qid": "Q515229",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 21729,
+  "population_year": 2017,
+  "area_km2": 459,
+  "latlng": [
+   7.5,
+   134.5
+  ],
+  "borders": [],
+  "languages": [
+   "English",
+   "Palauan",
+   "Japanese"
+  ],
+  "flag_emoji": "🇵🇼",
+  "wikidata": "Q695",
+  "wiki_title": "Palau"
+ },
+ "PNG": {
+  "cca3": "PNG",
+  "cca2": "PG",
+  "name": "Papua New Guinea",
+  "official_name": "Independent State of Papua New Guinea",
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "capital": [
+   "Port Moresby"
+  ],
+  "capital_coord": [
+   -9.4789,
+   147.1494
+  ],
+  "capital_qid": "Q36526",
+  "currencies": [
+   {
+    "code": "PGK",
+    "name": "Papua New Guinean kina",
+    "symbol": "K"
+   }
+  ],
+  "population": 8935000,
+  "population_year": 2020,
+  "area_km2": 462840,
+  "latlng": [
+   -6,
+   147
+  ],
+  "borders": [
+   "IDN"
+  ],
+  "languages": [
+   "English",
+   "Tok Pisin",
+   "Hiri Motu",
+   "Papua New Guinean Sign Language"
+  ],
+  "flag_emoji": "🇵🇬",
+  "wikidata": "Q691",
+  "wiki_title": "Papua New Guinea"
+ },
+ "POL": {
+  "cca3": "POL",
+  "cca2": "PL",
+  "name": "Poland",
+  "official_name": "Republic of Poland",
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "capital": [
+   "Warsaw"
+  ],
+  "capital_coord": [
+   52.23,
+   21.0111
+  ],
+  "capital_qid": "Q270",
+  "currencies": [
+   {
+    "code": "PLN",
+    "name": "Polish złoty",
+    "symbol": "zł"
+   }
+  ],
+  "population": 37563071,
+  "population_year": 2024,
+  "area_km2": 312679,
+  "latlng": [
+   52,
+   20
+  ],
+  "borders": [
+   "BLR",
+   "CZE",
+   "DEU",
+   "LTU",
+   "RUS",
+   "SVK",
+   "UKR"
+  ],
+  "languages": [
+   "Polish",
+   "Belarusian",
+   "Silesian",
+   "Kashubian"
+  ],
+  "flag_emoji": "🇵🇱",
+  "wikidata": "Q36",
+  "wiki_title": "Poland"
+ },
+ "PRK": {
+  "cca3": "PRK",
+  "cca2": "KP",
+  "name": "North Korea",
+  "official_name": "Democratic People's Republic of Korea",
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "capital": [
+   "Pyongyang"
+  ],
+  "capital_coord": [
+   39.0167,
+   125.7475
+  ],
+  "capital_qid": "Q18808",
+  "currencies": [
+   {
+    "code": "KPW",
+    "name": "North Korean won",
+    "symbol": "₩"
+   }
+  ],
+  "population": 26418204,
+  "population_year": 2023,
+  "area_km2": 120538,
+  "latlng": [
+   40,
+   127
+  ],
+  "borders": [
+   "CHN",
+   "KOR",
+   "RUS"
+  ],
+  "languages": [
+   "North Korean standard language",
+   "Korean"
+  ],
+  "flag_emoji": "🇰🇵",
+  "wikidata": "Q423",
+  "wiki_title": "North Korea"
+ },
+ "PRT": {
+  "cca3": "PRT",
+  "cca2": "PT",
+  "name": "Portugal",
+  "official_name": "Portuguese Republic",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": [
+   "Lisbon"
+  ],
+  "capital_coord": [
+   38.708,
+   -9.139
+  ],
+  "capital_qid": "Q597",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 10347892,
+  "population_year": 2021,
+  "area_km2": 92090,
+  "latlng": [
+   39.5,
+   -8
+  ],
+  "borders": [
+   "ESP"
+  ],
+  "languages": [
+   "Portuguese",
+   "Mirandese"
+  ],
+  "flag_emoji": "🇵🇹",
+  "wikidata": "Q45",
+  "wiki_title": "Portugal"
+ },
+ "PRY": {
+  "cca3": "PRY",
+  "cca2": "PY",
+  "name": "Paraguay",
+  "official_name": "Republic of Paraguay",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Asunción"
+  ],
+  "capital_coord": [
+   -25.28,
+   -57.6344
+  ],
+  "capital_qid": "Q2933",
+  "currencies": [
+   {
+    "code": "PYG",
+    "name": "Paraguayan guaraní",
+    "symbol": "₲"
+   }
+  ],
+  "population": 6811297,
+  "population_year": 2017,
+  "area_km2": 406752,
+  "latlng": [
+   -23,
+   -58
+  ],
+  "borders": [
+   "ARG",
+   "BOL",
+   "BRA"
+  ],
+  "languages": [
+   "Spanish",
+   "Guarani"
+  ],
+  "flag_emoji": "🇵🇾",
+  "wikidata": "Q733",
+  "wiki_title": "Paraguay"
+ },
+ "PSE": {
+  "cca3": "PSE",
+  "cca2": "PS",
+  "name": "Palestine",
+  "official_name": "State of Palestine",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": [
+   "Ramallah"
+  ],
+  "capital_coord": [
+   31.7834,
+   35.2339
+  ],
+  "capital_qid": "Q212938",
+  "currencies": [
+   {
+    "code": "EGP",
+    "name": "Egyptian pound",
+    "symbol": "E£"
+   },
+   {
+    "code": "ILS",
+    "name": "Israeli new shekel",
+    "symbol": "₪"
+   },
+   {
+    "code": "JOD",
+    "name": "Jordanian dinar",
+    "symbol": "JD"
+   }
+  ],
+  "population": 5227193,
+  "population_year": 2021,
+  "area_km2": 6220,
+  "latlng": [
+   31.9,
+   35.2
+  ],
+  "borders": [
+   "ISR",
+   "EGY",
+   "JOR"
+  ],
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇵🇸",
+  "wikidata": "Q219060",
+  "wiki_title": "Palestine"
+ },
+ "QAT": {
+  "cca3": "QAT",
+  "cca2": "QA",
+  "name": "Qatar",
+  "official_name": "State of Qatar",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": [
+   "Doha"
+  ],
+  "capital_coord": [
+   25.2861,
+   51.5294
+  ],
+  "capital_qid": "Q3861",
+  "currencies": [
+   {
+    "code": "QAR",
+    "name": "Qatari riyal",
+    "symbol": "ر.ق"
+   }
+  ],
+  "population": 2639211,
+  "population_year": 2017,
+  "area_km2": 11586,
+  "latlng": [
+   25.5,
+   51.25
+  ],
+  "borders": [
+   "SAU"
+  ],
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇶🇦",
+  "wikidata": "Q846",
+  "wiki_title": "Qatar"
+ },
+ "ROU": {
+  "cca3": "ROU",
+  "cca2": "RO",
+  "name": "Romania",
+  "official_name": "Romania",
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "capital": [
+   "Bucharest"
+  ],
+  "capital_coord": [
+   44.4134,
+   26.0978
+  ],
+  "capital_qid": "Q19660",
+  "currencies": [
+   {
+    "code": "RON",
+    "name": "Romanian leu",
+    "symbol": "lei"
+   }
+  ],
+  "population": 19053815,
+  "population_year": 2022,
+  "area_km2": 238391,
+  "latlng": [
+   46,
+   25
+  ],
+  "borders": [
+   "BGR",
+   "HUN",
+   "MDA",
+   "SRB",
+   "UKR"
+  ],
+  "languages": [
+   "Romanian"
+  ],
+  "flag_emoji": "🇷🇴",
+  "wikidata": "Q218",
+  "wiki_title": "Romania"
+ },
+ "RUS": {
+  "cca3": "RUS",
+  "cca2": "RU",
+  "name": "Russia",
+  "official_name": "Russian Federation",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "capital": [
+   "Moscow"
+  ],
+  "capital_coord": [
+   55.7506,
+   37.6175
+  ],
+  "capital_qid": "Q649",
+  "currencies": [
+   {
+    "code": "RUB",
+    "name": "Russian ruble",
+    "symbol": "₽"
+   }
+  ],
+  "population": 146119928,
+  "population_year": 2025,
+  "area_km2": 17098242,
+  "latlng": [
+   60,
+   100
+  ],
+  "borders": [
+   "AZE",
+   "BLR",
+   "CHN",
+   "EST",
+   "FIN",
+   "GEO",
+   "KAZ",
+   "PRK",
+   "LVA",
+   "LTU",
+   "MNG",
+   "NOR",
+   "POL",
+   "UKR"
+  ],
+  "languages": [
+   "Russian",
+   "Abaza",
+   "Adyghe",
+   "Southern Altai",
+   "Bashkir",
+   "Buryat",
+   "Ingush",
+   "Kabardian",
+   "Kalmyk",
+   "Karachay-Balkar",
+   "Komi",
+   "Crimean Tatar",
+   "Mari",
+   "Moksha",
+   "Nogai",
+   "Ossetian",
+   "Tatar",
+   "Tuvan",
+   "Udmurt",
+   "Ukrainian",
+   "Khakas",
+   "Chechen",
+   "Chuvash",
+   "Erzya",
+   "Yakut",
+   "Avar",
+   "Aghul",
+   "Azerbaijani",
+   "Dargwa",
+   "Kumyk",
+   "Lak",
+   "Lezgian",
+   "Rutulian",
+   "Tabasaran",
+   "Tat",
+   "Tsakhur"
+  ],
+  "flag_emoji": "🇷🇺",
+  "wikidata": "Q159",
+  "wiki_title": "Russia"
+ },
+ "RWA": {
+  "cca3": "RWA",
+  "cca2": "RW",
+  "name": "Rwanda",
+  "official_name": "Republic of Rwanda",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": [
+   "Kigali"
+  ],
+  "capital_coord": [
+   -1.9525,
+   30.115
+  ],
+  "capital_qid": "Q3859",
+  "currencies": [
+   {
+    "code": "RWF",
+    "name": "Rwandan franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 14569341,
+  "population_year": 2025,
+  "area_km2": 26338,
+  "latlng": [
+   -2,
+   30
+  ],
+  "borders": [
+   "BDI",
+   "COD",
+   "TZA",
+   "UGA"
+  ],
+  "languages": [
+   "Kinyarwanda",
+   "English",
+   "French",
+   "Swahili"
+  ],
+  "flag_emoji": "🇷🇼",
+  "wikidata": "Q1037",
+  "wiki_title": "Rwanda"
+ },
+ "SAU": {
+  "cca3": "SAU",
+  "cca2": "SA",
+  "name": "Saudi Arabia",
+  "official_name": "Kingdom of Saudi Arabia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": [
+   "Riyadh"
+  ],
+  "capital_coord": [
+   24.6383,
+   46.715
+  ],
+  "capital_qid": "Q3692",
+  "currencies": [
+   {
+    "code": "SAR",
+    "name": "Saudi riyal",
+    "symbol": "ر.س"
+   }
+  ],
+  "population": 33000000,
+  "population_year": 2018,
+  "area_km2": 2149690,
+  "latlng": [
+   25,
+   45
+  ],
+  "borders": [
+   "IRQ",
+   "JOR",
+   "KWT",
+   "OMN",
+   "QAT",
+   "ARE",
+   "YEM"
+  ],
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇸🇦",
+  "wikidata": "Q851",
+  "wiki_title": "Saudi Arabia"
+ },
+ "SDN": {
+  "cca3": "SDN",
+  "cca2": "SD",
+  "name": "Sudan",
+  "official_name": "Republic of the Sudan",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "capital": [
+   "Khartoum"
+  ],
+  "capital_coord": [
+   15.6031,
+   32.5265
+  ],
+  "capital_qid": "Q1963",
+  "currencies": [
+   {
+    "code": "SDG",
+    "name": "Sudanese pound",
+    "symbol": "PT"
+   }
+  ],
+  "population": 40533330,
+  "population_year": 2017,
+  "area_km2": 1886068,
+  "latlng": [
+   15,
+   30
+  ],
+  "borders": [
+   "CAF",
+   "TCD",
+   "EGY",
+   "ERI",
+   "ETH",
+   "LBY",
+   "SSD"
+  ],
+  "languages": [
+   "Arabic",
+   "English"
+  ],
+  "flag_emoji": "🇸🇩",
+  "wikidata": "Q1049",
+  "wiki_title": "Sudan"
+ },
+ "SEN": {
+  "cca3": "SEN",
+  "cca2": "SN",
+  "name": "Senegal",
+  "official_name": "Republic of Senegal",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": [
+   "Dakar"
+  ],
+  "capital_coord": [
+   14.6726,
+   -17.432
+  ],
+  "capital_qid": "Q3718",
+  "currencies": [
+   {
+    "code": "XOF",
+    "name": "West African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 16876720,
+  "population_year": 2021,
+  "area_km2": 196722,
+  "latlng": [
+   14,
+   -14
+  ],
+  "borders": [
+   "GMB",
+   "GIN",
+   "GNB",
+   "MLI",
+   "MRT"
+  ],
+  "languages": [
+   "French",
+   "Wolof",
+   "Badyara",
+   "Balanta"
+  ],
+  "flag_emoji": "🇸🇳",
+  "wikidata": "Q1041",
+  "wiki_title": "Senegal"
+ },
+ "SGP": {
+  "cca3": "SGP",
+  "cca2": "SG",
+  "name": "Singapore",
+  "official_name": "Republic of Singapore",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": [
+   "Singapore"
+  ],
+  "capital_coord": [
+   1.3,
+   103.8
+  ],
+  "capital_qid": "Q334",
+  "currencies": [
+   {
+    "code": "SGD",
+    "name": "Singapore dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 5866139,
+  "population_year": 2021,
+  "area_km2": 710,
+  "latlng": [
+   1.36666666,
+   103.8
+  ],
+  "borders": [],
+  "languages": [
+   "English",
+   "Malay",
+   "Standard Chinese",
+   "Tamil"
+  ],
+  "flag_emoji": "🇸🇬",
+  "wikidata": "Q334",
+  "wiki_title": "Singapore"
+ },
+ "SLB": {
+  "cca3": "SLB",
+  "cca2": "SB",
+  "name": "Solomon Islands",
+  "official_name": "Solomon Islands",
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "capital": [
+   "Honiara"
+  ],
+  "capital_coord": [
+   -9.4333,
+   159.95
+  ],
+  "capital_qid": "Q40921",
+  "currencies": [
+   {
+    "code": "SBD",
+    "name": "Solomon Islands dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 611343,
+  "population_year": 2017,
+  "area_km2": 28896,
+  "latlng": [
+   -8,
+   159
+  ],
+  "borders": [],
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇸🇧",
+  "wikidata": "Q685",
+  "wiki_title": "Solomon Islands"
+ },
+ "SLE": {
+  "cca3": "SLE",
+  "cca2": "SL",
+  "name": "Sierra Leone",
+  "official_name": "Republic of Sierra Leone",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": [
+   "Freetown"
+  ],
+  "capital_coord": [
+   8.4872,
+   -13.2356
+  ],
+  "capital_qid": "Q3780",
+  "currencies": [
+   {
+    "code": "SLE",
+    "name": "Sierra Leonean leone",
+    "symbol": "Le"
+   }
+  ],
+  "population": 7557212,
+  "population_year": 2017,
+  "area_km2": 71740,
+  "latlng": [
+   8.5,
+   -11.5
+  ],
+  "borders": [
+   "GIN",
+   "LBR"
+  ],
+  "languages": [
+   "English",
+   "Krio"
+  ],
+  "flag_emoji": "🇸🇱",
+  "wikidata": "Q1044",
+  "wiki_title": "Sierra Leone"
+ },
+ "SLV": {
+  "cca3": "SLV",
+  "cca2": "SV",
+  "name": "El Salvador",
+  "official_name": "Republic of El Salvador",
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": [
+   "San Salvador"
+  ],
+  "capital_coord": [
+   13.6976,
+   -89.1912
+  ],
+  "capital_qid": "Q3110",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 6029976,
+  "population_year": 2024,
+  "area_km2": 21041,
+  "latlng": [
+   13.83333333,
+   -88.91666666
+  ],
+  "borders": [
+   "GTM",
+   "HND"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇸🇻",
+  "wikidata": "Q792",
+  "wiki_title": "El Salvador"
+ },
+ "SMR": {
+  "cca3": "SMR",
+  "cca2": "SM",
+  "name": "San Marino",
+  "official_name": "Most Serene Republic of San Marino",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": [
+   "City of San Marino"
+  ],
+  "capital_coord": [
+   43.932,
+   12.4484
+  ],
+  "capital_qid": "Q1848",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 34167,
+  "population_year": 2026,
+  "area_km2": 61,
+  "latlng": [
+   43.76666666,
+   12.41666666
+  ],
+  "borders": [
+   "ITA"
+  ],
+  "languages": [
+   "Italian"
+  ],
+  "flag_emoji": "🇸🇲",
+  "wikidata": "Q238",
+  "wiki_title": "San Marino"
+ },
+ "SOM": {
+  "cca3": "SOM",
+  "cca2": "SO",
+  "name": "Somalia",
+  "official_name": "Federal Republic of Somalia",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": [
+   "Mogadishu"
+  ],
+  "capital_coord": [
+   2.0392,
+   45.3419
+  ],
+  "capital_qid": "Q2449",
+  "currencies": [
+   {
+    "code": "SOS",
+    "name": "Somali shilling",
+    "symbol": "Sh"
+   }
+  ],
+  "population": 11031386,
+  "population_year": 2017,
+  "area_km2": 637657,
+  "latlng": [
+   10,
+   49
+  ],
+  "borders": [
+   "DJI",
+   "ETH",
+   "KEN"
+  ],
+  "languages": [
+   "Somali",
+   "Arabic"
+  ],
+  "flag_emoji": "🇸🇴",
+  "wikidata": "Q1045",
+  "wiki_title": "Somalia"
+ },
+ "SRB": {
+  "cca3": "SRB",
+  "cca2": "RS",
+  "name": "Serbia",
+  "official_name": "Republic of Serbia",
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "capital": [
+   "Belgrade"
+  ],
+  "capital_coord": [
+   44.8178,
+   20.4569
+  ],
+  "capital_qid": "Q3711",
+  "currencies": [
+   {
+    "code": "RSD",
+    "name": "Serbian dinar",
+    "symbol": "дин."
+   }
+  ],
+  "population": 6605168,
+  "population_year": 2024,
+  "area_km2": 88361,
+  "latlng": [
+   44,
+   21
+  ],
+  "borders": [
+   "BIH",
+   "BGR",
+   "HRV",
+   "HUN",
+   "UNK",
+   "MKD",
+   "MNE",
+   "ROU"
+  ],
+  "languages": [
+   "Serbian"
+  ],
+  "flag_emoji": "🇷🇸",
+  "wikidata": "Q403",
+  "wiki_title": "Serbia"
+ },
+ "SSD": {
+  "cca3": "SSD",
+  "cca2": "SS",
+  "name": "South Sudan",
+  "official_name": "Republic of South Sudan",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": [
+   "Juba"
+  ],
+  "capital_coord": [
+   4.8539,
+   31.5825
+  ],
+  "capital_qid": "Q1947",
+  "currencies": [
+   {
+    "code": "SSP",
+    "name": "South Sudanese pound",
+    "symbol": "£"
+   }
+  ],
+  "population": 12575714,
+  "population_year": 2017,
+  "area_km2": 619745,
+  "latlng": [
+   7,
+   30
+  ],
+  "borders": [
+   "CAF",
+   "COD",
+   "ETH",
+   "KEN",
+   "SDN",
+   "UGA"
+  ],
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇸🇸",
+  "wikidata": "Q958",
+  "wiki_title": "South Sudan"
+ },
+ "STP": {
+  "cca3": "STP",
+  "cca2": "ST",
+  "name": "São Tomé and Príncipe",
+  "official_name": "Democratic Republic of São Tomé and Príncipe",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": [
+   "São Tomé"
+  ],
+  "capital_coord": [
+   0.3375,
+   6.7283
+  ],
+  "capital_qid": "Q3932",
+  "currencies": [
+   {
+    "code": "STN",
+    "name": "São Tomé and Príncipe dobra",
+    "symbol": "Db"
+   }
+  ],
+  "population": 204327,
+  "population_year": 2017,
+  "area_km2": 964,
+  "latlng": [
+   1,
+   7
+  ],
+  "borders": [],
+  "languages": [
+   "Portuguese"
+  ],
+  "flag_emoji": "🇸🇹",
+  "wikidata": "Q1039",
+  "wiki_title": "São Tomé and Príncipe"
+ },
+ "SUR": {
+  "cca3": "SUR",
+  "cca2": "SR",
+  "name": "Suriname",
+  "official_name": "Republic of Suriname",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Paramaribo"
+  ],
+  "capital_coord": [
+   5.8667,
+   -55.1667
+  ],
+  "capital_qid": "Q3001",
+  "currencies": [
+   {
+    "code": "SRD",
+    "name": "Surinamese dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 563402,
+  "population_year": 2017,
+  "area_km2": 163820,
+  "latlng": [
+   4,
+   -56
+  ],
+  "borders": [
+   "BRA",
+   "GUF",
+   "GUY"
+  ],
+  "languages": [
+   "Dutch"
+  ],
+  "flag_emoji": "🇸🇷",
+  "wikidata": "Q730",
+  "wiki_title": "Suriname"
+ },
+ "SVK": {
+  "cca3": "SVK",
+  "cca2": "SK",
+  "name": "Slovakia",
+  "official_name": "Slovak Republic",
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "capital": [
+   "Bratislava"
+  ],
+  "capital_coord": [
+   48.1517,
+   17.1093
+  ],
+  "capital_qid": "Q1780",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 5409407,
+  "population_year": 2025,
+  "area_km2": 49037,
+  "latlng": [
+   48.66666666,
+   19.5
+  ],
+  "borders": [
+   "AUT",
+   "CZE",
+   "HUN",
+   "POL",
+   "UKR"
+  ],
+  "languages": [
+   "Slovak"
+  ],
+  "flag_emoji": "🇸🇰",
+  "wikidata": "Q214",
+  "wiki_title": "Slovakia"
+ },
+ "SVN": {
+  "cca3": "SVN",
+  "cca2": "SI",
+  "name": "Slovenia",
+  "official_name": "Republic of Slovenia",
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "capital": [
+   "Ljubljana"
+  ],
+  "capital_coord": [
+   46.0514,
+   14.5061
+  ],
+  "capital_qid": "Q437",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 2066880,
+  "population_year": 2018,
+  "area_km2": 20273,
+  "latlng": [
+   46.11666666,
+   14.81666666
+  ],
+  "borders": [
+   "AUT",
+   "HRV",
+   "ITA",
+   "HUN"
+  ],
+  "languages": [
+   "Slovene",
+   "Italian",
+   "Hungarian"
+  ],
+  "flag_emoji": "🇸🇮",
+  "wikidata": "Q215",
+  "wiki_title": "Slovenia"
+ },
+ "SWE": {
+  "cca3": "SWE",
+  "cca2": "SE",
+  "name": "Sweden",
+  "official_name": "Kingdom of Sweden",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": [
+   "Stockholm"
+  ],
+  "capital_coord": [
+   59.3294,
+   18.0686
+  ],
+  "capital_qid": "Q1754",
+  "currencies": [
+   {
+    "code": "SEK",
+    "name": "Swedish krona",
+    "symbol": "kr"
+   }
+  ],
+  "population": 10609460,
+  "population_year": 2025,
+  "area_km2": 450295,
+  "latlng": [
+   62,
+   15
+  ],
+  "borders": [
+   "FIN",
+   "NOR"
+  ],
+  "languages": [
+   "Swedish",
+   "Sámi",
+   "Finnish",
+   "Meänkieli",
+   "Romani",
+   "Yiddish"
+  ],
+  "flag_emoji": "🇸🇪",
+  "wikidata": "Q34",
+  "wiki_title": "Sweden"
+ },
+ "SWZ": {
+  "cca3": "SWZ",
+  "cca2": "SZ",
+  "name": "Eswatini",
+  "official_name": "Kingdom of Eswatini",
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "capital": [
+   "Lobamba"
+  ],
+  "capital_coord": [
+   -26.4465,
+   31.2064
+  ],
+  "capital_qid": "Q101418",
+  "currencies": [
+   {
+    "code": "SZL",
+    "name": "Swazi lilangeni",
+    "symbol": "L"
+   },
+   {
+    "code": "ZAR",
+    "name": "South African rand",
+    "symbol": "R"
+   }
+  ],
+  "population": 1230506,
+  "population_year": 2023,
+  "area_km2": 17364,
+  "latlng": [
+   -26.5,
+   31.5
+  ],
+  "borders": [
+   "MOZ",
+   "ZAF"
+  ],
+  "languages": [
+   "English",
+   "Swazi"
+  ],
+  "flag_emoji": "🇸🇿",
+  "wikidata": "Q1050",
+  "wiki_title": "Eswatini"
+ },
+ "SYC": {
+  "cca3": "SYC",
+  "cca2": "SC",
+  "name": "Seychelles",
+  "official_name": "Republic of Seychelles",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": [
+   "Victoria"
+  ],
+  "capital_coord": [
+   -4.6236,
+   55.4544
+  ],
+  "capital_qid": "Q3940",
+  "currencies": [
+   {
+    "code": "SCR",
+    "name": "Seychellois rupee",
+    "symbol": "₨"
+   }
+  ],
+  "population": 119773,
+  "population_year": 2023,
+  "area_km2": 452,
+  "latlng": [
+   -4.58333333,
+   55.66666666
+  ],
+  "borders": [],
+  "languages": [
+   "French",
+   "English",
+   "Seychellois Creole"
+  ],
+  "flag_emoji": "🇸🇨",
+  "wikidata": "Q1042",
+  "wiki_title": "Seychelles"
+ },
+ "SYR": {
+  "cca3": "SYR",
+  "cca2": "SY",
+  "name": "Syria",
+  "official_name": "Syrian Arab Republic",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": [
+   "Damascus"
+  ],
+  "capital_coord": [
+   33.5131,
+   36.2919
+  ],
+  "capital_qid": "Q3766",
+  "currencies": [
+   {
+    "code": "SYP",
+    "name": "Syrian pound",
+    "symbol": "£"
+   }
+  ],
+  "population": 23865423,
+  "population_year": 2024,
+  "area_km2": 185180,
+  "latlng": [
+   35,
+   38
+  ],
+  "borders": [
+   "IRQ",
+   "ISR",
+   "JOR",
+   "LBN",
+   "TUR"
+  ],
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇸🇾",
+  "wikidata": "Q858",
+  "wiki_title": "Syria"
+ },
+ "TCD": {
+  "cca3": "TCD",
+  "cca2": "TD",
+  "name": "Chad",
+  "official_name": "Republic of Chad",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": [
+   "N'Djamena"
+  ],
+  "capital_coord": [
+   12.11,
+   15.05
+  ],
+  "capital_qid": "Q3659",
+  "currencies": [
+   {
+    "code": "XAF",
+    "name": "Central African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 19319064,
+  "population_year": 2023,
+  "area_km2": 1284000,
+  "latlng": [
+   15,
+   19
+  ],
+  "borders": [
+   "CMR",
+   "CAF",
+   "LBY",
+   "NER",
+   "NGA",
+   "SDN"
+  ],
+  "languages": [
+   "French",
+   "Arabic"
+  ],
+  "flag_emoji": "🇹🇩",
+  "wikidata": "Q657",
+  "wiki_title": "Chad"
+ },
+ "TGO": {
+  "cca3": "TGO",
+  "cca2": "TG",
+  "name": "Togo",
+  "official_name": "Togolese Republic",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": [
+   "Lomé"
+  ],
+  "capital_coord": [
+   6.13,
+   1.2158
+  ],
+  "capital_qid": "Q3792",
+  "currencies": [
+   {
+    "code": "XOF",
+    "name": "West African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 7797694,
+  "population_year": 2017,
+  "area_km2": 56785,
+  "latlng": [
+   8,
+   1.16666666
+  ],
+  "borders": [
+   "BEN",
+   "BFA",
+   "GHA"
+  ],
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇹🇬",
+  "wikidata": "Q945",
+  "wiki_title": "Togo"
+ },
+ "THA": {
+  "cca3": "THA",
+  "cca2": "TH",
+  "name": "Thailand",
+  "official_name": "Kingdom of Thailand",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": [
+   "Bangkok"
+  ],
+  "capital_coord": [
+   13.75,
+   100.5167
+  ],
+  "capital_qid": "Q1861",
+  "currencies": [
+   {
+    "code": "THB",
+    "name": "Thai baht",
+    "symbol": "฿"
+   }
+  ],
+  "population": 66188503,
+  "population_year": 2017,
+  "area_km2": 513120,
+  "latlng": [
+   15,
+   100
+  ],
+  "borders": [
+   "MMR",
+   "KHM",
+   "LAO",
+   "MYS"
+  ],
+  "languages": [
+   "Thai"
+  ],
+  "flag_emoji": "🇹🇭",
+  "wikidata": "Q869",
+  "wiki_title": "Thailand"
+ },
+ "TJK": {
+  "cca3": "TJK",
+  "cca2": "TJ",
+  "name": "Tajikistan",
+  "official_name": "Republic of Tajikistan",
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "capital": [
+   "Dushanbe"
+  ],
+  "capital_coord": [
+   38.5731,
+   68.7864
+  ],
+  "capital_qid": "Q9365",
+  "currencies": [
+   {
+    "code": "TJS",
+    "name": "Tajikistani somoni",
+    "symbol": "ЅМ"
+   }
+  ],
+  "population": 9504000,
+  "population_year": 2021,
+  "area_km2": 143100,
+  "latlng": [
+   39,
+   71
+  ],
+  "borders": [
+   "AFG",
+   "CHN",
+   "KGZ",
+   "UZB"
+  ],
+  "languages": [
+   "Tajik",
+   "Russian"
+  ],
+  "flag_emoji": "🇹🇯",
+  "wikidata": "Q863",
+  "wiki_title": "Tajikistan"
+ },
+ "TKM": {
+  "cca3": "TKM",
+  "cca2": "TM",
+  "name": "Turkmenistan",
+  "official_name": "Turkmenistan",
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "capital": [
+   "Ashgabat"
+  ],
+  "capital_coord": [
+   37.95,
+   58.3833
+  ],
+  "capital_qid": "Q23438",
+  "currencies": [
+   {
+    "code": "TMT",
+    "name": "Turkmenistan manat",
+    "symbol": "m"
+   }
+  ],
+  "population": 6117933,
+  "population_year": 2021,
+  "area_km2": 488100,
+  "latlng": [
+   40,
+   60
+  ],
+  "borders": [
+   "AFG",
+   "IRN",
+   "KAZ",
+   "UZB"
+  ],
+  "languages": [
+   "Turkmen"
+  ],
+  "flag_emoji": "🇹🇲",
+  "wikidata": "Q874",
+  "wiki_title": "Turkmenistan"
+ },
+ "TLS": {
+  "cca3": "TLS",
+  "cca2": "TL",
+  "name": "Timor-Leste",
+  "official_name": "Democratic Republic of Timor-Leste",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": [
+   "Dili"
+  ],
+  "capital_coord": [
+   -8.5536,
+   125.5783
+  ],
+  "capital_qid": "Q9310",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 1400638,
+  "population_year": 2024,
+  "area_km2": 14874,
+  "latlng": [
+   -8.83333333,
+   125.91666666
+  ],
+  "borders": [
+   "IDN"
+  ],
+  "languages": [
+   "Portuguese",
+   "Tetum"
+  ],
+  "flag_emoji": "🇹🇱",
+  "wikidata": "Q574",
+  "wiki_title": "Timor-Leste"
+ },
+ "TON": {
+  "cca3": "TON",
+  "cca2": "TO",
+  "name": "Tonga",
+  "official_name": "Kingdom of Tonga",
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "capital": [
+   "Nuku'alofa"
+  ],
+  "capital_coord": [
+   -21.1343,
+   -175.2018
+  ],
+  "capital_qid": "Q38834",
+  "currencies": [
+   {
+    "code": "TOP",
+    "name": "Tongan paʻanga",
+    "symbol": "T$"
+   }
+  ],
+  "population": 108020,
+  "population_year": 2017,
+  "area_km2": 747,
+  "latlng": [
+   -20,
+   -175
+  ],
+  "borders": [],
+  "languages": [
+   "Tongan",
+   "English"
+  ],
+  "flag_emoji": "🇹🇴",
+  "wikidata": "Q678",
+  "wiki_title": "Tonga"
+ },
+ "TTO": {
+  "cca3": "TTO",
+  "cca2": "TT",
+  "name": "Trinidad and Tobago",
+  "official_name": "Republic of Trinidad and Tobago",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": [
+   "Port of Spain"
+  ],
+  "capital_coord": [
+   10.6667,
+   -61.5167
+  ],
+  "capital_qid": "Q39178",
+  "currencies": [
+   {
+    "code": "TTD",
+    "name": "Trinidad and Tobago dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 1369125,
+  "population_year": 2017,
+  "area_km2": 5130,
+  "latlng": [
+   11,
+   -61
+  ],
+  "borders": [],
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇹🇹",
+  "wikidata": "Q754",
+  "wiki_title": "Trinidad and Tobago"
+ },
+ "TUN": {
+  "cca3": "TUN",
+  "cca2": "TN",
+  "name": "Tunisia",
+  "official_name": "Tunisian Republic",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "capital": [
+   "Tunis"
+  ],
+  "capital_coord": [
+   36.8008,
+   10.18
+  ],
+  "capital_qid": "Q3572",
+  "currencies": [
+   {
+    "code": "TND",
+    "name": "Tunisian dinar",
+    "symbol": "د.ت"
+   }
+  ],
+  "population": 11565204,
+  "population_year": 2018,
+  "area_km2": 163610,
+  "latlng": [
+   34,
+   9
+  ],
+  "borders": [
+   "DZA",
+   "LBY"
+  ],
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇹🇳",
+  "wikidata": "Q948",
+  "wiki_title": "Tunisia"
+ },
+ "TUR": {
+  "cca3": "TUR",
+  "cca2": "TR",
+  "name": "Türkiye",
+  "official_name": "Republic of Türkiye",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": [
+   "Ankara"
+  ],
+  "capital_coord": [
+   39.9358,
+   32.8387
+  ],
+  "capital_qid": "Q3640",
+  "currencies": [
+   {
+    "code": "TRY",
+    "name": "Turkish lira",
+    "symbol": "₺"
+   }
+  ],
+  "population": 85372377,
+  "population_year": 2023,
+  "area_km2": 783562,
+  "latlng": [
+   39,
+   35
+  ],
+  "borders": [
+   "ARM",
+   "AZE",
+   "BGR",
+   "GEO",
+   "GRC",
+   "IRN",
+   "IRQ",
+   "SYR"
+  ],
+  "languages": [
+   "Turkish"
+  ],
+  "flag_emoji": "🇹🇷",
+  "wikidata": "Q43",
+  "wiki_title": "Turkey"
+ },
+ "TUV": {
+  "cca3": "TUV",
+  "cca2": "TV",
+  "name": "Tuvalu",
+  "official_name": "Tuvalu",
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "capital": [
+   "Funafuti"
+  ],
+  "capital_coord": [
+   -8.5048,
+   179.1174
+  ],
+  "capital_qid": "Q34126",
+  "currencies": [
+   {
+    "code": "AUD",
+    "name": "Australian dollar",
+    "symbol": "$"
+   },
+   {
+    "code": "TVD",
+    "name": "Tuvaluan dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 10643,
+  "population_year": 2022,
+  "area_km2": 26,
+  "latlng": [
+   -8,
+   178
+  ],
+  "borders": [],
+  "languages": [
+   "Tuvaluan",
+   "English"
+  ],
+  "flag_emoji": "🇹🇻",
+  "wikidata": "Q672",
+  "wiki_title": "Tuvalu"
+ },
+ "TZA": {
+  "cca3": "TZA",
+  "cca2": "TZ",
+  "name": "Tanzania",
+  "official_name": "United Republic of Tanzania",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": [
+   "Dodoma"
+  ],
+  "capital_coord": [
+   -6.1835,
+   35.746
+  ],
+  "capital_qid": "Q3866",
+  "currencies": [
+   {
+    "code": "TZS",
+    "name": "Tanzanian shilling",
+    "symbol": "Sh"
+   }
+  ],
+  "population": 57310019,
+  "population_year": 2017,
+  "area_km2": 945087,
+  "latlng": [
+   -6,
+   35
+  ],
+  "borders": [
+   "BDI",
+   "COD",
+   "KEN",
+   "MWI",
+   "MOZ",
+   "RWA",
+   "UGA",
+   "ZMB"
+  ],
+  "languages": [
+   "Swahili",
+   "English"
+  ],
+  "flag_emoji": "🇹🇿",
+  "wikidata": "Q924",
+  "wiki_title": "Tanzania"
+ },
+ "UGA": {
+  "cca3": "UGA",
+  "cca2": "UG",
+  "name": "Uganda",
+  "official_name": "Republic of Uganda",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": [
+   "Kampala"
+  ],
+  "capital_coord": [
+   0.3136,
+   32.5811
+  ],
+  "capital_qid": "Q3894",
+  "currencies": [
+   {
+    "code": "UGX",
+    "name": "Ugandan shilling",
+    "symbol": "Sh"
+   }
+  ],
+  "population": 47123531,
+  "population_year": 2021,
+  "area_km2": 241550,
+  "latlng": [
+   1,
+   32
+  ],
+  "borders": [
+   "COD",
+   "KEN",
+   "RWA",
+   "SSD",
+   "TZA"
+  ],
+  "languages": [
+   "English",
+   "Swahili"
+  ],
+  "flag_emoji": "🇺🇬",
+  "wikidata": "Q1036",
+  "wiki_title": "Uganda"
+ },
+ "UKR": {
+  "cca3": "UKR",
+  "cca2": "UA",
+  "name": "Ukraine",
+  "official_name": "Ukraine",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "capital": [
+   "Kyiv"
+  ],
+  "capital_coord": [
+   50.45,
+   30.5236
+  ],
+  "capital_qid": "Q1899",
+  "currencies": [
+   {
+    "code": "UAH",
+    "name": "Ukrainian hryvnia",
+    "symbol": "₴"
+   }
+  ],
+  "population": 41167335,
+  "population_year": 2022,
+  "area_km2": 603500,
+  "latlng": [
+   49,
+   32
+  ],
+  "borders": [
+   "BLR",
+   "HUN",
+   "MDA",
+   "POL",
+   "ROU",
+   "RUS",
+   "SVK"
+  ],
+  "languages": [
+   "Ukrainian"
+  ],
+  "flag_emoji": "🇺🇦",
+  "wikidata": "Q212",
+  "wiki_title": "Ukraine"
+ },
+ "URY": {
+  "cca3": "URY",
+  "cca2": "UY",
+  "name": "Uruguay",
+  "official_name": "Oriental Republic of Uruguay",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Montevideo"
+  ],
+  "capital_coord": [
+   -34.9059,
+   -56.1913
+  ],
+  "capital_qid": "Q1335",
+  "currencies": [
+   {
+    "code": "UYU",
+    "name": "Uruguayan peso",
+    "symbol": "$"
+   }
+  ],
+  "population": 3444263,
+  "population_year": 2023,
+  "area_km2": 181034,
+  "latlng": [
+   -33,
+   -56
+  ],
+  "borders": [
+   "ARG",
+   "BRA"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇺🇾",
+  "wikidata": "Q77",
+  "wiki_title": "Uruguay"
+ },
+ "USA": {
+  "cca3": "USA",
+  "cca2": "US",
+  "name": "United States",
+  "official_name": "United States of America",
+  "region": "Americas",
+  "subregion": "North America",
+  "capital": [
+   "Washington D.C."
+  ],
+  "capital_coord": [
+   38.895,
+   -77.0367
+  ],
+  "capital_qid": "Q61",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 340110988,
+  "population_year": 2024,
+  "area_km2": 9372610,
+  "latlng": [
+   38,
+   -97
+  ],
+  "borders": [
+   "CAN",
+   "MEX"
+  ],
+  "languages": [
+   "English",
+   "Hawaiian",
+   "Spanish",
+   "Samoan",
+   "Chamorro",
+   "Carolinian"
+  ],
+  "flag_emoji": "🇺🇸",
+  "wikidata": "Q30",
+  "wiki_title": "United States"
+ },
+ "UZB": {
+  "cca3": "UZB",
+  "cca2": "UZ",
+  "name": "Uzbekistan",
+  "official_name": "Republic of Uzbekistan",
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "capital": [
+   "Tashkent"
+  ],
+  "capital_coord": [
+   41.3111,
+   69.2797
+  ],
+  "capital_qid": "Q269",
+  "currencies": [
+   {
+    "code": "UZS",
+    "name": "Uzbekistani soʻm",
+    "symbol": "so'm"
+   }
+  ],
+  "population": 34915100,
+  "population_year": 2021,
+  "area_km2": 447400,
+  "latlng": [
+   41,
+   64
+  ],
+  "borders": [
+   "AFG",
+   "KAZ",
+   "KGZ",
+   "TJK",
+   "TKM"
+  ],
+  "languages": [
+   "Uzbek",
+   "Karakalpak"
+  ],
+  "flag_emoji": "🇺🇿",
+  "wikidata": "Q265",
+  "wiki_title": "Uzbekistan"
+ },
+ "VAT": {
+  "cca3": "VAT",
+  "cca2": "VA",
+  "name": "Vatican City",
+  "official_name": "Vatican City State",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": [
+   "Vatican City"
+  ],
+  "capital_coord": [
+   41.904,
+   12.453
+  ],
+  "capital_qid": "Q237",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 949,
+  "population_year": 2024,
+  "area_km2": 0.44,
+  "latlng": [
+   41.9,
+   12.45
+  ],
+  "borders": [
+   "ITA"
+  ],
+  "languages": [
+   "Italian",
+   "French",
+   "Latin"
+  ],
+  "flag_emoji": "🇻🇦",
+  "wikidata": "Q237",
+  "wiki_title": "Vatican City"
+ },
+ "VCT": {
+  "cca3": "VCT",
+  "cca2": "VC",
+  "name": "Saint Vincent and the Grenadines",
+  "official_name": "Saint Vincent and the Grenadines",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": [
+   "Kingstown"
+  ],
+  "capital_coord": [
+   13.1553,
+   -61.2274
+  ],
+  "capital_qid": "Q41474",
+  "currencies": [
+   {
+    "code": "XCD",
+    "name": "Eastern Caribbean dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 109296,
+  "population_year": 2023,
+  "area_km2": 389,
+  "latlng": [
+   13.25,
+   -61.2
+  ],
+  "borders": [],
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇻🇨",
+  "wikidata": "Q757",
+  "wiki_title": "Saint Vincent and the Grenadines"
+ },
+ "VEN": {
+  "cca3": "VEN",
+  "cca2": "VE",
+  "name": "Venezuela",
+  "official_name": "Bolivarian Republic of Venezuela",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Caracas"
+  ],
+  "capital_coord": [
+   10.5061,
+   -66.9144
+  ],
+  "capital_qid": "Q1533",
+  "currencies": [
+   {
+    "code": "VES",
+    "name": "Venezuelan bolívar soberano",
+    "symbol": "Bs.S."
+   }
+  ],
+  "population": 31250306,
+  "population_year": 2024,
+  "area_km2": 916445,
+  "latlng": [
+   8,
+   -66
+  ],
+  "borders": [
+   "BRA",
+   "COL",
+   "GUY"
+  ],
+  "languages": [
+   "Spanish",
+   "Venezuelan Sign Language"
+  ],
+  "flag_emoji": "🇻🇪",
+  "wikidata": "Q717",
+  "wiki_title": "Venezuela"
+ },
+ "VNM": {
+  "cca3": "VNM",
+  "cca2": "VN",
+  "name": "Vietnam",
+  "official_name": "Socialist Republic of Vietnam",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": [
+   "Hanoi"
+  ],
+  "capital_coord": [
+   21.0245,
+   105.8412
+  ],
+  "capital_qid": "Q1858",
+  "currencies": [
+   {
+    "code": "VND",
+    "name": "Vietnamese đồng",
+    "symbol": "₫"
+   }
+  ],
+  "population": 96208984,
+  "population_year": 2019,
+  "area_km2": 331212,
+  "latlng": [
+   16.16666666,
+   107.83333333
+  ],
+  "borders": [
+   "KHM",
+   "CHN",
+   "LAO"
+  ],
+  "languages": [
+   "Vietnamese"
+  ],
+  "flag_emoji": "🇻🇳",
+  "wikidata": "Q881",
+  "wiki_title": "Vietnam"
+ },
+ "VUT": {
+  "cca3": "VUT",
+  "cca2": "VU",
+  "name": "Vanuatu",
+  "official_name": "Republic of Vanuatu",
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "capital": [
+   "Port Vila"
+  ],
+  "capital_coord": [
+   -17.7333,
+   168.3167
+  ],
+  "capital_qid": "Q37806",
+  "currencies": [
+   {
+    "code": "VUV",
+    "name": "Vanuatu vatu",
+    "symbol": "Vt"
+   }
+  ],
+  "population": 300019,
+  "population_year": 2020,
+  "area_km2": 12189,
+  "latlng": [
+   -16,
+   167
+  ],
+  "borders": [],
+  "languages": [
+   "Bislama",
+   "French",
+   "English"
+  ],
+  "flag_emoji": "🇻🇺",
+  "wikidata": "Q686",
+  "wiki_title": "Vanuatu"
+ },
+ "WSM": {
+  "cca3": "WSM",
+  "cca2": "WS",
+  "name": "Samoa",
+  "official_name": "Independent State of Samoa",
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "capital": [
+   "Apia"
+  ],
+  "capital_coord": [
+   -13.8333,
+   -171.8333
+  ],
+  "capital_qid": "Q36260",
+  "currencies": [
+   {
+    "code": "WST",
+    "name": "Samoan tālā",
+    "symbol": "T"
+   }
+  ],
+  "population": 200010,
+  "population_year": 2021,
+  "area_km2": 2842,
+  "latlng": [
+   -13.58333333,
+   -172.33333333
+  ],
+  "borders": [],
+  "languages": [
+   "English",
+   "Samoan"
+  ],
+  "flag_emoji": "🇼🇸",
+  "wikidata": "Q683",
+  "wiki_title": "Samoa"
+ },
+ "YEM": {
+  "cca3": "YEM",
+  "cca2": "YE",
+  "name": "Yemen",
+  "official_name": "Republic of Yemen",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": [
+   "Sana'a"
+  ],
+  "capital_coord": [
+   15.35,
+   44.2
+  ],
+  "capital_qid": "Q2471",
+  "currencies": [
+   {
+    "code": "YER",
+    "name": "Yemeni rial",
+    "symbol": "﷼"
+   }
+  ],
+  "population": 28250420,
+  "population_year": 2017,
+  "area_km2": 527968,
+  "latlng": [
+   15,
+   48
+  ],
+  "borders": [
+   "OMN",
+   "SAU"
+  ],
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇾🇪",
+  "wikidata": "Q805",
+  "wiki_title": "Yemen"
+ },
+ "ZAF": {
+  "cca3": "ZAF",
+  "cca2": "ZA",
+  "name": "South Africa",
+  "official_name": "Republic of South Africa",
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "capital": [
+   "Pretoria",
+   "Bloemfontein",
+   "Cape Town"
+  ],
+  "capital_coord": [
+   -25.7464,
+   28.1881
+  ],
+  "capital_qid": "Q3926",
+  "currencies": [
+   {
+    "code": "ZAR",
+    "name": "South African rand",
+    "symbol": "R"
+   }
+  ],
+  "population": 62027503,
+  "population_year": 2022,
+  "area_km2": 1221037,
+  "latlng": [
+   -29,
+   24
+  ],
+  "borders": [
+   "BWA",
+   "LSO",
+   "MOZ",
+   "NAM",
+   "SWZ",
+   "ZWE"
+  ],
+  "languages": [
+   "English",
+   "Afrikaans",
+   "Southern Ndebele",
+   "Northern Sotho",
+   "Sesotho",
+   "Swazi",
+   "Tsonga",
+   "Tswana",
+   "Venda",
+   "Xhosa",
+   "Zulu",
+   "South African Sign Language"
+  ],
+  "flag_emoji": "🇿🇦",
+  "wikidata": "Q258",
+  "wiki_title": "South Africa"
+ },
+ "ZMB": {
+  "cca3": "ZMB",
+  "cca2": "ZM",
+  "name": "Zambia",
+  "official_name": "Republic of Zambia",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": [
+   "Lusaka"
+  ],
+  "capital_coord": [
+   -15.4167,
+   28.2833
+  ],
+  "capital_qid": "Q3881",
+  "currencies": [
+   {
+    "code": "ZMW",
+    "name": "Zambian kwacha",
+    "symbol": "ZK"
+   }
+  ],
+  "population": 19610769,
+  "population_year": 2022,
+  "area_km2": 752612,
+  "latlng": [
+   -15,
+   30
+  ],
+  "borders": [
+   "AGO",
+   "BWA",
+   "COD",
+   "MWI",
+   "MOZ",
+   "NAM",
+   "TZA",
+   "ZWE"
+  ],
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇿🇲",
+  "wikidata": "Q953",
+  "wiki_title": "Zambia"
+ },
+ "ZWE": {
+  "cca3": "ZWE",
+  "cca2": "ZW",
+  "name": "Zimbabwe",
+  "official_name": "Republic of Zimbabwe",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": [
+   "Harare"
+  ],
+  "capital_coord": [
+   -17.8292,
+   31.0522
+  ],
+  "capital_qid": "Q3921",
+  "currencies": [
+   {
+    "code": "BWP",
+    "name": "Botswana pula",
+    "symbol": "P"
+   },
+   {
+    "code": "CNY",
+    "name": "Chinese yuan",
+    "symbol": "¥"
+   },
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   },
+   {
+    "code": "GBP",
+    "name": "British pound",
+    "symbol": "£"
+   },
+   {
+    "code": "INR",
+    "name": "Indian rupee",
+    "symbol": "₹"
+   },
+   {
+    "code": "JPY",
+    "name": "Japanese yen",
+    "symbol": "¥"
+   },
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   },
+   {
+    "code": "ZAR",
+    "name": "South African rand",
+    "symbol": "Rs"
+   },
+   {
+    "code": "ZWG",
+    "name": "Zimbabwe Gold",
+    "symbol": "ZiG"
+   }
+  ],
+  "population": 15178979,
+  "population_year": 2022,
+  "area_km2": 390757,
+  "latlng": [
+   -20,
+   30
+  ],
+  "borders": [
+   "BWA",
+   "MOZ",
+   "ZAF",
+   "ZMB"
+  ],
+  "languages": [
+   "English",
+   "Shona",
+   "Northern Ndebele",
+   "Chewa",
+   "Barwe",
+   "Kalanga",
+   "Khoisan",
+   "Ndau",
+   "Tsonga",
+   "Zimbabwe Sign Language",
+   "Sesotho",
+   "Tonga",
+   "Tswana",
+   "Venda",
+   "Xhosa",
+   "Nambya"
+  ],
+  "flag_emoji": "🇿🇼",
+  "wikidata": "Q954",
+  "wiki_title": "Zimbabwe"
+ }
+}

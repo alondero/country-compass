@@ -1,0 +1,35 @@
+# Build output and caches
+build/
+.gradle/
+local.properties
+.assets-branch/
+
+# Signing material: never commit these
+keystore/
+keystore.properties
+*.jks
+
+# Binary assets: restored from the assets branch with tools/unpack_assets.py
+app/src/main/assets/
+
+# Test runtime jar (downloaded once, see README)
+.robolectric/
+
+# Local deliverables and scratch
+out/
+data-src/lab/*/*.png
+# research scratch (article extracts and helper scripts left by the research agents)
+data-src/lab/*/*.txt
+data-src/lab/*/*.html
+data-src/lab/*/*.py
+data-src/lab/*/*.sh
+data-src/lab/_scratch/
+data-src/flags/*.png
+data-src/flags-commons/
+data-src/review/
+data-src/ne_*.geojson
+data-src/capitals_snapped.json
+data-src/countries.json
+data-src/languages.json
+__pycache__/
+*.pyc

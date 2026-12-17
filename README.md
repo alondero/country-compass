@@ -1,2 +1,164 @@
-# country-compass
-Country Compass: an offline Android atlas of the world for young teenagers - interactive map, flag grid, flag histories and country facts.
+# Country Compass
+
+An offline Android app that helps young teenagers (roughly 11–15) understand the countries of the
+world: where they are, how their flags changed through history and why, what their flag means
+today, how they formed, and a few surprising facts about each one.
+
+Everything is bundled in the app. It needs no internet connection and asks for no permissions.
+
+## What is in it
+
+* **Interactive world map** – drag to move, pinch or double-tap to zoom, tap a country to select
+  it, then tap *Explore*. Countries are coloured by region, names appear as you zoom in, capital
+  cities appear at higher zoom, and countries too small to draw are shown as dots you can tap.
+  Search jumps straight to a country; region chips mute everything outside that region.
+* **Flag grid** – all 195 flags, searchable by country or capital and filterable by region.
+* **Country page** with three tabs:
+  * *Flag story* – a timeline of every flag the country has used (3–9 milestones, each with the
+    image, the year, and why it changed), followed by what the colours and symbols of today's
+    flag mean.
+  * *Country* – key facts (capital, population with its year, currency, area and population
+    density, languages, region), a small map showing where the capital sits inside the country,
+    tappable neighbours, and how the country formed with its turning points.
+  * *Trivia* – four to six true, checkable facts.
+* **About** – how to use the app, the sources, and a credit line with author and licence for
+  every historical flag image.
+
+The app covers the 193 UN member states plus the two observer states (Vatican City and Palestine).
+Other territories are drawn on the map for context but are not selectable.
+
+## Install
+
+Download the APK from the [latest release](https://github.com/alondero/country-compass/releases),
+copy it to an Android phone or tablet (Android 8.0 or newer) and open it, or install it with:
+
+```
+adb install country-compass-v0.1.0.apk
+```
+
+The `.aab` in the same release is the bundle to upload to Google Play.
+
+## Build and test
+
+The project needs a JDK 17, Gradle 8.11.1 and the Android SDK (platform 35, build-tools 35.0.0).
+There is no Gradle wrapper in the repository; run `gradle wrapper` once if you want one.
+
+The flag images and the map are binary files that are not kept on `main`. Restore them from the
+`assets` branch first:
+
+```
+git worktree add .assets-branch assets
+python3 tools/unpack_assets.py
+```
+
+Then:
+
+```
+gradle :app:assembleDebug                 # debug APK
+gradle :app:testDebugUnitTest             # unit + Robolectric screen tests
+gradle :app:assembleRelease :app:bundleRelease -PappVersion=0.1.0
+```
+
+The tests load the real asset bundle: they check that all 195 countries have their key facts,
+that every timeline image exists and is credited, that the map covers every country, that tapping
+a point on the map finds the right country (including enclaves), that capitals sit inside their
+country, that north is up and that dragging moves the map with the finger, and they render the real
+screens to `app/build/screenshots/`.
+
+Robolectric's Android runtime jar is kept in `.robolectric/` (about 200 MB, git-ignored) so the
+tests never depend on Maven Central being reachable.
+
+## Releases
+
+`.github/workflows/release.yml` builds a signed APK and AAB and publishes them as a GitHub
+release. Run it from the Actions tab and give it a version such as `0.1.0`, or push a tag such as
+`v0.1.0` and it releases that version. The version becomes the app's `versionName`, and the
+`versionCode` is derived from it (major × 10000 + minor × 100 + patch).
+
+Signing uses four repository secrets (Settings → Secrets and variables → Actions):
+
+| Secret | Value |
+| --- | --- |
+| `KEYSTORE_BASE64` | the release keystore, base64-encoded |
+| `KEYSTORE_PASSWORD` | the keystore password |
+| `KEY_ALIAS` | the key alias inside the keystore |
+| `KEY_PASSWORD` | the key password |
+
+A release build without a key fails; it is never signed with the debug key. For local release
+builds, put the same four values in `keystore.properties` instead:
+
+```
+storeFile=keystore/country-compass-release.jks
+storePassword=...
+keyAlias=countrycompass
+keyPassword=...
+```
+
+Keep the keystore: an update to an installed app must be signed with the same key.
+
+## Repository layout
+
+```
+main                      source, tools and the researched text
+assets                    the binary assets, as base64 chunks of one tar.gz (see below)
+app/src/main/java/com/countrycompass/app/
+  data/      models and the repository that loads the bundled assets
+  map/       Equal Earth projection, map decoder, pan/zoom controller
+  ui/        Compose screens: map, flag grid, country page, capital map, about
+app/src/test/java/com/countrycompass/app/
+  AtlasDataTest.kt   data, map and controller tests
+  ScreenTest.kt      Robolectric screen tests that also save screenshots
+data-src/    source data (text) and the researched content
+tools/       the scripts in the table below
+```
+
+The `assets` branch exists because the GitHub App that created this repository cannot push binary
+files. `tools/pack_assets.py` packs `app/src/main/assets` into a reproducible tar.gz, splits its
+base64 encoding into chunks and writes them with a manifest; `tools/unpack_assets.py` verifies
+the checksum and restores the files. Anyone pushing from a normal git client can replace this
+with the real binaries on `main` and drop the branch.
+
+## How the content was made
+
+| Step | Script | Output |
+| --- | --- | --- |
+| Names, ISO codes, currencies, areas | `tools/build_dataset.py` (mledoze/countries) | `data-src/base.json` |
+| Population, capital coordinates, languages | `tools/build_dataset.py` (Wikidata) | `data-src/base.json` |
+| Map outlines | `tools/build_map.py` (Natural Earth 1:50m) | `app/src/main/assets/map.bin` |
+| Current flags | `tools/fetch_flags.py`, `tools/check_current_flags.py` | `data-src/flags/` |
+| Flag history, symbolism, formation, trivia | researched per country with `tools/flaglab.py` | `data-src/research/<CCA3>.json` |
+| Schema and length checks | `tools/validate_research.py` | – |
+| Review strips for checking captions against images | `tools/review_sheets.py` | `data-src/review/` |
+| Image credits | `tools/build_credits.py` | `app/src/main/assets/credits.json` |
+| Bundle | `tools/assemble.py` | `app/src/main/assets/` |
+
+To rebuild the content after editing anything under `data-src/`:
+
+```
+python3 tools/build_map.py
+python3 tools/assemble.py
+python3 tools/build_credits.py
+python3 tools/pack_assets.py          # if the binary assets changed
+gradle :app:testDebugUnitTest
+```
+
+## Sources and licences
+
+* **Text** – written for this app from the English Wikipedia articles listed in each country's
+  `sources`, and shared under CC BY-SA 4.0.
+* **Map outlines** – Natural Earth (public domain), simplified and projected with the Equal Earth
+  projection.
+* **Current flags** – flagcdn.com (public domain), replaced by the Wikimedia Commons version
+  wherever the two differ.
+* **Historical flag images** – Wikimedia Commons. Most are public domain; the rest are CC BY-SA
+  or CC BY. Every image is credited with author and licence in the app's About screen and in
+  `app/src/main/assets/credits.json`.
+* **Capitals, populations, currencies** – Wikidata (CC0) and mledoze/countries (ODbL).
+
+## Known limits
+
+* Populations are the latest figures Wikidata records, so their reference year varies by country
+  (shown next to the figure).
+* The map is a 1:50m world map: very small islands are not drawn, so a few island capitals
+  (Nassau, for example) are pinned in the sea beside their island.
+* Antarctica is not shown.
