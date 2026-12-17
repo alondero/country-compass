@@ -1,0 +1,30 @@
+[
+ {
+  "idx": 1,
+  "title": "File:Flag of Nauru.svg",
+  "file": "01.png",
+  "source_width": 600,
+  "source_height": 300
+ },
+ {
+  "idx": 2,
+  "title": "File:Flag of Nauru (construction sheet).svg",
+  "file": "02.png",
+  "source_width": 1290,
+  "source_height": 690
+ },
+ {
+  "idx": 3,
+  "title": "File:Flag of Australia (converted).svg",
+  "file": "03.png",
+  "source_width": 1280,
+  "source_height": 640
+ },
+ {
+  "idx": 4,
+  "title": "File:Flag of Germany (1867–1918).svg",
+  "file": "04.png",
+  "source_width": 900,
+  "source_height": 600
+ }
+]
