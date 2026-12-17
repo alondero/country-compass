@@ -1,0 +1,81 @@
+{
+  "cca3": "NGA",
+  "flag_story": {
+    "summary": "Nigeria's flag is green beside white beside green, arranged in three vertical bands. It was chosen in a national competition in 1959 by a student called Taiwo Akinkunmi, and the red sun he had drawn in the middle was removed by the committee before independence in 1960.",
+    "timeline": [
+      {
+        "year": "1914–1960",
+        "title": "The protectorate's blue ensign",
+        "image": "idx:2",
+        "story": "Britain joined its Northern and Southern Nigeria protectorates in 1914, taking the shape of the modern country. Lord Lugard, the first governor, designed a blue ensign with the Union Jack and a badge of green triangles around a crown, the only flag used while Nigeria was a colony."
+      },
+      {
+        "year": "1959",
+        "title": "A student's winning design",
+        "image": "idx:3",
+        "story": "A committee preparing for independence ran an open contest and received almost 3,000 entries. The winner was Taiwo Akinkunmi, a 23-year-old Nigerian student in London, whose green and white flag had a red quarter sun with rays on the white band; the committee decided the sun was too complicated and took it off."
+      },
+      {
+        "year": "1960",
+        "title": "Green, white, green",
+        "image": "current",
+        "story": "The plain green and white flag was raised for the first time at midnight on 1 October 1960, when Nigeria became independent. It has stayed the same through the civil war of 1967–70, many years of military rule and the return to democracy, and it is still Nigeria's flag today."
+      }
+    ],
+    "meaning": {
+      "intro": "The three bands are simple on purpose, so that the flag can be drawn or sewn by anyone.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "The two green bands stand for agriculture and for the rich farmland that most Nigerians live from."
+        },
+        {
+          "part": "White",
+          "meaning": "The band between them stands for peace and for the unity of a country with more than 250 ethnic groups."
+        },
+        {
+          "part": "Three vertical bands",
+          "meaning": "The equal bands make the flag easy to recognise and to make at home; the designer's original version also had a red sun on the white band."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Nigeria's area held many states before colonial rule: the Nok culture of about 1500 BC made terracotta figures, the Kingdom of Benin built earth walls and cast bronze art, and the Yoruba, Hausa and Igbo peoples had their own kingdoms. In 1804 Usman dan Fodio founded the Sokoto Caliphate in the north. Britain took Lagos in 1861, moved inland through the Royal Niger Company, and in 1914 joined north and south into one colony. Independence came on 1 October 1960. A civil war in 1967–70 over the attempted breakaway of Biafra killed around a million people, including many from hunger. Military rule lasted, with a short democratic break, until 1999. Nigeria is now Africa's most populous country.",
+    "moments": [
+      {
+        "year": "1804",
+        "event": "Usman dan Fodio begins a religious reform movement that creates the Sokoto Caliphate across much of northern Nigeria."
+      },
+      {
+        "year": "1914",
+        "event": "Britain merges the Northern and Southern Nigeria protectorates into one colony called Nigeria."
+      },
+      {
+        "year": "1960",
+        "event": "Nigeria becomes independent on 1 October, a federation of three regions."
+      },
+      {
+        "year": "1967–70",
+        "event": "The eastern region declares itself the Republic of Biafra; the civil war ends with its defeat."
+      },
+      {
+        "year": "1999",
+        "event": "After 15 years of military rule, Nigeria holds elections and returns to civilian government."
+      }
+    ]
+  },
+  "capital_note": "Abuja sits near the centre of the country, in a purpose-built capital city on the dry plateau north of where the Niger and Benue rivers meet. It was chosen in 1976 because it is easier to reach from every region than coastal Lagos, and it replaced Lagos as capital in December 1991.",
+  "trivia": [
+    "Nigeria is Africa's most populous country, with more than 240 million people, and the sixth most populous in the world.",
+    "More than 250 ethnic groups and over 500 languages live inside Nigeria; English is the official language, used to join them together.",
+    "The Nok culture of about 1500 BC left behind terracotta figures and early iron-working, among the oldest known in West Africa.",
+    "Nollywood, Nigeria's film industry, makes thousands of films a year and is one of the largest film industries in the world by output.",
+    "The Niger and Benue rivers meet at Lokoja in the centre of the country, and the combined river then flows south to the Atlantic in a vast delta.",
+    "The flag's designer, Taiwo Akinkunmi, was a 23-year-old student when he won the competition in 1959."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Nigeria",
+    "https://en.wikipedia.org/wiki/Nigeria"
+  ]
+}

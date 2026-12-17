@@ -1,0 +1,85 @@
+{
+  "cca3": "MRT",
+  "flag_story": {
+    "summary": "Mauritania's flag is green with a gold crescent and star, framed by two red bands top and bottom. The green crescent dates from 1959, just before independence; the red bands are new, added after a referendum in 2017 to recall the blood shed in the struggle for freedom.",
+    "timeline": [
+      {
+        "year": "1900s–1959",
+        "title": "The French tricolour",
+        "image": "idx:6",
+        "story": "France slowly took control of the desert emirates from the early 1900s and made Mauritania a colony within French West Africa. The colony had no flag of its own, so the only official flag was the French tricolour."
+      },
+      {
+        "year": "1959–2017",
+        "title": "Green, gold and no red",
+        "image": "idx:2",
+        "story": "Mauritania became an autonomous republic in the French Community in 1958 and adopted its first flag on 1 April 1959, before independence in 1960. It was plain green with a gold crescent and star, the colours of Islam, and it stayed unchanged for 58 years."
+      },
+      {
+        "year": "2017",
+        "title": "Two red bands added",
+        "image": "current",
+        "story": "In a referendum on 5 August 2017, 86% of voters approved changes to the constitution, including a new flag and anthem. Two red stripes were added above and below the green field to stand for the blood of Mauritanians who died in the fight for freedom, and the new design was fixed by decree on 25 October 2017."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag combines Islamic symbols with the Pan-African colours, and its crescent follows a very old pattern.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "The green field is the traditional colour of Islam, and the state religion of Mauritania is Islam."
+        },
+        {
+          "part": "Gold crescent and star",
+          "meaning": "Symbols of Islam. The crescent is turned with its points upward and the five-pointed star sits between them, a pattern common before the 1900s."
+        },
+        {
+          "part": "Red bands",
+          "meaning": "The two red stripes added in 2017 stand for the blood of those who fought for Mauritania's independence."
+        },
+        {
+          "part": "The four colours together",
+          "meaning": "Green, gold and red are also Pan-African colours, linking the country to the rest of the continent."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Berber peoples lived in the area by the 200s, and Arab tribes arrived in the 600s and 700s, bringing Islam and Arabic. In the 1000s the Almoravid movement began in what is now Mauritania and went on to conquer Morocco and much of Spain. For centuries caravans carried salt, gold and enslaved people across the desert, and France took control in the early 1900s. Mauritania became independent on 28 November 1960; in 1975 it took over part of Western Sahara when Spain left, then gave up its claim in 1979. After decades of coups and military rule, the 2019 election brought the first peaceful handover of power between two elected presidents.",
+    "moments": [
+      {
+        "year": "1070s",
+        "event": "The Almoravid movement spreads from the desert of Mauritania through Morocco and, by 1086, into Spain."
+      },
+      {
+        "year": "1904",
+        "event": "France makes Mauritania a protectorate; it later becomes a colony inside French West Africa."
+      },
+      {
+        "year": "1960",
+        "event": "Mauritania becomes independent on 28 November, with Nouakchott as its newly built capital."
+      },
+      {
+        "year": "1975–79",
+        "event": "Spain leaves Western Sahara; Mauritania takes over the southern part, then withdraws and drops its claim in 1979."
+      },
+      {
+        "year": "2019",
+        "event": "Mohamed Ould Ghazouani wins the election, the first peaceful transfer between two elected presidents."
+      }
+    ]
+  },
+  "capital_note": "Nouakchott stands on the Atlantic coast in the west of the country, on flat sand dunes. It grew from a small village that was chosen as the capital in 1958, and now holds around a third of Mauritania's people, about 1.3 million.",
+  "trivia": [
+    "The Mauritania Railway runs trains up to 2.5 km long, among the longest in the world, carrying iron ore 700 km from Zouérat to the port of Nouadhibou.",
+    "The Richat Structure, a set of giant rock rings about 40 km across near Ouadane, is so clear from orbit that astronauts have used it as a landmark.",
+    "Banc d'Arguin National Park on the coast is a World Heritage Site where millions of migrating birds, including flamingos and pelicans, spend the winter.",
+    "About 90% of Mauritania is Sahara desert, and its people are spread thinly across a country almost twice the size of France.",
+    "Chinguetti, in the desert, has been a stop for pilgrims and traders since the 1200s and still keeps libraries of medieval Arabic manuscripts.",
+    "Slavery was abolished in Mauritania by law in 1981 and made a crime in 2007, but campaigners say it has not ended, and a 2023 index estimated about 149,000 people were still enslaved."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Mauritania",
+    "https://en.wikipedia.org/wiki/Mauritania"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "cca3": "PLW",
+  "flag_story": {
+    "summary": "Palau's flag is sky blue with a golden full moon, placed a little to the left of centre. It was adopted in 1981 when the islands became a republic, after almost a century of rule by Spain, Germany, Japan and the United States.",
+    "timeline": [
+      {
+        "year": "1885",
+        "title": "Part of the Spanish East Indies",
+        "image": "idx:7",
+        "story": "Spain claimed Palau in 1885 and ran the islands from the Philippines. For the next 14 years the red and yellow flag of Spain was flown here. Spain sold the islands in 1899 after losing the Spanish–American War."
+      },
+      {
+        "year": "1899",
+        "title": "German New Guinea",
+        "image": "idx:3",
+        "story": "Germany bought Palau from Spain and made it part of German New Guinea. The white, black and red German flag, with its lion, flew over the islands until Australian and Japanese forces took them in 1914."
+      },
+      {
+        "year": "1914",
+        "title": "Japanese rule",
+        "image": "idx:5",
+        "story": "Japan took Palau in the First World War and kept it as part of the South Seas Mandate given by the League of Nations. Japan built a town on Koror and made it the local capital. Heavy fighting between Japanese and American troops on Peleliu in 1944 ended that period."
+      },
+      {
+        "year": "1947",
+        "title": "Trust Territory of the Pacific Islands",
+        "image": "idx:15",
+        "story": "After the Second World War the United Nations put Palau under United States administration as part of the Trust Territory of the Pacific Islands. Its blue flag of six white stars was flown alongside the United States and United Nations flags."
+      },
+      {
+        "year": "1981",
+        "title": "The moon is raised",
+        "image": "current",
+        "story": "In a 1978 vote Palau chose not to join the Federated States of Micronesia, and on 1 January 1981 it became a republic with a flag of its own. The designer's golden full moon was chosen because Palauan tradition treats the full moon as the best time for fishing, planting and carving canoes. Full independence came in 1994."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag uses a moon rather than a sun, and every part of it has a Palauan meaning.",
+      "elements": [
+        {
+          "part": "Sky blue field",
+          "meaning": "The Pacific Ocean, and also the move from years of foreign rule to self-government."
+        },
+        {
+          "part": "Golden disc",
+          "meaning": "The full moon. In Palauan custom the full moon is the best time for fishing, sowing, harvesting, tree-cutting and building canoes, so it stands for peace and plenty."
+        },
+        {
+          "part": "Off-centre position",
+          "meaning": "The moon sits a little left of centre, towards the flagpole, like the circle on the flag of Bangladesh."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Palau was settled around 1,000 BC by voyagers from Island Southeast Asia, and its people built terraced hills and stone monuments that still stand. Spain claimed the islands in 1885 and sold them to Germany in 1899; Japan governed them from 1914 as part of the South Seas Mandate. The United States took Palau in 1944 after the Battle of Peleliu, and from 1947 the islands were part of the UN Trust Territory of the Pacific Islands. Palau voted against joining Micronesia in 1978, became a republic in 1981, and gained full independence under a Compact of Free Association with the United States in 1994.",
+    "moments": [
+      {
+        "year": "1885",
+        "event": "Spain makes Palau part of the Spanish East Indies."
+      },
+      {
+        "year": "1899",
+        "event": "Spain sells Palau to Germany, which adds it to German New Guinea."
+      },
+      {
+        "year": "1944",
+        "event": "The Battle of Peleliu: United States forces capture the islands from Japan."
+      },
+      {
+        "year": "1978",
+        "event": "Palau votes against joining the Federated States of Micronesia."
+      },
+      {
+        "year": "1994",
+        "event": "Full independence under the Compact of Free Association with the United States."
+      }
+    ]
+  },
+  "capital_note": "Ngerulmud is a small purpose-built town in Melekeok State on Babeldaob, the country's largest island. It replaced Koror as the capital in 2006 and has only a few hundred residents, making it one of the smallest capital towns in the world.",
+  "trivia": [
+    "Palau is made up of about 340 islands, but its whole land area is only 466 square kilometres — smaller than Singapore.",
+    "Palau created the world's first shark sanctuary in 2009, protecting sharks across its whole ocean territory, an area of water about the size of France.",
+    "In 2020 Palau became the first country to ban sunscreens that contain chemicals harmful to coral reefs.",
+    "Jellyfish Lake on Eil Malk island holds millions of golden jellyfish. Cut off from the sea for thousands of years, they have lost most of the sting that their ocean relatives have.",
+    "Palau's capital Ngerulmud is one of the least populated capitals in the world. Most people still live in Koror, the old capital.",
+    "Palau uses the United States dollar and its defence is provided by the United States, but the country became fully independent only in 1994."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Palau",
+    "https://en.wikipedia.org/wiki/Palau"
+  ]
+}

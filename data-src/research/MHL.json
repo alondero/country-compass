@@ -1,0 +1,95 @@
+{
+  "cca3": "MHL",
+  "flag_story": {
+    "summary": "The Marshall Islands flag is blue with two thin diagonal stripes, orange over white, and a 24-pointed white star in the corner. It was designed by Emlain Kabua, the country's first First Lady, in 1979 and has not changed since.",
+    "timeline": [
+      {
+        "year": "1885",
+        "title": "Under the German flag",
+        "image": "idx:5",
+        "story": "Spain claimed the islands in the 1500s but never settled them. In 1885 Germany declared a protectorate, and from then until the First World War the black, white and red flag of the German Empire was the flag flown over the Marshalls."
+      },
+      {
+        "year": "1914",
+        "title": "A Japanese mandate",
+        "image": "idx:7",
+        "story": "Japan took the islands from Germany during the First World War, and in 1920 the League of Nations made Japan their official administrator. The Japanese flag flew over the islands until 1944, when United States forces captured them in heavy fighting."
+      },
+      {
+        "year": "1947",
+        "title": "Trust Territory of the Pacific Islands",
+        "image": "idx:15",
+        "story": "After the Second World War the United Nations put the islands under United States administration as the Trust Territory of the Pacific Islands. In 1962 the territory was given its own flag of six stars on blue, which later changed to four stars as some districts broke away."
+      },
+      {
+        "year": "1979",
+        "title": "A flag of their own",
+        "image": "current",
+        "story": "The Marshall Islands gained self-government on 1 May 1979, and Emlain Kabua's design was raised for the first time. It was chosen to show the country's two chains of atolls and the star for its capital districts. The flag stayed on when the islands became fully independent in free association with the United States in 1986."
+      }
+    ],
+    "meaning": {
+      "intro": "The design is a map of the country: a diagonal line of islands across blue ocean, with the sun rising on one side.",
+      "elements": [
+        {
+          "part": "Blue field",
+          "meaning": "The Pacific Ocean, which surrounds the country's 29 coral atolls and five single islands."
+        },
+        {
+          "part": "White diagonal stripe",
+          "meaning": "The Ratak Chain — the eastern group of atolls whose name means 'sunrise'. White also stands for peace."
+        },
+        {
+          "part": "Orange diagonal stripe",
+          "meaning": "The Ralik Chain, the western group, whose name means 'sunset'. Orange also stands for courage."
+        },
+        {
+          "part": "24-pointed star",
+          "meaning": "The 24 points are the country's electoral districts. The four longest points stand for the main cultural centres: Majuro, Jaluit, Wotje and Ebeye."
+        },
+        {
+          "part": "Diagonal direction",
+          "meaning": "The stripes rise from the lower left to the upper right, like the Equator running across the globe. The star is above them in the northern half."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Austronesian voyagers reached the Marshall Islands around 2,000 years ago, navigating between atolls with stick charts made of wood and shells. Spain claimed the islands in 1526, Germany took them as a protectorate in 1885, and Japan governed them from 1914 under a League of Nations mandate. United States forces captured the islands in 1944, and from 1947 they were part of the UN Trust Territory of the Pacific Islands run by the United States. The Marshall Islands became self-governing in 1979 and, through a Compact of Free Association, fully independent in 1986.",
+    "moments": [
+      {
+        "year": "1526",
+        "event": "Spanish explorer Alonso de Salazar reaches the islands; Spain claims them."
+      },
+      {
+        "year": "1885",
+        "event": "Germany declares a protectorate over the Marshall Islands."
+      },
+      {
+        "year": "1914",
+        "event": "Japan occupies the islands during the First World War and keeps them as a League of Nations mandate."
+      },
+      {
+        "year": "1946–58",
+        "event": "The United States carries out 67 nuclear tests in the northern atolls, including at Bikini."
+      },
+      {
+        "year": "1986",
+        "event": "The Compact of Free Association with the United States comes into force."
+      }
+    ]
+  },
+  "capital_note": "Majuro is a ring-shaped atoll of about 64 islands, and the capital sits on a thin strip of land linking three of them. The whole atoll is only a few metres above sea level, and about half the country's people live on it.",
+  "trivia": [
+    "The Marshall Islands is made up of 29 coral atolls and 5 single islands. About 98% of its territory is lagoon water, the highest share of water to land of any country in the world.",
+    "The flag's star has 24 points, more than any other national flag. It also stands for the 24 electoral districts of the country.",
+    "Marshallese navigators crossed the ocean using stick charts: small frames of wood with shells for islands and curved sticks showing how waves bend around them.",
+    "The United States tested 67 nuclear weapons in the Marshall Islands between 1946 and 1958. Bikini Atoll is still uninhabited, and its name became the word for the two-piece swimsuit in 1946.",
+    "The islands are named after John Marshall, a British captain who sailed past them in 1788, though people had lived there since about 1000 BC.",
+    "The country uses the United States dollar, and under the Compact of Free Association Marshallese people can live and work in the United States without a visa."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_the_Marshall_Islands",
+    "https://en.wikipedia.org/wiki/Marshall_Islands"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "cca3": "MYS",
+  "flag_story": {
+    "summary": "Malaysia's flag has 14 red and white stripes and a blue corner with a yellow crescent and a 14-pointed star. It began in 1950 as the flag of Malaya, designed in a competition won by a young architect, and was updated in 1963 when Malaysia was formed.",
+    "timeline": [
+      {
+        "year": "1896",
+        "title": "The flag of the Federated Malay States",
+        "image": "idx:27",
+        "story": "The Malay sultanates of the peninsula were grouped by Britain into the Federated Malay States in 1896. Their flag had horizontal bands of red, yellow, white and black with a leaping tiger in the middle, a design that lasted until after the Second World War."
+      },
+      {
+        "year": "1950",
+        "title": "An architect's winning design",
+        "image": "idx:28",
+        "story": "In 1949 the new Federation of Malaya held a contest for a national flag and received 373 entries. The winner was Mohamed Hamzah, a 29-year-old architect from Johor. The council changed his red corner to blue and his white crescent to yellow, and the flag was raised on 26 May 1950."
+      },
+      {
+        "year": "1957",
+        "title": "Independence at Merdeka Square",
+        "image": "idx:28",
+        "story": "On 31 August 1957 Malaya became independent. At midnight the Union Flag was lowered at Merdeka (Freedom) Square in Kuala Lumpur and the new stripes and crescent were hoisted in its place. The flag had eleven stripes and an eleven-pointed star, one for each state."
+      },
+      {
+        "year": "1963",
+        "title": "Malaysia and fourteen stripes",
+        "image": "current",
+        "story": "On 16 September 1963 Malaya joined with Sabah, Sarawak and Singapore to form Malaysia. Three stripes and three points of the star were added for the new states, making 14. Singapore left in 1965 but the design kept its 14 stripes, which later came to stand for the 13 states plus the federal territories."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is called the Jalur Gemilang, meaning 'Stripes of Glory', a name chosen in a public naming competition in 1997.",
+      "elements": [
+        {
+          "part": "14 stripes",
+          "meaning": "One for each of Malaysia's 13 states and one for the federal territories. Red stands for bravery and white for purity."
+        },
+        {
+          "part": "Blue corner",
+          "meaning": "A blue rectangle in the top corner next to the pole. Blue stands for the unity of the Malaysian people."
+        },
+        {
+          "part": "Crescent",
+          "meaning": "The crescent of Islam, the country's official religion. Yellow is the royal colour of the Malay sultans."
+        },
+        {
+          "part": "14-pointed star",
+          "meaning": "The federal star, or Bintang Persekutuan. Its 14 points stand for the unity of the states and territories in the federation."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The peninsula and the island of Borneo were joined into one country only in 1963. The port of Malacca became a great trading sultanate in the 1400s, and then was taken by Portugal in 1511, by the Dutch in 1641 and finally by Britain. British rule slowly collected the nine Malay sultanates, Penang, Malacca and Singapore into one administration. The Federation of Malaya became independent on 31 August 1957. In 1963 it joined with Sabah, Sarawak and Singapore to form Malaysia, though Singapore was forced out two years later. The country today is a federation of 13 states, nine of them still ruled by sultans.",
+    "moments": [
+      {
+        "year": "1402",
+        "event": "Parameswara founds the Malacca Sultanate, which soon controls the narrow sea route between India and China."
+      },
+      {
+        "year": "1826",
+        "event": "Britain unites Penang, Malacca and Singapore into the Straits Settlements, its first direct colonies in the region."
+      },
+      {
+        "year": "1957",
+        "event": "The Federation of Malaya becomes independent on 31 August, with Tunku Abdul Rahman as its first prime minister."
+      },
+      {
+        "year": "1963",
+        "event": "Malaysia is formed on 16 September from Malaya, Sabah, Sarawak and Singapore."
+      },
+      {
+        "year": "1965",
+        "event": "Singapore leaves the federation and becomes a separate state on 9 August."
+      }
+    ]
+  },
+  "capital_note": "Kuala Lumpur lies in the west of the peninsula, about 40 km from the coast, where the Klang River meets the Gombak. It began as a tin-mining camp in the 1850s and became the capital of the Federated Malay States in 1896; since 1999 much of the government has sat at Putrajaya.",
+  "trivia": [
+    "Malaysia is one of the only countries with a system of rotating kings. The nine sultans take turns to be the Yang di-Pertuan Agong for five years each.",
+    "The Petronas Twin Towers in Kuala Lumpur were the tallest buildings in the world from 1998 to 2004, and are still the tallest pair of twin towers.",
+    "Mount Kinabalu on Borneo rises to 4,095 metres and is one of the highest peaks between the Himalayas and New Guinea.",
+    "Malaysia's rainforest is among the oldest on Earth; parts of Taman Negara are believed to be more than 130 million years old.",
+    "The flag's designer, Mohamed Hamzah, was an architect of 29 who drew four possible flags in three days for the 1949 competition.",
+    "Malaysia is split between two places: the Malay Peninsula and the northern part of Borneo, 600 km away across the South China Sea. Only Indonesia and Brunei also share Borneo."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Malaysia",
+    "https://en.wikipedia.org/wiki/Malaysia",
+    "https://en.wikipedia.org/wiki/History_of_Malaysia"
+  ]
+}

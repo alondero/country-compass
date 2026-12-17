@@ -1,0 +1,103 @@
+{
+  "cca3": "MNE",
+  "flag_story": {
+    "summary": "Montenegro's flag is red with a gold border and the double-headed eagle of the country's coat of arms in the centre. Adopted in 2004, it replaced the tricolour that had been used since 1993 and looks back to the royal flag of the old kingdom of Montenegro.",
+    "timeline": [
+      {
+        "year": "1852–1860",
+        "title": "Prince Danilo's flag",
+        "image": "idx:2",
+        "story": "Before the 1800s Montenegrin flags were mainly war banners with a cross. Prince Danilo, who ruled from 1852, put a white double-headed eagle with his initials in gold on a red field — a first step towards a modern state flag."
+      },
+      {
+        "year": "1860–1905",
+        "title": "Prince Nikola's red flag",
+        "image": "idx:3",
+        "story": "Prince (later King) Nikola I kept the red field and eagle but changed the initials to his own. He also used a red-blue-white tricolour, the 'pan-Slavic' colours that were popular among Balkan nations fighting for independence from the Ottomans."
+      },
+      {
+        "year": "1905–1918",
+        "title": "The royal tricolour",
+        "image": "idx:4",
+        "story": "The 1905 constitution made the national flag a horizontal tricolour of red, blue and white — the colours of Montenegrin folk dress. It carried the royal coat of arms, and a variant was also used during the 1941–44 wartime period."
+      },
+      {
+        "year": "1946–1993",
+        "title": "A red star for the Yugoslav republic",
+        "image": "idx:6",
+        "story": "After the Second World War Montenegro became one of the six republics of socialist Yugoslavia. The tricolour stayed, but a large red star replaced the royal coat of arms, in line with all the other Yugoslav republic flags."
+      },
+      {
+        "year": "1993–2004",
+        "title": "A new tricolour",
+        "image": "idx:7",
+        "story": "When the communist system ended, the red star was removed from the tricolour, which could now be confused with the flag of Serbia. Many Montenegrins wanted a flag that did not look like 'Serbia plus blue', and a new design was prepared."
+      },
+      {
+        "year": "2004",
+        "title": "The red flag with the golden edge",
+        "image": "current",
+        "story": "On 13 July 2004 the republic's parliament adopted a red flag with a thick gold border and the coat of arms in the centre, modelled on the royal colours. It was kept when Montenegro became independent in 2006 and written into the 2007 constitution."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is modelled on the colours of the old Montenegrin kingdom and carries the national coat of arms.",
+      "elements": [
+        {
+          "part": "Red field",
+          "meaning": "The main colour of historic Montenegrin flags, including the royal standard, and a symbol of courage."
+        },
+        {
+          "part": "Gold border",
+          "meaning": "A wide golden band around the edge, as on the royal standard of the Petrovic-Njegos dynasty, making the flag easy to recognise."
+        },
+        {
+          "part": "Double-headed eagle",
+          "meaning": "Holds an orb and sceptre, and its shield shows a gold lion walking across a green field under a blue sky — the arms of Montenegro."
+        },
+        {
+          "part": "Crown above the eagle",
+          "meaning": "Marks the country's former status as a kingdom, and was dropped briefly during the socialist period."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Montenegro, whose name means 'Black Mountain', was a mountain region of the western Balkans first known as Duklja and then Zeta. From 1516 it was ruled by Orthodox prince-bishops, and from 1696 by the Petrović-Njegoš family, whose bishops and later princes led raids against Ottoman territory. At the Congress of Berlin in 1878 the great powers recognised Montenegro as an independent state, and it became a kingdom in 1910. In 1918 its parliament voted to join Serbia and the new Yugoslavia. It was a republic of socialist Yugoslavia and, after 1992, joined with Serbia in a looser union. A referendum on 21 May 2006, won by a narrow margin, led to independence on 3 June 2006.",
+    "moments": [
+      {
+        "year": "1516",
+        "event": "Montenegro becomes a prince-bishopric, ruled by church leaders who also command its army."
+      },
+      {
+        "year": "1878",
+        "event": "The Congress of Berlin recognises Montenegro as a fully independent state."
+      },
+      {
+        "year": "1918",
+        "event": "A Montenegrin assembly votes to unite with Serbia and become part of Yugoslavia."
+      },
+      {
+        "year": "2006",
+        "event": "A referendum on 21 May votes for independence, and Montenegro leaves its union with Serbia."
+      },
+      {
+        "year": "2017",
+        "event": "Montenegro joins NATO as its 29th member."
+      }
+    ]
+  },
+  "capital_note": "Podgorica lies in the south-east of the country, where the Ribnica and Morača rivers meet, on a flat plain between the mountains and Lake Skadar. It was called Titograd from 1946 to 1992 after the Yugoslav leader Tito. The old royal capital, Cetinje, sits in the mountains above it.",
+  "trivia": [
+    "The Bay of Kotor, a winding inlet surrounded by steep mountains, is often called a 'fjord' although it is really a drowned river valley.",
+    "The Tara River canyon in Durmitor National Park is about 1,300 metres deep, the deepest canyon in Europe and the second-deepest in the world after the Grand Canyon.",
+    "Montenegro uses the euro even though it is not a member of the European Union.",
+    "Lake Skadar is the largest lake in the Balkans and is shared between Montenegro and Albania; two-thirds of it lies in Montenegro.",
+    "The Ostrog Monastery, founded in the 1600s, is built into a sheer cliff face and is one of the country's most visited sites.",
+    "Montenegro is about the same size as Northern Ireland but has fewer than 650,000 inhabitants."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Montenegro",
+    "https://en.wikipedia.org/wiki/Montenegro"
+  ]
+}

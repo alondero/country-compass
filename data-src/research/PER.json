@@ -1,0 +1,108 @@
+{
+  "cca3": "PER",
+  "flag_story": {
+    "summary": "Peru's flag is a vertical red-white-red triband, called la Bicolor. It was created by the independence leader José de San Martín in 1820 and took its present form in 1825, when the sun in the middle was replaced by the national coat of arms.",
+    "timeline": [
+      {
+        "year": "1820",
+        "title": "A sun on blue in Tacna",
+        "image": "idx:11",
+        "story": "In 1820, while Peru was still a Spanish viceroyalty, the independence general William Miller raised a new flag in the southern city of Tacna: navy blue with a golden sun, the Inca sun god Inti. It was the first flag to claim Peru as a separate country."
+      },
+      {
+        "year": "1820",
+        "title": "San Martín's diagonal flag",
+        "image": "idx:2",
+        "story": "General José de San Martín officially decreed the first flag of the Republic of Peru on 21 October 1820. It had diagonal red and white quarters with a sun rising behind mountains, but it was hard to cut and sew, and that became a reason to replace it."
+      },
+      {
+        "year": "1822",
+        "title": "Horizontal stripes",
+        "image": "idx:3",
+        "story": "In March 1822 José Bernardo de Tagle simplified the flag to a horizontal red-white-red triband with a golden sun. On battlefields, though, soldiers found it looked too much like the Spanish flag from a distance, so it had to change again."
+      },
+      {
+        "year": "1822",
+        "title": "The stripes turn vertical",
+        "image": "idx:4",
+        "story": "On 31 May 1822 Torre Tagle turned the triband upright, with red at the sides and white in the middle, and kept the golden sun. This is the arrangement Peru still uses, which made the flag clearly different from Spain's."
+      },
+      {
+        "year": "1825",
+        "title": "The coat of arms replaces the sun",
+        "image": "idx:5",
+        "story": "In 1950 President Manuel Odría redrew the coat of arms and made the plain red-white-red flag the one ordinary citizens fly, keeping the arms for state ceremonies and the armed forces. That is why Peru today has a plain flag and a flag with the arms."
+      },
+      {
+        "year": "1950",
+        "title": "The plain civil flag",
+        "image": "current",
+        "story": "In 1950 President Manuel Odría made the plain red-white-red flag the one ordinary citizens fly, and kept the coat of arms for state ceremonies and the armed forces. That is why Peru today has a plain flag and a flag with the arms."
+      }
+    ],
+    "meaning": {
+      "intro": "Peru's flag has only two colours, but there are two different stories about where they came from, and neither can be proved.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "The blood shed by the people who fought for Peru's independence, according to the usual official explanation."
+        },
+        {
+          "part": "White",
+          "meaning": "Peace and purity, in the same official explanation of the colours."
+        },
+        {
+          "part": "The flamingo story",
+          "meaning": "A popular account says San Martín chose red and white after seeing red-and-white flamingos (parihuanas) on the coast. This story comes from a poem of 1919."
+        },
+        {
+          "part": "The coat of arms",
+          "meaning": "Used on the state flag, it shows a vicuña (a wild South American camelid), a cinchona tree whose bark gives quinine, and coins spilling from a horn."
+        },
+        {
+          "part": "Vertical stripes",
+          "meaning": "Peru chose vertical red-white-red in 1822, partly to make its flag clearly different from Spain's red-and-yellow flag."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Before the Spanish arrived, the Inca Empire ruled the Andes from its capital at Cusco. Between 1532 and 1533 the Spanish conquistador Francisco Pizarro defeated the Incas and captured their emperor, and Spain turned the region into the Viceroyalty of Peru, which for two centuries governed most of Spanish South America. In 1820 the general José de San Martín landed on the coast with an army from Argentina and Chile, and on 28 July 1821 he declared Peru independent. The last Spanish forces were beaten at Ayacucho in 1824, and the new republic then lost territory to Chile in the War of the Pacific of 1879–83.",
+    "moments": [
+      {
+        "year": "1438–1471",
+        "event": "Pachacuti and his son Túpac Inca Yupanqui build the Inca Empire into the largest state in South America."
+      },
+      {
+        "year": "1533",
+        "event": "Spanish forces capture Cusco; the Viceroyalty of Peru is founded in 1542 and rules much of Spanish South America."
+      },
+      {
+        "year": "1821",
+        "event": "José de San Martín declares Peru independent in Lima on 28 July."
+      },
+      {
+        "year": "1824",
+        "event": "Peru wins the Battle of Ayacucho, ending Spanish rule in South America."
+      },
+      {
+        "year": "1879–83",
+        "event": "The War of the Pacific: Peru is defeated by Chile and loses its southernmost province."
+      }
+    ]
+  },
+  "capital_note": "Lima stands on the central coast of Peru, on the Pacific shore. It was founded in 1535 by Francisco Pizarro as the 'City of Kings' and ruled Spanish South America, then became the capital of the republic. The port of Callao is part of the same urban area.",
+  "trivia": [
+    "Machu Picchu was built around 1450 for an Inca emperor. It was abandoned and known only locally until the American historian Hiram Bingham brought world attention to it in 1911.",
+    "Peru is the third-largest country in South America, after Brazil and Argentina.",
+    "Peru has three official languages: Spanish, Quechua and Aymara, along with dozens of indigenous languages.",
+    "Peru's Flag Day is 7 June, the anniversary of the Battle of Arica in 1880, one of the last fights of the War of the Pacific.",
+    "The cinchona tree on Peru's coat of arms is the source of quinine, the first effective treatment for malaria.",
+    "Lima's historic centre is a UNESCO World Heritage Site and contains the oldest university in the Americas, founded in 1551."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Peru",
+    "https://en.wikipedia.org/wiki/Peru",
+    "https://en.wikipedia.org/wiki/Lima"
+  ]
+}

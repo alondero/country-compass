@@ -1,0 +1,90 @@
+{
+  "cca3": "PAN",
+  "flag_story": {
+    "summary": "Panama has one of the few flags divided into four quarters, with a star in two of them. It was designed in 1903, the year the country separated from Colombia, but the first idea for it looked too much like the American flag, so it was rejected.",
+    "timeline": [
+      {
+        "year": "1821",
+        "title": "Yellow, blue and red with Colombia",
+        "image": "idx:3",
+        "story": "When Panama declared independence from Spain in 1821 it joined the new republic of Gran Colombia, and for 82 years the isthmus flew Colombian colours. Panama's own yellow, blue and red flag, derived from Colombia's, is still remembered in the province of Los Santos."
+      },
+      {
+        "year": "1903",
+        "title": "The rejected thirteen-stripe design",
+        "image": "idx:11",
+        "story": "When Panama separated from Colombia in November 1903, Philippe Bunau-Varilla, the French engineer who helped plan the canal, proposed a flag for the new country. His wife drew it on the model of the United States flag: thirteen stripes, a blue canton and two golden suns joined to show the two Americas. Manuel Amador Guerrero and the other leaders rejected it as too American, and gave the job to Amador's son instead."
+      },
+      {
+        "year": "1925",
+        "title": "The four quarters",
+        "image": "current",
+        "story": "Manuel Encarnación Amador sketched a flag of four quarters, and María de la Ossa de Amador, the first lady, sewed three copies in secret, moving them past Colombian soldiers. The first version had a blue square at the top near the pole; after independence, blue was the colour of one party, so the quarters were swapped. The design became official by law in 1925 and has not changed since."
+      }
+    ],
+    "meaning": {
+      "intro": "The four quarters take their colours from the country's two political parties, with the white standing for the peace between them.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "The Conservative Party, which was strong in the countryside and in the city of Panama."
+        },
+        {
+          "part": "Red",
+          "meaning": "The Liberal Party, which drew its support from the towns of the interior."
+        },
+        {
+          "part": "White",
+          "meaning": "Peace and purity, and the wish that the two parties could work together."
+        },
+        {
+          "part": "Blue star",
+          "meaning": "Purity and honesty in the life of the country."
+        },
+        {
+          "part": "Red star",
+          "meaning": "Authority and law; together the two stars stand for the new republic."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Panama lies on the narrow isthmus that joins Central and South America. Spanish explorers arrived in 1501, and Panama City, founded in 1519, was the first European town on the Pacific coast of the Americas. In 1821 the country declared independence from Spain and joined Gran Colombia. On 3 November 1903 Panama separated from Colombia with the backing of the United States, which wanted a canal across the isthmus. The canal opened in 1914, and the strip beside it was run by the United States until 1999. In 1989 the United States invaded and removed General Manuel Noriega. Panama has held regular elections since 1990.",
+    "moments": [
+      {
+        "year": "1519",
+        "event": "Panama City is founded and becomes the base for Spain's conquest of Peru."
+      },
+      {
+        "year": "1821",
+        "event": "Panama declares independence from Spain and joins Gran Colombia."
+      },
+      {
+        "year": "1903",
+        "event": "On 3 November Panama separates from Colombia, and the United States soon signs a treaty for the canal."
+      },
+      {
+        "year": "1914",
+        "event": "The Panama Canal opens, cutting weeks off the voyage between the Atlantic and Pacific."
+      },
+      {
+        "year": "1999",
+        "event": "The United States hands the canal and the Canal Zone over to Panama on 31 December."
+      }
+    ]
+  },
+  "capital_note": "Panama City is on the Pacific coast at the southern end of the canal, beside the Gulf of Panama. Founded in 1519, it is the oldest European settlement on the Pacific coast of the Americas, and about half the country's people live in its area.",
+  "trivia": [
+    "A ship going from New York to San Francisco saves about 12,000 km by using the Panama Canal rather than sailing around the tip of South America.",
+    "The canal is about 82 km long, and its locks lift ships 26 metres up to Gatun Lake, an artificial lake made by damming a river.",
+    "Panama uses the US dollar as its paper money; the balboa is only issued as coins and is tied to the dollar.",
+    "More than 1,000 kinds of bird live in Panama, more than the United States and Canada put together.",
+    "Panama City was first built in 1519; the ruins of the old city, sacked by the privateer Henry Morgan in 1671, are a UNESCO World Heritage Site.",
+    "The name Panama is said to come from an Indigenous word meaning 'abundance of fish', a description of the waters off the isthmus."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Panama",
+    "https://en.wikipedia.org/wiki/History_of_Panama",
+    "https://en.wikipedia.org/wiki/Panama"
+  ]
+}

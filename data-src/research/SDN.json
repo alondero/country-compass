@@ -1,0 +1,91 @@
+{
+  "cca3": "SDN",
+  "flag_story": {
+    "summary": "Sudan's flag is red, white and black with a green triangle at the pole. It was adopted in 1970, after a military coup, and is built from the Arab Liberation colours; the flag of independent Sudan from 1956 was a different design in blue, yellow and green.",
+    "timeline": [
+      {
+        "year": "1899–1956",
+        "title": "Two flags and no country flag",
+        "image": "idx:3",
+        "story": "From 1899 Britain and Egypt ruled Sudan together as a 'condominium', though Britain held the real power. The arrangement gave Sudan no flag of its own: the Egyptian and British flags were always flown side by side, with the British one above."
+      },
+      {
+        "year": "1955",
+        "title": "A white flag with a name",
+        "image": "idx:13",
+        "story": "Sudan was still a colony when its delegation went to the Afro-Asian Conference in Bandung in April 1955, the meeting that helped launch the Non-Aligned Movement. With no national flag yet, the delegation hung a white flag with 'SUDAN' painted in red capitals."
+      },
+      {
+        "year": "1956–1970",
+        "title": "Blue, yellow and green",
+        "image": "idx:11",
+        "story": "Sudan became independent on 1 January 1956 and adopted a tricolour of blue, yellow and green, designed by the poet Macki Sufi. The colours stood for the Nile, the Sahara desert and the farmland, and were chosen because they belonged to no ethnic group or party. The same flag was carried again at the 2018–19 protests."
+      },
+      {
+        "year": "1970",
+        "title": "The Arab Liberation colours",
+        "image": "current",
+        "story": "After Colonel Gaafar Nimeiry seized power in May 1969, the government held a competition for a new flag. The winner, artist Abdel Rahman Ahmed Al-Jali, based his design on the Arab Liberation flag of Egypt's 1952 revolution, and it was adopted on 20 May 1970."
+      }
+    ],
+    "meaning": {
+      "intro": "The four colours are pan-Arab colours, and each one recalls a part of Sudan's history.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Stands for the struggle for independence and for the blood of those who died in it."
+        },
+        {
+          "part": "White",
+          "meaning": "Stands for the people, for light and for optimism; it also recalls the White Flag League, a nationalist group that rose against colonial rule in 1924."
+        },
+        {
+          "part": "Black",
+          "meaning": "Stands for Sudan itself and for the black flag carried by the supporters of the Mahdi in the 1880s. 'Sudan' comes from an Arabic phrase meaning 'land of the black people'."
+        },
+        {
+          "part": "Green triangle",
+          "meaning": "Stands for Islam, for farming and for the prosperity of the land. A triangle at the pole is how Sudan's flag is told apart from other red, white and black Arab flags."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Sudan's history reaches back to the kingdom of Kush and its pyramids at Meroë, followed by Christian Nubian kingdoms and then Arab and Funj rulers. Egypt conquered the country in 1821, and in 1881 a religious leader proclaimed himself the Mahdi and drove out the Egyptians and British. Britain and Egypt retook Sudan in 1898 and ruled it together until independence on 1 January 1956. Two long civil wars between north and south followed, ending in 1972 and 2005, and South Sudan became independent in 2011. In 2019 mass protests ended president Omar al-Bashir's 30-year rule, but in April 2023 fighting broke out between the army and the Rapid Support Forces, displacing millions of people.",
+    "moments": [
+      {
+        "year": "1881",
+        "event": "Muhammad Ahmad proclaims himself the Mahdi and begins a revolt that takes Khartoum in 1885."
+      },
+      {
+        "year": "1899",
+        "event": "After crushing the Mahdist state, Britain and Egypt agree to rule Sudan together as a condominium."
+      },
+      {
+        "year": "1956",
+        "event": "Sudan becomes independent on 1 January, ending 57 years of joint British-Egyptian rule."
+      },
+      {
+        "year": "2011",
+        "event": "South Sudan becomes independent after a referendum, leaving Sudan without its southern oil fields."
+      },
+      {
+        "year": "2023",
+        "event": "Fighting between the army and the Rapid Support Forces breaks out in Khartoum and spreads across the country."
+      }
+    ]
+  },
+  "capital_note": "Khartoum stands at the meeting point of the Blue Nile and the White Nile, which join to form the Nile that flows north to Egypt. It was founded as an army camp in 1821 and, with Omdurman and Khartoum North, forms a capital area of about six million people.",
+  "trivia": [
+    "Sudan has more pyramids than Egypt: about 200 Nubian pyramids stand at Meroë, built between about 300 BC and AD 350 as tombs for the kings and queens of Kush.",
+    "The Blue Nile and White Nile meet in the middle of Khartoum, and you can see the two colours of water flowing side by side before they mix.",
+    "Sudan is the third-largest country in Africa by area, after Algeria and the Democratic Republic of Congo.",
+    "Archaeologists found the remains of the world's earliest known battle at Jebel Sahaba in northern Sudan, fought about 11,500 years ago.",
+    "Sudan's name comes from the Arabic phrase bilad al-sudan, meaning 'land of the black people'.",
+    "The flag of 1956 was brought back as a protest symbol in 2018–19, showing the blue, yellow and green stripes on banners and phone screens."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Sudan",
+    "https://en.wikipedia.org/wiki/Sudan"
+  ]
+}

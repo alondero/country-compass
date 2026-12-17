@@ -1,0 +1,100 @@
+{
+  "cca3": "NIC",
+  "flag_story": {
+    "summary": "Nicaragua's blue and white flag comes from the Central American federation of 1823, and so does the coat of arms in its middle: five volcanoes, a rainbow and a red cap. After the federation collapsed the country tried other colours, but in 1908 it went back to the old design.",
+    "timeline": [
+      {
+        "year": "1823",
+        "title": "Blue and white of Central America",
+        "image": "idx:10",
+        "story": "After independence from Spain, Nicaragua joined the United Provinces of Central America. The union's flag had blue and white stripes with an emblem in the centre: mountains, a rising sun and a red cap of liberty. Nicaragua used it through the years the federation lasted."
+      },
+      {
+        "year": "1854",
+        "title": "A yellow, white and scarlet tricolour",
+        "image": "idx:3",
+        "story": "After the federation broke up in 1838 Nicaragua was left with a flag that no longer matched its situation. In the 1850s it replaced the blue and white with a yellow, white and scarlet tricolour, and for a time the country's name was printed across it in gold letters."
+      },
+      {
+        "year": "1858",
+        "title": "The blue and white return",
+        "image": "idx:4",
+        "story": "In 1858 the country went back to the blue-white-blue stripes, without a coat of arms. Reformers argued that the colours of the old federation were the true national flag: the years of fighting between the towns of León and Granada had ended, and the old symbol looked like a way of holding the country together."
+      },
+      {
+        "year": "1908",
+        "title": "The coat of arms returns",
+        "image": "current",
+        "story": "On 11 September 1908 the government put the old federal emblem back in the centre of the flag, now with the words 'República de Nicaragua' around it. The five volcanoes stand for the five countries of the federation, and the rainbow, which makes Nicaragua one of very few flags with purple on it, stands for a bright future. The design was written into law on 27 August 1971."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag repeats the emblem of the United Provinces of Central America, with the country's own name added around it.",
+      "elements": [
+        {
+          "part": "Blue stripes",
+          "meaning": "The two oceans of Central America, the Pacific and the Caribbean, and the blue sky."
+        },
+        {
+          "part": "White stripe",
+          "meaning": "The land between the two seas, the bridge of Central America."
+        },
+        {
+          "part": "Five volcanoes",
+          "meaning": "The five countries that made up the Central American federation: Guatemala, El Salvador, Honduras, Nicaragua and Costa Rica."
+        },
+        {
+          "part": "Red cap",
+          "meaning": "A Phrygian cap on a pole, the soft cap worn by freed slaves in ancient Rome and a symbol of liberty."
+        },
+        {
+          "part": "Rainbow and sun",
+          "meaning": "A rainbow and rising sun behind the volcanoes, standing for the bright future of the country."
+        },
+        {
+          "part": "Triangle",
+          "meaning": "The emblem sits in an equilateral triangle, the sign of equality that was popular in the 1800s."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Spanish explorers reached Nicaragua in 1522, and the towns of Granada and León were founded soon after. On 15 September 1821 the province declared independence from Spain and, two years later, joined the United Provinces of Central America. Nicaragua became fully independent in 1838. In 1856 the American adventurer William Walker seized control of the country for a year before being driven out. From 1936 the Somoza family ruled for more than 40 years. A revolution in 1979 put the Sandinistas in power, and a long conflict followed through the 1980s. Free elections in 1990 brought an opposition victory, and since then the country has had regular elections, though political tension has grown.",
+    "moments": [
+      {
+        "year": "1522",
+        "event": "Spanish explorer Gil González Dávila reaches Nicaragua and names it after a local chief, Nicarao."
+      },
+      {
+        "year": "1823",
+        "event": "Nicaragua joins the United Provinces of Central America, adopting its blue and white flag."
+      },
+      {
+        "year": "1838",
+        "event": "Nicaragua leaves the federation and becomes an independent state."
+      },
+      {
+        "year": "1856",
+        "event": "The American adventurer William Walker takes over the country for a year before being driven out."
+      },
+      {
+        "year": "1979",
+        "event": "The Sandinista revolution ends the Somoza family's rule of more than 40 years."
+      }
+    ]
+  },
+  "capital_note": "Managua is on the southern shore of Lake Managua, in the west of the country about 83 metres above sea level. It was made the capital in 1852 to settle the rivalry between the old capitals of León and Granada.",
+  "trivia": [
+    "Nicaragua is the largest country in Central America, a little bigger than England, though much of its east coast is sparsely populated forest.",
+    "Lake Nicaragua is the largest lake in Central America; its island of Ometepe has two volcanoes rising straight out of the water.",
+    "The country has more than 19 volcanoes, and several of them, including Masaya and Cerro Negro, are active and can be visited.",
+    "The Bosawás Biosphere Reserve in the north-east is one of the largest rainforest reserves in the Americas, with jaguars, tapirs and howler monkeys.",
+    "The country's name comes from Nicarao, a chief who met Spanish explorers in 1522; 'Nicaragua' is the Spanish form of his name.",
+    "A massive earthquake struck Managua on 23 December 1972, destroying most of the city centre, which was never fully rebuilt."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Nicaragua",
+    "https://en.wikipedia.org/wiki/History_of_Nicaragua",
+    "https://en.wikipedia.org/wiki/Nicaragua"
+  ]
+}

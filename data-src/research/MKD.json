@@ -1,0 +1,87 @@
+{
+  "cca3": "MKD",
+  "flag_story": {
+    "summary": "North Macedonia's flag is a yellow sun on red with eight widening rays. It was adopted in 1995 to replace an older sun symbol, the Vergina Sun, which Greece claimed as its own. The earlier communist flag of the republic was red with a gold-edged star.",
+    "timeline": [
+      {
+        "year": "1944",
+        "title": "A red star for the new republic",
+        "image": "idx:3",
+        "story": "On 2 August 1944, while the Second World War still raged, the Anti-Fascist Assembly (ASNOM) declared Macedonia a state within the new Yugoslavia. Its first flag, adopted in December, was red with a gold-edged five-pointed star in the centre."
+      },
+      {
+        "year": "1946–1991",
+        "title": "Socialist Republic of Macedonia",
+        "image": "idx:5",
+        "story": "Macedonia became one of six republics of communist Yugoslavia. Its flag, fixed by the 1946 constitution, was red with the gold-edged star moved to the top corner. It was the only Yugoslav republic whose flag did not use the blue-white-red Pan-Slavic colours."
+      },
+      {
+        "year": "1992–1995",
+        "title": "The Vergina Sun",
+        "image": "idx:4",
+        "story": "After independence in 1991, the new Republic of Macedonia chose on 11 August 1992 to put the ancient Vergina Sun — a gold sun with sixteen rays, found in a royal tomb in Greece — on a red field. Greece protested that the symbol belonged to its own ancient heritage and in February 1994 imposed an economic embargo."
+      },
+      {
+        "year": "1995",
+        "title": "A new sun",
+        "image": "current",
+        "story": "An agreement in October 1995 ended the dispute: the country changed its flag and modified its constitution, and Greece lifted the blockade. The new flag, adopted on 5 October 1995, was designed by architect Miroslav Grčev: a simple sun with eight rays, taken from the 'new sun of liberty' in the national anthem."
+      }
+    ],
+    "meaning": {
+      "intro": "The current flag uses a sun symbol that connects the country to the anthem and to its medieval heritage without the disputed Vergina design.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "A traditional colour of the Balkan Slavs and the colour of the old socialist flag. A red field with a golden sun is also linked to the medieval rulers of the region."
+        },
+        {
+          "part": "Eight-rayed sun",
+          "meaning": "Represents the 'new sun of liberty' in the national anthem 'Denes nad Makedonija' (Today over Macedonia). The eight rays stretch out to the very edges of the flag."
+        },
+        {
+          "part": "Designer and date",
+          "meaning": "Chosen on 5 October 1995 by architect Miroslav Grčev after the dispute with Greece over the sixteen-rayed Vergina Sun."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The region was part of ancient Macedonia, the kingdom of Alexander the Great, and later of the Roman, Byzantine and Ottoman empires. After the Balkan Wars of 1912–13 its lands were divided between Serbia, Greece and Bulgaria, and the area around the Vardar river became part of Serbia and then Yugoslavia. During the Second World War a resistance assembly declared Macedonia a state on 2 August 1944, and it became the People's Republic of Macedonia within socialist Yugoslavia. A referendum on 8 September 1991 led to independence. A dispute with Greece over the name and symbols was settled in part in 1995 and finally in 2019, when the country became North Macedonia.",
+    "moments": [
+      {
+        "year": "1913",
+        "event": "The Balkan Wars end with the region of Macedonia divided between Serbia, Greece and Bulgaria."
+      },
+      {
+        "year": "1944",
+        "event": "ASNOM proclaims a Macedonian state on 2 August, which becomes a republic of Yugoslavia."
+      },
+      {
+        "year": "1991",
+        "event": "A referendum on 8 September votes for independence from Yugoslavia."
+      },
+      {
+        "year": "1995",
+        "event": "An agreement with Greece ends the flag dispute and leads to a new national flag."
+      },
+      {
+        "year": "2019",
+        "event": "The Prespa Agreement with Greece takes effect, and the country is renamed North Macedonia."
+      }
+    ]
+  },
+  "capital_note": "Skopje lies in the north of the country on the Vardar river, in a valley beside Mount Vodno and about 40 km from the border with Kosovo. Its historic Stone Bridge and Kale fortress recall its Ottoman centuries, and the city was rebuilt after a devastating earthquake in 1963.",
+  "trivia": [
+    "Lake Ohrid, on the border with Albania, is one of the oldest lakes in the world, more than a million years old, and is a UNESCO World Heritage site.",
+    "St Clement of Ohrid founded a school of learning in Ohrid in the 9th century that helped spread the Cyrillic alphabet and Slavic literature.",
+    "Mother Teresa was born in Skopje in 1910, and the city has a memorial house marking the site.",
+    "An earthquake in Skopje on 26 July 1963 destroyed much of the city. More than 80 countries sent aid, and the city centre was rebuilt with a new train station and museum.",
+    "North Macedonia is landlocked and has more than 50 lakes, most of them small and in the mountains.",
+    "The Vardar river runs the length of the country from the mountains in the west to the Aegean Sea in Greece — but the country itself has no coast."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_North_Macedonia",
+    "https://en.wikipedia.org/wiki/North_Macedonia"
+  ]
+}

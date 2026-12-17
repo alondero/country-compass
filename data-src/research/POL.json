@@ -1,0 +1,97 @@
+{
+  "cca3": "POL",
+  "flag_story": {
+    "summary": "Poland's flag is two horizontal bands, white above red. The colours come from the white eagle on a red shield in Poland's medieval coat of arms and were adopted as national colours in 1831. The flag has stayed the same through foreign rule, two world wars and communist government.",
+    "timeline": [
+      {
+        "year": "1831",
+        "title": "White and red for the uprising",
+        "image": "idx:1",
+        "story": "During the November Uprising of 1830–31, Poles fighting against Russian rule wore white-and-red cockades and carried white-and-red flags. The colours were recognised officially as the national colours of Poland in 1831, although they had appeared on royal banners for centuries."
+      },
+      {
+        "year": "1919",
+        "title": "The Sejm adopts the bicolour",
+        "image": "idx:2",
+        "story": "Poland regained independence at the end of the First World War, and on 1 August 1919 the Sejm, the parliament, made the white-and-red bicolour the national flag. The same act created a version with the eagle for diplomats and merchant ships, because the plain bicolour could be confused with a shipping signal flag."
+      },
+      {
+        "year": "1928",
+        "title": "Fixing the shades",
+        "image": "idx:3",
+        "story": "Until 1928 the exact shades of red and white had never been fixed, so the red could vary from crimson to bright scarlet depending on the dye. A decree of 1928 then set the official shades of crimson and white."
+      },
+      {
+        "year": "1944–1990",
+        "title": "The eagle loses its crown",
+        "image": "idx:1",
+        "story": "After the Second World War Poland fell under communist rule. The eagle on the coat of arms was stripped of its crown from 1944 to 1990, but the national flag carried no eagle at all, so the plain white-and-red bicolour stayed unchanged through the whole period."
+      },
+      {
+        "year": "1980",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The coat of arms and flag act of 31 January 1980, still in force, defines the flag as white over red in a 5:8 rectangle. Poles were forbidden to fly the flag except on official holidays until 2004; today anyone may display it, and Flag Day is 2 May."
+      }
+    ],
+    "meaning": {
+      "intro": "Poland's flag has only two colours. They come from the medieval coat of arms and stand for the two nations that formed the old Polish–Lithuanian Commonwealth.",
+      "elements": [
+        {
+          "part": "White",
+          "meaning": "From the white eagle of Poland. In Poland white is the top band, though on the coat of arms the eagle sits on a red shield."
+        },
+        {
+          "part": "Red",
+          "meaning": "From the red field of the coat of arms of both Poland and Lithuania, whose knight rode a white horse on red."
+        },
+        {
+          "part": "Two horizontal bands",
+          "meaning": "The bands are equal in width and the flag is 5:8. Poles often carry it as a flat strip in demonstrations, where the white over red looks like a ribbon."
+        },
+        {
+          "part": "The eagle flag",
+          "meaning": "A version with the crowned white eagle in the white band is reserved for official use at sea and abroad. The crowned eagle returned to the coat of arms in 1990."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Polish tribes were united in the 10th century by the Piast dukes, and Mieszko I accepted Christianity in 966. Poland became a kingdom in 1025. In 1569 it joined Lithuania in the Polish–Lithuanian Commonwealth, at one time the largest state in Europe, but in 1772, 1793 and 1795 its neighbours Russia, Prussia and Austria divided it up, and Poland vanished from the map for over a century. Independence returned on 11 November 1918, but Germany invaded in 1939 and the country was devastated. After the war Poland became a communist state within the Soviet bloc until the Solidarity movement helped end one-party rule in 1989. It joined NATO in 1999 and the European Union in 2004.",
+    "moments": [
+      {
+        "year": "966",
+        "event": "Duke Mieszko I is baptised, bringing Poland into the Christian world."
+      },
+      {
+        "year": "1569",
+        "event": "The Union of Lublin joins Poland and Lithuania in a commonwealth."
+      },
+      {
+        "year": "1795",
+        "event": "The third partition removes Poland from the map for 123 years."
+      },
+      {
+        "year": "1918",
+        "event": "Poland declares independence on 11 November as the First World War ends."
+      },
+      {
+        "year": "1989",
+        "event": "Partly free elections end communist rule, after the Solidarity movement wins a landslide."
+      }
+    ]
+  },
+  "capital_note": "Warsaw lies in the east-central part of the country on the River Vistula. Much of the city was destroyed in the Second World War and then rebuilt, and its reconstructed old town is a UNESCO World Heritage site.",
+  "trivia": [
+    "Poland's constitution of 3 May 1791 was the first modern constitution in Europe and the second in the world, after the United States.",
+    "Marie Curie, who won two Nobel Prizes, was born in Warsaw in 1867 and studied at the city's secret 'floating university'.",
+    "Białowieża Forest, on the border with Belarus, is the last large piece of the ancient forest that once covered Europe and home to the European bison.",
+    "The Wieliczka salt mine near Kraków has salt-carved chapels and chandeliers, and visitors can go almost 135 metres underground.",
+    "Polish is the second most widely spoken Slavic language, after Russian."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Poland",
+    "https://en.wikipedia.org/wiki/Poland",
+    "https://en.wikipedia.org/wiki/History_of_Poland"
+  ]
+}

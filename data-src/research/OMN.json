@@ -1,0 +1,91 @@
+{
+  "cca3": "OMN",
+  "flag_story": {
+    "summary": "Oman's flag is white, red and green, with a red band at the pole carrying the national emblem of crossed swords and a dagger. Before 1970 the country used a plain red flag; the new colours were introduced by Sultan Qaboos.",
+    "timeline": [
+      {
+        "year": "1800s",
+        "title": "A plain red banner",
+        "image": "idx:2",
+        "story": "For centuries the Sultanate of Muscat and Oman used a plain red flag, like many other states on the Persian Gulf. Omani ships carried it across the Indian Ocean to Zanzibar and beyond."
+      },
+      {
+        "year": "1970",
+        "title": "Sultan Qaboos adds white and green",
+        "image": "idx:3",
+        "story": "On 23 July 1970 Sultan Qaboos bin Said overthrew his father and took the throne. He ended centuries of isolation, and by royal decree on 17 December 1970 added white and green bands to the red flag and put the national emblem in the corner."
+      },
+      {
+        "year": "1995",
+        "title": "A wider flag",
+        "image": "idx:1",
+        "story": "For 25 years the middle band of the flag was much thinner than the other two. On 25 April 1995 the proportions were changed so that the flag became wider, at a ratio of 1:2."
+      },
+      {
+        "year": "2004",
+        "title": "The flag used today",
+        "image": "current",
+        "story": "On 22 May 2004 a royal decree set the present proportions of 4:7 and fixed the design of the emblem. The flag has not changed since, and the red band at the pole now gives it the shape of a letter T."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours refer to the country's history and landscape, and the emblem to the ruling family:",
+      "elements": [
+        {
+          "part": "White",
+          "meaning": "Peace, and the historic colour of the Imam, the religious leader of the interior who was sometimes a rival of the Sultan."
+        },
+        {
+          "part": "Green",
+          "meaning": "The Jebel Akhdar, the 'Green Mountain' range in the north, and the fertility of the land."
+        },
+        {
+          "part": "Red",
+          "meaning": "The old red flag of the Sultanate of Muscat, and the courage of Omanis in battle."
+        },
+        {
+          "part": "The emblem",
+          "meaning": "A khanjar, the curved dagger worn in a belt, over two crossed swords. It was the crest of the Al Bu Said family, who have ruled since the 1700s."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Oman has been a trading power for thousands of years: its copper went to Mesopotamia and its frankincense was carried by camel across Arabia. In 751 an Ibadi imamate was set up, with a religious leader called an imam elected by the tribes. The Portuguese captured Muscat in 1507 and were driven out in 1650. In 1749 the Al Bu Said family came to power and built a sea empire that reached Zanzibar, where the sultans later ruled. In 1970 Sultan Qaboos deposed his father, opened the country to the outside world and spent oil money on schools, roads and hospitals. He reigned for 50 years, until his death in 2020, when his cousin Haitham became sultan.",
+    "moments": [
+      {
+        "year": "751",
+        "event": "The tribes of Oman choose their first Ibadi imam, beginning a tradition of elected religious rule that lasted for centuries."
+      },
+      {
+        "year": "1650",
+        "event": "Omani forces take Muscat back from the Portuguese, who had held it since 1507, and build a sea empire."
+      },
+      {
+        "year": "1749",
+        "event": "Ahmad bin Said becomes ruler and founds the Al Bu Said dynasty, which still rules today."
+      },
+      {
+        "year": "1970",
+        "event": "Sultan Qaboos removes his father in a palace coup and begins a rapid programme of modernisation."
+      },
+      {
+        "year": "2020",
+        "event": "Qaboos dies after 50 years on the throne; his cousin Haitham bin Tariq becomes sultan."
+      }
+    ]
+  },
+  "capital_note": "Muscat sits on the Gulf of Oman, squeezed between the sea and bare rocky mountains. Its old port at Mutrah has traded with India, Africa and China for centuries, and the city has grown rapidly along the coast since 1970.",
+  "trivia": [
+    "The Musandam Peninsula, at the entrance to the Persian Gulf, belongs to Oman but is cut off from the rest of the country by the United Arab Emirates.",
+    "Oman is famous for frankincense, a sweet-smelling resin from the trees of Dhofar; caravans carried it across Arabia for thousands of years.",
+    "Oman's aflaj are narrow channels that carry spring water downhill to farms and villages; some are 2,000 years old, and five of them are World Heritage Sites.",
+    "Sultan Qaboos ruled for 50 years, from 1970 until 2020, longer than any other ruler in the Arab world at the time of his death.",
+    "Oman has a coastline of about 1,700 km, and its waters are home to whales, dolphins and sea turtles that nest on its beaches."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Oman",
+    "https://en.wikipedia.org/wiki/Oman",
+    "https://en.wikipedia.org/wiki/History_of_Oman"
+  ]
+}

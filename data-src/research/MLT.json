@@ -1,0 +1,87 @@
+{
+  "cca3": "MLT",
+  "flag_story": {
+    "summary": "Malta's flag is white and red with the George Cross in the top corner of the white half. The colours are older than the state, but the cross was added in 1942, when Britain honoured the island for its courage in the Second World War. Malta kept it after independence in 1964.",
+    "timeline": [
+      {
+        "year": "1800–1875",
+        "title": "White and red under British rule",
+        "image": "idx:2",
+        "story": "After the Maltese rebelled against French occupation in 1798 and invited Britain in, Malta became a British base and later a colony. Its flag was a white-and-red bicolour, and a Union Jack was placed in the corner to show British control."
+      },
+      {
+        "year": "1875–1898",
+        "title": "A badge for the colony",
+        "image": "idx:21",
+        "story": "In 1875 the colony was given its own badge, added to the British blue flag in the style used across the empire. The local white-and-red flag stayed in use on land, so Malta had two flags for official business."
+      },
+      {
+        "year": "1943–1964",
+        "title": "The George Cross arrives",
+        "image": "idx:24",
+        "story": "King George VI awarded the George Cross — the highest British civilian medal for bravery — to Malta on 15 April 1942, during the heavy bombing of the island's Second World War siege. On 28 December 1943 the cross was added to the flag in a blue canton."
+      },
+      {
+        "year": "1964",
+        "title": "Independence, and a smaller blue corner",
+        "image": "current",
+        "story": "Malta became independent on 21 September 1964. The blue canton was replaced by a thin red border around the cross, so that it took up less room, and the white-and-red flag with its George Cross became the national flag. It remains in use, though from time to time politicians suggest removing the cross."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag combines the country's medieval colours with a modern award for bravery.",
+      "elements": [
+        {
+          "part": "White and red",
+          "meaning": "The colours are said to come from the white-and-red banner of the Knights of Malta, and are also linked in legend to Count Roger of Sicily, who is said to have given them to Malta in 1091."
+        },
+        {
+          "part": "George Cross",
+          "meaning": "The silver cross on the white half is the British medal for gallantry, awarded to the whole island on 15 April 1942 for its resistance during the German and Italian bombing campaign."
+        },
+        {
+          "part": "Red border and 'For Gallantry'",
+          "meaning": "The cross has a red outline on the modern flag, and its ribbon reads 'For Gallantry' — the only national flag in the world with English words on it."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Malta has been settled since around 5200 BC, and its stone temples are older than the pyramids. In 1530 the Knights of St John were given the island and built a fortress capital after surviving the Great Siege of 1565. Napoleon took Malta in 1798, the Maltese rebelled, and Britain took it in 1800, formally in 1814. Malta was heavily bombed in the Second World War and was awarded the George Cross in 1942. It became independent on 21 September 1964 and a republic in 1974. Malta joined the European Union in 2004 and adopted the euro in 2008.",
+    "moments": [
+      {
+        "year": "1530",
+        "event": "Charles V of Spain gives Malta to the Knights of St John, who rule it for 268 years."
+      },
+      {
+        "year": "1565",
+        "event": "Malta survives the Great Siege by the Ottoman Empire, and the Knights build Valletta."
+      },
+      {
+        "year": "1800",
+        "event": "British forces take Malta after a revolt against French rule, and Britain keeps it under the 1814 Treaty of Paris."
+      },
+      {
+        "year": "1964",
+        "event": "Malta becomes independent from Britain on 21 September."
+      },
+      {
+        "year": "2004",
+        "event": "Malta joins the European Union, followed by the euro in 2008."
+      }
+    ]
+  },
+  "capital_note": "Valletta stands on a narrow peninsula between the Grand Harbour and Marsamxett Harbour, ringed by defensive walls. It was built by the Knights of St John after the Great Siege of 1565 and named after their Grand Master, Jean de Valette. At under a square kilometre it is the EU's smallest capital.",
+  "trivia": [
+    "Malta has the highest population density of any country in the European Union, with about 1,700 people per square kilometre.",
+    "The temples of Ġgantija on the island of Gozo were built around 3600 BC, more than a thousand years before Stonehenge.",
+    "Maltese is the only Semitic language written in the Latin alphabet, and it is an official language of the European Union.",
+    "Malta's flag is the only national flag in the world with English words on it — the ribbon of the George Cross reads 'For Gallantry'.",
+    "The country has three inhabited islands: Malta, Gozo and Comino.",
+    "The Knights of St John ruled Malta from 1530 until Napoleon arrived in 1798, and their eight-pointed cross is still called the Maltese cross."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Malta",
+    "https://en.wikipedia.org/wiki/Malta"
+  ]
+}

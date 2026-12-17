@@ -1,0 +1,110 @@
+{
+  "cca3": "RUS",
+  "flag_story": {
+    "summary": "Russia's flag is a horizontal tricolour of white, blue and red. Its story is one of reversals: used by Peter the Great for ships, dropped for a black-yellow-white flag in 1858, brought back in 1896, banned by the Bolsheviks, and restored again in 1991.",
+    "timeline": [
+      {
+        "year": "1693–1705",
+        "title": "Peter the Great's tricolour",
+        "image": "idx:2",
+        "story": "Peter the Great, who was building Russia's first modern navy, chose a white-blue-red tricolour for his warships after seeing Dutch flags. The earliest Russian tricolours, like this one, carried the double-headed eagle, and in 1705 the tricolour became the flag of Russia's merchant ships."
+      },
+      {
+        "year": "1858–1896",
+        "title": "Black, yellow and white",
+        "image": "idx:3",
+        "story": "In 1858 Tsar Alexander II made a black-yellow-white tricolour the official state flag. The colours were the same as those on the Russian imperial arms, and the change was meant to give the empire a flag of its own, separate from the one used at sea."
+      },
+      {
+        "year": "1896",
+        "title": "White, blue and red restored",
+        "image": "idx:1",
+        "story": "Tsar Nicholas II decided in 1896 that the white-blue-red tricolour should be the sole national flag, partly because it was already the one Russians used at home. The colours were given meanings: white for nobility, blue for faithfulness and red for courage."
+      },
+      {
+        "year": "1918–1925",
+        "title": "A red flag with letters",
+        "image": "idx:9",
+        "story": "After the October Revolution of 1917 the Bolsheviks banned the tricolour. The Russian Soviet Federative Socialist Republic, set up in 1918, adopted a red flag with the Cyrillic initials 'РСФСР' in gold in the top corner."
+      },
+      {
+        "year": "1954–1991",
+        "title": "The RSFSR under the USSR",
+        "image": "idx:11",
+        "story": "In 1954 the Russian republic of the Soviet Union was given a new flag: red with a narrow blue stripe down the flagpole and a gold hammer and sickle in the corner. The Soviet Union itself flew a red flag with the same hammer and sickle."
+      },
+      {
+        "year": "1991–1993",
+        "title": "The tricolour comes back",
+        "image": "idx:4",
+        "story": "After the failed coup of August 1991 the Russian parliament adopted the old imperial tricolour again. The Soviet Union broke up at the end of that year, and the new Russian Federation kept the flag."
+      },
+      {
+        "year": "1993",
+        "title": "Today's proportions",
+        "image": "current",
+        "story": "In December 1993 President Boris Yeltsin fixed the modern flag's exact proportions and colours by decree. A 2000 constitutional law confirmed the white-blue-red tricolour as the state flag of the Russian Federation."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours were given official meanings in 1896, and are still explained in the same way today.",
+      "elements": [
+        {
+          "part": "White",
+          "meaning": "Stood for nobility and frankness, and is sometimes said to mean peace and purity."
+        },
+        {
+          "part": "Blue",
+          "meaning": "Stood for faithfulness, honesty and chastity, and is often linked to the sky and the seas."
+        },
+        {
+          "part": "Red",
+          "meaning": "Stood for courage, generosity and love, and for the blood shed in Russia's wars."
+        },
+        {
+          "part": "Three horizontal bands",
+          "meaning": "Equal in width, meant to be a simple design that could be seen from a distance. The order, white on top, has been the same since 1896."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Russia grew out of Kievan Rus', a trading state of East Slavs in the 9th to 13th centuries, which was overrun by the Mongol Golden Horde in the 1240s. The Grand Duchy of Moscow slowly gathered the surrounding lands, and in 1547 Ivan IV (Ivan the Terrible) became the first tsar. Peter the Great made Russia an empire in 1721 and moved the capital to a new city on the Baltic, St Petersburg. The Russian Revolution of 1917 ended the monarchy, and in 1922 Russia became the largest republic of the new Soviet Union. The USSR defeated Nazi Germany in 1945 but collapsed in 1991, leaving the Russian Federation as an independent state. A new constitution was adopted in 1993.",
+    "moments": [
+      {
+        "year": "1547",
+        "event": "Ivan IV is crowned tsar, turning the Grand Duchy of Moscow into the Tsardom of Russia."
+      },
+      {
+        "year": "1721",
+        "event": "Peter the Great proclaims the Russian Empire and moves the capital to St Petersburg."
+      },
+      {
+        "year": "1917",
+        "event": "The Russian Revolution ends the monarchy; the Bolsheviks take power in October."
+      },
+      {
+        "year": "1922",
+        "event": "Russia becomes the largest republic of the Union of Soviet Socialist Republics."
+      },
+      {
+        "year": "1991",
+        "event": "The Soviet Union dissolves and the Russian Federation becomes an independent state."
+      }
+    ]
+  },
+  "capital_note": "Moscow sits in the west of the country on the Moskva river, about 450 km from the border with Belarus. It was the seat of the grand princes from the 1300s, lost its place to St Petersburg in 1712, and became the capital again in 1918. The Kremlin and Red Square are at its centre.",
+  "trivia": [
+    "Russia is the largest country in the world, covering about 17 million square kilometres — one-eighth of all the land on Earth.",
+    "Russia stretches across 11 time zones, so when it is noon in Moscow it is already evening in Chukotka in the far east.",
+    "Lake Baikal in Siberia holds about a fifth of the world's unfrozen fresh water and is the deepest lake in the world, at 1,642 metres.",
+    "The Trans-Siberian Railway, opened in 1916, runs 9,289 km from Moscow to Vladivostok and is the longest railway line in the world.",
+    "The Hermitage Museum in St Petersburg holds more than three million works of art, and visitors need years to see all of them.",
+    "Russia has land in both Europe and Asia: the Ural Mountains divide them, and the city of Kaliningrad is cut off from the rest of Russia."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Russia",
+    "https://en.wikipedia.org/wiki/Russia",
+    "https://en.wikipedia.org/wiki/History_of_Russia"
+  ]
+}

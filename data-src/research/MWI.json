@@ -1,0 +1,113 @@
+{
+  "cca3": "MWI",
+  "flag_story": {
+    "summary": "Malawi's flag is a black, red and green tricolour with a red rising sun on the black stripe. It was adopted at independence in 1964 and stayed the same until 2010, when it was changed for two years and then restored.",
+    "timeline": [
+      {
+        "year": "1893",
+        "title": "British Central Africa",
+        "image": "idx:2",
+        "story": "Britain set up the British Central Africa Protectorate in 1891, and from 1893 it used a blue ensign with its own badge. The badge showed a coffee tree, one of the crops that plantation owners were beginning to grow in the region."
+      },
+      {
+        "year": "1914",
+        "title": "Nyasaland",
+        "image": "idx:4",
+        "story": "In 1907 the protectorate was renamed Nyasaland. A new blue ensign was issued in 1914 with a badge showing a leopard and a rising sun."
+      },
+      {
+        "year": "1925",
+        "title": "A new badge",
+        "image": "idx:6",
+        "story": "In 1925 Nyasaland was granted a new coat of arms, and a matching blue ensign was issued with a leopard beneath a rising sun. This flag flew for nearly thirty years, until the federation with the Rhodesias."
+      },
+      {
+        "year": "1953",
+        "title": "The Federation flag",
+        "image": "idx:7",
+        "story": "In 1953 Britain grouped Nyasaland with Northern and Southern Rhodesia in the Federation of Rhodesia and Nyasaland. The federation had its own flag, which flew over Nyasaland until the federation broke up in 1963."
+      },
+      {
+        "year": "1964",
+        "title": "Independence and the rising sun",
+        "image": "idx:1",
+        "story": "Nyasaland became independent as Malawi on 6 July 1964 under Hastings Banda. The new flag was black, red and green with a red rising sun of 31 rays: a dawn for the newly independent continent."
+      },
+      {
+        "year": "2010",
+        "title": "'Bingu's flag'",
+        "image": "idx:3",
+        "story": "In 2010 President Bingu wa Mutharika's government changed the stripes to red, black and green and replaced the rising sun with a full white sun of 45 rays. Many people disliked the change and nicknamed it 'Bingu's flag'."
+      },
+      {
+        "year": "2012",
+        "title": "The flag today",
+        "image": "current",
+        "story": "After Bingu wa Mutharika died in 2012, the new president Joyce Banda had parliament vote on 28 May 2012 to bring back the 1964 flag. That design is the one in use today."
+      }
+    ],
+    "meaning": {
+      "intro": "The three stripes use the colours of the Pan-African flag, and the rising sun stands for hope for a new Africa.",
+      "elements": [
+        {
+          "part": "Black",
+          "meaning": "Stands for the people of Malawi and of the whole African continent."
+        },
+        {
+          "part": "Red",
+          "meaning": "Stands for the blood shed in the struggle for freedom and independence."
+        },
+        {
+          "part": "Green",
+          "meaning": "Stands for the green land and the nature of Malawi."
+        },
+        {
+          "part": "Red rising sun",
+          "meaning": "The sun of 31 rays stands for the dawn of hope and freedom for Africa, at a time when many African countries were becoming independent."
+        },
+        {
+          "part": "Three horizontal bands",
+          "meaning": "The stripes are equal in width and run across the flag, placing black at the top, red in the middle and green at the bottom."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Maravi Kingdom, from which Malawi takes its name, was founded by the Chewa people around 1480 and controlled trade around Lake Malawi for about three centuries. Scottish missionaries arrived in the 1850s, and in 1891 Britain created the British Central Africa Protectorate, renamed Nyasaland in 1907. From 1953 to 1963 Nyasaland was joined with the two Rhodesias in an unpopular federation. The country became independent as Malawi on 6 July 1964 under Hastings Banda, who ruled a one-party state until a 1993 referendum ended it. The first multi-party elections followed in 1994.",
+    "moments": [
+      {
+        "year": "1891",
+        "event": "Britain declares the British Central Africa Protectorate over the region."
+      },
+      {
+        "year": "1953",
+        "event": "Nyasaland is joined to Northern and Southern Rhodesia in the Federation of Rhodesia and Nyasaland."
+      },
+      {
+        "year": "1964",
+        "event": "Malawi becomes independent on 6 July under Hastings Banda."
+      },
+      {
+        "year": "1993",
+        "event": "A referendum votes to end one-party rule."
+      },
+      {
+        "year": "1994",
+        "event": "Malawi holds its first multi-party elections."
+      }
+    ]
+  },
+  "capital_note": "Lilongwe lies in the centre of the country on the Lilongwe river, near the borders with Zambia and Mozambique. It replaced Zomba as the capital in 1975.",
+  "trivia": [
+    "Lake Malawi is home to more species of fish than any other lake in the world — more than 1,000, most of them cichlids.",
+    "Lake Malawi stretches about 580 km along the eastern edge of the country and is the third-largest lake in Africa.",
+    "The explorer David Livingstone called Lake Malawi 'the Lake of Stars'.",
+    "Malawi is one of Africa's most densely populated countries, although it covers only about 118,000 sq km.",
+    "Malawi is landlocked, so its trade has to pass through neighbouring countries such as Tanzania, Zambia and Mozambique."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Malawi",
+    "https://en.wikipedia.org/wiki/Malawi",
+    "https://en.wikipedia.org/wiki/History_of_Malawi"
+  ]
+}

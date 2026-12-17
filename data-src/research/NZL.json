@@ -1,0 +1,92 @@
+{
+  "cca3": "NZL",
+  "flag_story": {
+    "summary": "New Zealand's flag is a British Blue Ensign with the Southern Cross in red-and-white stars. It began as a flag for colonial ships in 1869 and was given legal status in 1902. In 2016 New Zealanders voted to keep it.",
+    "timeline": [
+      {
+        "year": "1834",
+        "title": "The flag of the United Tribes",
+        "image": "idx:41",
+        "story": "Before Britain claimed New Zealand, Māori chiefs met at Waitangi and chose a flag from three designs by the missionary Henry Williams. A red cross on white with four red stars in the corner became New Zealand's first recognised flag, needed so local ships could sail and trade without being treated as pirates."
+      },
+      {
+        "year": "1867",
+        "title": "The letters NZ",
+        "image": "idx:29",
+        "story": "After the Treaty of Waitangi in 1840 the Union Jack flew over the colony, but colonial ships needed a flag of their own. New Zealand had no coat of arms, so the governor's decree simply added the letters NZ to the British blue ensign."
+      },
+      {
+        "year": "1869",
+        "title": "The Southern Cross",
+        "image": "idx:1",
+        "story": "An officer on HMS Blanche, Albert Hastings Markham, designed a new ensign showing the Southern Cross constellation, and the governor approved it on 23 October 1869. It was meant only for government ships, but the public quickly adopted it."
+      },
+      {
+        "year": "1902",
+        "title": "The flag today",
+        "image": "current",
+        "story": "To end confusion between several designs, Parliament passed the New Zealand Ensign Act in 1901, and King Edward VII approved it on 24 March 1902. The flag has stayed the same since, surviving a two-part referendum in 2016 in which 57 per cent voted to keep it."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag shows the country's British past and its place in the southern sky. The two symbols are the Union Jack and the Southern Cross.",
+      "elements": [
+        {
+          "part": "Union Jack",
+          "meaning": "The flag of the United Kingdom, in the top corner, showing New Zealand's origin as a British colony."
+        },
+        {
+          "part": "Southern Cross",
+          "meaning": "Four red stars with white borders, marking the constellation that sailors use to find south. In Māori tradition it is Māhutonga, a hole in the Milky Way."
+        },
+        {
+          "part": "Blue field",
+          "meaning": "The royal blue of the Royal Navy's blue ensign, also chosen for the sea and sky around the islands."
+        },
+        {
+          "part": "Four stars",
+          "meaning": "The red centres make New Zealand's flag easy to tell apart from Australia's, which has five white stars and a large Commonwealth star."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "New Zealand's first people were Polynesian settlers, the ancestors of the Māori, who arrived by canoe around 1300. The first Europeans came with the Dutch explorer Abel Tasman in 1642, and on his maps the islands were called Nieuw Zeeland. In 1840, after British settlers started buying land, the British Crown and more than 500 Māori chiefs signed the Treaty of Waitangi, which promised Māori their lands and rights in exchange for British government. The colony then grew fast through farming and immigration, and from 1860 conflict over land led to the New Zealand Wars. New Zealand became a dominion in 1907 and fully independent from Britain by the late 1940s.",
+    "moments": [
+      {
+        "year": "c. 1300",
+        "event": "Polynesian voyagers settle the islands, becoming the Māori."
+      },
+      {
+        "year": "1840",
+        "event": "The Treaty of Waitangi is signed between the British Crown and Māori chiefs."
+      },
+      {
+        "year": "1852",
+        "event": "The New Zealand Constitution Act gives the colony its own elected parliament."
+      },
+      {
+        "year": "1860–72",
+        "event": "The New Zealand Wars are fought between the government and Māori tribes over land."
+      },
+      {
+        "year": "1907",
+        "event": "New Zealand becomes a dominion; it adopts the Statute of Westminster in 1947, confirming full independence."
+      }
+    ]
+  },
+  "capital_note": "Wellington sits at the south-western tip of the North Island, beside Cook Strait, the narrow water separating the two main islands. It became the capital in 1865, replacing Auckland.",
+  "trivia": [
+    "In 1893 New Zealand became the first country in the world to give women the right to vote in national elections.",
+    "New Zealand has three official languages: English, te reo Māori and New Zealand Sign Language.",
+    "Wellington is the southernmost capital city of any independent country.",
+    "Aoraki / Mount Cook is the highest mountain in New Zealand at 3,724 metres.",
+    "The kiwi, the flightless bird on the country's symbol, gave New Zealanders their nickname.",
+    "New Zealand's flag and Australia's are often confused, partly because both show the Union Jack and the Southern Cross."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_New_Zealand",
+    "https://en.wikipedia.org/wiki/New_Zealand",
+    "https://en.wikipedia.org/wiki/Wellington"
+  ]
+}

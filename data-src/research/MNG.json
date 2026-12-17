@@ -1,0 +1,110 @@
+{
+  "cca3": "MNG",
+  "flag_story": {
+    "summary": "Mongolia's flag has three vertical stripes of red, blue and red, with a yellow Soyombo symbol on the stripe nearest the flagpole. The stripes date from the 1940s; in 1992 the communist star above the symbol was taken away.",
+    "timeline": [
+      {
+        "year": "1911",
+        "title": "The Bogd Khaan's yellow flag",
+        "image": "idx:2",
+        "story": "Mongolia declared independence from China's Qing dynasty in 1911 under its Buddhist leader, the Bogd Khaan. Its flag was yellow with a central column carrying a Soyombo symbol and geometric patterns, with streamers on the side. Yellow stood for the Buddhist faith."
+      },
+      {
+        "year": "1921–1924",
+        "title": "A revolutionary red flag",
+        "image": "idx:5",
+        "story": "In 1921 a Soviet-backed revolution led by Sukhbaatar and Choibalsan took power. The new government's flag was red, with a yellow symbol in the corner: the sun and moon above a triangle of heat, reflecting the Buddhist and nationalist ideas of the revolutionaries."
+      },
+      {
+        "year": "1924",
+        "title": "Flag of the Mongolian People's Republic",
+        "image": "idx:6",
+        "story": "When the People's Republic was declared in 1924, the flag was red with the Soyombo symbol and a swastika — an ancient symbol of good luck in Asia — in the corner, surrounded by script on special occasions."
+      },
+      {
+        "year": "1940",
+        "title": "An emblem replaces the symbol",
+        "image": "idx:7",
+        "story": "In 1940, with Soviet advisers pressing for a more modern look, the flag swapped the Soyombo for a round emblem showing a horseman, the rising sun and livestock. It looked much like the flags of the Soviet republics."
+      },
+      {
+        "year": "1945",
+        "title": "Red, blue and red, with a star",
+        "image": "idx:18",
+        "story": "In 1945 Mongolia adopted the flag that lasted to the end of the communist period: red, blue and red stripes with the Soyombo and, above it, the gold star of communism. Blue stood for the eternal sky and red for progress."
+      },
+      {
+        "year": "1992",
+        "title": "The star is removed",
+        "image": "idx:8",
+        "story": "Mongolia's democratic revolution of 1990 brought an end to one-party rule. On 12 February 1992 a new constitution took effect, and the communist star above the Soyombo was removed from the flag. In 2011 the exact shades of red and blue were finally standardised."
+      },
+      {
+        "year": "2011",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The present flag is the 1945 design without the star, adopted on 12 February 1992. Its colours were fixed in law on 8 July 2011. The Soyombo's own parts still carry their old meanings, and it appears on the state emblem too."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag's three stripes and its Soyombo symbol combine Mongolia's open sky, its Buddhist past and the Soviet-era red of revolution.",
+      "elements": [
+        {
+          "part": "Blue stripe",
+          "meaning": "The eternal blue sky, which nomadic Mongolians saw as the source of life and the colour of their homeland."
+        },
+        {
+          "part": "Red stripes",
+          "meaning": "Progress and prosperity — the flag guide says 'thriving for eternity'. Red was also the colour of the 1921 revolution."
+        },
+        {
+          "part": "Soyombo symbol",
+          "meaning": "A column of geometric shapes: a flame, the sun, the moon, two triangles, bars and a wheel. Together they stand for growth, the nation, and the eternal nature of the Mongolian people."
+        },
+        {
+          "part": "Two fish",
+          "meaning": "At the bottom of the Soyombo, a pair of fish curve toward each other. Mongolian tradition says fish never close their eyes, so they stand for wakefulness and vigilance."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The steppe that is now Mongolia was ruled by a series of nomadic empires, from the Xiongnu in 209 BCE to the Turkic khaganates. In 1206 Genghis Khan united the Mongol tribes and built the largest land empire in history. His grandson Kublai Khan went on to rule China as the Yuan dynasty. After the empire broke up, Mongolia was fought over, and from 1691 it came under the Qing dynasty of China. Mongolia declared independence in 1911, and in 1924 became the Mongolian People's Republic, the world's second communist state. It was close to the Soviet Union for 70 years. A peaceful revolution in 1990 ended one-party rule, and a new constitution in 1992 made the country a democracy.",
+    "moments": [
+      {
+        "year": "1206",
+        "event": "Genghis Khan is proclaimed ruler of all the Mongols at a great meeting on the Kerulen River."
+      },
+      {
+        "year": "1691",
+        "event": "Mongolian nobles pledge allegiance to the Qing emperor, and Mongolia comes under Chinese rule for more than 200 years."
+      },
+      {
+        "year": "1911",
+        "event": "Mongolia declares independence under the Bogd Khaan as the Qing dynasty collapses."
+      },
+      {
+        "year": "1924",
+        "event": "The Mongolian People's Republic is founded with Soviet backing, the second communist state in the world."
+      },
+      {
+        "year": "1990–1992",
+        "event": "Peaceful protests in 1990 end one-party rule, and a new democratic constitution comes into force in 1992."
+      }
+    ]
+  },
+  "capital_note": "Ulaanbaatar (also spelled Ulan Bator) lies in the valley of the Tuul River in the north of the country, about 1,300 metres above sea level. It is the coldest national capital in the world, with an average yearly temperature below freezing, and holds about half of Mongolia's people.",
+  "trivia": [
+    "Mongolia is the most sparsely populated country in the world: about 2.2 people for every square kilometre, and the 18th-largest country by area.",
+    "About 30% of Mongolians still live a nomadic or semi-nomadic life, moving with their herds between summer and winter pastures.",
+    "Naadam, the national festival in July, is built around three sports: wrestling, archery and horse racing, in which child jockeys ride long-distance races.",
+    "Ulaanbaatar is the coldest capital city on Earth, and is heated by power stations fired with coal from nearby mines.",
+    "The Gobi Desert in the south is one of the richest places on Earth for dinosaur fossils; the first nests of dinosaur eggs were found there in the 1920s.",
+    "About 96% of Mongolians are ethnic Mongols; the largest minority are Kazakhs, about 4% of the population, who live mainly in the far west of the country."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Mongolia",
+    "https://en.wikipedia.org/wiki/Mongolia",
+    "https://en.wikipedia.org/wiki/History_of_Mongolia"
+  ]
+}

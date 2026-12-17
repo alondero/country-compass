@@ -1,0 +1,102 @@
+{
+  "cca3": "NAM",
+  "flag_story": {
+    "summary": "Namibia's flag has a red diagonal band edged in white, with a blue upper half bearing a golden sun and a green lower half. It was adopted on independence day, 21 March 1990, replacing the flags of German and then South African rule, and was designed by three Namibians whose entries were combined.",
+    "timeline": [
+      {
+        "year": "1884–1915",
+        "title": "The German colonial flag",
+        "image": "idx:21",
+        "story": "Germany claimed South West Africa in 1884. The colony flew the black, white and red flag of the German Empire and, from 1884, the flag of the Reich Colonial Office, which carried a black eagle in the centre."
+      },
+      {
+        "year": "1915–1928",
+        "title": "South Africa takes over",
+        "image": "idx:20",
+        "story": "South African troops captured the territory in 1915 during the First World War. For over a decade the land was governed on South Africa's behalf and flew the South African Red Ensign, a red flag with the British Union Jack in the corner."
+      },
+      {
+        "year": "1928–1990",
+        "title": "Under South Africa's orange, white and blue",
+        "image": "idx:10",
+        "story": "From 1928 South West Africa used the orange, white and blue flag of South Africa. After the Second World War South Africa refused to give the territory up, though the United Nations ended its mandate in 1966 and renamed the land Namibia in 1968."
+      },
+      {
+        "year": "1960s–1990",
+        "title": "SWAPO's colours",
+        "image": "idx:12",
+        "story": "During the long independence war the South West Africa People's Organisation (SWAPO) flew its own flag: horizontal bands of blue, red and green. Those three colours, and the idea of a sun, went into the new national flag chosen in 1990."
+      },
+      {
+        "year": "1990",
+        "title": "The flag of independence",
+        "image": "current",
+        "story": "The Constituent Assembly received 870 entries for a new flag and combined the designs of three Namibians: Theo Jankowski, Don Stevenson and Ortrud Clay. The flag was adopted on 21 March 1990, the day Namibia became independent."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag's colours were chosen to speak for a new nation: its people, its land, its sky and ocean, and its peace.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "The upper triangle, standing for the clear Namibian sky and the Atlantic Ocean, and for the country's precious water and rain."
+        },
+        {
+          "part": "Red diagonal band",
+          "meaning": "The band running across the flag, standing for Namibia's most important resource, its people, and for their heroism and determination."
+        },
+        {
+          "part": "White edging",
+          "meaning": "The white borders on either side of the red band, standing for peace, unity and harmony."
+        },
+        {
+          "part": "Green",
+          "meaning": "The lower triangle, standing for vegetation and agricultural resources."
+        },
+        {
+          "part": "Golden sun",
+          "meaning": "The sun with twelve rays, standing for life and energy, and for the country's wealth. The twelve rays represent the country's ethnic groups."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "San hunter-gatherers, then Nama herders, and later Herero and Ovambo farmers lived in this dry land for thousands of years. In 1884 Germany claimed South West Africa. Colonial troops fought a brutal war against the Herero and Nama in 1904–1908, in which tens of thousands died. South African forces took the territory in 1915, and the League of Nations gave South Africa a mandate over it in 1920. After the Second World War South Africa refused to hand it to the United Nations, which ended the mandate in 1966 and renamed the land Namibia in 1968. SWAPO fought an independence war from 1966 until a UN election in 1989 led to independence on 21 March 1990, under Sam Nujoma.",
+    "moments": [
+      {
+        "year": "1884",
+        "event": "Germany claims South West Africa, beginning a colonial rule that lasts until 1915."
+      },
+      {
+        "year": "1904",
+        "event": "The Herero and Nama rise against German rule; the war and its aftermath kill tens of thousands."
+      },
+      {
+        "year": "1920",
+        "event": "The League of Nations gives South Africa a mandate to administer the territory."
+      },
+      {
+        "year": "1966",
+        "event": "The United Nations ends the mandate, and SWAPO begins its armed struggle for independence."
+      },
+      {
+        "year": "1990",
+        "event": "Namibia becomes independent on 21 March after UN-supervised elections, with Sam Nujoma as president."
+      }
+    ]
+  },
+  "capital_note": "Windhoek sits in the central highlands at about 1,700 metres above sea level, roughly in the middle of the country. Its name is Afrikaans for 'windy corner', and it is Namibia's largest city and its political centre.",
+  "trivia": [
+    "The Namib is thought to be the oldest desert in the world, and the dunes at Sossusvlei, some more than 300 metres high, are among the tallest.",
+    "Namibia has more cheetahs than any other country, with a wild population of roughly 1,500 to 2,000.",
+    "The Fish River Canyon is one of the largest canyons on Earth, about 160 km long and up to 550 metres deep.",
+    "The welwitschia plant grows only in the Namib and neighbouring parts of Angola. It produces just two leaves that keep growing for centuries, and some plants are over 1,000 years old.",
+    "Namibia's constitution was the first to include a duty to protect the environment, and the country has set aside large areas as national parks and conservancies.",
+    "German is still widely spoken in Namibia, and towns such as Swakopmund and Lüderitz keep German street names and buildings from the colonial period."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Namibia",
+    "https://en.wikipedia.org/wiki/Namibia",
+    "https://en.wikipedia.org/wiki/History_of_Namibia"
+  ]
+}

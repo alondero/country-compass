@@ -1,0 +1,108 @@
+{
+  "cca3": "PHL",
+  "flag_story": {
+    "summary": "The Philippine flag has a blue band over a red band, with a white triangle at the flagpole holding a golden sun and three stars. It was designed in 1898 for the declaration of independence from Spain. Since then its shade of blue has changed several times — and flying it red-side up means the country is at war.",
+    "timeline": [
+      {
+        "year": "1898",
+        "title": "A flag for independence",
+        "image": "idx:9",
+        "story": "Emilio Aguinaldo designed the flag for the Philippine Revolution against Spain. It was sewn in Hong Kong by Marcela Agoncillo, her daughter Lorenza and Delfina Herbosa de Natividad, and first shown in battle in May 1898. It was unfurled on 12 June 1898 when independence was declared at Kawit."
+      },
+      {
+        "year": "1919",
+        "title": "Banned, then allowed again",
+        "image": "idx:10",
+        "story": "After the United States took control, the Flag Act of 1907 made flying the Philippine flag illegal. The ban was repealed on 24 October 1919, and the flag was adopted as the official flag of the islands in 1920. Because the cloth for sale then was American flag cloth, the blue became a darker 'national flag blue'."
+      },
+      {
+        "year": "1936",
+        "title": "The sun loses its face",
+        "image": "idx:11",
+        "story": "In 1935 the Philippines became a Commonwealth, a step toward independence. On 25 March 1936 President Manuel Quezon issued an order fixing the flag's exact shape: the triangle became equilateral, the ratio 1:2, and the old mythological face on the sun was removed for good."
+      },
+      {
+        "year": "1943",
+        "title": "Back under Japanese occupation",
+        "image": "idx:13",
+        "story": "Japan occupied the Philippines from 1942 and banned the flag again. In October 1943, when a Japanese-sponsored Second Republic was set up, Aguinaldo raised the flag once more, this time with its original dark blue and red. Philippine and American forces retook the country in 1944–45."
+      },
+      {
+        "year": "1985",
+        "title": "A lighter blue, briefly",
+        "image": "idx:15",
+        "story": "In 1985 President Ferdinand Marcos ordered the flag changed back to the blue of the original 1898 design, to mark the anniversary of the revolution. Corazon Aquino's new government cancelled the change in 1986 and restored the previous blue."
+      },
+      {
+        "year": "1998",
+        "title": "The flag today",
+        "image": "current",
+        "story": "For the centenary of independence in 1998, the Flag and Heraldic Code (Republic Act 8491) was signed on 12 February. It set royal blue as the official shade and brought together the rules for the flag, the sun, the three stars and the national anthem."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is often called 'Three Stars and a Sun', from the Filipino name Tatlong Bituin at Isang Araw. Its triangle and colours recall both the revolution and the United States.",
+      "elements": [
+        {
+          "part": "White triangle",
+          "meaning": "Liberty, equality and fraternity — the motto of the French Revolution. The triangle was also the emblem of the Katipunan, the secret society that started the 1896 uprising."
+        },
+        {
+          "part": "Blue band",
+          "meaning": "Peace, truth and justice. With the red, the colours honour the flag of the United States, which Aguinaldo thanked for its help against Spain."
+        },
+        {
+          "part": "Red band",
+          "meaning": "Patriotism and valour. Turned to the top, the red means the country is at war; in peacetime the blue is flown on top."
+        },
+        {
+          "part": "Golden sun",
+          "meaning": "Unity, freedom and sovereignty. Its eight rays stand for the eight provinces that first rose in revolt against Spain in 1896."
+        },
+        {
+          "part": "Three stars",
+          "meaning": "The three main island groups: Luzon, the Visayas and Mindanao."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The islands were home to many small trading states before Spain arrived. In 1521 Ferdinand Magellan reached them, and from 1565 Spain ruled most of the islands as a colony named after King Philip II. In 1896 Filipino revolutionaries rose up, and in 1898 they declared independence while Spain and the United States were at war. The United States then took the islands under the Treaty of Paris and ruled them until 1946, apart from Japan's occupation of 1942 to 1945. The Philippines became fully independent on 4 July 1946. In 1986 the peaceful People Power Revolution in Manila toppled the long rule of Ferdinand Marcos.",
+    "moments": [
+      {
+        "year": "1521",
+        "event": "Ferdinand Magellan's Spanish expedition reaches the islands; Magellan is killed at the Battle of Mactan."
+      },
+      {
+        "year": "1565",
+        "event": "Miguel López de Legazpi founds the first lasting Spanish settlement and the colony of Las Islas Filipinas begins."
+      },
+      {
+        "year": "1898",
+        "event": "Philippine independence is proclaimed at Kawit on 12 June, during the war between Spain and the United States."
+      },
+      {
+        "year": "1946",
+        "event": "The Philippines becomes an independent republic on 4 July, after 48 years of American rule interrupted by Japanese occupation."
+      },
+      {
+        "year": "1986",
+        "event": "The peaceful People Power Revolution removes Ferdinand Marcos, who had ruled since 1965, and Corazon Aquino becomes president."
+      }
+    ]
+  },
+  "capital_note": "Manila lies on the eastern shore of Manila Bay, facing the South China Sea, on the largest island of Luzon. It has been the main port and seat of government since Spanish times, and is one of the most crowded cities in the world.",
+  "trivia": [
+    "The Philippines has 7,641 islands, according to the count made by its national mapping agency in 2016. Most of them have never been named.",
+    "The flag is unusual because it can show that the country is at war: if the red band is on top, the flag is being flown as a war flag.",
+    "Filipino and English are both official languages, making the Philippines one of the largest English-speaking countries in the world.",
+    "The first Philippine flag was sewn in Hong Kong in 1898 by Marcela Agoncillo, her five-year-old daughter and a niece of the national hero José Rizal.",
+    "The Mayon volcano in Albay has one of the most perfectly symmetrical cones of any volcano on Earth, though it has erupted more than 50 times.",
+    "The Spanish ruled the islands from Mexico as well as Spain: the Manila galleons carried silver and goods across the Pacific for 250 years."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_the_Philippines",
+    "https://en.wikipedia.org/wiki/Philippines",
+    "https://en.wikipedia.org/wiki/History_of_the_Philippines"
+  ]
+}

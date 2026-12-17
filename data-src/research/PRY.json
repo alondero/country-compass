@@ -1,0 +1,104 @@
+{
+  "cca3": "PRY",
+  "flag_story": {
+    "summary": "Paraguay's flag is a horizontal red-white-blue triband, adopted in 1842 and inspired by the French tricolour. It is the only national flag in the world with different designs on its two sides: the national seal on the front and the treasury seal on the back.",
+    "timeline": [
+      {
+        "year": "1811",
+        "title": "A blue flag with a white star",
+        "image": "idx:15",
+        "story": "Paraguay declared itself independent of Spain on 14 May 1811. The next day a blue flag with a six-pointed white star was raised in Asunción; blue stood for Our Lady of the Assumption, the patron of the capital."
+      },
+      {
+        "year": "1811",
+        "title": "Blue, yellow and red",
+        "image": "idx:2",
+        "story": "Within weeks the new government changed the flag to blue, yellow and red stripes with the Spanish coat of arms, because it still hoped to stay loyal to King Ferdinand VII of Spain, who was then a prisoner of Napoleon."
+      },
+      {
+        "year": "1812",
+        "title": "The first tricolour",
+        "image": "idx:4",
+        "story": "In 1812 the governing junta adopted red, white and blue stripes. Red and blue were associated with the Spanish colours and white with peace, but the three-band layout also pointed ahead to the republic the country was about to declare."
+      },
+      {
+        "year": "1826",
+        "title": "Doctor Francia's blue flag",
+        "image": "idx:7",
+        "story": "José Gaspar Rodríguez de Francia, who ruled Paraguay almost alone from 1814 to 1840, brought back the blue flag with the white star. For years Paraguay used both the blue flag and the tricolour."
+      },
+      {
+        "year": "1842",
+        "title": "One flag, two sides",
+        "image": "idx:8",
+        "story": "On 25 November 1842 Congress united the flags into the horizontal red-white-blue tricolour and put a seal on each side: the national seal on the front and the treasury seal on the back. That two-sided design has lasted ever since."
+      },
+      {
+        "year": "2013",
+        "title": "A simpler seal",
+        "image": "current",
+        "story": "On 15 July 2013 Paraguay simplified the seal, dropping the blue circle around the star and printing the name of the country in black. It remains the only national flag that shows a different picture on each side."
+      }
+    ],
+    "meaning": {
+      "intro": "The three stripes copy the French tricolour, while the two seals come from the country's early years as an independent republic.",
+      "elements": [
+        {
+          "part": "Red, white and blue",
+          "meaning": "Taken from the French flag, then the best-known symbol of liberty, to show that Paraguay was an independent republic."
+        },
+        {
+          "part": "Front seal",
+          "meaning": "A yellow five-pointed star inside a wreath of palm and olive branches, with the words 'República del Paraguay'."
+        },
+        {
+          "part": "Back seal",
+          "meaning": "A lion beneath a red cap on a pole, the symbol of freedom, with the motto 'Paz y Justicia' (peace and justice)."
+        },
+        {
+          "part": "Two different sides",
+          "meaning": "The design dates from the rule of Doctor Francia, and Paraguay is the only country that still has a flag like this."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Paraguay is a landlocked country in the middle of South America, between Brazil, Argentina and Bolivia. Its people are mostly Guaraní, who lived there long before the Spanish founded Asunción in 1537. For centuries the region was a poor and distant corner of the Spanish empire. In May 1811 Paraguay peacefully broke away from Spain and from Buenos Aires, and from 1814 the dictator José Gaspar Rodríguez de Francia shut the country off from the world. Paraguay then fought two devastating wars, the War of the Triple Alliance of 1864–70 and the Chaco War of 1932–35, which left deep marks on the country.",
+    "moments": [
+      {
+        "year": "1537",
+        "event": "Spanish settlers found Asunción, which becomes the base for the colonisation of the region."
+      },
+      {
+        "year": "1811",
+        "event": "On 14–15 May Paraguay declares independence, without a battle, from Spain and Buenos Aires."
+      },
+      {
+        "year": "1864–70",
+        "event": "The War of the Triple Alliance against Brazil, Argentina and Uruguay kills a large share of Paraguay's population."
+      },
+      {
+        "year": "1932–35",
+        "event": "The Chaco War with Bolivia; Paraguay wins but both sides suffer heavy losses."
+      },
+      {
+        "year": "1989",
+        "event": "The 35-year dictatorship of Alfredo Stroessner ends in a military coup; democratic elections follow."
+      }
+    ]
+  },
+  "capital_note": "Asunción lies on the east bank of the Paraguay River, on the western edge of the country and close to the border with Argentina. Founded in 1537, it is one of the oldest cities in South America.",
+  "trivia": [
+    "Paraguay is one of only two landlocked countries in South America; Bolivia is the other.",
+    "Most Paraguayans speak Guaraní, an Indigenous language, as well as Spanish; both are official languages.",
+    "Paraguay's flag is the only national flag in the world with two different designs, one on each side.",
+    "The Itaipu Dam on the border with Brazil is one of the world's largest hydroelectric dams.",
+    "The War of the Triple Alliance of 1864–70 is considered the deadliest war in modern Latin American history for the losing side.",
+    "Paraguay's flag has an unusual shape for a national flag: its official proportions are 11:20, longer than most."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Paraguay",
+    "https://en.wikipedia.org/wiki/Paraguay",
+    "https://en.wikipedia.org/wiki/Asunci%C3%B3n"
+  ]
+}
