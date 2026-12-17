@@ -1,0 +1,92 @@
+{
+  "cca3": "ZAF",
+  "flag_story": {
+    "summary": "South Africa's flag has a green 'Y' shape opening towards the flagpole, with black, gold, red, white and blue around it. Designed in a hurry in 1994 to replace the flag of the apartheid years, it combines colours from the African National Congress with colours from the old Dutch and British flags.",
+    "timeline": [
+      {
+        "year": "1806–1910",
+        "title": "The Union Jack over the Cape",
+        "image": "idx:13",
+        "story": "Britain took the Cape Colony from the Dutch in 1806 and later also ruled Natal. The Union Jack flew over these colonies, though the Boer republics of the interior, the Transvaal and the Orange Free State, had their own flags until the South African War of 1899–1902."
+      },
+      {
+        "year": "1910–1928",
+        "title": "A dominion with no flag of its own",
+        "image": "idx:11",
+        "story": "On 31 May 1910 the four colonies united as the Union of South Africa, a dominion of the British Empire. The Union Jack stayed the official national flag, while a red ensign with South Africa's shield was flown on government ships and, unofficially, on land."
+      },
+      {
+        "year": "1928–1994",
+        "title": "Orange, white and blue",
+        "image": "idx:3",
+        "story": "After years of argument about whether the British flag should appear on a new national flag, a compromise was reached: orange, white and blue stripes with three tiny flags in the centre, those of Britain, the Orange Free State and the Transvaal. It was first hoisted on 31 May 1928 and remained until 1994."
+      },
+      {
+        "year": "1994",
+        "title": "The rainbow flag",
+        "image": "current",
+        "story": "As apartheid ended, a public competition drew more than 7,000 designs but none was chosen, so the state herald, Frederick Brownell, produced the final design in March 1994. It was first flown on 27 April 1994, the day of the first election open to all races, and was intended only as a temporary flag."
+      }
+    ],
+    "meaning": {
+      "intro": "South Africa's flag has no official meanings attached to each colour. Its design is meant as a summary of the country's flag history, and its shape carries the message.",
+      "elements": [
+        {
+          "part": "Green Y shape",
+          "meaning": "The green band that splits into a Y, opening towards the flagpole. It is read as many different parts of South African society coming together and taking the road ahead in unity."
+        },
+        {
+          "part": "Black, green and gold",
+          "meaning": "Three colours taken from the flag of the African National Congress, the movement that led the fight against apartheid."
+        },
+        {
+          "part": "Red, white and blue",
+          "meaning": "The other three colours come from the old Dutch and British flags and from South Africa's 1928–1994 flag, echoing the country's Dutch and British past."
+        },
+        {
+          "part": "Six colours",
+          "meaning": "When it was adopted, it was the only national flag in the world to use six colours without a coat of arms or seal."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "San hunter-gatherers and Khoikhoi herders lived here long before Bantu-speaking farmers arrived. In 1652 the Dutch East India Company founded a supply station at the Cape, which grew into a colony. Britain took the Cape in 1806, and in the 1830s many Dutch-speaking Boers moved inland on the Great Trek, founding republics. Diamonds at Kimberley in the 1860s and gold at Johannesburg in 1886 brought conflict, and the South African War of 1899–1902 ended Boer independence. The Union of South Africa was formed in 1910, and from 1948 the National Party built the apartheid system of racial separation. After decades of resistance, apartheid ended and Nelson Mandela was elected president in 1994.",
+    "moments": [
+      {
+        "year": "1652",
+        "event": "Jan van Riebeeck founds a Dutch East India Company station at the Cape of Good Hope."
+      },
+      {
+        "year": "1910",
+        "event": "The Union of South Africa is created, uniting the Cape, Natal, Transvaal and Orange Free State."
+      },
+      {
+        "year": "1948",
+        "event": "The National Party wins power and begins to build the apartheid system of racial segregation."
+      },
+      {
+        "year": "1990",
+        "event": "Nelson Mandela is released from prison after 27 years and talks to end apartheid begin."
+      },
+      {
+        "year": "1994",
+        "event": "The first election open to all races is held; Nelson Mandela becomes president on 10 May."
+      }
+    ]
+  },
+  "capital_note": "Pretoria, the executive capital, sits in the north-east of the country about 50 km north of Johannesburg, where the president's offices are. Cape Town is where parliament meets, and Bloemfontein houses the Supreme Court of Appeal; the highest court, the Constitutional Court, sits in Johannesburg.",
+  "trivia": [
+    "South Africa has three capital cities: Pretoria for the government, Cape Town for parliament and Bloemfontein for the courts.",
+    "The 1994 flag was meant to be temporary and was chosen only weeks before the election. It proved popular and was kept, and the 1996 constitution confirmed it as the national flag.",
+    "South Africa has 12 official languages, including South African Sign Language, which was added in 2023.",
+    "Table Mountain, above Cape Town, has more plant species on its slopes than the whole of the United Kingdom.",
+    "The Kruger National Park covers nearly 20,000 square km along the border with Mozambique, an area about the size of Slovenia.",
+    "The Johannesburg area grew from a gold rush in 1886, and the country's currency, the rand, is named after the ridge where the gold was found."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_South_Africa",
+    "https://en.wikipedia.org/wiki/South_Africa",
+    "https://en.wikipedia.org/wiki/History_of_South_Africa"
+  ]
+}

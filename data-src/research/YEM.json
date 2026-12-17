@@ -1,0 +1,93 @@
+{
+  "cca3": "YEM",
+  "flag_story": {
+    "summary": "Yemen's flag is red, white and black. It was adopted on 22 May 1990, the day North and South Yemen united. The flag combines the banners of the two states, with the star of the north and the blue triangle of the south left out.",
+    "timeline": [
+      {
+        "year": "1918",
+        "title": "A red flag for the kingdom",
+        "image": "idx:11",
+        "story": "After the Ottoman Empire fell, the north of Yemen became the independent Mutawakkilite Kingdom, ruled by a Zaydi imam. Its flag was plain red with the shahada, the Islamic declaration of faith, written in white."
+      },
+      {
+        "year": "1927",
+        "title": "Sword and stars",
+        "image": "idx:12",
+        "story": "In 1927 the imam changed the flag, replacing the writing with a white sword and a ring of stars. This red flag served the kingdom until 1962, when a revolution overthrew the imam and set up the Yemen Arab Republic."
+      },
+      {
+        "year": "1962",
+        "title": "The north's republic flag",
+        "image": "idx:3",
+        "story": "The new republic in the north copied the red, white and black of Egypt's flag and added one green star in the middle, a symbol of Arab unity. The republican flag was used through the long civil war of the 1960s."
+      },
+      {
+        "year": "1967",
+        "title": "The south's flag",
+        "image": "idx:5",
+        "story": "In the south, Britain withdrew from Aden in 1967 and the National Liberation Front declared the People's Democratic Republic of Yemen. Its flag was the same red, white and black, but with a light blue triangle at the pole and a red star for the party."
+      },
+      {
+        "year": "1990",
+        "title": "The flag used today",
+        "image": "current",
+        "story": "On 22 May 1990 the two states were united as the Republic of Yemen. To make one flag for both, the star of the north and the triangle of the south were both removed, leaving the plain red, white and black tricolour used today."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours are the Arab Liberation colours, and the official explanation gives each one a meaning:",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Unity and the blood of the martyrs who died for the country."
+        },
+        {
+          "part": "White",
+          "meaning": "A bright and hopeful future."
+        },
+        {
+          "part": "Black",
+          "meaning": "The dark past of foreign rule and hardship."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Yemen is the land of the Queen of Sheba: the kingdom of Saba ruled south-west Arabia from about 1000 BC and grew rich on frankincense and the spice trade. Islam arrived in the 600s, and from 897 a Zaydi imam ruled the mountains of the north. The Ottomans ruled Yemen for long periods; the north became independent in 1918 after their empire fell. In the south, Aden was a British colony and its hinterland a protectorate until 1967, when a nationalist movement took power. North and South Yemen united on 22 May 1990. In 2014 a rebel movement, the Houthis, took control of the capital, and a Saudi-led coalition intervened in 2015; the war has caused one of the world's worst humanitarian crises.",
+    "moments": [
+      {
+        "year": "1000 BC",
+        "event": "The kingdom of Saba, with its capital at Marib, grows rich on the incense trade through the Arabian desert."
+      },
+      {
+        "year": "897",
+        "event": "A Zaydi imam establishes a state in the northern mountains, beginning more than 1,000 years of imamate rule."
+      },
+      {
+        "year": "1918",
+        "event": "The Ottoman Empire falls and northern Yemen becomes an independent kingdom."
+      },
+      {
+        "year": "1990",
+        "event": "On 22 May the Yemen Arab Republic and the People's Democratic Republic of Yemen unite as the Republic of Yemen."
+      },
+      {
+        "year": "2014–2015",
+        "event": "Houthi forces take the capital Sana'a in September 2014; a Saudi-led coalition begins air strikes in March 2015 and the country slides into war."
+      }
+    ]
+  },
+  "capital_note": "Sana'a sits in the western mountains at about 2,250 metres above sea level, where the highlands of Yemen face the Red Sea. Its old city of tall mud-brick towers is a World Heritage Site; since 2014 it has been held by Houthi forces, while the government works from Aden.",
+  "trivia": [
+    "Coffee was first cultivated on a large scale in Yemen in the 1400s, and the port of Mocha gave its name to a kind of coffee drunk around the world.",
+    "Socotra, an island about 380 km south of the mainland, is home to the dragon's blood tree, with an umbrella-shaped crown found nowhere else in the world.",
+    "The old city of Sana'a has houses several storeys high built of rammed earth, with white gypsum patterns around the windows.",
+    "The Marib dam, built more than 2,500 years ago, watered a desert garden that travellers called one of the wonders of the world.",
+    "Yemen was famous for frankincense and myrrh, tree resins burned as incense, which were carried by camel caravan to Egypt, Greece and Rome."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Yemen",
+    "https://en.wikipedia.org/wiki/Yemen",
+    "https://en.wikipedia.org/wiki/History_of_Yemen"
+  ]
+}

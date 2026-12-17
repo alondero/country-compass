@@ -1,0 +1,104 @@
+{
+  "cca3": "WSM",
+  "flag_story": {
+    "summary": "Samoa's flag is a red field with a blue corner holding five white stars of the Southern Cross. The design was approved in 1948 while New Zealand administered the islands, and a fifth star was added in 1949.",
+    "timeline": [
+      {
+        "year": "1873",
+        "title": "The king's cross and star",
+        "image": "idx:31",
+        "story": "In 1873 the paramount chief Malietoa Laupepa was recognised as king of Samoa and adopted a red flag with a white cross and a white star in the corner. The cross probably stood for Christianity, which the London Missionary Society had brought to the islands in 1830."
+      },
+      {
+        "year": "1886",
+        "title": "A black cross",
+        "image": "idx:32",
+        "story": "Germany removed Laupepa in 1885 and backed his rival Tupua Tamasese Titimaea. Tamasese changed the cross on the flag from white to black so that it looked more like the black-white-red flag of the German Empire, the power supporting him."
+      },
+      {
+        "year": "1886–1889",
+        "title": "The kingdom flag restored",
+        "image": "idx:31",
+        "story": "The Treaty of Berlin of 1889 returned Malietoa Laupepa to the throne and his white-cross flag came back. The three powers involved, Germany, Britain and the United States, had each backed a different chief during Samoa's civil wars."
+      },
+      {
+        "year": "1900",
+        "title": "German Samoa",
+        "image": "idx:33",
+        "story": "In 1900 Germany took direct control of the western islands as German Samoa, flying the black-white-red flag of the German Empire with a badge of a palm and a lagoon. The islands were now ruled as a colony rather than by their own chiefs."
+      },
+      {
+        "year": "1920",
+        "title": "A New Zealand mandate",
+        "image": "idx:34",
+        "story": "New Zealand occupied German Samoa in 1914 and after the First World War received it as a League of Nations mandate. A British blue ensign with three coconut palms on sand replaced the German flag, marking a new foreign government."
+      },
+      {
+        "year": "1949",
+        "title": "The flag of Samoa today",
+        "image": "current",
+        "story": "Two paramount chiefs, Malietoa Tanumafili II and Tupua Tamasese Mea'ole, designed a red flag with the Southern Cross in a blue corner, approved by New Zealand on 26 May 1948. A smaller fifth star was added on 24 February 1949, and Samoa kept the flag when it became independent in 1962."
+      }
+    ],
+    "meaning": {
+      "intro": "Samoa's flag uses the colours of the New Zealand flag it replaced, but the stars say where Samoa is in the Pacific.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Courage and the blood of the Samoan people."
+        },
+        {
+          "part": "Blue",
+          "meaning": "Freedom and the ocean that surrounds the islands."
+        },
+        {
+          "part": "White stars",
+          "meaning": "The Southern Cross constellation, showing Samoa's place in the southern sky; the fifth, smaller star is the fainter star Epsilon Crucis."
+        },
+        {
+          "part": "The canton design",
+          "meaning": "Copied from the New Zealand flag, which had the same layout of a blue corner with red-and-white stars."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Samoa is a pair of large islands and several small ones in the central South Pacific. Polynesian ancestors settled the islands about 3,000 years ago, and Samoan chiefs and the chiefly system (fa'a samoa) have shaped the country ever since. In the 1800s Britain, Germany and the United States all competed for influence, and in 1899 they agreed to divide the group: Germany took the western islands and the United States took the east. New Zealand occupied the western islands in 1914 and ruled them under a League of Nations mandate. A non-violent independence movement, the Mau, began in the 1920s, and on 1 January 1962 Western Samoa became the first Pacific island country to gain independence.",
+    "moments": [
+      {
+        "year": "c. 1000 BC",
+        "event": "Lapita voyagers reach the Samoan islands, part of the spread of Polynesian settlement."
+      },
+      {
+        "year": "1899",
+        "event": "Britain, Germany and the United States agree to divide Samoa; Germany takes the western islands."
+      },
+      {
+        "year": "1920",
+        "event": "New Zealand becomes administrator of Western Samoa under a League of Nations mandate."
+      },
+      {
+        "year": "1926–29",
+        "event": "The peaceful Mau movement campaigns against foreign rule; some of its leaders are exiled."
+      },
+      {
+        "year": "1962",
+        "event": "Western Samoa becomes independent on 1 January, and is renamed simply Samoa in 1997."
+      }
+    ]
+  },
+  "capital_note": "Apia sits on the north coast of Upolu, the smaller of the two main islands, and faces the sea on which the country's ships and trade depend. It has been the centre of government since colonial times.",
+  "trivia": [
+    "Samoa was the first Pacific island country to become independent in the 20th century, on 1 January 1962.",
+    "Samoan society is organised around the fa'a samoa, with village councils and matai, or titled chiefs.",
+    "About 80 per cent of Samoans live in villages and follow traditional customs, such as the ava ceremony.",
+    "The fifth star on the flag is the small, faint star Epsilon Crucis in the Southern Cross.",
+    "Mount Silisili on Savai'i is the highest point of the country at about 1,858 metres.",
+    "Samoa consists of two main islands, Upolu and Savai'i, plus several smaller islands and islets."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Samoa",
+    "https://en.wikipedia.org/wiki/Samoa",
+    "https://en.wikipedia.org/wiki/Apia"
+  ]
+}
