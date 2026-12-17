@@ -1,0 +1,111 @@
+{
+  "cca3": "SSD",
+  "flag_story": {
+    "summary": "South Sudan's flag has black, red and green horizontal stripes separated by thin white lines, with a light blue triangle at the flagpole holding a gold star. The design was used by the autonomous southern government from 2005 and became the national flag when South Sudan became independent on 9 July 2011.",
+    "timeline": [
+      {
+        "year": "1899–1956",
+        "title": "Anglo-Egyptian Sudan",
+        "image": "idx:2",
+        "story": "From 1899 Britain and Egypt ruled Sudan together. The flag of the joint government was really two flags side by side in the corner, the Egyptian green flag with its crescent and the British Union Jack, and it flew over the south as well as the north."
+      },
+      {
+        "year": "1956–1970",
+        "title": "Independent Sudan's first flag",
+        "image": "idx:16",
+        "story": "Sudan became independent on 1 January 1956 with one government in Khartoum ruling both north and south. Its flag was a plain horizontal tricolour of blue, yellow and green, with no emblem and no link to the old colonial flags."
+      },
+      {
+        "year": "1970–2011",
+        "title": "Sudan's red, white and black flag",
+        "image": "idx:22",
+        "story": "After the 1969 coup led by Colonel Gaafar Nimeiry, Sudan adopted a new flag in 1970: red, white and black stripes with a green triangle at the flagpole. This was the official flag in the south too, even during the years of civil war between Khartoum and the southern movements."
+      },
+      {
+        "year": "1983–2005",
+        "title": "The flag of the SPLA",
+        "image": "idx:18",
+        "story": "When the Sudan People's Liberation Army (SPLA) was formed in 1983 to fight for southern rights, it carried its own flag: black, red and green stripes divided by white, with a light blue triangle and a red star. The star later became gold, and this design is the direct parent of today's national flag."
+      },
+      {
+        "year": "2005–2011",
+        "title": "Southern Sudan self-government",
+        "image": "idx:13",
+        "story": "The 2005 Comprehensive Peace Agreement ended the second civil war and created an autonomous Government of Southern Sudan. Its flag kept the SPLA stripes and blue triangle but used a gold star, and it was flown across the south while preparations were made for a vote on independence."
+      },
+      {
+        "year": "2011",
+        "title": "The flag today",
+        "image": "current",
+        "story": "On 9 July 2011 South Sudan became independent and raised the same design as its national flag. In 2023 the government ordered that only the version with a sky blue triangle and an upright star should be printed, and other versions were banned."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours echo the flags of Sudan and Kenya and the pan-African colours, but the government gives each one a meaning tied to the new country.",
+      "elements": [
+        {
+          "part": "Black",
+          "meaning": "The top stripe, standing for the people of South Sudan."
+        },
+        {
+          "part": "Red",
+          "meaning": "The middle stripe, standing for the blood shed in the long struggle for independence."
+        },
+        {
+          "part": "Green",
+          "meaning": "The bottom stripe, standing for agriculture, natural wealth, land and progress."
+        },
+        {
+          "part": "White lines",
+          "meaning": "Thin white stripes separate the main colours and stand for peace."
+        },
+        {
+          "part": "Blue triangle",
+          "meaning": "The triangle at the flagpole, standing for the waters of the Nile, the source of life."
+        },
+        {
+          "part": "Gold star",
+          "meaning": "The star in the triangle, standing for the unity of the country's states, and for hope and determination."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Dinka, Nuer, Shilluk and Azande peoples lived in the south for centuries as herders, farmers and fishers. In 1899 Britain and Egypt agreed to rule Sudan together, and the south was administered as part of one territory, though far less developed than the north. Sudan became independent in 1956. Southern demands for power led to a long civil war, ended in 1972 by a deal giving the south self-government; that deal was cancelled in 1983, and the SPLA fought a second war until the 2005 peace agreement. In January 2011 about 99% of southern voters chose independence, which came on 9 July 2011. Fighting between southern factions in 2013 led to another civil war, ended by a peace deal in 2018.",
+    "moments": [
+      {
+        "year": "1899",
+        "event": "Britain and Egypt create the Anglo-Egyptian Sudan, ruling the territory jointly."
+      },
+      {
+        "year": "1956",
+        "event": "Sudan becomes independent on 1 January, with north and south under one government."
+      },
+      {
+        "year": "1972",
+        "event": "The Addis Ababa Agreement ends the first civil war and gives the south its own assembly and government."
+      },
+      {
+        "year": "2005",
+        "event": "The Comprehensive Peace Agreement ends the second civil war and sets up an autonomous Government of Southern Sudan."
+      },
+      {
+        "year": "2011",
+        "event": "After a referendum in which about 99% voted for secession, South Sudan becomes independent on 9 July."
+      }
+    ]
+  },
+  "capital_note": "Juba sits on the west bank of the White Nile, called the Bahr al-Jabal here, in the south of the country. It grew from a trading and garrison town and became the seat of the southern government in 2005, then the national capital in 2011.",
+  "trivia": [
+    "South Sudan became the world's youngest country on 9 July 2011, after a referendum in which about 99% of voters chose independence.",
+    "The Sudd, where the White Nile spreads into a maze of channels and floating grass, is one of the largest wetlands in the world. Its name comes from an Arabic word meaning 'blockage'.",
+    "South Sudan has more than 60 ethnic groups and over 60 languages. English is the official language, though Juba Arabic is widely spoken in the capital.",
+    "The black, red and green stripes of the flag follow the same layout as the flag of Kenya, while the blue triangle and star come from the SPLA's wartime flag.",
+    "In 2023 the government ruled that only the flag version with a sky blue triangle and an upright star may be printed, making other versions illegal to distribute."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_South_Sudan",
+    "https://en.wikipedia.org/wiki/South_Sudan",
+    "https://en.wikipedia.org/wiki/History_of_South_Sudan"
+  ]
+}

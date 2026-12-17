@@ -1,0 +1,85 @@
+{
+  "cca3": "TUR",
+  "flag_story": {
+    "summary": "Türkiye's flag is a white crescent and a white star on a red field. The design comes from the flag of the Ottoman Empire, which adopted it in 1844. The new republic kept it in 1923, and the exact shapes were fixed by law in 1936.",
+    "timeline": [
+      {
+        "year": "1844",
+        "title": "The Ottoman red flag",
+        "image": "idx:4",
+        "story": "Ottoman ships had used red flags with a crescent for centuries, and from the late 1700s a star appeared beside the crescent. In 1844 the empire standardized the flag as a white crescent and a white five-pointed star on red, the design that has been used ever since."
+      },
+      {
+        "year": "1923",
+        "title": "The republic keeps the flag",
+        "image": "idx:4",
+        "story": "After the First World War the Ottoman Empire collapsed. Mustafa Kemal Atatürk led a war of independence and on 29 October 1923 proclaimed the Republic of Türkiye. The new state kept the Ottoman flag of the old empire as its own."
+      },
+      {
+        "year": "1936",
+        "title": "The flag used today",
+        "image": "current",
+        "story": "Until 1936 there were no exact rules about the size of the crescent and star. The Turkish Flag Law of 29 May 1936 fixed the measurements, the shape of the crescent and the exact shade of red, and the flag has been made by those rules ever since."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is simple, and Turks call it al bayrak, 'the red flag':",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "A colour linked to the Ottoman state for centuries; today it is often explained as the colour of the blood of those who died for the country."
+        },
+        {
+          "part": "White crescent",
+          "meaning": "One of the oldest symbols of Islam, and of the Ottoman Empire in particular. A crescent was the emblem of the city of Constantinople."
+        },
+        {
+          "part": "White star",
+          "meaning": "A five-pointed star, which in some readings stands for the independence and the unity of the Turkish nation."
+        },
+        {
+          "part": "The flag's rules",
+          "meaning": "The law sets the exact geometry: the crescent's outer and inner circles, and the star's distance from them, so that every official flag is identical."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Türkiye is the modern Turkish state that grew out of the Ottoman Empire. Anatolia has been home to the Hittites, the Trojans and the Byzantines, and after the battle of Manzikert in 1071 Turkic peoples settled there. The Ottoman state began around 1299 and in 1453 conquered Constantinople, which became Istanbul and the capital of an empire that stretched across three continents. After the First World War the empire collapsed; Mustafa Kemal Atatürk led a war of independence and on 29 October 1923 founded the Turkish Republic, moving the capital to Ankara and making sweeping reforms. Türkiye joined NATO in 1952. In 2022 it asked the world to use the Turkish name Türkiye instead of Turkey.",
+    "moments": [
+      {
+        "year": "1071",
+        "event": "The Seljuks defeat the Byzantines at Manzikert, opening Anatolia to Turkic settlement."
+      },
+      {
+        "year": "1453",
+        "event": "Sultan Mehmed II captures Constantinople, ending the Byzantine Empire and making the city the Ottoman capital."
+      },
+      {
+        "year": "1923",
+        "event": "On 29 October the Grand National Assembly proclaims the Republic of Türkiye, with Atatürk as its first president."
+      },
+      {
+        "year": "1952",
+        "event": "Türkiye joins NATO, the western military alliance, and becomes a link between Europe and the Middle East."
+      },
+      {
+        "year": "2022",
+        "event": "The country asks the United Nations to use the spelling Türkiye rather than Turkey."
+      }
+    ]
+  },
+  "capital_note": "Ankara sits on the Anatolian plateau in the centre of the country, about 900 metres above sea level. It was a small town known in ancient times as Ancyra until Atatürk made it the capital in 1923, replacing Istanbul.",
+  "trivia": [
+    "Istanbul is the only major city in the world built on two continents: the Bosporus strait splits it between Europe and Asia, and a bridge connects the two halves.",
+    "The ancient city of Troy, famous from Homer's Iliad, lies in north-western Türkiye near the Dardanelles strait.",
+    "Mount Ararat, 5,137 metres high, is the highest mountain in Türkiye and, according to the Bible, the peak where Noah's Ark came to rest.",
+    "Tulips were cultivated in the Ottoman Empire and taken to the Netherlands in the 1500s, where they became a national obsession.",
+    "Türkiye was where two of the Seven Wonders of the ancient world stood: the Temple of Artemis at Ephesus and the Mausoleum at Halicarnassus."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Turkey",
+    "https://en.wikipedia.org/wiki/Turkey",
+    "https://en.wikipedia.org/wiki/History_of_Turkey"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "cca3": "SRB",
+  "flag_story": {
+    "summary": "Serbia's flag is a red-blue-white tricolour with the coat of arms set towards the flagpole. The tricolour has been used since 1839, when Serbia was still an autonomous Ottoman province. It has lost and regained its coat of arms and spent the communist years with a red star.",
+    "timeline": [
+      {
+        "year": "1839",
+        "title": "The Ottoman sultan allows a flag",
+        "image": "idx:8",
+        "story": "Serbia had risen against Ottoman rule in 1804 and won autonomy in 1830. A decree from the sultan in January 1839 allowed the principality a flag: red above, blue in the middle and white below, with the Serbian coat of arms and four six-pointed stars in the corner to show Ottoman overlordship."
+      },
+      {
+        "year": "1882",
+        "title": "A kingdom and a royal coat of arms",
+        "image": "idx:10",
+        "story": "After independence was recognised at the Congress of Berlin in 1878 the four stars were dropped. When Serbia became a kingdom in 1882, the principality's arms were replaced by a crowned royal coat of arms, and Serbia began to use two flags: a state flag with the arms and a plain civil flag."
+      },
+      {
+        "year": "1945–1992",
+        "title": "A red star for socialist Serbia",
+        "image": "idx:6",
+        "story": "After the Second World War Serbia became one of six republics of socialist Yugoslavia. Every republic flag had to include a red star, so the tricolour carried a large five-pointed star in the middle instead of the royal coat of arms."
+      },
+      {
+        "year": "1992",
+        "title": "The star is removed",
+        "image": "idx:11",
+        "story": "As Yugoslavia broke up, Serbia's 1992 referendum asked voters whether to keep the star. A majority of those who voted were against it, but the turnout did not reach the threshold set by the constitution; parliament removed the star anyway, leaving a plain tricolour."
+      },
+      {
+        "year": "2004",
+        "title": "The coat of arms returns",
+        "image": "idx:12",
+        "story": "In 2004 the National Assembly recommended bringing back the coat of arms: a white double-headed eagle with a red shield and the Serbian cross. The state flag carried the arms near the hoist, while the civil flag stayed a plain red-blue-white tricolour."
+      },
+      {
+        "year": "2010",
+        "title": "Redrawn and standardised",
+        "image": "current",
+        "story": "A law on national symbols in 2009 made the 2004 design official, and in 2010 the flag was standardised and the coat of arms redrawn. The constitution of 2006, adopted after Montenegro left the union, names this flag as the flag of the Republic of Serbia."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours are a traditional Slavic combination, and the coat of arms carries one of the oldest Christian symbols in Europe.",
+      "elements": [
+        {
+          "part": "Red, blue and white",
+          "meaning": "The pan-Slavic colours used by many Slavic nations in the 1800s. They were first recorded in Serbia in a 1281 inventory that mentions a flag of red and blue cloth."
+        },
+        {
+          "part": "Double-headed eagle",
+          "meaning": "A white eagle with two heads, a symbol taken from the Byzantine Empire and used by medieval Serbian rulers. Its two heads look towards the past and the future."
+        },
+        {
+          "part": "Cross and firesteels",
+          "meaning": "The red shield on the eagle's chest shows a white cross with four 'firesteels' (curved shapes) — the Byzantine tetragram, used by Emperor Stefan Dušan in the 1300s."
+        },
+        {
+          "part": "Crown",
+          "meaning": "Sits above the eagle's head, recalling the medieval Kingdom of Serbia and the crown of the Nemanjić dynasty."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Medieval Serbia became a kingdom in 1217 and an empire under Stefan Dušan in 1346, but was beaten by the Ottoman Empire at the Battle of Kosovo in 1389. During the 1800s Serbs rose against Ottoman rule, first in 1804 and again in 1815, and in 1830 they won an autonomous principality within the Ottoman Empire. Full independence was recognised at the Congress of Berlin in 1878, and Serbia became a kingdom in 1882. After the First World War it joined with other South Slav lands to form Yugoslavia. In 1992 Serbia formed a union with Montenegro, which lasted until 2006. In 2008 Kosovo declared independence, a status not recognised by many countries including Serbia.",
+    "moments": [
+      {
+        "year": "1217",
+        "event": "Stefan Nemanjić is crowned, and Serbia becomes a kingdom."
+      },
+      {
+        "year": "1804",
+        "event": "The First Serbian Uprising begins the long struggle to end Ottoman rule."
+      },
+      {
+        "year": "1878",
+        "event": "The Congress of Berlin recognises Serbia as a fully independent state."
+      },
+      {
+        "year": "1918",
+        "event": "Serbia joins other South Slav lands in the new Kingdom of Serbs, Croats and Slovenes."
+      },
+      {
+        "year": "2006",
+        "event": "Montenegro votes to leave the union, and Serbia becomes an independent republic again."
+      }
+    ]
+  },
+  "capital_note": "Belgrade lies in the north of the country where the Sava river meets the Danube. Its fortress, Kalemegdan, has been fought over for centuries, and the city has been settled since prehistoric times. It became the capital of Yugoslavia in 1918 and of an independent Serbia again in 2006.",
+  "trivia": [
+    "Belgrade is one of the oldest continuously inhabited cities in Europe: its first settlement, Vinča, dates back more than 7,000 years.",
+    "The Danube flows through Serbia for about 590 km, passing the Iron Gates gorge on the border with Romania.",
+    "Nikola Tesla, the inventor of the alternating-current motor, was born in 1856 to a Serbian family in Smiljan, then part of the Austrian Empire.",
+    "Serbian is written in both the Cyrillic and Latin alphabets, and the constitution names Cyrillic as the official script.",
+    "Serbia is landlocked, though it has river ports on the Danube that link it to the Black Sea.",
+    "The rock formations of Đavolja Varoš (Devil's Town) in southern Serbia, with their strange towers and spires, are protected as a natural monument."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Serbia",
+    "https://en.wikipedia.org/wiki/Serbia"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "cca3": "STP",
+  "flag_story": {
+    "summary": "São Tomé and Príncipe's flag has green, yellow and green horizontal bands, a red triangle at the flagpole and two black stars in the yellow band, one for each island. It was adopted at independence on 12 July 1975 and is a slightly altered version of the flag of the movement that won independence.",
+    "timeline": [
+      {
+        "year": "1480s–1975",
+        "title": "Four centuries under the Portuguese flag",
+        "image": "idx:14",
+        "story": "Portugal settled the two uninhabited islands in the late 1400s and ruled them for nearly 500 years, first as a sugar and slave-trade base and later as cocoa plantations. Portugal's flag flew over the islands until independence in 1975, although the green-and-red design used today dates only from 1911."
+      },
+      {
+        "year": "1974",
+        "title": "Eight designs considered",
+        "image": "idx:5",
+        "story": "After Portugal's 1974 Carnation Revolution, the new government recognised the MLSTP independence movement and began planning for independence. Eight flag designs were put forward, all using the pan-African colours; this red-triangle version was one of them, but another design was chosen."
+      },
+      {
+        "year": "1975",
+        "title": "The flag of independence",
+        "image": "current",
+        "story": "The flag adopted on 12 July 1975 was designed by Manuel Pinto da Costa, who became the first president. It is nearly the same as the MLSTP's own flag, with two black stars for the islands of São Tomé and Príncipe and a red triangle for equality and the independence struggle."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag uses pan-African colours and one star for each of the country's two islands. Different sources give slightly different meanings for some colours.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "The top and bottom bands, standing for the islands' lush tropical vegetation, and for the independence movement."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "The wide middle band, standing for the tropical sun. Some sources say it also stands for cocoa, once the country's main export."
+        },
+        {
+          "part": "Red triangle",
+          "meaning": "The triangle at the flagpole, standing for equality and for the struggle that brought independence."
+        },
+        {
+          "part": "Two black stars",
+          "meaning": "One star for each of the two islands, São Tomé and Príncipe, standing also for their African population."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The two islands were uninhabited when Portuguese navigators reached them in the 1470s. Portugal brought enslaved Africans to grow sugar, and in the 1500s São Tomé became one of the world's largest sugar producers and a staging point for the Atlantic slave trade. After sugar declined, cocoa and coffee plantations took over, and by 1900 the islands were among the world's biggest cocoa exporters. In 1953 the Batepá massacre turned many islanders against colonial rule. The MLSTP, founded in 1960, led the campaign for independence, which Portugal agreed to after its 1974 revolution. Independence came on 12 July 1975. The MLSTP then ruled alone until 1990, and multi-party elections came in 1991.",
+    "moments": [
+      {
+        "year": "1493",
+        "event": "Portuguese settlers bring enslaved Africans to São Tomé and begin sugar plantations, founding the first such plantation economy of the tropical Atlantic."
+      },
+      {
+        "year": "1953",
+        "event": "The Batepá massacre, in which colonial forces kill protesters and villagers, becomes a turning point in the independence struggle."
+      },
+      {
+        "year": "1974",
+        "event": "Portugal's Carnation Revolution ends colonial rule, and the new government agrees to independence and recognises the MLSTP."
+      },
+      {
+        "year": "1975",
+        "event": "São Tomé and Príncipe becomes independent on 12 July, with Manuel Pinto da Costa as president."
+      },
+      {
+        "year": "1991",
+        "event": "The first multi-party elections end one-party rule and begin a long period of democratic government."
+      }
+    ]
+  },
+  "capital_note": "São Tomé, the capital, sits on the north-east coast of São Tomé island, on a bay facing the Gulf of Guinea. It grew around a Portuguese fort and cathedral from the 1500s and today is by far the country's largest town.",
+  "trivia": [
+    "São Tomé and Príncipe is Africa's second-smallest country by area, after Seychelles.",
+    "In the early 1900s the islands were the world's largest exporter of cocoa, and the countryside is still dotted with old plantation estates called roças.",
+    "Pico Cão Grande, a sharp volcanic rock tower rising more than 300 metres above the rainforest, is the country's best-known landmark for climbers.",
+    "The islands lie in the Gulf of Guinea, almost on the equator and about 240 km off the coast of Gabon.",
+    "The flag's designer, Manuel Pinto da Costa, went on to serve as the country's first president from 1975 to 1991.",
+    "The islands were uninhabited before the Portuguese arrived; their plants and birds evolved in isolation, and several species are found nowhere else."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "https://en.wikipedia.org/wiki/History_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe"
+  ]
+}

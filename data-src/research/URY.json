@@ -1,0 +1,110 @@
+{
+  "cca3": "URY",
+  "flag_story": {
+    "summary": "Uruguay's flag has nine white and blue stripes and a golden sun in the corner. It was created in 1828, the year the country won its independence, and its stripes imitate the flag of the United States.",
+    "timeline": [
+      {
+        "year": "1815",
+        "title": "Artigas's flag of the Free Peoples",
+        "image": "idx:3",
+        "story": "José Gervasio Artigas led the struggle against Spanish rule on the eastern bank of the Uruguay River. He took the blue-and-white of the Argentine flag and added a red diagonal band for his federalist cause, the political idea that provinces should govern themselves."
+      },
+      {
+        "year": "1821–1828",
+        "title": "A province of Brazil",
+        "image": "idx:8",
+        "story": "Brazil invaded in 1816 and in 1821 annexed the region as the Cisplatine Province. Its flag had two green stripes, the royal colour of Portugal, with a Portuguese coat of arms in the middle."
+      },
+      {
+        "year": "1825",
+        "title": "Liberty or death",
+        "image": "idx:9",
+        "story": "On 19 April 1825 a small group of exiles known as the Thirty-Three Orientals landed on Agraciada beach, raised a blue-white-red flag marked 'Libertad o Muerte', and declared independence from Brazil, starting the Cisplatine War."
+      },
+      {
+        "year": "1828",
+        "title": "The first Pabellón Nacional",
+        "image": "idx:5",
+        "story": "With peace agreed in 1828, the provisional governor Joaquín Suárez asked for a new flag. Approved in December 1828, it had nineteen blue and white stripes, one for each of the nine departments then divided among them."
+      },
+      {
+        "year": "1830",
+        "title": "Down to nine stripes",
+        "image": "idx:1",
+        "story": "So many thin stripes made the flag hard to recognise from a distance, so a law of 11 July 1830 reduced them to four blue and five white stripes, with the Sun of May in a white corner. This is still the design today."
+      },
+      {
+        "year": "1839–1851",
+        "title": "Dark blue against light blue",
+        "image": "idx:6",
+        "story": "During the long civil war, the two rival governments each flew the national flag. The National Party of Manuel Oribe used dark blue stripes and the Colorado Party of Fructuoso Rivera light blue, copying the colours of the two sides in Argentina's own civil war."
+      },
+      {
+        "year": "1952",
+        "title": "The sun gets its face",
+        "image": "current",
+        "story": "A decree of 18 February 1952 fixed the Sun of May as a golden face with 16 rays, eight straight and eight wavy. The same decree made two older flags, the Artigas flag and the flag of the Thirty-Three, official national symbols alongside the main flag."
+      }
+    ],
+    "meaning": {
+      "intro": "Uruguay's flag is nicknamed the Pabellón Nacional. Its stripes refer to the country's provinces and to the United States, and its sun to the revolution that began in Buenos Aires in 1810.",
+      "elements": [
+        {
+          "part": "Nine stripes",
+          "meaning": "One for each of the nine original departments (provinces) of the country. The stripes were copied from the flag of the United States."
+        },
+        {
+          "part": "Blue and white",
+          "meaning": "The colours of the Argentine flag, which Artigas's forces had fought under before Uruguay existed."
+        },
+        {
+          "part": "Sun of May",
+          "meaning": "A golden sun with a face and 16 rays, standing for the May Revolution of 1810 in Buenos Aires, which started the independence movement across the region."
+        },
+        {
+          "part": "White corner",
+          "meaning": "The square in the top corner carries the sun; the rest of the flag has no other symbol."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Uruguay lies on the south-east coast of South America, on the eastern bank of the Uruguay River and the northern shore of the Río de la Plata. Spain founded Montevideo in the 1720s, and the region was named the Banda Oriental, the 'eastern bank', in contrast to Buenos Aires on the other side. In 1811 the local leader José Gervasio Artigas began fighting for independence; after a long war the region was taken by Brazil, and in 1825 a group called the Thirty-Three Orientals rebelled against Brazilian rule. With help from Argentina, and pressure from Britain, Uruguay became an independent state in 1828.",
+    "moments": [
+      {
+        "year": "1726",
+        "event": "Spanish settlers found Montevideo, and the region becomes the Banda Oriental of the Viceroyalty of the Río de la Plata."
+      },
+      {
+        "year": "1811",
+        "event": "José Gervasio Artigas begins the fight for independence from Spain."
+      },
+      {
+        "year": "1825",
+        "event": "The Thirty-Three Orientals land at Agraciada beach and declare independence from Brazil, starting the Cisplatine War."
+      },
+      {
+        "year": "1828",
+        "event": "The Preliminary Peace Convention recognises Uruguay as an independent state; its constitution follows in 1830."
+      },
+      {
+        "year": "1903–1915",
+        "event": "President José Batlle y Ordóñez introduces wide social reforms that make Uruguay one of the most progressive states in the Americas."
+      }
+    ]
+  },
+  "capital_note": "Montevideo sits on the southern coast, on the north bank of the wide Río de la Plata estuary, directly across the water from Argentina. It is by far the largest city in the country and is home to about half of Uruguay's people.",
+  "trivia": [
+    "Uruguay hosted and won the first men's football World Cup in 1930.",
+    "The country's name probably comes from a Guaraní phrase meaning 'river of painted birds'.",
+    "Uruguay gets about 90 per cent of its electricity from renewable sources, mainly wind and water.",
+    "In 2013 Uruguay became the first country in the world to legalise the sale and growing of cannabis.",
+    "Uruguay is the second-smallest country in South America by area, after Suriname.",
+    "Uruguay has more cattle than people, roughly three or four head for each of its 3.4 million inhabitants."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Uruguay",
+    "https://en.wikipedia.org/wiki/Uruguay",
+    "https://en.wikipedia.org/wiki/Montevideo"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "cca3": "SOM",
+  "flag_story": {
+    "summary": "Somalia's flag is a light blue field with a single white five-pointed star in the middle. It was chosen in 1954 while the country was still a UN trust territory, and its blue was a tribute to the United Nations.",
+    "timeline": [
+      {
+        "year": "1415–1577",
+        "title": "The Adal Sultanate",
+        "image": "idx:2",
+        "story": "In the Middle Ages the coast of the Horn of Africa was part of the Adal Sultanate, a Muslim trading state with links to Arabia. Its banner is shown as a white field bearing three red crescents, and is counted among the early flags of the region."
+      },
+      {
+        "year": "1903",
+        "title": "British Somaliland",
+        "image": "idx:3",
+        "story": "In the 1880s Britain, Italy and France divided the Somali coast between them. British Somaliland, in the north, received its own blue ensign in 1903 with a badge showing a kudu, an antelope that lives in the hills."
+      },
+      {
+        "year": "1950",
+        "title": "A new badge",
+        "image": "idx:4",
+        "story": "After the Second World War Italy gave up its colonies, and Somalia was placed under British military care before becoming a UN trust territory run by Italy. In 1950 British Somaliland got a new badge with a shield and crown."
+      },
+      {
+        "year": "1952",
+        "title": "Another badge",
+        "image": "idx:5",
+        "story": "In 1952 the protectorate's badge was redesigned once more, and this flag flew over British Somaliland until it became independent in 1960."
+      },
+      {
+        "year": "1954",
+        "title": "The flag today",
+        "image": "current",
+        "story": "In the UN trust territory, the Somali Youth League asked for a national flag. On 12 October 1954 the council approved a design by Mohamed Awale Liban: a white star on light blue, taken from the colours of the United Nations. It has been the national flag since the union of 1 July 1960."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag was designed as a symbol for all Somali people, wherever they live in the Horn of Africa.",
+      "elements": [
+        {
+          "part": "Light blue",
+          "meaning": "Chosen in tribute to the United Nations, which oversaw the country's transition to independence. It also stands for the sky and the sea."
+        },
+        {
+          "part": "White star",
+          "meaning": "The five points stand for the five regions where Somalis form the main population: Somalia itself, Somaliland, Djibouti, the Somali region of Ethiopia and north-eastern Kenya."
+        },
+        {
+          "part": "Plain field",
+          "meaning": "The flag has no other stripes or emblems, which makes it one of the simplest national flags in the world."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "For centuries the Horn of Africa was home to Somali sultanates such as the Ajuran and the Majeerteen. In the late 1800s Britain, Italy and France divided the Somali coast between them, while Ethiopia ruled the inland plateau. British Somaliland and Italian Somaliland became independent in June and July 1960 and joined together on 1 July 1960 as the Somali Republic. In 1969 the army took power under Siad Barre, who ruled until 1991, when his government collapsed in civil war. A federal parliament was set up in 2012, while Somaliland in the north has run its own government since 1991 without international recognition.",
+    "moments": [
+      {
+        "year": "1884–1889",
+        "event": "Britain, Italy and France set up protectorates and colonies along the Somali coast."
+      },
+      {
+        "year": "1960",
+        "event": "British and Italian Somaliland become independent and unite on 1 July."
+      },
+      {
+        "year": "1969",
+        "event": "The army seizes power under Siad Barre, who rules for over twenty years."
+      },
+      {
+        "year": "1991",
+        "event": "The government collapses in civil war; Somaliland declares independence in the north."
+      },
+      {
+        "year": "2012",
+        "event": "A new federal parliament and president are chosen under a new constitution."
+      }
+    ]
+  },
+  "capital_note": "Mogadishu lies on the Indian Ocean coast in the south of the country. It has been a trading city since around the 10th century and was the centre of the Sultanate of Mogadishu.",
+  "trivia": [
+    "Somalia has the longest mainland coastline in Africa, about 3,300 km long.",
+    "Nearly everyone in Somalia speaks Somali, which makes it one of the most linguistically uniform countries in Africa.",
+    "Somalia has one of the largest camel herds in the world; camels are used for milk, meat and transport.",
+    "Frankincense and myrrh, the tree resins burnt as incense, grow in the dry hills of northern Somalia.",
+    "Somalia is the easternmost country in mainland Africa: its coast reaches Ras Hafun, the horn's most easterly point."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Somalia",
+    "https://en.wikipedia.org/wiki/Somalia",
+    "https://en.wikipedia.org/wiki/History_of_Somalia"
+  ]
+}

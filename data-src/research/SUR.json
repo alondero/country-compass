@@ -1,0 +1,90 @@
+{
+  "cca3": "SUR",
+  "flag_story": {
+    "summary": "Suriname's flag was chosen in a national competition for independence in 1975: green, white and red bands with a yellow star in the middle. It replaced a 1959 design of five coloured stars that critics said divided the country by ethnic group.",
+    "timeline": [
+      {
+        "year": "1815–1959",
+        "title": "The Dutch tricolour",
+        "image": "idx:6",
+        "story": "For more than a century Suriname was a Dutch colony and flew the red-white-blue flag of the Netherlands. A version with the colony's coat of arms was discussed but never actually used, because colonies were not meant to have flags of their own."
+      },
+      {
+        "year": "1959",
+        "title": "Five stars on white",
+        "image": "idx:3",
+        "story": "After the Netherlands gave Suriname self-government in 1954, the colony needed its own symbols. The flag adopted in 1959, designed by Noni Lichtveld, showed five coloured stars linked by a black oval for the country's African, Indian, Javanese and Chinese, Amerindian and European communities."
+      },
+      {
+        "year": "1975",
+        "title": "The star of unity",
+        "image": "current",
+        "story": "Many people thought the five stars put too much emphasis on ethnic differences, so the flag was dropped in 1975 for independence. A national competition was won by the art teacher Jack Pinas, and Parliament adopted his green, white, red and yellow flag on 25 November 1975."
+      }
+    ],
+    "meaning": {
+      "intro": "The 1975 flag uses the country's main colours to describe the land and the people's hopes for independence rather than its separate ethnic groups.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "The fertility of the country's farmland and its vast forests."
+        },
+        {
+          "part": "White",
+          "meaning": "Freedom and justice, chosen to mark the new country's independence."
+        },
+        {
+          "part": "Red",
+          "meaning": "Progress and hope for the future."
+        },
+        {
+          "part": "Yellow star",
+          "meaning": "The unity of the people, their sacrifices for independence and a golden future."
+        },
+        {
+          "part": "Five bands",
+          "meaning": "The wide red stripe is twice the width of each green one, so the star sits in the middle of a red field."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Suriname lies on the north-east coast of South America between Guyana and French Guiana. Indigenous peoples lived there first, and from 1650 the English ran a small colony, which the Dutch took over in 1667 in exchange for New Amsterdam, the town later called New York. Dutch planters built sugar and coffee estates worked by enslaved Africans; after slavery was abolished in 1863 the colony brought indentured labourers from India, Java and China. Suriname gained self-government in 1954 and full independence from the Netherlands on 25 November 1975.",
+    "moments": [
+      {
+        "year": "1667",
+        "event": "The Treaty of Breda exchanges Suriname for New Amsterdam, and the Dutch take over the colony."
+      },
+      {
+        "year": "1863",
+        "event": "The Netherlands abolishes slavery in its colonies; indentured workers begin arriving from India and Java."
+      },
+      {
+        "year": "1954",
+        "event": "The Charter for the Kingdom of the Netherlands gives Suriname self-government."
+      },
+      {
+        "year": "1975",
+        "event": "Suriname becomes independent on 25 November, choosing its own flag, coat of arms and anthem."
+      },
+      {
+        "year": "1980–91",
+        "event": "A coup in 1980 brings Desi Bouterse to power; democratic elections return in 1987 and civilian rule in 1991."
+      }
+    ]
+  },
+  "capital_note": "Paramaribo sits on the west bank of the Suriname River about 15 km from the Atlantic coast. Nearly half the country's people live in and around the capital; the rest of the country is mostly rainforest.",
+  "trivia": [
+    "Suriname is the smallest sovereign country in South America by area.",
+    "It is the only country in South America where Dutch is the official language.",
+    "About 90 per cent of Suriname is covered by rainforest, one of the highest shares of any country.",
+    "The historic inner city of Paramaribo has been a UNESCO World Heritage Site since 2002.",
+    "The country is named after the Suriname River; its name may come from an Indigenous tribal name, Surinen.",
+    "Suriname's 1959 flag was replaced after only 16 years because people said it made ethnic differences look too important."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Suriname",
+    "https://en.wikipedia.org/wiki/Suriname",
+    "https://en.wikipedia.org/wiki/Paramaribo"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "cca3": "TKM",
+  "flag_story": {
+    "summary": "Turkmenistan's flag is green, with a red strip of five carpet patterns beside the flagpole, a white crescent and five stars. It was adopted in 1992 after independence from the Soviet Union, and has been altered twice since, in 1997 and 2001.",
+    "timeline": [
+      {
+        "year": "1926–1937",
+        "title": "First flag of the Turkmen SSR",
+        "image": "idx:7",
+        "story": "The Turkmen Soviet Socialist Republic was created in 1924. Its first flag, set out in the republic's constitution of 1926, was plain red with a gold hammer, sickle and star — the standard design for Soviet republics of that period."
+      },
+      {
+        "year": "1937–1940",
+        "title": "Letters in the corner",
+        "image": "idx:8",
+        "story": "A new Soviet constitution in 1937 gave the Turkmen flag letters in its upper corner spelling out the republic's name in the Latin alphabet, which Soviet Central Asia had adopted in the 1920s."
+      },
+      {
+        "year": "1940–1953",
+        "title": "Cyrillic lettering",
+        "image": "idx:9",
+        "story": "In 1940 the Soviet authorities moved Central Asian languages from Latin to Cyrillic letters, and the flag's inscription changed to match, now reading TSSR in Cyrillic. For most Soviet citizens this was the flag they knew."
+      },
+      {
+        "year": "1953–1974",
+        "title": "Red, with two blue stripes",
+        "image": "idx:10",
+        "story": "In 1953 the flag was redesigned to show a red field with two blue horizontal bars. Blue stood for the Caspian Sea and the rivers of the Karakum, and the hammer, sickle and star sat in the corner."
+      },
+      {
+        "year": "1974–1991",
+        "title": "The symbols move to the pole",
+        "image": "idx:11",
+        "story": "In 1974 the flag was changed again, moving the hammer and sickle into a band along the flagpole. This version was still flying in 1991 when Turkmenistan became independent on 27 October, and for a few months afterwards."
+      },
+      {
+        "year": "1992",
+        "title": "A carpet for the flag",
+        "image": "idx:4",
+        "story": "President Saparmurat Niyazov ordered new national symbols after independence. Parliament chose a design in February and raised the flag for the first time on 21 March 1992, the Turkmen new year: green with a red strip of five carpet designs, a crescent and five stars."
+      },
+      {
+        "year": "1997–2001",
+        "title": "Olive branches are added",
+        "image": "idx:5",
+        "story": "In 1997 the flag was amended to add two crossed olive branches at the foot of the red carpet strip, a symbol of peace that also appears on the United Nations flag. The change was made by the country's parliament at the request of the president."
+      },
+      {
+        "year": "2001",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The last change came on 24 January 2001, when the flag's proportions were altered to 2:3 and the shapes of the crescent, stars and carpet patterns were tidied up. The flag has stayed the same since, and State Flag Day is celebrated on 18 May."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag uses colours and patterns of the Turkmen people: the desert, the carpet woven by nomads, Islam and the five regions of the modern state.",
+      "elements": [
+        {
+          "part": "Green field",
+          "meaning": "Life, land, grass and prosperity, and the green banners that Turkmen tribes are said to have carried in the past."
+        },
+        {
+          "part": "Red carpet strip",
+          "meaning": "Five traditional carpet designs, called guls, one for each of the great Turkmen tribes: Teke, Yomut, Saryk, Chowdur and Ersari."
+        },
+        {
+          "part": "Crescent",
+          "meaning": "The crescent of Islam, and in some explanations the clear sky over the Turkmen people."
+        },
+        {
+          "part": "Five stars",
+          "meaning": "The five provinces of Turkmenistan, and the five pillars of Islam. Some early accounts also linked the five points to five states of matter."
+        },
+        {
+          "part": "Olive branches",
+          "meaning": "The two crossed olive branches under the carpet strip are a symbol of peace, taken from the design of the United Nations flag."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Turkmenistan's land was crossed by the Silk Road, and the Turkmen people came to the region as Turkic-speaking horsemen in the 900s and 1000s. They lived in tribes and never formed one state, though the Seljuk Empire grew out of their tribes. The Russian Empire took the region in the 1880s, defeating the Turkmens at Gökdepe in 1881, and the Turkmen Soviet Socialist Republic was created in 1924. Turkmenistan became independent on 27 October 1991. Saparmurat Niyazov then ruled until his death in 2006, building a large cult of his own personality. His successor Gurbanguly Berdimuhamedow and then his son Serdar have kept most power in the hands of one party.",
+    "moments": [
+      {
+        "year": "1881",
+        "event": "Russian troops storm the fortress of Gökdepe; Turkmen resistance to the Russian Empire ends within a few years."
+      },
+      {
+        "year": "1924",
+        "event": "The Turkmen Soviet Socialist Republic is formed as part of the new Soviet Union, with Ashgabat as its capital."
+      },
+      {
+        "year": "1991",
+        "event": "Turkmenistan declares independence on 27 October, days before the Soviet Union dissolves."
+      },
+      {
+        "year": "2006",
+        "event": "President Saparmurat Niyazov, who had ruled since 1985, dies; Gurbanguly Berdimuhamedow takes over."
+      },
+      {
+        "year": "2022",
+        "event": "Serdar Berdimuhamedow becomes president, succeeding his father, at the age of 40."
+      }
+    ]
+  },
+  "capital_note": "Ashgabat lies in the south of the country, in a strip of land between the Karakum Desert and the mountains on the border with Iran. The city was rebuilt after an earthquake in 1948 and is known for its white marble buildings.",
+  "trivia": [
+    "Most of Turkmenistan is desert: the Karakum covers roughly 70% of the country, and the people live mainly along the rivers and near the southern mountains.",
+    "The Darvaza crater in the Karakum is a gas field that collapsed in 1971 and was set alight to burn off the gas. It has been burning ever since.",
+    "Ashgabat holds a Guinness record for the highest number of white marble-clad buildings in one city; almost every new government building is faced in white stone.",
+    "Turkmenistan is an officially neutral country: the United Nations recognised its permanent neutrality in 1995, and it is not a member of any military alliance.",
+    "The country has the world's fifth-largest natural-gas reserves, and gas exports pay for most of its government spending.",
+    "Turkmen carpet weaving is on the UNESCO list of intangible cultural heritage, and one of the great carpet designs, the Teke gol, is on the national flag."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Turkmenistan",
+    "https://en.wikipedia.org/wiki/Turkmenistan",
+    "https://en.wikipedia.org/wiki/History_of_Turkmenistan"
+  ]
+}

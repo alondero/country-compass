@@ -1,0 +1,96 @@
+{
+  "cca3": "VCT",
+  "flag_story": {
+    "summary": "Saint Vincent's flag was redesigned only six years after independence. The first version carried the coat of arms on a breadfruit leaf, but the leaf was hard to recognise and costly to print; three green diamonds took its place in 1985.",
+    "timeline": [
+      {
+        "year": "1877",
+        "title": "A badge on the blue ensign",
+        "image": "idx:2",
+        "story": "Saint Vincent became a British crown colony after the Peace of Paris in 1783. In 1877 it was given a badge of its own for the blue ensign: a roundel showing the island's coat of arms, with two women beside an altar and a palm branch."
+      },
+      {
+        "year": "1907",
+        "title": "The badge is redrawn",
+        "image": "idx:3",
+        "story": "In 1907 the badge was changed: the two figures were redrawn with fair hair and the clasped hands on the shield were replaced by an eye. The same badge stayed on Saint Vincent's flag for more than seventy years, through the West Indies Federation and into associated statehood in 1969."
+      },
+      {
+        "year": "1979",
+        "title": "Independence, and a breadfruit leaf",
+        "image": "idx:4",
+        "story": "For independence on 27 October 1979 the island chose a flag designed by Elaine Liverpool: bands of blue, gold and green divided by thin white lines, with the coat of arms on a breadfruit leaf in the middle. The breadfruit had been brought to the Caribbean by Captain Bligh in 1793, so the leaf stood for the island's food and history."
+      },
+      {
+        "year": "1985",
+        "title": "The three diamonds",
+        "image": "current",
+        "story": "The first flag was complicated and expensive to make, and the breadfruit leaf was hard to see from a distance. After the 1984 election the new government asked the Swiss graphic artist Julien van der Wal to modernise it, keeping the colours and their meanings. He replaced the arms with three green diamonds arranged as a V, and the new flag was adopted on 12 October 1985."
+      }
+    ],
+    "meaning": {
+      "intro": "Blue, gold and green in three vertical bands, with three diamonds set in the middle in the shape of a V.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "The sky and the sea around the islands."
+        },
+        {
+          "part": "Gold",
+          "meaning": "The colour of the sand, the sunshine, and the warm spirit of the islanders."
+        },
+        {
+          "part": "Green",
+          "meaning": "The thick vegetation of the islands and the vitality of the people."
+        },
+        {
+          "part": "Three diamonds",
+          "meaning": "A reference to the nicknames Gems of the Antilles and Jewels of the Caribbean. Set low in the centre band, they echo the position of the islands in the Caribbean Sea."
+        },
+        {
+          "part": "The V shape",
+          "meaning": "A subtle nod to the first letter of Vincent, with the lower diamond pointing down."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Christopher Columbus sighted Saint Vincent in 1498 and named it after Saint Vincent of Saragossa. Kalinago people and escaped Africans, who became known as the Garifuna, held the island until the 1700s. Britain and France disputed it, and Britain took full control in 1783 after the Peace of Paris. In 1797 the British deported most of the Garifuna to Central America, and slavery was abolished in 1834. The island joined the West Indies Federation in 1958, became an associated state in 1969 and independent on 27 October 1979. The volcano La Soufrière erupted in April 2021, forcing thousands to leave their homes.",
+    "moments": [
+      {
+        "year": "1498",
+        "event": "Christopher Columbus sights the island on Saint Vincent's Day and names it after the saint."
+      },
+      {
+        "year": "1783",
+        "event": "The Peace of Paris confirms British rule over Saint Vincent."
+      },
+      {
+        "year": "1797",
+        "event": "The British deport about 5,000 Garifuna to Roatán, off Honduras, after the Second Carib War."
+      },
+      {
+        "year": "1979",
+        "event": "Saint Vincent and the Grenadines becomes independent on 27 October."
+      },
+      {
+        "year": "2021",
+        "event": "La Soufrière erupts on 9 April and around 20,000 people are evacuated from the north of the island."
+      }
+    ]
+  },
+  "capital_note": "Kingstown sits on the south-west coast of Saint Vincent, on a bay overlooked by hills. It is the country's main port and largest town, and the Grenadines trail south from it for about 60 km.",
+  "trivia": [
+    "The country is made of one main island and about 30 smaller ones in the Grenadines, including Bequia, Mustique and Union Island.",
+    "La Soufrière, the volcano in the north of Saint Vincent, erupted in April 2021 for the first time since 1979 and covered much of the island in ash.",
+    "Breadfruit was brought to Saint Vincent from Tahiti by Captain William Bligh in 1793, and it is still a staple food.",
+    "The Garifuna, descended from Kalinago people and escaped Africans, were deported by the British in 1797 and settled on the coast of Central America.",
+    "The flag's three diamonds gave it the nickname 'The Gems', after the old name for the island, the Gem of the Antilles.",
+    "Saint Vincent and the Grenadines has only about 110,000 people, and more than a third of them live in and around Kingstown."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Saint_Vincent_and_the_Grenadines",
+    "https://en.wikipedia.org/wiki/History_of_Saint_Vincent_and_the_Grenadines",
+    "https://en.wikipedia.org/wiki/Saint_Vincent_and_the_Grenadines"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "cca3": "SWZ",
+  "flag_story": {
+    "summary": "Eswatini's flag has blue, yellow, crimson, yellow and blue horizontal bands with a black-and-white Nguni shield, two spears and a feathered staff in the centre. Designed by King Sobhuza II and adopted at independence in 1968, it replaced the flags of the old Swazi kingdom and of British rule.",
+    "timeline": [
+      {
+        "year": "c.1890–1894",
+        "title": "An early Swazi royal flag",
+        "image": "idx:6",
+        "story": "In the 1890s the Swazi kingdom used a blue flag with a diagonal pale band, crossed assegais (spears) and an oval shield. It was one of the flags flown by the royal court before colonial rule was firmly established."
+      },
+      {
+        "year": "1894–1902",
+        "title": "The Swaziland flag under the Boer republic",
+        "image": "idx:5",
+        "story": "In 1894 the Swazi king agreed to be protected by the South African Republic (the Boer republic). Swaziland's flag became blue and white stripes with a shield in the centre, showing the new political arrangement."
+      },
+      {
+        "year": "1902–1968",
+        "title": "The Union Jack over Swaziland",
+        "image": "idx:11",
+        "story": "Britain took over after the South African War of 1899–1902 and ruled Swaziland as a protectorate. For 66 years the Union Jack was the flag of the territory, while the king and chiefs kept authority over local and customary matters."
+      },
+      {
+        "year": "1968",
+        "title": "The shield flag of independent Eswatini",
+        "image": "current",
+        "story": "King Sobhuza II designed the present flag from a military banner he had given to Swazi soldiers serving with the British in 1941. It was first hoisted in 1967 and adopted when the Kingdom of Swaziland became independent on 6 September 1968."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag's colours and shield come from Swazi war traditions, and the black-and-white shield carries a message about the country's peoples.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "The top and bottom bands, standing for peace and stability."
+        },
+        {
+          "part": "Crimson red",
+          "meaning": "The wide middle band, standing for the battles of the past."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "The thin stripes either side of the red, standing for the country's mineral and other resources."
+        },
+        {
+          "part": "Nguni shield",
+          "meaning": "An ox-hide shield with two spears and a staff, standing for protection from the country's enemies. Its black-and-white colouring is said to show black and white people living in peace."
+        },
+        {
+          "part": "Injobo tassels",
+          "meaning": "Bunches of widowbird and lourie feathers hanging from the staff. They are a sign of the king, and on some modern versions they are shown in black to match the bird's real colour."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Swazi nation grew from Nguni-speaking clans who moved into the region. In the 1750s Ngwane III led his people across the mountains, and later kings, especially Sobhuza I and Mswati II, built a strong kingdom through wars and alliances. In the 1880s gold, diamonds and land disputes brought Boer and British settlers. Swaziland became a protectorate of the South African Republic in 1894, and after the South African War of 1899–1902 Britain ruled it. The country became independent on 6 September 1968 under Sobhuza II. In 1973 the king suspended the constitution and restored absolute rule, which continues under his son Mswati III, king since 1986. In 2018 the country was renamed Eswatini.",
+    "moments": [
+      {
+        "year": "1750s",
+        "event": "Ngwane III leads his people into the region and founds the Swazi kingdom."
+      },
+      {
+        "year": "1840s",
+        "event": "King Mswati II expands the kingdom; the Swazi people take their name from him."
+      },
+      {
+        "year": "1902",
+        "event": "After the South African War, Britain takes control and makes Swaziland a protectorate."
+      },
+      {
+        "year": "1968",
+        "event": "Swaziland becomes independent on 6 September, with Sobhuza II as king."
+      },
+      {
+        "year": "2018",
+        "event": "King Mswati III announces the country's new name, Eswatini, during events marking 50 years of independence."
+      }
+    ]
+  },
+  "capital_note": "Lobamba, in the Ezulwini Valley in the west of the country, is the royal and legislative capital: the king's palace, the parliament and the main ceremonies are there. The administrative capital is Mbabane, about 15 km away, where most government offices are.",
+  "trivia": [
+    "Eswatini is one of the world's last absolute monarchies, with the king appointing the prime minister and ministers and holding firm control over parliament.",
+    "In 2018 the country changed its name from Swaziland to Eswatini, the name it is called in siSwati, as part of events marking 50 years of independence.",
+    "The Ngwenya Mine in the north-west, where red ochre was dug more than 40,000 years ago, is one of the oldest mines ever worked by people.",
+    "Sibebe Rock, a huge dome of bare granite, is one of the largest exposed granite formations in the world.",
+    "Eswatini is one of the few African countries with more than one capital city: Mbabane for administration and Lobamba for the royal court and parliament.",
+    "The Umhlanga Reed Dance each year brings tens of thousands of young women and girls to Lobamba to cut reeds and present them to the queen mother."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Eswatini",
+    "https://en.wikipedia.org/wiki/Eswatini",
+    "https://en.wikipedia.org/wiki/History_of_Eswatini"
+  ]
+}

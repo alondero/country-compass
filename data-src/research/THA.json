@@ -1,0 +1,110 @@
+{
+  "cca3": "THA",
+  "flag_story": {
+    "summary": "Thailand's flag has five horizontal stripes — red, white, blue, white and red — with the blue band twice as wide as the others. It was adopted in 1917 by King Vajiravudh, partly because the old elephant flag could be flown upside down by mistake.",
+    "timeline": [
+      {
+        "year": "1700s",
+        "title": "A plain red flag",
+        "image": "idx:6",
+        "story": "In the Ayutthaya period Siam had no national flag in the modern sense. Its ships and armies used plain red banners, and different departments and princes added their own symbols to them."
+      },
+      {
+        "year": "1782",
+        "title": "A white chakra on red",
+        "image": "idx:4",
+        "story": "After Bangkok became the capital, King Rama I gave the red flag a white chakra, the many-spoked wheel of Hindu and Buddhist symbolism. It marked Siam to the rest of the world for the next generation."
+      },
+      {
+        "year": "1817",
+        "title": "The elephant joins the chakra",
+        "image": "idx:5",
+        "story": "Under King Rama II a white elephant was placed inside the chakra. The white elephant is a sacred symbol of royal power in Thailand, and its appearance in the centre told foreign visitors that the flag belonged to the King of Siam."
+      },
+      {
+        "year": "1855",
+        "title": "The white elephant on red",
+        "image": "idx:2",
+        "story": "In 1855 King Mongkut replaced the chakra with a plain white elephant on red. He later explained that the kingdom needed a flag that foreign nations would recognise at once, since a flag with a symbol could be mistaken for a ship's own sign."
+      },
+      {
+        "year": "1916",
+        "title": "The elephant in royal dress",
+        "image": "idx:10",
+        "story": "King Vajiravudh (Rama VI) changed the elephant to a more elaborate version wearing its royal caparison and standing on a carpet. He was a keen moderniser, and the redrawing was part of a general updating of Thai symbols."
+      },
+      {
+        "year": "1916–1917",
+        "title": "A flag you cannot fly upside down",
+        "image": "idx:3",
+        "story": "A famous story says the king was shocked to see the elephant flag hung upside down by a subject. Whether or not that happened, he ordered a new design of five stripes, red, white, red, white and red, which looks the same either way up."
+      },
+      {
+        "year": "1917",
+        "title": "The tricolour is born",
+        "image": "current",
+        "story": "On 28 September 1917 the middle stripe was changed from red to deep blue, giving the flag its present form, known as Thong Trai Rong, the tricolour. Blue was the auspicious colour of the day Rama VI was born, and it also matched the colours of Thailand's allies in the First World War."
+      }
+    ],
+    "meaning": {
+      "intro": "Thailand's flag is often said to stand for the country's old motto: nation, religion and king. The stripes are read in that order, with the monarchy in the middle.",
+      "elements": [
+        {
+          "part": "Red stripes",
+          "meaning": "The nation: the land and the Thai people who live on it."
+        },
+        {
+          "part": "White stripes",
+          "meaning": "Religion — above all Theravada Buddhism, the faith of most Thais, and the idea of purity."
+        },
+        {
+          "part": "Blue stripe",
+          "meaning": "The monarchy. Blue was the colour of King Vajiravudh, who chose it, and the wide central band puts the king at the heart of the flag."
+        },
+        {
+          "part": "Five stripes",
+          "meaning": "The design is symmetrical, so that the flag looks the same whether it is hung one way or the other. The middle blue band is twice the width of each red and white band."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The first Thai kingdom was Sukhothai, founded in the 1200s, and its neighbours learned to call the region Siam. In 1351 a new capital was built at Ayutthaya, and that kingdom grew into a rich trading state which ruled much of mainland Southeast Asia. Its capital was destroyed by Burmese armies in 1767, but a general named Taksin drove the invaders out and a new dynasty, the Chakri, founded Bangkok in 1782. Unlike its neighbours, Siam was never colonised: its kings gave up some territory but kept the country independent. In 1932 a group of officials and army officers ended the absolute monarchy in a mostly peaceful revolution, and in 1939 the country changed its name from Siam to Thailand.",
+    "moments": [
+      {
+        "year": "1238",
+        "event": "Thai chiefs found the kingdom of Sukhothai, usually counted as the first Thai state."
+      },
+      {
+        "year": "1351",
+        "event": "Ayutthaya is founded as a new capital and grows into a great trading kingdom."
+      },
+      {
+        "year": "1782",
+        "event": "Rama I founds the Chakri dynasty and makes Bangkok the capital; the dynasty still reigns today."
+      },
+      {
+        "year": "1932",
+        "event": "A revolution led by Pridi Phanomyong and army officers ends the absolute monarchy and gives Thailand a constitution."
+      },
+      {
+        "year": "1939",
+        "event": "The country changes its name from Siam to Thailand, meaning 'land of the free'."
+      }
+    ]
+  },
+  "capital_note": "Bangkok lies in the south of the country, a little north of the Gulf of Thailand, on the Chao Phraya River. Its full Thai name, beginning Krung Thep Maha Nakhon, is 168 letters long and is often called the longest city name in the world; Thais simply say Krung Thep.",
+  "trivia": [
+    "Thailand is the only country in Southeast Asia that was never colonised by a European power, though it gave up some of its territory to Britain and France.",
+    "Thailand's kings have been crowned in Bangkok since 1782, and the present king, Rama X, is the tenth of the Chakri dynasty.",
+    "Bangkok is one of the most visited cities in the world, with more than 20 million international visitors in a typical year.",
+    "Thais call their country Prathet Thai, 'land of the free'. The word Thai itself means free, and the country's name was officially changed from Siam in 1939.",
+    "Thailand is divided into 77 provinces, one of the largest numbers in Southeast Asia; only the Philippines has more. Bangkok is one of them, with the status of a special administrative area.",
+    "Thai has its own alphabet of 44 consonants, which was created in 1283 by King Ramkhamhaeng of Sukhothai."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Thailand",
+    "https://en.wikipedia.org/wiki/Thailand",
+    "https://en.wikipedia.org/wiki/History_of_Thailand"
+  ]
+}

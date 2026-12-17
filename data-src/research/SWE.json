@@ -1,0 +1,97 @@
+{
+  "cca3": "SWE",
+  "flag_story": {
+    "summary": "Sweden's flag is a yellow cross on a blue field, the same Nordic cross shape used by Denmark and Norway. The colours come from Sweden's medieval coat of arms, and the first legal description of the flag dates from 1562. A union mark with Norway was carried from 1844 to 1905, and the blue was made lighter in 1906.",
+    "timeline": [
+      {
+        "year": "1562",
+        "title": "The first legal description",
+        "image": "idx:5",
+        "story": "The oldest pictures of a blue cloth with a yellow cross come from the reign of Gustav I in the early 1500s. The first legal description is a royal warrant of 19 April 1562, which ordered 'yellow in a cross on blue', and a warrant of 1569 said the cross was always to be carried on Swedish battle flags."
+      },
+      {
+        "year": "1815–1818",
+        "title": "A union with Norway",
+        "image": "idx:32",
+        "story": "After the Napoleonic Wars Denmark was forced to give Norway to the king of Sweden, and the two kingdoms were united from 1814. A common war flag in 1815 placed a red patch with a white saltire in the corner for Norway, and in 1818 merchant ships were allowed to fly the same design in distant waters."
+      },
+      {
+        "year": "1844",
+        "title": "The union mark",
+        "image": "idx:33",
+        "story": "A royal resolution of 20 June 1844 gave both kingdoms flags with a badge combining Swedish and Norwegian colours in the corner, to show that they were equal partners. Swedes disliked the badge and nicknamed it sillsallaten, 'the herring salad', after a dish of pickled fish and beetroot."
+      },
+      {
+        "year": "1905",
+        "title": "The union ends",
+        "image": "idx:7",
+        "story": "Norway had already removed the union mark from its merchant flag in 1899, and the union was dissolved in 1905. A Swedish law of 28 October 1905 removed the badge from Sweden's flags from 1 November 1905, leaving the plain yellow cross on blue."
+      },
+      {
+        "year": "1906",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The flag law of 22 June 1906 changed the blue from the dark shade then in use to a lighter 'light medium blue', which was said to be closer to the historical colour. The same law made the square state flag identical to the civil ensign and banned private use of the triple-tailed flag."
+      }
+    ],
+    "meaning": {
+      "intro": "The Swedish flag has two colours, blue and gold, which have been the Swedish colours at least since the royal coat of arms of 1275.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "The field of the flag, and the colour of Sweden's coat of arms, which shows three golden crowns on blue and a gold cross."
+        },
+        {
+          "part": "Yellow cross",
+          "meaning": "Gold from the coat of arms. The 1906 flag law calls it 'golden yellow' and the blue 'light medium blue'."
+        },
+        {
+          "part": "The Nordic cross",
+          "meaning": "The cross reaches the edges and its upright bar sits nearer the flagpole. Tradition gives it a Christian meaning, and a legend says King Erik IX saw a golden cross in the blue sky before a battle in Finland in 1157."
+        },
+        {
+          "part": "Three tails",
+          "meaning": "The state flag and the navy use a version with three points at the outer end, called the 'three-tongued' flag. Ordinary citizens may fly only the rectangular flag."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Sweden took shape in the 12th and 13th centuries as three lands, Svealand, Götaland and Norrland, were united under one king. In 1397 it joined Denmark and Norway in the Kalmar Union, but Gustav Vasa broke away in 1523 and made Sweden a Lutheran kingdom. In the 1600s Sweden was a great power and gained lands around the Baltic; it lost Finland to Russia in 1809 and then entered a union with Norway from 1814 to 1905. Sweden has not fought in a war since 1814 and was neutral in both world wars. It joined the European Union in 1995 and NATO in 2024.",
+    "moments": [
+      {
+        "year": "1523",
+        "event": "Gustav Vasa is elected king and Sweden leaves the Kalmar Union."
+      },
+      {
+        "year": "1632",
+        "event": "Sweden, under Gustavus Adolphus, becomes a great power in the Thirty Years' War."
+      },
+      {
+        "year": "1809",
+        "event": "Sweden loses Finland to Russia after a war with its neighbour."
+      },
+      {
+        "year": "1905",
+        "event": "The union with Norway is dissolved and Norway becomes independent."
+      },
+      {
+        "year": "1995",
+        "event": "Sweden joins the European Union, and in 2024 it joins NATO."
+      }
+    ]
+  },
+  "capital_note": "Stockholm sits on the east coast where Lake Mälaren meets the Baltic Sea, built on fourteen islands. It became the royal capital in the 1600s and is the largest city in the country.",
+  "trivia": [
+    "Sweden has not taken part in a war since 1814, when it last fought Norway.",
+    "Allemansrätten, the right to roam, lets anyone walk, cycle, ski and camp on private land in the countryside, as long as they do not disturb the land or the owners.",
+    "Sweden has almost 100,000 lakes; Lake Vänern is the largest lake in the European Union.",
+    "The Icehotel in Jukkasjärvi is built fresh from river ice every winter and melts away each spring.",
+    "Swedish became the country's official language by law only in 2009, alongside five minority languages."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Sweden",
+    "https://en.wikipedia.org/wiki/Sweden",
+    "https://en.wikipedia.org/wiki/History_of_Sweden"
+  ]
+}

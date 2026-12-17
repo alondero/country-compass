@@ -1,0 +1,107 @@
+{
+  "cca3": "TZA",
+  "flag_story": {
+    "summary": "Tanzania's flag has a black diagonal band with thin gold edges, dividing a green upper triangle from a light blue lower one. It was adopted in 1964, when Tanganyika and Zanzibar joined to form one country, and it combines colours from the flags of both.",
+    "timeline": [
+      {
+        "year": "1885–1891",
+        "title": "A company's colony",
+        "image": "idx:13",
+        "story": "In the 1880s the German East Africa Company took control of the mainland coast and flew its own flag. Germany then took over the territory directly, and it became part of German East Africa."
+      },
+      {
+        "year": "1923",
+        "title": "Tanganyika Territory",
+        "image": "idx:8",
+        "story": "Britain took German East Africa during the First World War and was given a League of Nations mandate to run Tanganyika. Its flag was a British red ensign with a giraffe's head badge."
+      },
+      {
+        "year": "1961",
+        "title": "Tanganyika becomes independent",
+        "image": "idx:9",
+        "story": "Tanganyika became independent on 9 December 1961 under Julius Nyerere's party, TANU. Its new flag took the party's colours — green, black and yellow — and arranged them as a black horizontal band edged in gold on a green field."
+      },
+      {
+        "year": "1963",
+        "title": "Zanzibar's sultan",
+        "image": "idx:15",
+        "story": "Zanzibar, the island off the coast, had been a British protectorate ruled by a sultan. It became independent in December 1963, and the sultan's red flag with its gold cloves became the country's flag."
+      },
+      {
+        "year": "1964",
+        "title": "The Zanzibar Revolution",
+        "image": "idx:11",
+        "story": "On 12 January 1964 the sultan was overthrown in the Zanzibar Revolution. The new People's Republic of Zanzibar adopted a flag of blue, black and green bands, taken from the colours of the Afro-Shirazi Party."
+      },
+      {
+        "year": "1964",
+        "title": "The flag today",
+        "image": "current",
+        "story": "In April 1964 Tanganyika and Zanzibar joined as the United Republic of Tanzania. The two flags were combined: green and black from Tanganyika, blue from Zanzibar, and a diagonal band 'for distinctiveness'. It was adopted on 30 June 1964."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag merges the colours of the two countries that joined in 1964, and the diagonal band makes it easy to recognise.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "Stands for the land and the country's rich farming."
+        },
+        {
+          "part": "Blue",
+          "meaning": "Stands for the Indian Ocean and for Tanzania's many lakes and rivers."
+        },
+        {
+          "part": "Black band",
+          "meaning": "Stands for the Swahili people, who are native to the region."
+        },
+        {
+          "part": "Gold edges",
+          "meaning": "The thin gold or yellow stripes stand for Tanzania's mineral wealth."
+        },
+        {
+          "part": "Diagonal band",
+          "meaning": "The band runs from corner to corner, a rare design among national flags, chosen so Tanzania's flag could not be confused with any other."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The mainland coast of Tanzania was long linked to the Swahili trading ports and to the sultanate of Oman, which ruled Zanzibar from the 1840s. Germany claimed the mainland in the 1880s as German East Africa, and after the First World War Britain governed it as Tanganyika. Tanganyika became independent on 9 December 1961; Zanzibar became independent in December 1963, then a revolution in January 1964 overthrew its sultan. On 26 April 1964 the two countries united as Tanzania, with Julius Nyerere as president. In 1967 Nyerere set out his socialist 'Arusha Declaration', which shaped the country for decades. Multi-party elections returned in 1995.",
+    "moments": [
+      {
+        "year": "1885",
+        "event": "Germany takes control of the mainland and creates German East Africa."
+      },
+      {
+        "year": "1961",
+        "event": "Tanganyika becomes independent on 9 December under Julius Nyerere."
+      },
+      {
+        "year": "1964",
+        "event": "Tanganyika and Zanzibar unite on 26 April to form Tanzania."
+      },
+      {
+        "year": "1967",
+        "event": "The Arusha Declaration sets out a policy of socialism and self-reliance."
+      },
+      {
+        "year": "1995",
+        "event": "Tanzania holds its first multi-party presidential and parliamentary elections."
+      }
+    ]
+  },
+  "capital_note": "Dodoma lies in the centre of the country, about 450 km west of the coast. It was chosen as a new capital in 1974 and parliament moved there in 1996; Dar es Salaam remains the largest city and main port.",
+  "trivia": [
+    "Tanzania has Africa's highest mountain, Mount Kilimanjaro, a volcano 5,895 metres high.",
+    "The Serengeti is famous for the Great Migration, when more than a million wildebeest travel across the plains each year.",
+    "Zanzibar is known as one of the 'Spice Islands' and was once the world's largest producer of cloves.",
+    "Tanzania has more than 120 ethnic groups, and Swahili is the shared national language.",
+    "Lake Victoria, Africa's largest lake, lies partly inside Tanzania; the country borders three of the African Great Lakes."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Tanzania",
+    "https://en.wikipedia.org/wiki/Tanzania",
+    "https://en.wikipedia.org/wiki/History_of_Tanzania"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "cca3": "TJK",
+  "flag_story": {
+    "summary": "Tajikistan's flag is red, white and green, with a golden crown and seven stars in the middle. The stripes come from the Soviet-era flag of the republic. The new design was adopted in November 1992, after independence and the fall of the Soviet Union.",
+    "timeline": [
+      {
+        "year": "1924–1929",
+        "title": "An autonomous republic's red flag",
+        "image": "idx:12",
+        "story": "In 1924 the Soviet government created a Tajik Autonomous Soviet Socialist Republic inside Uzbekistan. Its flag was red with a small gold emblem in the corner, the pattern used by Soviet republics of the time, and it marked the first attempt to draw a Tajik border."
+      },
+      {
+        "year": "1940",
+        "title": "A union republic's flag",
+        "image": "idx:11",
+        "story": "Tajikistan became a full Soviet republic in 1929. After the republics switched from the Latin to the Cyrillic alphabet in 1940, its flag was red with the hammer, sickle and star and the name of the republic in Russian and Tajik."
+      },
+      {
+        "year": "1953",
+        "title": "Cotton and agriculture",
+        "image": "idx:6",
+        "story": "In 1953 the Tajik flag gained a white stripe over a green one, below the red with its hammer and sickle. In Soviet symbolism white stood for cotton, the crop the republic was made to specialise in, and green for farming and the valleys."
+      },
+      {
+        "year": "1991–1992",
+        "title": "Independence, old flag",
+        "image": "idx:6",
+        "story": "Tajikistan declared independence on 9 September 1991. For more than a year the Soviet flag, with the hammer and sickle still on it, went on flying, making Tajikistan the last former Soviet republic to adopt a new national flag."
+      },
+      {
+        "year": "1992",
+        "title": "Crown and seven stars",
+        "image": "current",
+        "story": "On 24 November 1992, in the middle of a civil war, parliament adopted a new flag designed by Zuhur Habibullaev. It kept the red, white and green of the Soviet flag but added a golden crown and seven stars. Flag Day is now celebrated on 24 November."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag joins the colours of the last Soviet flag with symbols of Tajik history and the Persian culture that Tajiks share with Iran and Afghanistan.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Unity of the nation, victory and the sunrise. In the old Soviet reading it stood for the workers and the revolution."
+        },
+        {
+          "part": "White",
+          "meaning": "Purity and morality — and the snow and ice of the Pamir mountains, as well as cotton."
+        },
+        {
+          "part": "Green",
+          "meaning": "Nature's generosity, the fertile valleys, Islam, and Nowruz, the Persian new year celebrated across Central Asia."
+        },
+        {
+          "part": "Golden crown",
+          "meaning": "The Samanid dynasty, the Persian Muslim kings who ruled from Bukhara around 900 and are seen as the ancestors of the Tajik nation. The name Tajik is popularly linked to the Persian word taj, 'crown'."
+        },
+        {
+          "part": "Seven stars",
+          "meaning": "In Persian tradition seven is the number of perfection and happiness: the heavens are said to hold seven mountains, seven gardens and seven stars."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The land of Tajikistan was home to the Sogdian and Bactrian peoples of the Silk Road, and in the 800s it was the heart of the Samanid Empire, a Persian Muslim state based at Bukhara. Mongol and Turkic armies conquered the region from the 1200s, and in the 1800s the Russian Empire took control. After the 1917 revolution Tajikistan became an autonomous republic inside Uzbekistan in 1924 and a full Soviet republic in 1929. It declared independence on 9 September 1991. A civil war followed from 1992 to 1997 between the government and opposition groups, and a peace agreement was signed in 1997. Since then Emomali Rahmon has been in power, ruling a country that is almost entirely mountains.",
+    "moments": [
+      {
+        "year": "819",
+        "event": "The Samanid dynasty rises in Bukhara and rules a Persian state that Tajiks look on as the beginning of their nation."
+      },
+      {
+        "year": "1868",
+        "event": "Russian armies take Samarkand and the valleys of northern Tajikistan, while the east remains under the Emir of Bukhara."
+      },
+      {
+        "year": "1929",
+        "event": "The Tajik ASSR becomes the Tajik Soviet Socialist Republic, with Dushanbe as its capital."
+      },
+      {
+        "year": "1991",
+        "event": "Tajikistan declares independence from the Soviet Union on 9 September."
+      },
+      {
+        "year": "1997",
+        "event": "A peace agreement ends the civil war between the government and opposition groups."
+      }
+    ]
+  },
+  "capital_note": "Dushanbe lies in the west of the country on the Varzob River, at the edge of the Hissar valley where the mountains begin. It was a small village called Dyushambe, renamed Stalinabad in 1929 and given its present name in 1961.",
+  "trivia": [
+    "Tajikistan is the most mountainous country in the former Soviet Union: about 93% of its land is mountains, and more than half the country is above 3,000 metres.",
+    "The highest peak, Ismoil Somoni, rises to 7,495 metres and was once the highest point in the Soviet Union. It was renamed in honour of the founder of the Samanid dynasty.",
+    "The Fedchenko Glacier in the Pamirs is 77 km long, the longest glacier in the world outside the polar regions.",
+    "Tajik is a Persian language, closely related to the language of Iran, but it is written in Cyrillic letters, the result of a Soviet change in 1940.",
+    "The Nurek Dam on the Vakhsh River is 300 metres high, one of the tallest dams in the world.",
+    "About a quarter of Tajiks live in Dushanbe or along the valleys near it; the eastern half of the country, the Pamirs, has only a few people for every square kilometre."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Tajikistan",
+    "https://en.wikipedia.org/wiki/Tajikistan",
+    "https://en.wikipedia.org/wiki/History_of_Tajikistan"
+  ]
+}

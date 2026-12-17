@@ -1,0 +1,89 @@
+{
+  "cca3": "SMR",
+  "flag_story": {
+    "summary": "San Marino's flag is white over light blue, with its coat of arms in the centre: three towers on three peaks, a crown, and the word LIBERTAS (freedom). The colours have been used since the 1790s, the arms were fixed in 1862, and the design was simplified by law in 2011.",
+    "timeline": [
+      {
+        "year": "1465",
+        "title": "The oldest standard",
+        "image": "idx:17",
+        "story": "The oldest record of a San Marino flag dates from 4 September 1465, when the republic ordered a battle standard from a workshop in Florence. It was painted in gold, white and a purple colour called 'alessandrino', though this reconstruction is a guess at its design."
+      },
+      {
+        "year": "1862",
+        "title": "White and blue, with a coat of arms",
+        "image": "idx:3",
+        "story": "Influenced by the revolutionary cockades of France, San Marino chose white and blue for its flag in the 1790s. A decree of 6 April 1862 fixed the coat of arms — the three towers of Monte Titano — and added a crown above the shield as a sign of sovereignty."
+      },
+      {
+        "year": "2011",
+        "title": "A simplified design",
+        "image": "current",
+        "story": "The Law on the flag and coat of arms of 22 July 2011 made several small changes: the towers became square instead of round, the gates faced the other way, and the branches of laurel and oak lost their twigs. The white-and-blue flag with its arms had been in use long before, but this law made one official version."
+      }
+    ],
+    "meaning": {
+      "intro": "The two bands and the arms sum up the republic's idea of itself: peace, freedom and the mountain on which it stands.",
+      "elements": [
+        {
+          "part": "White",
+          "meaning": "Stands for peace, the upper band of the flag."
+        },
+        {
+          "part": "Light blue",
+          "meaning": "Stands for liberty, the lower band. Together the two colours have been used since the 1790s."
+        },
+        {
+          "part": "Three towers",
+          "meaning": "The silver towers on green peaks are the three fortresses of San Marino — Guaita, Cesta and Montale — built on the three summits of Monte Titano."
+        },
+        {
+          "part": "Crown",
+          "meaning": "A closed gold crown above the shield, added in 1862 as a symbol of the republic's sovereignty."
+        },
+        {
+          "part": "LIBERTAS",
+          "meaning": "The Latin word for freedom, written on a white scroll beneath the arms; it is the republic's motto and appears on its stamps and coins."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "According to tradition, San Marino was founded on 3 September 301 AD by Saint Marinus, a stonemason who fled religious persecution in Dalmatia and built a chapel on Monte Titano. The community grew into an independent commune in the Middle Ages, and its oldest written statutes date from 1600. Because it is small and hard to reach, it survived the wars that swallowed up the city-states around it. In 1797 Napoleon chose to respect its independence, and in 1862 it signed a treaty with the new Kingdom of Italy. San Marino stayed neutral in the two world wars, though it was briefly occupied in 1944. It joined the United Nations in 1992.",
+    "moments": [
+      {
+        "year": "301",
+        "event": "Saint Marinus founds a small community on Monte Titano, which tradition treats as the republic's beginning."
+      },
+      {
+        "year": "1600",
+        "event": "The oldest surviving constitution of San Marino, the Statutes, is adopted."
+      },
+      {
+        "year": "1797",
+        "event": "Napoleon respects San Marino's independence rather than taking it over."
+      },
+      {
+        "year": "1862",
+        "event": "A treaty of friendship and customs union with the new Kingdom of Italy confirms San Marino's place."
+      },
+      {
+        "year": "1992",
+        "event": "San Marino joins the United Nations."
+      }
+    ]
+  },
+  "capital_note": "The City of San Marino is built high on the slopes and summit of Monte Titano, 739 metres above sea level, with the Apennine hills rolling away below it. Its three towers stand on three peaks along the ridge, and the historic centre and mountain have been a UNESCO World Heritage site since 2008.",
+  "trivia": [
+    "San Marino is often called the world's oldest surviving republic, dating its founding to the year 301.",
+    "The republic has two heads of state, the Captains Regent, who serve for only six months and are replaced twice a year, on 1 April and 1 October.",
+    "Monte Titano, with its three fortified towers, has been a UNESCO World Heritage site since 2008.",
+    "San Marino is not a member of the European Union, but it uses the euro under a special agreement with the EU.",
+    "San Marino has no airport or railway of its own; visitors usually arrive by road from Italy, which surrounds the country.",
+    "Around 34,000 people live in the republic, which covers just 61 square kilometres — less than a tenth of the area of Rome."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_San Marino",
+    "https://en.wikipedia.org/wiki/San_Marino"
+  ]
+}

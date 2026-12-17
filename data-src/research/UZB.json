@@ -1,0 +1,108 @@
+{
+  "cca3": "UZB",
+  "flag_story": {
+    "summary": "Uzbekistan's flag has blue, white and green bands divided by thin red lines, with a white crescent and twelve stars in the blue. It was adopted in November 1991 after independence from the Soviet Union, replacing a Soviet flag that had the same blue and white stripes.",
+    "timeline": [
+      {
+        "year": "1925–1927",
+        "title": "First flag of the Uzbek SSR",
+        "image": "idx:14",
+        "story": "The Uzbek Soviet Socialist Republic was created in 1924 from the lands around Bukhara, Khiva and Turkestan. Its first flag was red with the republic's initials in gold, written in the Arabic script that Uzbek used at the time."
+      },
+      {
+        "year": "1929–1931",
+        "title": "Latin letters replace Arabic",
+        "image": "idx:15",
+        "story": "In 1929 Soviet Central Asia changed its alphabets from Arabic to Latin, and the Uzbek flag's inscription changed with it. For the first time the republic's name appeared in the same letters used in western Europe."
+      },
+      {
+        "year": "1931–1935",
+        "title": "A new Latin inscription",
+        "image": "idx:16",
+        "story": "In 1931 the flag was issued again with a slightly different arrangement of the Latin letters in the corner, one of several small changes made to Soviet republic flags during the 1930s."
+      },
+      {
+        "year": "1941–1952",
+        "title": "Cyrillic comes in",
+        "image": "idx:17",
+        "story": "In 1940 the Soviet government ordered Central Asian languages to be written in Cyrillic. The Uzbek flag changed again, now showing the name of the republic in Cyrillic letters, in both Uzbek and Russian."
+      },
+      {
+        "year": "1952–1991",
+        "title": "A blue stripe across red",
+        "image": "idx:11",
+        "story": "The last Soviet flag of Uzbekistan, adopted in 1952, put a wide light-blue stripe through the red field with narrow white edges, a change made across all the Soviet republics at that time. It stayed in use until independence in 1991."
+      },
+      {
+        "year": "1991",
+        "title": "Blue, white and green",
+        "image": "current",
+        "story": "Uzbekistan declared independence on 1 September 1991. More than 200 designs were entered in a public competition, and the winning flag was adopted on 18 November 1991. It kept the blue and white of the old flag and added green and red for the new state."
+      }
+    ],
+    "meaning": {
+      "intro": "Uzbekistan's flag law does not fix a single meaning for each part, but Uzbek writers and historians give the colours and symbols these readings.",
+      "elements": [
+        {
+          "part": "Blue band",
+          "meaning": "The sky and clear water, and the colour of the Turkic peoples. It is also linked to Timur, the ruler who made Samarkand his capital."
+        },
+        {
+          "part": "White band",
+          "meaning": "Peace and good luck — in Uzbek tradition white is the colour of purity and of welcome."
+        },
+        {
+          "part": "Green band",
+          "meaning": "Nature, new life and a good harvest, and Islam, which most Uzbeks follow."
+        },
+        {
+          "part": "Thin red lines",
+          "meaning": "The power of life, running between the bands and holding the colours apart."
+        },
+        {
+          "part": "Crescent and twelve stars",
+          "meaning": "The crescent is a sign of the new nation and of Islam. The twelve stars stand for the twelve provinces of Uzbekistan, and for the twelve months of the old solar calendar."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The oases of Uzbekistan, including Samarkand, Bukhara and Khiva, were trading cities on the Silk Road. In 1370 Timur made Samarkand the capital of an empire stretching from the Mediterranean to India, and the city became a centre of science and architecture. From the 1500s the region was ruled by the Uzbek khanates of Bukhara, Khiva and Kokand, which Russia conquered one by one in the 1860s and 1870s. In 1924 the Soviet Union created the Uzbek SSR. Uzbekistan declared independence on 1 September 1991, and President Islam Karimov ruled until his death in 2016. His successor Shavkat Mirziyoyev has opened the economy and loosened some controls.",
+    "moments": [
+      {
+        "year": "1370",
+        "event": "Timur takes Samarkand and makes it the capital of an empire that reaches from Asia Minor to India."
+      },
+      {
+        "year": "1868",
+        "event": "Russian armies take Samarkand and Bukhara becomes a Russian protectorate; the khanates of Khiva and Kokand fall soon after."
+      },
+      {
+        "year": "1924",
+        "event": "The Uzbek Soviet Socialist Republic is created as part of the new Soviet Union's national delimitation of Central Asia."
+      },
+      {
+        "year": "1991",
+        "event": "Uzbekistan declares independence on 1 September, weeks after a failed coup in Moscow."
+      },
+      {
+        "year": "2016",
+        "event": "President Islam Karimov, who had ruled since 1989, dies; Shavkat Mirziyoyev becomes president."
+      }
+    ]
+  },
+  "capital_note": "Tashkent lies in the east of the country on the Chirchiq River, at the edge of the Tian Shan foothills and about 100 km from the border with Kazakhstan. It grew rich on the Silk Road and became the capital of Soviet Uzbekistan in 1930.",
+  "trivia": [
+    "Uzbekistan is one of only two countries in the world that is 'doubly landlocked' — surrounded only by other landlocked countries. The other is Liechtenstein.",
+    "It is the most populous country in Central Asia, with about 39 million people, and almost half the region's population lives there.",
+    "The Aral Sea, once the fourth-largest lake in the world, has lost most of its water since the 1960s because its rivers were diverted to irrigate cotton.",
+    "Uzbekistan is one of the world's largest cotton producers, and cotton has been called 'white gold' in the country; it is also a leading producer of gold.",
+    "The historic centres of Samarkand, Bukhara and Khiva are all UNESCO World Heritage sites, with mosques and madrasas dating back to Timur's time.",
+    "Uzbekistan's flag has 12 stars, one for each of its 12 regions, and the country celebrates its independence day on 1 September."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Uzbekistan",
+    "https://en.wikipedia.org/wiki/Uzbekistan",
+    "https://en.wikipedia.org/wiki/History_of_Uzbekistan"
+  ]
+}

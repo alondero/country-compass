@@ -1,0 +1,98 @@
+{
+  "cca3": "USA",
+  "flag_story": {
+    "summary": "The Stars and Stripes has been redesigned 26 times since 1777, so the current flag is the 27th design. The stripes count the first thirteen states and the stars count all of them today: the fifty-star flag was adopted in 1960 after Hawaii became a state.",
+    "timeline": [
+      {
+        "year": "1776",
+        "title": "The Grand Union Flag",
+        "image": "idx:14",
+        "story": "While the colonies were still fighting Britain, George Washington raised a flag of thirteen red and white stripes with the British Union Jack in one corner. It said that the colonies wanted their rights as Englishmen rather than independence, and it was used until Congress agreed on a flag of its own."
+      },
+      {
+        "year": "1777",
+        "title": "Thirteen stars in a blue field",
+        "image": "idx:16",
+        "story": "On 14 June 1777 the Continental Congress resolved that the flag should have thirteen stripes, alternating red and white, and 'thirteen stars, white in a blue field, representing a new constellation'. The stars replaced the Union Jack, and that date is celebrated each year as Flag Day."
+      },
+      {
+        "year": "1795",
+        "title": "Fifteen stars and fifteen stripes",
+        "image": "idx:18",
+        "story": "Vermont and Kentucky joined the union, so Congress added a star and a stripe for each. This is the flag that flew over Fort McHenry in 1814 and inspired Francis Scott Key to write 'The Star-Spangled Banner'. Seeing how the flag changed as states came in, Congress then went back to thirteen stripes."
+      },
+      {
+        "year": "1818",
+        "title": "Thirteen stripes for ever, one star per state",
+        "image": "idx:20",
+        "story": "The flag act of 4 April 1818 fixed the number of stripes at thirteen, for the original colonies, and allowed room for new stars as more states joined. It ordered that a new star be added on the 4th of July after a state joined. That rule is still followed, which is why the flag has been redesigned twenty-six times."
+      },
+      {
+        "year": "1960",
+        "title": "Fifty stars after Hawaii",
+        "image": "current",
+        "story": "Alaska joined in January 1959 and Hawaii in August 1959, and the 49-star flag lasted only a year. President Eisenhower ordered the fifty-star design in August 1959, and it became official on 4 July 1960. With fifty stars arranged in rows of six and five, it is the longest-used version of the flag."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag's parts are a set of numbers: thirteen stripes for the first states, and one star for every state today.",
+      "elements": [
+        {
+          "part": "Thirteen stripes",
+          "meaning": "The thirteen British colonies that declared independence in 1776; seven red stripes and six white ones, in memory of the original flag."
+        },
+        {
+          "part": "Fifty stars",
+          "meaning": "One star for each of the fifty states. A new star is added on the 4th of July after a new state joins the union."
+        },
+        {
+          "part": "Blue canton",
+          "meaning": "A rectangle in the top corner next to the flagpole, sometimes called the union, holding the stars like a constellation."
+        },
+        {
+          "part": "Red and white",
+          "meaning": "Red stands for hardiness and courage, white for purity and innocence; the blue of the canton stands for vigilance and justice."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Thirteen British colonies were founded along the Atlantic coast between 1607 and 1732. After disputes over taxes and government, they declared independence on 4 July 1776 and won the Revolutionary War, which ended in 1783. A constitution written in 1787 set up a federal government with a president and a Congress of two houses. The country then grew west across the continent, buying Louisiana from France in 1803 and taking land from Mexico after the war of 1846–48. A civil war between the northern and southern states from 1861 to 1865 ended slavery and kept the union together. Alaska and Hawaii joined as states in 1959, and the civil rights laws of the 1960s ended legal segregation.",
+    "moments": [
+      {
+        "year": "1776",
+        "event": "The Declaration of Independence is adopted in Philadelphia on 4 July."
+      },
+      {
+        "year": "1787",
+        "event": "The Constitutional Convention writes a new constitution, which takes effect in 1789."
+      },
+      {
+        "year": "1861",
+        "event": "The Civil War begins between the northern states and the eleven southern states that left the union."
+      },
+      {
+        "year": "1865",
+        "event": "The Civil War ends and the 13th Amendment abolishes slavery across the country."
+      },
+      {
+        "year": "1964",
+        "event": "The Civil Rights Act becomes law, ending segregation in public places and schools."
+      }
+    ]
+  },
+  "capital_note": "Washington, the District of Columbia, lies on the Potomac River between Maryland and Virginia, about 80 km from the Atlantic. Congress chose the site in 1790 and Pierre L'Enfant planned the city, which has been the capital since 1800.",
+  "trivia": [
+    "Yellowstone, set up in 1872, was the world's first national park; the United States now has more than 60 of them.",
+    "Alaska is the largest state, more than twice the size of Texas, and was bought from Russia in 1867 for 7.2 million dollars.",
+    "Since March 2025 an executive order has made English the official language at federal level, though the US constitution still names none.",
+    "The flag has been redesigned 26 times since 1777, making the current version the 27th design; the fifty-star version has lasted longer than any other.",
+    "Wyoming has fewer than 600,000 people, the smallest population of any state, while California has about 39 million.",
+    "The national anthem, 'The Star-Spangled Banner', began as a poem written in 1814 during a British attack on Baltimore."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_the_United_States",
+    "https://en.wikipedia.org/wiki/History_of_the_United_States",
+    "https://en.wikipedia.org/wiki/United_States"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "cca3": "SEN",
+  "flag_story": {
+    "summary": "Senegal's flag is a vertical tricolour of green, yellow and red with a green five-pointed star in the middle. It is closely tied to Mali's flag: both countries shared a federation and its flag for a few months in 1959–60, and when Senegal left the union it replaced the human figure on the flag with a green star.",
+    "timeline": [
+      {
+        "year": "1895–1958",
+        "title": "The French tricolour",
+        "image": "idx:2",
+        "story": "France had forts on the Senegal coast from the 1600s, and from 1895 the whole area was a colony inside French West Africa, whose capital was Dakar. As elsewhere, France did not allow the colony a flag of its own, worried that separate symbols would encourage demands for independence."
+      },
+      {
+        "year": "1958–1959",
+        "title": "A green flag with a gold star",
+        "image": "idx:5",
+        "story": "When Senegal became a self-governing republic within the French Community in 1958, it adopted a plain green flag with a single gold star in the middle. The star stood for unity and the green for hope, as the country prepared for the union it was planning with French Sudan."
+      },
+      {
+        "year": "1959–1960",
+        "title": "Flag of the Mali Federation",
+        "image": "idx:4",
+        "story": "On 4 April 1959 Senegal and the Sudanese Republic joined to form the Mali Federation, and adopted a shared flag of green, yellow and red vertical bands with a black kanaga, a stylised human figure, on the yellow band. The federation became fully independent in June 1960."
+      },
+      {
+        "year": "1960",
+        "title": "The star replaces the figure",
+        "image": "current",
+        "story": "The federation fell apart within months, and on 20 August 1960 Senegal separated from it. The new republic kept the federation's colours but swapped the kanaga for a green five-pointed star, which is the flag Senegal flies today."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours have meanings that speak to all of Senegal's religious communities, and the star stands for unity.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "The band at the pole and the star are the colour of Islam, which most Senegalese follow; Christians see green as a sign of hope and traditional beliefs as a sign of fertility."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "Stands for wealth created by work, and for the arts, writing and learning."
+        },
+        {
+          "part": "Red",
+          "meaning": "Stands for blood and life, and for the sacrifice the nation is ready to make."
+        },
+        {
+          "part": "Green star",
+          "meaning": "The five-pointed star in the middle stands for unity and, according to the government, for the virtues that hold the nation together; it replaced the kanaga of the Mali Federation's flag in 1960."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The coast and the Senegal River were home to the Jolof empire and to Serer, Tukulor and Fula states, and the river cities of Saint-Louis and Gorée became French trading bases from the 1600s. France conquered the interior in the 1850s and 1880s and ruled its West African empire from Dakar. In 1958 Senegal became self-governing, and in 1959 it joined French Sudan in the Mali Federation. The union broke up in August 1960 and Senegal became a separate country under the poet Léopold Sédar Senghor. It has been one of Africa's most stable states, with peaceful changes of power in 2000, 2012 and 2024, though a low-level conflict has lasted for decades in the southern Casamance region.",
+    "moments": [
+      {
+        "year": "1659",
+        "event": "The French build a trading post on the Senegal River at Saint-Louis, the first lasting European settlement in the area."
+      },
+      {
+        "year": "1959–60",
+        "event": "Senegal joins French Sudan in the Mali Federation; the union breaks up in August 1960."
+      },
+      {
+        "year": "1960",
+        "event": "Senegal becomes independent on 20 August under Léopold Sédar Senghor."
+      },
+      {
+        "year": "2000",
+        "event": "An opposition candidate wins the presidential election, and the outgoing president hands power over peacefully."
+      },
+      {
+        "year": "2024",
+        "event": "Opposition leader Bassirou Diomaye Faye is elected president a few weeks after being released from prison."
+      }
+    ]
+  },
+  "capital_note": "Dakar sits at the tip of the Cap-Vert peninsula, the westernmost point of the whole African mainland, on the Atlantic coast. It was made the capital of French West Africa in 1902 and of independent Senegal in 1960, and its metropolitan area has about 3.5 million people.",
+  "trivia": [
+    "Senegal is the westernmost country on the African mainland: the Cap-Vert peninsula sticks out further into the Atlantic than any other part of the continent.",
+    "Gorée Island, off Dakar, is a World Heritage Site famous for the house and gate from which thousands of enslaved Africans are said to have been shipped across the Atlantic.",
+    "Lac Rose, a salt lake near Dakar, is bright pink because of a microbe that thrives in its very salty water; workers still harvest salt from it by hand.",
+    "The country almost surrounds The Gambia, which runs along the Gambia River and separates Senegal's southern Casamance region from the rest of the country.",
+    "Léopold Sédar Senghor, president from 1960 to 1980, was also a celebrated poet and became the first African elected to the French Academy in 1983.",
+    "Senegal's football team is called the Lions of Teranga: 'teranga' is a Wolof word for the hospitality shown to guests."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Senegal",
+    "https://en.wikipedia.org/wiki/Senegal"
+  ]
+}

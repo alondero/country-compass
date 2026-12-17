@@ -1,0 +1,95 @@
+{
+  "cca3": "UGA",
+  "flag_story": {
+    "summary": "Uganda's flag has six horizontal stripes that repeat black, yellow and red, with a grey crowned crane in a white circle at the centre. It was adopted at independence on 9 October 1962, after a first design was scrapped.",
+    "timeline": [
+      {
+        "year": "1914",
+        "title": "The protectorate's blue ensign",
+        "image": "idx:4",
+        "story": "Uganda became a British protectorate in 1894. From 1914 it flew a British blue ensign with a badge showing a grey crowned crane, a bird that was already important to the Baganda people. Britain avoided using the symbols of any single kingdom."
+      },
+      {
+        "year": "1962",
+        "title": "A provisional flag",
+        "image": "idx:2",
+        "story": "In March 1962 a committee proposed a flag of three vertical green and blue bands with yellow stripes and a yellow crane. It was scrapped before independence: the green faded in the sun, and the colours matched the Democratic Party, which lost the April election."
+      },
+      {
+        "year": "1962",
+        "title": "The UPC's colours",
+        "image": "idx:3",
+        "story": "The Uganda People's Congress (UPC) won the April 1962 election. Its own flag was a tricolour of black, yellow and red, and those colours became the basis of the national flag that followed."
+      },
+      {
+        "year": "1962",
+        "title": "The flag today",
+        "image": "current",
+        "story": "Uganda became independent on 9 October 1962, and the new flag was raised that day. A subcommittee chaired by Grace Ibingira chose six stripes instead of three and kept the crane in the centre."
+      }
+    ],
+    "meaning": {
+      "intro": "The stripes stand for the people, the sun and the ties between Uganda's communities, and the crane is the national bird.",
+      "elements": [
+        {
+          "part": "Black",
+          "meaning": "Stands for the people of Uganda."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "Stands for sunshine and the country's warm climate."
+        },
+        {
+          "part": "Red",
+          "meaning": "Stands for brotherhood and the bond between Ugandans."
+        },
+        {
+          "part": "Crested crane",
+          "meaning": "The grey crowned crane, a bird of the wetlands, is Uganda's national bird and a symbol of good fortune and long life among the Baganda."
+        },
+        {
+          "part": "Six stripes",
+          "meaning": "The three colours are repeated twice, giving six equal bands. This makes the flag easy to tell apart from other flags with the same colours."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The area of Uganda was home to several kingdoms, including Buganda, Bunyoro, Toro and Ankole, along with many other communities. Arab traders reached the region in the 1800s, followed by British explorers and missionaries; Britain made Uganda a protectorate in 1894 and signed a special agreement with Buganda in 1900. Uganda became independent on 9 October 1962, with Milton Obote as prime minister. In 1966 Obote suspended the constitution and attacked the Buganda palace; in 1971 Idi Amin took power in a coup and ruled until 1979. After years of unrest, Yoweri Museveni's National Resistance Movement took power in 1986 and has governed since, under a constitution from 1995.",
+    "moments": [
+      {
+        "year": "1894",
+        "event": "Britain declares a protectorate over Uganda."
+      },
+      {
+        "year": "1962",
+        "event": "Uganda becomes independent on 9 October."
+      },
+      {
+        "year": "1966",
+        "event": "Milton Obote suspends the constitution and removes the power of the Baganda king."
+      },
+      {
+        "year": "1971",
+        "event": "Idi Amin seizes power in a coup and rules until 1979."
+      },
+      {
+        "year": "1986",
+        "event": "Yoweri Museveni's National Resistance Movement takes power."
+      }
+    ]
+  },
+  "capital_note": "Kampala is built on a group of hills just north of Lake Victoria, close to the centre of the country. Its name comes from the impala, a kind of antelope that lived in the area.",
+  "trivia": [
+    "The grey crowned crane on Uganda's flag is the country's national bird and also appears on its coat of arms.",
+    "Winston Churchill called Uganda 'the Pearl of Africa' in 1908.",
+    "Bwindi Impenetrable National Park is home to almost half of the world's mountain gorillas.",
+    "Uganda has one of the youngest populations in the world: the average age is about 16.",
+    "Lake Victoria, Africa's largest lake, borders Uganda to the south and is the source of the Nile."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Uganda",
+    "https://en.wikipedia.org/wiki/Uganda",
+    "https://en.wikipedia.org/wiki/History_of_Uganda"
+  ]
+}

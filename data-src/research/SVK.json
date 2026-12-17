@@ -1,0 +1,97 @@
+{
+  "cca3": "SVK",
+  "flag_story": {
+    "summary": "Slovakia's flag is white, blue and red with the national coat of arms near the flagpole: a red shield with a white double cross on three blue hills. The colours came from the pan-Slavic tricolour used by Slovak volunteers in 1848, and the arms were added in 1992.",
+    "timeline": [
+      {
+        "year": "1848",
+        "title": "The pan-Slavic tricolour",
+        "image": "idx:18",
+        "story": "In the revolution of 1848 Slovak volunteers fighting in the Habsburg Empire raised a tricolour of white, blue and red. The colours were the pan-Slavic ones also used by Russia, and this plain tricolour is the ancestor of today's flag."
+      },
+      {
+        "year": "1918",
+        "title": "No flag of their own",
+        "image": "idx:3",
+        "story": "When Czechoslovakia was founded in 1918, Slovakia became part of a larger state and had no flag of its own. The Czechoslovak flag with its blue triangle served for the whole country, and Slovaks used the white-blue-red tricolour only as a regional symbol."
+      },
+      {
+        "year": "1939–1945",
+        "title": "The wartime Slovak Republic",
+        "image": "idx:5",
+        "story": "On 14 March 1939, Slovakia declared independence as a state allied to Nazi Germany. A law of 23 June 1939 made the plain white-blue-red tricolour, with no coat of arms, the state flag, while the army's war flag added a black double cross in a white shield. After the war the state was abolished and Slovakia returned to Czechoslovakia."
+      },
+      {
+        "year": "1990",
+        "title": "A flag inside the federation",
+        "image": "idx:18",
+        "story": "After the Velvet Revolution of 1989 the Czechoslovak federation was loosened. On 1 March 1990 the Slovak Republic adopted the white-blue-red tricolour as its own flag, at first with no coat of arms at all."
+      },
+      {
+        "year": "1992",
+        "title": "The arms are added",
+        "image": "current",
+        "story": "The new constitution, which came into force on 3 September 1992, put the coat of arms on the flag near the flagpole. Slovakia became independent on 1 January 1993, and a law of February 1993 confirmed the flag, including the narrow white outline around the shield."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag combines the pan-Slavic colours with the oldest symbol of the Slovak lands, a double cross on three hills.",
+      "elements": [
+        {
+          "part": "White, blue and red",
+          "meaning": "The pan-Slavic colours used by many Slavic nations. Slovak volunteers carried them in 1848, taking the Russian tricolour as their model."
+        },
+        {
+          "part": "Double cross",
+          "meaning": "A white patriarchal cross with two horizontal bars, said to have been given to the Slovaks by Saints Cyril and Methodius. It has appeared on the arms of the region since the 1300s."
+        },
+        {
+          "part": "Three blue hills",
+          "meaning": "Three blue mounds at the foot of the shield stand for the mountains of Slovakia, and they raise the cross above the red field."
+        },
+        {
+          "part": "Position of the shield",
+          "meaning": "The coat of arms sits on the flagpole side rather than in the middle. It has a narrow white border so that the red shield does not blend into the red band."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Slovak lands were the centre of the Great Moravian Empire in the 9th century, when Saints Cyril and Methodius brought Christianity and a Slavic script. After Great Moravia fell, Slovakia was part of the Kingdom of Hungary for nearly a thousand years, and from 1526 under the Habsburgs. A national awakening in the 1800s led Slovaks to join the new Czechoslovakia in 1918. In 1939 Slovakia became a separate state allied to Nazi Germany; after the Second World War it was part of Czechoslovakia again. The Velvet Revolution of 1989 ended communist rule, and on 1 January 1993 Slovakia and the Czech Republic separated peacefully. Slovakia joined the EU in 2004 and adopted the euro in 2009.",
+    "moments": [
+      {
+        "year": "863",
+        "event": "Saints Cyril and Methodius arrive in Great Moravia and create a Slavic written language."
+      },
+      {
+        "year": "1918",
+        "event": "Slovakia joins the new state of Czechoslovakia after the First World War."
+      },
+      {
+        "year": "1939",
+        "event": "Slovakia becomes a separate state allied to Nazi Germany, until 1945."
+      },
+      {
+        "year": "1969",
+        "event": "Czechoslovakia becomes a federation, giving Slovakia its own parliament and government."
+      },
+      {
+        "year": "1993",
+        "event": "Slovakia becomes an independent republic on 1 January."
+      }
+    ]
+  },
+  "capital_note": "Bratislava sits in the far south-west on the Danube, close to the Austrian and Hungarian borders. It was the coronation city of Hungarian kings from 1563 to 1830, when it was called Pressburg or Pozsony.",
+  "trivia": [
+    "Bratislava is the only national capital that shares a border with two other countries, Austria and Hungary.",
+    "Slovakia adopted the euro in 2009, earlier than most other countries that joined the EU in 2004.",
+    "Slovakia produces more cars per person than almost any other country, with several large factories in a country of 5.4 million people.",
+    "Ice hockey is the national sport; Slovakia has won nine medals at the world championships, including gold in 2002.",
+    "Gerlachovský štít in the High Tatras, at 2,655 metres, is the highest mountain in the country."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Slovakia",
+    "https://en.wikipedia.org/wiki/Slovakia",
+    "https://en.wikipedia.org/wiki/History_of_Slovakia"
+  ]
+}
