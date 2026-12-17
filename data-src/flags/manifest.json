@@ -1,0 +1,1172 @@
+{
+ "AFG": {
+  "file": "af.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "AGO": {
+  "file": "ao.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "ALB": {
+  "file": "al.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 457
+ },
+ "AND": {
+  "file": "ad.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 448
+ },
+ "ARE": {
+  "file": "ae.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "ARG": {
+  "file": "ar.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 400
+ },
+ "ARM": {
+  "file": "am.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "ATG": {
+  "file": "ag.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "AUS": {
+  "file": "au.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "AUT": {
+  "file": "at.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "AZE": {
+  "file": "az.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "BDI": {
+  "file": "bi.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 384
+ },
+ "BEL": {
+  "file": "be.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 555
+ },
+ "BEN": {
+  "file": "bj.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "BFA": {
+  "file": "bf.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "BGD": {
+  "file": "bd.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 384
+ },
+ "BGR": {
+  "file": "bg.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 384
+ },
+ "BHR": {
+  "file": "bh.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 384
+ },
+ "BHS": {
+  "file": "bs.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "BIH": {
+  "file": "ba.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "BLR": {
+  "file": "by.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "BLZ": {
+  "file": "bz.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 384
+ },
+ "BOL": {
+  "file": "bo.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 436
+ },
+ "BRA": {
+  "file": "br.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 448
+ },
+ "BRB": {
+  "file": "bb.png",
+  "source": "commons",
+  "width": 640,
+  "height": 427
+ },
+ "BRN": {
+  "file": "bn.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "BTN": {
+  "file": "bt.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "BWA": {
+  "file": "bw.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "CAF": {
+  "file": "cf.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "CAN": {
+  "file": "ca.png",
+  "source": "commons",
+  "width": 640,
+  "height": 320
+ },
+ "CHE": {
+  "file": "ch.png",
+  "source": "commons",
+  "width": 640,
+  "height": 640
+ },
+ "CHL": {
+  "file": "cl.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "CHN": {
+  "file": "cn.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "CIV": {
+  "file": "ci.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "CMR": {
+  "file": "cm.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "COD": {
+  "file": "cd.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 480
+ },
+ "COG": {
+  "file": "cg.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "COL": {
+  "file": "co.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "COM": {
+  "file": "km.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 384
+ },
+ "CPV": {
+  "file": "cv.png",
+  "source": "commons",
+  "width": 640,
+  "height": 376
+ },
+ "CRI": {
+  "file": "cr.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 384
+ },
+ "CUB": {
+  "file": "cu.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "CYP": {
+  "file": "cy.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "CZE": {
+  "file": "cz.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "DEU": {
+  "file": "de.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 384
+ },
+ "DJI": {
+  "file": "dj.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "DMA": {
+  "file": "dm.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "DNK": {
+  "file": "dk.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 484
+ },
+ "DOM": {
+  "file": "do.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "DZA": {
+  "file": "dz.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "ECU": {
+  "file": "ec.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "EGY": {
+  "file": "eg.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "ERI": {
+  "file": "er.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "ESP": {
+  "file": "es.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "EST": {
+  "file": "ee.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 407
+ },
+ "ETH": {
+  "file": "et.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "FIN": {
+  "file": "fi.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 391
+ },
+ "FJI": {
+  "file": "fj.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "FRA": {
+  "file": "fr.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "FSM": {
+  "file": "fm.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 337
+ },
+ "GAB": {
+  "file": "ga.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 480
+ },
+ "GBR": {
+  "file": "gb.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "GEO": {
+  "file": "ge.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "GHA": {
+  "file": "gh.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "GIN": {
+  "file": "gn.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "GMB": {
+  "file": "gm.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "GNB": {
+  "file": "gw.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "GNQ": {
+  "file": "gq.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "GRC": {
+  "file": "gr.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "GRD": {
+  "file": "gd.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 384
+ },
+ "GTM": {
+  "file": "gt.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 400
+ },
+ "GUY": {
+  "file": "gy.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 384
+ },
+ "HND": {
+  "file": "hn.png",
+  "source": "commons",
+  "width": 640,
+  "height": 320
+ },
+ "HRV": {
+  "file": "hr.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "HTI": {
+  "file": "ht.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 384
+ },
+ "HUN": {
+  "file": "hu.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "IDN": {
+  "file": "id.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "IND": {
+  "file": "in.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "IRL": {
+  "file": "ie.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "IRN": {
+  "file": "ir.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 366
+ },
+ "IRQ": {
+  "file": "iq.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "ISL": {
+  "file": "is.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 461
+ },
+ "ISR": {
+  "file": "il.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 465
+ },
+ "ITA": {
+  "file": "it.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "JAM": {
+  "file": "jm.png",
+  "source": "commons",
+  "width": 640,
+  "height": 320
+ },
+ "JOR": {
+  "file": "jo.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "JPN": {
+  "file": "jp.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "KAZ": {
+  "file": "kz.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "KEN": {
+  "file": "ke.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "KGZ": {
+  "file": "kg.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 384
+ },
+ "KHM": {
+  "file": "kh.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 410
+ },
+ "KIR": {
+  "file": "ki.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "KNA": {
+  "file": "kn.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "KOR": {
+  "file": "kr.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "KWT": {
+  "file": "kw.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "LAO": {
+  "file": "la.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "LBN": {
+  "file": "lb.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "LBR": {
+  "file": "lr.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 337
+ },
+ "LBY": {
+  "file": "ly.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "LCA": {
+  "file": "lc.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "LIE": {
+  "file": "li.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 384
+ },
+ "LKA": {
+  "file": "lk.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "LSO": {
+  "file": "ls.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "LTU": {
+  "file": "lt.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 384
+ },
+ "LUX": {
+  "file": "lu.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 384
+ },
+ "LVA": {
+  "file": "lv.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "MAR": {
+  "file": "ma.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "MCO": {
+  "file": "mc.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 512
+ },
+ "MDA": {
+  "file": "md.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "MDG": {
+  "file": "mg.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "MDV": {
+  "file": "mv.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "MEX": {
+  "file": "mx.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 366
+ },
+ "MHL": {
+  "file": "mh.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 337
+ },
+ "MKD": {
+  "file": "mk.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "MLI": {
+  "file": "ml.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "MLT": {
+  "file": "mt.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "MMR": {
+  "file": "mm.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "MNE": {
+  "file": "me.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "MNG": {
+  "file": "mn.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "MOZ": {
+  "file": "mz.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "MRT": {
+  "file": "mr.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "MUS": {
+  "file": "mu.png",
+  "source": "commons",
+  "width": 640,
+  "height": 427
+ },
+ "MWI": {
+  "file": "mw.png",
+  "source": "commons",
+  "width": 640,
+  "height": 427
+ },
+ "MYS": {
+  "file": "my.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "NAM": {
+  "file": "na.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "NER": {
+  "file": "ne.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 549
+ },
+ "NGA": {
+  "file": "ng.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "NIC": {
+  "file": "ni.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 384
+ },
+ "NLD": {
+  "file": "nl.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "NOR": {
+  "file": "no.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 465
+ },
+ "NPL": {
+  "file": "np.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 780
+ },
+ "NRU": {
+  "file": "nr.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "NZL": {
+  "file": "nz.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "OMN": {
+  "file": "om.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 366
+ },
+ "PAK": {
+  "file": "pk.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "PAN": {
+  "file": "pa.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "PER": {
+  "file": "pe.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "PHL": {
+  "file": "ph.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "PLW": {
+  "file": "pw.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 400
+ },
+ "PNG": {
+  "file": "pg.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 480
+ },
+ "POL": {
+  "file": "pl.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 400
+ },
+ "PRK": {
+  "file": "kp.png",
+  "source": "commons",
+  "width": 640,
+  "height": 320
+ },
+ "PRT": {
+  "file": "pt.png",
+  "source": "commons",
+  "width": 640,
+  "height": 427
+ },
+ "PRY": {
+  "file": "py.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 352
+ },
+ "PSE": {
+  "file": "ps.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "QAT": {
+  "file": "qa.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 251
+ },
+ "ROU": {
+  "file": "ro.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "RUS": {
+  "file": "ru.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "RWA": {
+  "file": "rw.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "SAU": {
+  "file": "sa.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "SDN": {
+  "file": "sd.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "SEN": {
+  "file": "sn.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "SGP": {
+  "file": "sg.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "SLB": {
+  "file": "sb.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "SLE": {
+  "file": "sl.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "SLV": {
+  "file": "sv.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 361
+ },
+ "SMR": {
+  "file": "sm.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 480
+ },
+ "SOM": {
+  "file": "so.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "SRB": {
+  "file": "rs.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "SSD": {
+  "file": "ss.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "STP": {
+  "file": "st.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "SUR": {
+  "file": "sr.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "SVK": {
+  "file": "sk.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "SVN": {
+  "file": "si.png",
+  "source": "commons",
+  "width": 640,
+  "height": 320
+ },
+ "SWE": {
+  "file": "se.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 400
+ },
+ "SWZ": {
+  "file": "sz.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "SYC": {
+  "file": "sc.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "SYR": {
+  "file": "sy.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "TCD": {
+  "file": "td.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "TGO": {
+  "file": "tg.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 396
+ },
+ "THA": {
+  "file": "th.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "TJK": {
+  "file": "tj.png",
+  "source": "commons",
+  "width": 640,
+  "height": 320
+ },
+ "TKM": {
+  "file": "tm.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "TLS": {
+  "file": "tl.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "TON": {
+  "file": "to.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "TTO": {
+  "file": "tt.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 384
+ },
+ "TUN": {
+  "file": "tn.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "TUR": {
+  "file": "tr.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "TUV": {
+  "file": "tv.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "TZA": {
+  "file": "tz.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "UGA": {
+  "file": "ug.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "UKR": {
+  "file": "ua.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "URY": {
+  "file": "uy.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "USA": {
+  "file": "us.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 337
+ },
+ "UZB": {
+  "file": "uz.png",
+  "source": "commons",
+  "width": 640,
+  "height": 320
+ },
+ "VAT": {
+  "file": "va.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 640
+ },
+ "VCT": {
+  "file": "vc.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "VEN": {
+  "file": "ve.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "VNM": {
+  "file": "vn.png",
+  "source": "commons",
+  "width": 640,
+  "height": 427
+ },
+ "VUT": {
+  "file": "vu.png",
+  "source": "commons",
+  "width": 640,
+  "height": 384
+ },
+ "WSM": {
+  "file": "ws.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ },
+ "YEM": {
+  "file": "ye.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "ZAF": {
+  "file": "za.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 427
+ },
+ "ZMB": {
+  "file": "zm.png",
+  "source": "commons",
+  "width": 640,
+  "height": 427
+ },
+ "ZWE": {
+  "file": "zw.png",
+  "source": "flagcdn",
+  "width": 640,
+  "height": 320
+ }
+}

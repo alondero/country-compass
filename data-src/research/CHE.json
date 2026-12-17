@@ -1,0 +1,101 @@
+{
+  "cca3": "CHE",
+  "flag_story": {
+    "summary": "Switzerland's flag is a white cross in the centre of a square red field. The cross began as a cloth badge that soldiers of the Old Swiss Confederacy sewed onto their clothes in the 14th century, and the square shape is unusual, since most national flags are wider than they are tall.",
+    "timeline": [
+      {
+        "year": "1339",
+        "title": "A cross sewn on the soldiers",
+        "image": "idx:13",
+        "story": "At the Battle of Laupen in 1339 the troops of the Old Swiss Confederacy stitched a white cross onto their clothing so they could recognise each other in battle. White was chosen because their Habsburg enemies fought under a red cross."
+      },
+      {
+        "year": "1422",
+        "title": "A banner for the confederacy",
+        "image": "idx:11",
+        "story": "By the Battle of Arbedo in 1422 the white cross stood for the confederacy itself and was carried on a red triangular banner. In 1540 the Swiss Diet ordered a red flag with a white upright cross for troops sent to help the town of Rottweil."
+      },
+      {
+        "year": "1798",
+        "title": "The Helvetic Republic's tricolour",
+        "image": "idx:8",
+        "story": "When French armies invaded in 1798, the new Helvetic Republic confiscated the old flags and imposed a green, red and yellow tricolour in the French revolutionary style. It lasted only five years: Napoleon abolished the republic in 1803."
+      },
+      {
+        "year": "1815–1848",
+        "title": "The white cross comes back",
+        "image": "idx:1",
+        "story": "After Napoleon's defeat the Diet made the white cross on red the seal of the restored Confederacy on 4 July 1815. In 1841 the army adopted a square red flag with a free-standing white cross, and the 1848 constitution ordered every federal soldier to use it."
+      },
+      {
+        "year": "1889",
+        "title": "Fixing the shape of the cross",
+        "image": "current",
+        "story": "Swiss flags had long shown the cross either as five equal squares or with arms one-sixth longer than wide. In 1889 the Federal Council settled the argument in favour of the 7:6 arms, and the 2013 coat of arms law, in force since 2017, fixed the cross at five-eighths of the flag's height."
+      }
+    ],
+    "meaning": {
+      "intro": "The Swiss flag uses only two elements, a white cross and a red field, but both go back to medieval warfare rather than to a royal coat of arms.",
+      "elements": [
+        {
+          "part": "White cross",
+          "meaning": "Originally a field sign, a cross of cloth sewn onto clothing so that soldiers from different cantons could be recognised. The government describes it as both a Christian cross and the old confederacy's battle sign."
+        },
+        {
+          "part": "Red field",
+          "meaning": "The colour of the war banners of the forest cantons, especially Schwyz, whose plain red flag already carried a white cross in the 1400s."
+        },
+        {
+          "part": "Square shape",
+          "meaning": "Swiss law defines the flag as square rather than rectangular. A rectangular 2:3 version is used as the civil ensign by Swiss ships and aircraft."
+        },
+        {
+          "part": "The long cross",
+          "meaning": "Since 1889 each arm of the cross is one-sixth longer than it is wide, and since 2017 the whole cross must fill five-eighths of the flag's height."
+        },
+        {
+          "part": "The Red Cross",
+          "meaning": "The International Red Cross, founded in Geneva in 1863, took the Swiss flag and reversed its colours to honour Switzerland, where the first Geneva Convention was signed."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Switzerland began in 1291 when three small communities in the central Alps signed a charter of mutual defence. The Federal Charter of 1291 is treated as the country's founding document. More towns and regions joined, and the confederacy held its own against the Habsburgs and the Dukes of Burgundy. Its independence from the Holy Roman Empire was recognised in the Peace of Westphalia in 1648. French invasion in 1798 created the Helvetic Republic, which Napoleon broke up in 1803; after his fall the old confederacy was restored. A short civil war in 1847 led to the constitution of 1848, which set up the federal parliament and council that still govern the country.",
+    "moments": [
+      {
+        "year": "1291",
+        "event": "Three forest cantons sign the Federal Charter, the traditional founding document of Switzerland."
+      },
+      {
+        "year": "1648",
+        "event": "The Peace of Westphalia recognises Swiss independence from the Holy Roman Empire."
+      },
+      {
+        "year": "1798",
+        "event": "French troops invade and set up the centralised Helvetic Republic."
+      },
+      {
+        "year": "1848",
+        "event": "A new constitution creates the federal state, with a two-chamber parliament and a federal council."
+      },
+      {
+        "year": "2002",
+        "event": "Switzerland joins the United Nations, after voters approved the step in a referendum."
+      }
+    ]
+  },
+  "capital_note": "Bern sits in the west of the country on a loop of the River Aare. Swiss law calls it the 'federal city' rather than the capital, because Switzerland has no official capital, but parliament, the government and most ministries work there.",
+  "trivia": [
+    "Switzerland has four national languages, German, French, Italian and Romansh, and no single official language for the whole country.",
+    "The International Red Cross was founded in Geneva in 1863 by five Swiss men, and its emblem is the Swiss flag with the colours reversed.",
+    "Switzerland joined the United Nations only in 2002 and is not a member of the European Union or NATO.",
+    "The Gotthard Base Tunnel, opened in 2016, runs 57 km under the Alps and is the longest railway tunnel in the world.",
+    "Switzerland has no permanent president: the seven members of the Federal Council take turns as head of state for one year each."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Switzerland",
+    "https://en.wikipedia.org/wiki/Switzerland",
+    "https://en.wikipedia.org/wiki/History_of_Switzerland"
+  ]
+}

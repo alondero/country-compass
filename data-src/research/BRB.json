@@ -1,0 +1,88 @@
+{
+  "cca3": "BRB",
+  "flag_story": {
+    "summary": "Barbados chose its flag in a competition with more than a thousand entries, won by a school art teacher in 1966. The design keeps a symbol of the sea god Neptune but snaps his trident in half, a sign that the island would make its own decisions.",
+    "timeline": [
+      {
+        "year": "1870",
+        "title": "The colonial blue ensign",
+        "image": "idx:2",
+        "story": "From 1870 Barbados, as a separate British colony, flew a blue ensign with its own round seal. The seal showed a bearded figure riding a pair of seahorses over the sea: the island's old badge, kept from the days when Barbados was ruled from Bridgetown."
+      },
+      {
+        "year": "1958",
+        "title": "Sun and seas of the West Indies Federation",
+        "image": "idx:5",
+        "story": "In 1958 Barbados joined ten British colonies in the West Indies Federation, an attempt at a single Caribbean nation. The federation's 'Sun and Seas' flag replaced the colonial ensign: four white waves and a round orange sun on blue."
+      },
+      {
+        "year": "1962",
+        "title": "The federation breaks up",
+        "image": "idx:2",
+        "story": "The West Indies Federation collapsed in 1962 when its largest member, Jamaica, left, and Trinidad and Tobago followed. Barbados went back to being a colony and raised its blue ensign again while it negotiated self-government and then independence."
+      },
+      {
+        "year": "1966",
+        "title": "The Broken Trident",
+        "image": "current",
+        "story": "For independence on 30 November 1966 the government held an open competition and received 1,029 entries. The winner was Grantley W. Prescod, an art teacher at Parkinson School, who broke the shaft off the trident head to show that Barbados had broken with British rule. He used his prize money to help a printing company, and sewed the first flags himself."
+      }
+    ],
+    "meaning": {
+      "intro": "Two blue bands frame a gold one, with a black trident head in the middle: sea, sand and a symbol of independence.",
+      "elements": [
+        {
+          "part": "Ultramarine",
+          "meaning": "The sky and the ocean that surround the island."
+        },
+        {
+          "part": "Gold",
+          "meaning": "The sand of Barbados's beaches."
+        },
+        {
+          "part": "Broken trident",
+          "meaning": "The trident is the weapon of Neptune, the Roman god of the sea. Its shaft is broken, standing for independence from Britain; the three points stand for government of the people, for the people and by the people."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Barbados is an island in the eastern Caribbean, lying east of the main island chain. English settlers arrived in 1625 and founded Holetown in 1627. Sugar cane arrived in the 1630s and made the island one of the richest English colonies, worked by thousands of enslaved West Africans. Slavery ended in 1834, but property rules kept their descendants out of politics for another century. After riots in 1937, Grantley Adams's labour movement won reforms, and every adult could vote from 1951. Barbados joined the West Indies Federation in 1958, won self-government in 1961 and independence on 30 November 1966. In 2021 it became a republic.",
+    "moments": [
+      {
+        "year": "1627",
+        "event": "English settlers found the colony of Barbados at Holetown; tobacco is soon replaced by sugar."
+      },
+      {
+        "year": "1816",
+        "event": "Bussa's Rebellion, the largest uprising of enslaved people in Barbadian history, is put down by British troops."
+      },
+      {
+        "year": "1951",
+        "event": "Universal adult suffrage gives every Barbadian the vote, after the labour movement's long campaign."
+      },
+      {
+        "year": "1966",
+        "event": "Barbados becomes independent on 30 November, with Errol Barrow as prime minister."
+      },
+      {
+        "year": "2021",
+        "event": "Barbados becomes a republic, and Sandra Mason is sworn in as its first president."
+      }
+    ]
+  },
+  "capital_note": "Bridgetown is on the south-west coast, on the wide curve of Carlisle Bay. It is the island's only city, its main port and where two-thirds of the country's trade passes through.",
+  "trivia": [
+    "Barbados has no rivers at all: rainwater soaks through the coral limestone and is pumped up from wells instead.",
+    "Portuguese sailors named it Os Barbados, 'the bearded ones', after the bearded fig trees that hang with long aerial roots.",
+    "The grapefruit is thought to have been born in Barbados, where a pomelo and an orange were crossed by chance in the 1700s.",
+    "The singer Rihanna grew up in Bridgetown and was named a national hero of Barbados on 30 November 2021.",
+    "The island is only about 34 km from north to south and 23 km wide, with roughly 280,000 people on it.",
+    "The Barbadian dollar has been fixed at about two to one against the US dollar since 1975, a rate that has stayed stable ever since."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Barbados",
+    "https://en.wikipedia.org/wiki/History_of_Barbados",
+    "https://en.wikipedia.org/wiki/Barbados"
+  ]
+}

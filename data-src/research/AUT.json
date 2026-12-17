@@ -1,0 +1,97 @@
+{
+  "cca3": "AUT",
+  "flag_story": {
+    "summary": "Austria's flag is three horizontal bands of red, white and red. The design has been tied to the country itself rather than to a ruling family since the 13th century, making it one of the oldest national flags in use anywhere. The black-and-gold of the Habsburg emperors lasted barely a century, while red-white-red returned in 1918 and again in 1945.",
+    "timeline": [
+      {
+        "year": "1230",
+        "title": "The Babenberg triband",
+        "image": "idx:1",
+        "story": "Duke Frederick II of the Babenberg family took a coat of arms with a white band on red in 1230, hoping to strengthen his authority over local nobles and to show independence from the Holy Roman Emperor. The design is first recorded in a seal of that year and was attached to the land of Austria, not to a royal family."
+      },
+      {
+        "year": "1804",
+        "title": "Black and gold for a new empire",
+        "image": "idx:5",
+        "story": "When Napoleon forced the Holy Roman Empire to dissolve, the Habsburgs proclaimed their own Austrian Empire in 1804. Its flag was the dynasty's black-and-yellow family colours, while red-white-red stayed the colours of the Austrian lands and of the navy."
+      },
+      {
+        "year": "1869",
+        "title": "Two halves, one merchant ensign",
+        "image": "idx:9",
+        "story": "After the 1867 compromise turned the empire into a dual monarchy of Austria and Hungary, merchant ships needed a flag that showed both halves. The joint civil ensign joined Austria's red-white-red with Hungary's red-white-green, while on land the Austrian half kept the plain red-white-red."
+      },
+      {
+        "year": "1918",
+        "title": "The republic chooses red-white-red",
+        "image": "idx:1",
+        "story": "The empire broke apart at the end of the First World War, and on 12 November 1918 the German-Austrian republic was proclaimed. It adopted the red-white-red triband, with no imperial eagle and no Habsburg black and gold, and the constitution of 1920 confirmed it."
+      },
+      {
+        "year": "1945",
+        "title": "Restored after the Anschluss",
+        "image": "current",
+        "story": "From 1938 Austria had no flag of its own, because it had been annexed into Nazi Germany. In 1945 the republic was re-established and the red-white-red flew again; full independence came with the State Treaty of 1955."
+      }
+    ],
+    "meaning": {
+      "intro": "The national flag is one of the simplest in the world: three bands and no badge at all. The red-white-red colours come from the medieval arms of the Babenberg dukes.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "The field of the Babenberg coat of arms. A popular legend says Duke Leopold V's white cloak was soaked in blood in battle, leaving a white band where his belt had been."
+        },
+        {
+          "part": "White",
+          "meaning": "The silver band of the medieval arms. Placed between two red bands, it makes the design easy to spot from far away, even when the flag hangs still."
+        },
+        {
+          "part": "Three horizontal bands",
+          "meaning": "The same shape as the medieval shield turned on its side. The Austrian flag has the same pattern as the flag of Latvia, which uses a darker red and a narrower white stripe."
+        },
+        {
+          "part": "The eagle on the state flag",
+          "meaning": "Government buildings fly a state flag with a black eagle. In its claws the eagle holds a hammer and a sickle, and the chains that once bound it are broken: symbols added in 1945 for workers, farmers and freedom."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Austria began as a border march of the Holy Roman Empire along the Danube, guarding the frontier against Hungary. In 996 the name Ostarrîchi appeared in a document, and in 1156 the march was raised to a duchy. The Habsburgs took the duchy by defeating Otakar II of Bohemia in 1278 and held it for 640 years. They turned it into an empire in 1804, lost the First World War and the monarchy in 1918, and Austria became a republic. Annexed by Nazi Germany in 1938 and occupied by the Allies until 1955, it then became an independent state pledged to permanent neutrality.",
+    "moments": [
+      {
+        "year": "996",
+        "event": "The name Ostarrîchi, meaning 'eastern realm', first appears in a document issued for the abbey of Freising."
+      },
+      {
+        "year": "1156",
+        "event": "The march of Austria is raised to a duchy under the Babenbergs."
+      },
+      {
+        "year": "1278",
+        "event": "Rudolf I of Habsburg defeats Otakar II of Bohemia and takes Austria; his family rules it until 1918."
+      },
+      {
+        "year": "1804",
+        "event": "Emperor Francis II proclaims the Austrian Empire, two years before the Holy Roman Empire is dissolved."
+      },
+      {
+        "year": "1955",
+        "event": "The State Treaty ends Allied occupation, and Austria declares permanent neutrality."
+      }
+    ]
+  },
+  "capital_note": "Vienna sits in the north-east of the country on the River Danube, close to the borders with Slovakia and Hungary. It was the seat of the Habsburg emperors for centuries and is both a city and one of Austria's nine federal states.",
+  "trivia": [
+    "The world's oldest zoo still open, Tiergarten Schönbrunn in Vienna, started in 1752 as a private menagerie for the imperial family.",
+    "Austria has nine federal states, and one of them is the capital city itself: Vienna.",
+    "Austria has no coastline. The Alps cover roughly 60% of its land, and the Grossglockner reaches 3,798 metres.",
+    "Viennese coffee house culture was added to UNESCO's list of intangible cultural heritage in 2011.",
+    "Mozart was born in Salzburg in 1756, when Salzburg was still an independent prince-archbishopric; the city only became part of Austria in 1816."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Austria",
+    "https://en.wikipedia.org/wiki/Austria",
+    "https://en.wikipedia.org/wiki/History_of_Austria"
+  ]
+}

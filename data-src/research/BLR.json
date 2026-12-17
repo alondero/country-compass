@@ -1,0 +1,115 @@
+{
+  "cca3": "BLR",
+  "flag_story": {
+    "summary": "Belarus's flag is red and green with a band of red-and-white embroidery along the flagpole. It is close to the flag of the Byelorussian Soviet Republic, minus the hammer and sickle and star, and was brought in after a 1995 referendum that replaced the older white-red-white flag.",
+    "timeline": [
+      {
+        "year": "1918",
+        "title": "White, red, white",
+        "image": "idx:2",
+        "story": "On 25 March 1918 the Belarusian People's Republic declared independence from the collapsing Russian Empire and adopted a plain white-red-white horizontal flag. The state was short-lived, but the colours became a symbol of the Belarusian national movement."
+      },
+      {
+        "year": "1919–1927",
+        "title": "First Soviet flag",
+        "image": "idx:8",
+        "story": "In January 1919 a Bolshevik government set up the Byelorussian Soviet Socialist Republic. Its first flag was plain red with the initials of the republic in gold, following the style of the Russian Soviet republic."
+      },
+      {
+        "year": "1927–1937",
+        "title": "Initials in Cyrillic",
+        "image": "idx:9",
+        "story": "The 1927 constitution changed the flag to red with the Cyrillic letters 'BSSR' in gold. Like the earlier version, it had no symbol of the worker and peasant, but that changed when Soviet flags were standardised a decade later."
+      },
+      {
+        "year": "1937–1951",
+        "title": "Hammer, sickle and star",
+        "image": "idx:10",
+        "story": "The 1937 constitution replaced the letters with the gold hammer and sickle under a red star, the standard emblem of the Soviet republics. Belarus was by then one of the founding republics of the USSR."
+      },
+      {
+        "year": "1951–1991",
+        "title": "The embroidered pattern appears",
+        "image": "idx:11",
+        "story": "In 1951 the Byelorussian SSR adopted a new flag: red with a green stripe at the bottom and a woven red-and-white folk pattern at the pole. The pattern came from a traditional rushnyk (ceremonial embroidered cloth) worked by Matrona Markevich in 1917."
+      },
+      {
+        "year": "1991–1995",
+        "title": "Independence, and the old flag returns",
+        "image": "idx:2",
+        "story": "Belarus declared independence in 1991 and restored the white-red-white flag of 1918. Some people, especially opponents of the government, saw it as the true national flag; others linked it to wartime collaborators, and the debate became political."
+      },
+      {
+        "year": "1995",
+        "title": "Red and green chosen by referendum",
+        "image": "idx:3",
+        "story": "A referendum on 14 May 1995, held under President Alexander Lukashenko, approved a new flag based on the 1951 Soviet design, with the hammer and sickle and star removed and the pattern reversed to red on white. Parliament confirmed it on 7 June 1995."
+      },
+      {
+        "year": "2012",
+        "title": "The ornament widened",
+        "image": "current",
+        "story": "In 2012 the state standards committee slightly changed the flag so that the red ornament fills the whole of its white band. This is the flag in use today; the white-red-white flag is now banned in public by the government, though it is still used by the opposition abroad."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag's colours and pattern come from the Soviet period and from Belarusian folk textiles, and its official meanings are brief.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Covers two-thirds of the flag and stands, according to the government, for freedom and the sacrifice of the nation's forefathers. It is also the colour of the old Soviet flag."
+        },
+        {
+          "part": "Green",
+          "meaning": "Covers the bottom third and stands for life and the green forests and fields of the country."
+        },
+        {
+          "part": "Ornament pattern",
+          "meaning": "A red-on-white design from traditional embroidery, used on rushnyk ceremonial cloth. It was drawn from local plants and flowers and first appeared on the flag in 1951."
+        },
+        {
+          "part": "Five-pointed star on the pole",
+          "meaning": "The diamond-shaped finial on the flagpole contains a gold five-pointed star, a lasting detail of Soviet flag design."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Belarus's lands were part of the Grand Duchy of Lithuania from the 1200s and then of the Polish–Lithuanian Commonwealth. By 1795 the Russian Empire had taken them all in the partitions of Poland. During the chaos of 1918 a Belarusian People's Republic was declared, and in 1919 the Byelorussian Soviet Socialist Republic was set up; it became one of the founding republics of the USSR in 1922. The country lost about a quarter of its people in the Second World War. Belarus declared sovereignty in July 1990 and independence in August 1991 as the Soviet Union broke up. A new constitution and a powerful presidency followed in 1994.",
+    "moments": [
+      {
+        "year": "1569",
+        "event": "The Union of Lublin joins the Grand Duchy of Lithuania and Poland, and Belarusian lands become part of the Commonwealth."
+      },
+      {
+        "year": "1795",
+        "event": "The last partition of Poland puts all Belarusian lands under the Russian Empire."
+      },
+      {
+        "year": "1919",
+        "event": "The Byelorussian Soviet Socialist Republic is founded, becoming a founding member of the USSR in 1922."
+      },
+      {
+        "year": "1990",
+        "event": "The republic declares its sovereignty while the Soviet Union is still in existence."
+      },
+      {
+        "year": "1991",
+        "event": "Belarus declares independence in August as the USSR breaks up."
+      }
+    ]
+  },
+  "capital_note": "Minsk stands in the centre of the country on the Svislach river, in a region of gentle hills and forests. It was made the capital of the Byelorussian Soviet Republic in 1919, was almost completely destroyed in the Second World War, and was rebuilt afterwards as a wide, grid-planned city.",
+  "trivia": [
+    "About a fifth of Belarus's territory was contaminated by the 1986 Chernobyl nuclear disaster, which happened just across the border in Ukraine.",
+    "Belarus has more than 11,000 lakes and around 20,000 rivers, and forests cover roughly 40% of the country.",
+    "The Białowieża Forest on the Polish border is the last stretch of the great forest that once covered Europe. It is home to the European bison, the continent's heaviest land animal.",
+    "Belarusian and Russian are both official languages, and most people speak Russian at home.",
+    "The BelAZ 75710, built in Zhodino near Minsk, can carry 450 tonnes — about as much as 300 family cars — and is the largest dump truck in the world.",
+    "The name Belarus means 'White Rus'', though historians are not sure why the word 'white' was used."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Belarus",
+    "https://en.wikipedia.org/wiki/Belarus"
+  ]
+}

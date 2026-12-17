@@ -1,0 +1,104 @@
+{
+  "cca3": "BIH",
+  "flag_story": {
+    "summary": "Bosnia and Herzegovina's flag is blue with a yellow triangle and a line of white stars. It was chosen in 1998, not by parliament but by an international official, because the country's three main communities could not agree on any of the historic designs.",
+    "timeline": [
+      {
+        "year": "1377–1463",
+        "title": "The Kotromanić lilies",
+        "image": "idx:28",
+        "story": "The medieval Kingdom of Bosnia, crowned under Tvrtko I in 1377, used the arms of its ruling Kotromanić family: a blue shield with golden lilies around a white band. This shield was the emblem carried on the kingdom's banners."
+      },
+      {
+        "year": "1831–1832",
+        "title": "Green crescent of the revolt",
+        "image": "idx:12",
+        "story": "The Bosnian nobleman Husein Gradaščević led a revolt against Ottoman rule in 1831–32, aiming to make Bosnia autonomous. His movement used a green flag with a yellow crescent and star, an Ottoman-style design in the colours that later came to stand for Islam."
+      },
+      {
+        "year": "1878–1918",
+        "title": "Red and yellow under Austria-Hungary",
+        "image": "idx:13",
+        "story": "Austria-Hungary occupied Bosnia in 1878 and annexed it in 1908. The new rulers replaced the Ottoman colours with a plain horizontal bicolour of red over yellow for Bosnia and yellow over red for Herzegovina, and added a coat of arms from a medieval noble family."
+      },
+      {
+        "year": "1946–1992",
+        "title": "A red flag with a Yugoslav canton",
+        "image": "idx:16",
+        "story": "After the Second World War Bosnia and Herzegovina became one of six republics of socialist Yugoslavia. Its flag, adopted on 31 December 1946, was red with the small blue-white-red Yugoslav flag and a red star in the top corner."
+      },
+      {
+        "year": "1992–1998",
+        "title": "The white flag with the lily",
+        "image": "idx:17",
+        "story": "When the country became independent in 1992, it adopted a white flag with the old royal coat of arms: a blue shield and six golden lilies. Many Bosniaks still fly it, but many Serbs saw the shield as a symbol of only one community."
+      },
+      {
+        "year": "1998",
+        "title": "A neutral flag for three peoples",
+        "image": "current",
+        "story": "Parliament could not agree on a new design, so in February 1998 the UN High Representative, Carlos Westendorp, imposed the present flag. The three points of the triangle stand for Bosniaks, Croats and Serbs, and the stars stand for Europe."
+      }
+    ],
+    "meaning": {
+      "intro": "The design deliberately avoids history and religious symbols, and uses the colours of peace and of the European Union instead.",
+      "elements": [
+        {
+          "part": "Yellow triangle",
+          "meaning": "The approximate shape of the country. Its three sides stand for the three constituent peoples: Bosniaks, Croats and Serbs."
+        },
+        {
+          "part": "Blue",
+          "meaning": "The colour of the European flag, standing for Bosnia and Herzegovina's place in Europe and for peace."
+        },
+        {
+          "part": "White",
+          "meaning": "Chosen as a colour of peace and neutrality, a contrast to the red, blue and white of the wartime flags."
+        },
+        {
+          "part": "Seven stars and two halves",
+          "meaning": "White five-pointed stars stand for Europe. They are meant to seem endless: the stars at the top and bottom are cut off by the edge of the flag."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Bosnia and Herzegovina took shape in the Middle Ages, when the Banate of Bosnia grew into a kingdom under Tvrtko I in 1377. The Ottoman Empire conquered the region in 1463 and ruled it for more than 400 years. Austria-Hungary occupied the country in 1878 and annexed it in 1908, and after the First World War it entered the new Kingdom of Yugoslavia. After the Second World War it became one of six republics of socialist Yugoslavia. In March 1992 it declared independence, which led to a war that lasted until the Dayton Agreement in 1995. That agreement split the country into two entities and created a three-member presidency.",
+    "moments": [
+      {
+        "year": "1377",
+        "event": "Tvrtko I is crowned, turning the Banate of Bosnia into a kingdom."
+      },
+      {
+        "year": "1463",
+        "event": "The Ottoman Empire conquers the Kingdom of Bosnia and rules the region for over 400 years."
+      },
+      {
+        "year": "1878",
+        "event": "The Congress of Berlin gives Austria-Hungary the right to occupy Bosnia and Herzegovina."
+      },
+      {
+        "year": "1992",
+        "event": "A referendum leads to a declaration of independence from Yugoslavia, starting a three-year war."
+      },
+      {
+        "year": "1995",
+        "event": "The Dayton Agreement ends the war and splits the country into two entities."
+      }
+    ]
+  },
+  "capital_note": "Sarajevo lies in a long valley in central-eastern Bosnia, surrounded by the Dinaric Alps and with the Miljacka river running through it, about 500 metres above sea level. Its Ottoman-era centre, where mosques and churches stand side by side, is one of the country's best-known sights.",
+  "trivia": [
+    "Bosnia and Herzegovina has a coastline only about 20 km long, around the town of Neum — one of the shortest coasts of any European country.",
+    "Sarajevo hosted the Winter Olympic Games in 1984, eight years before the war that damaged the city.",
+    "The Stari Most in Mostar, completed in 1566, was destroyed in 1993 and rebuilt stone by stone in 2004.",
+    "The Latin Bridge in Sarajevo is where Archduke Franz Ferdinand was shot in June 1914 — an event that led to the First World War.",
+    "The country is run by a three-member presidency: one Bosniak, one Croat and one Serb, who take turns as chair every eight months.",
+    "The name Herzegovina comes from the 15th-century duke Stjepan Vukčić Kosača, who called himself 'Herzog' (German for duke) of Saint Sava."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Bosnia_and_Herzegovina",
+    "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina",
+    "https://en.wikipedia.org/wiki/History_of_Bosnia_and_Herzegovina"
+  ]
+}

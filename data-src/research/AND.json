@@ -1,0 +1,113 @@
+{
+  "cca3": "AND",
+  "flag_story": {
+    "summary": "Andorra's flag is a vertical tricolour of blue, yellow and red with its coat of arms in the middle. The stripes have been used since 1866, and the arms record the two medieval lords who still share the country's rule: the Bishop of Urgell and the Count of Foix.",
+    "timeline": [
+      {
+        "year": "1806–1866",
+        "title": "Yellow and red",
+        "image": "idx:2",
+        "story": "Before the modern tricolour, the valleys of Andorra used a simple flag of yellow and red vertical bands, the colours of the Counts of Foix, one of the country's two lords. Very little is known about how widely it was used."
+      },
+      {
+        "year": "1866",
+        "title": "The blue stripe arrives",
+        "image": "idx:6",
+        "story": "The 'New Reform' of 1866 modernised Andorra's government, and a new flag of blue, yellow and red appeared with it. Tradition says Napoleon III of France helped to design it, and the blue stripe may stand for France, one of Andorra's two protecting neighbours."
+      },
+      {
+        "year": "Late 1800s–1930s",
+        "title": "Turned on its side",
+        "image": "idx:9",
+        "story": "At the end of the 19th century the flag was often flown with the stripes horizontal and a crown in the middle. Nobody knows why the layout changed, or whether it was even official; horizontal flags were used until the end of the 1930s."
+      },
+      {
+        "year": "1939–1949",
+        "title": "Back to vertical, with a coat of arms",
+        "image": "idx:3",
+        "story": "Around 1939 the vertical stripes returned and a coat of arms was added in the central yellow band, partly to make Andorra's flag recognisable next to similar flags such as Chad's or Romania's."
+      },
+      {
+        "year": "1949–1959",
+        "title": "A redesigned shield",
+        "image": "idx:4",
+        "story": "After the Second World War the coat of arms was redrawn once more. Different versions of the flag existed side by side because no single official design had been laid down by law."
+      },
+      {
+        "year": "1959–1993",
+        "title": "The wide yellow band",
+        "image": "idx:5",
+        "story": "From 1959 the central yellow stripe was made wider than the blue and red ones, so the arms could be seen clearly. Variants still differed from one another until a single standard was written into law."
+      },
+      {
+        "year": "1993",
+        "title": "One official design",
+        "image": "current",
+        "story": "The constitution of 28 April 1993 set one standard flag, just as Andorra was preparing to join the United Nations. That is the flag in use today; the exact colours were fixed by government rules in 1999."
+      }
+    ],
+    "meaning": {
+      "intro": "The tricolour borrows colours from Andorra's neighbours, and the coat of arms keeps the memory of its medieval lords.",
+      "elements": [
+        {
+          "part": "Blue and red",
+          "meaning": "The same colours as the French flag. Blue is traditionally linked to France, one of the two countries that have protected Andorra, and the two colours are also found on the arms of Foix."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "The colour of the Counts of Foix and of the stripes on the Catalan senyera (a red-and-yellow striped banner). It also forms the wide middle band behind the coat of arms."
+        },
+        {
+          "part": "Bishop's mitre and crozier",
+          "meaning": "The golden mitre (hat) and crozier (shepherd's staff) in the top-left of the shield stand for the Bishop of Urgell, Andorra's first co-prince."
+        },
+        {
+          "part": "Three red bars",
+          "meaning": "The vertical red stripes on gold are the arms of the Counts of Foix, the second co-prince, whose lands lay in what is now southern France."
+        },
+        {
+          "part": "Four red bars",
+          "meaning": "Four red vertical stripes on a gold field are the arms of Catalonia, recalling that the valleys were once part of the Principality of Catalonia."
+        },
+        {
+          "part": "The two cows",
+          "meaning": "The two red cattle at the bottom are the arms of the Viscounty of Béarn. Andorra's is one of only two national flags in the world to show cattle."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Andorra is a tiny country in the eastern Pyrenees, between France and Spain. In the Middle Ages its valleys belonged to the Bishop of Urgell, who in 1278 agreed to share them with the Count of Foix. That agreement, the Paréage, left the two lords as joint rulers, or co-princes. In later centuries the Count's share passed to the King of France, and since 1607 the Bishop of Urgell and the French head of state have been co-princes together — a system that has survived for over 400 years. Andorra modernised slowly: a 1866 reform opened the General Council, and a 1993 constitution turned the country into a parliamentary co-principality. Later that year Andorra joined the United Nations.",
+    "moments": [
+      {
+        "year": "1278",
+        "event": "The First Paréage, signed on 8 September, shares Andorra between the Bishop of Urgell and the Count of Foix."
+      },
+      {
+        "year": "1607",
+        "event": "The Bishop of Urgell and the French head of state are formally confirmed as co-princes."
+      },
+      {
+        "year": "1866",
+        "event": "The New Reform replaces oligarchy with a more representative General Council."
+      },
+      {
+        "year": "1993",
+        "event": "A new constitution creates a parliamentary co-principality, and Andorra joins the United Nations."
+      }
+    ]
+  },
+  "capital_note": "Andorra la Vella sits in a steep valley where the two branches of the Valira river meet, between mountain ridges on all sides. At 1,023 metres it is the highest capital in Europe. It is also one of the country's seven parishes, which are the local units of government.",
+  "trivia": [
+    "Andorra is ruled by two co-princes: the Bishop of Urgell, who lives in Spain, and the President of France. This arrangement began with a treaty in 1278.",
+    "Andorra la Vella is the highest capital in Europe at 1,023 metres above sea level.",
+    "Andorra has no airport and no railway. Visitors arrive by road, usually across the French or Spanish border.",
+    "The General Council has met since 1419, which makes it one of the oldest parliaments in the world.",
+    "Andorra has no standing army. Its only armed forces are a small ceremonial guard.",
+    "The Grandvalira ski area spreads over more than 200 km of marked runs, the largest in the Pyrenees."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Andorra",
+    "https://en.wikipedia.org/wiki/Andorra"
+  ]
+}

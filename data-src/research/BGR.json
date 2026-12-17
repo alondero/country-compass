@@ -1,0 +1,110 @@
+{
+  "cca3": "BGR",
+  "flag_story": {
+    "summary": "Bulgaria's flag has three equal horizontal bands: white, green and red. The design was written into the country's first constitution in 1879, and for most of the communist period a state emblem sat in the corner. The emblem was removed in 1990, restoring the plain tricolour.",
+    "timeline": [
+      {
+        "year": "1300s",
+        "title": "Flags on medieval sea charts",
+        "image": "idx:9",
+        "story": "The earliest pictures of Bulgarian flags are drawings on 14th-century portolan charts (sailors' maps) of the Black Sea. They usually show a white or gold field with the badge of the ruling Shishman family or a red symbol; no official medieval flag survives."
+      },
+      {
+        "year": "1879",
+        "title": "A tricolour in the constitution",
+        "image": "idx:1",
+        "story": "After the Russo-Turkish War of 1877–78 freed Bulgaria from Ottoman rule, the country's first constitution, adopted at Tarnovo in 1879, declared the flag to be white, green and red placed horizontally. The colours were those used by Bulgarian volunteers and revolutionaries."
+      },
+      {
+        "year": "1946–1948",
+        "title": "A red star and a lion",
+        "image": "idx:2",
+        "story": "When Bulgaria became a People's Republic in 1946, the colours and their order stayed, but the new state emblem was placed in the top-left corner of the white band. It showed a lion under a red star, with the date 9 September 1944 — the day of the coup that ended the monarchy."
+      },
+      {
+        "year": "1948–1967",
+        "title": "The emblem is redrawn",
+        "image": "idx:3",
+        "story": "A revised emblem, with a wreath of wheat and a different lion, replaced the first one in 1948. The 1947 Dimitrov Constitution had made the emblem part of the flag, so every redesign meant a new flag."
+      },
+      {
+        "year": "1967–1971",
+        "title": "A short-lived version",
+        "image": "idx:4",
+        "story": "The emblem was altered again in 1967, this time with a larger red star and a changed ribbon. It lasted only a few years before the next rewrite of the state symbols."
+      },
+      {
+        "year": "1971–1990",
+        "title": "681 and 1944 on the ribbon",
+        "image": "idx:5",
+        "story": "From 1971 the ribbon beneath the lion was split into two, showing the years 681 and 1944 — the founding of the First Bulgarian Empire and the communist takeover. The constitution said this emblem was part of the flag."
+      },
+      {
+        "year": "1990–1991",
+        "title": "Emblem removed",
+        "image": "current",
+        "story": "After the communist leader Todor Zhivkov was removed in November 1989, the constitution was amended in 1990 to drop the emblem. The 1991 constitution kept the plain white-green-red tricolour, and a 1998 law confirmed it."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag uses three plain bands. Official law gives no meanings, but common explanations link the colours to the ideals of the independence movement.",
+      "elements": [
+        {
+          "part": "White",
+          "meaning": "Usually explained as a sign of peace and honesty, and of the wish for freedom from Ottoman rule."
+        },
+        {
+          "part": "Green",
+          "meaning": "Often linked to the fertility of the Bulgarian land and to freedom. Green was a colour of the volunteers who fought in the 1876 uprising."
+        },
+        {
+          "part": "Red",
+          "meaning": "Traditionally stands for courage and for the blood of those who died fighting for Bulgaria's independence."
+        },
+        {
+          "part": "Three equal bands",
+          "meaning": "The 1879 Tarnovo Constitution fixed the colours 'placed horizontally', and later laws keep the three stripes exactly the same width."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The first Bulgarian state was founded in 681, when Khan Asparuh crossed the Danube and signed a treaty with the Byzantine Empire. In the 9th century Bulgaria adopted Christianity and developed its own alphabet and literature, helping to unite the country. A second Bulgarian Empire followed in 1185, but the Ottoman Empire conquered it at the end of the 14th century, for almost 500 years. The Russo-Turkish War of 1877–78 led to an autonomous Bulgaria under the Treaty of Berlin. In 1908 Prince Ferdinand declared full independence. After the Second World War Bulgaria became a communist People's Republic in 1946; the system collapsed in 1989–90 and a new constitution came in 1991.",
+    "moments": [
+      {
+        "year": "681",
+        "event": "Khan Asparuh founds the First Bulgarian Empire after a treaty with the Byzantine Empire."
+      },
+      {
+        "year": "1185",
+        "event": "The brothers Asen and Peter lead a revolt that begins the Second Bulgarian Empire."
+      },
+      {
+        "year": "1878",
+        "event": "The Treaty of Berlin creates an autonomous Bulgaria after the Russo-Turkish War."
+      },
+      {
+        "year": "1908",
+        "event": "Prince Ferdinand declares Bulgaria a fully independent kingdom."
+      },
+      {
+        "year": "1991",
+        "event": "A new constitution turns Bulgaria into a parliamentary republic."
+      }
+    ]
+  },
+  "capital_note": "Sofia sits in the west of Bulgaria, in a wide valley ringed by mountains and about 50 km from the border with Serbia. It has been a capital for more than 2,000 years: the Romans called it Serdica and the medieval Bulgarian monarchs ruled from it. Today it is the largest city in the country.",
+  "trivia": [
+    "The Cyrillic alphabet was developed in the First Bulgarian Empire in the 9th and 10th centuries by followers of Cyril and Methodius. Bulgarians celebrate the day of the alphabet on 24 May.",
+    "The Rose Valley near Kazanlak produces most of the world's rose oil, which goes into perfume.",
+    "Rila Monastery, founded in the 10th century by the hermit St Ivan of Rila, is a UNESCO World Heritage site.",
+    "Musala, the highest peak in Bulgaria at 2,925 metres, is also the highest point in the whole Balkan peninsula.",
+    "Plovdiv, Bulgaria's second city, is one of the oldest continuously inhabited cities in Europe, with remains going back about 6,000 years.",
+    "Bulgaria is one of the world's largest producers of lavender oil, especially in the hills north of the Balkan mountains."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Bulgaria",
+    "https://en.wikipedia.org/wiki/Bulgaria",
+    "https://en.wikipedia.org/wiki/History_of_Bulgaria"
+  ]
+}

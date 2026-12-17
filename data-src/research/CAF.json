@@ -1,0 +1,99 @@
+{
+  "cca3": "CAF",
+  "flag_story": {
+    "summary": "The flag of the Central African Republic has four horizontal stripes of blue, white, green and yellow, crossed by a vertical red stripe, with a yellow star in the corner. Designed by Barthélemy Boganda and adopted in 1958, it has survived every change of government since.",
+    "timeline": [
+      {
+        "year": "1903–1960",
+        "title": "The flag of French Ubangi-Shari",
+        "image": "idx:2",
+        "story": "The territory was organised as the colony of Ubangi-Shari in 1903, inside French Equatorial Africa. It had no flag of its own, so the blue, white and red tricolour of France flew over it until independence."
+      },
+      {
+        "year": "1958",
+        "title": "Boganda's five-colour design",
+        "image": "idx:6",
+        "story": "Barthélemy Boganda, soon to be the country's first prime minister, designed the flag, originally for a proposed United States of Latin Africa. Ubangi-Shari's assembly adopted it on 1 December 1958, when the territory became a self-governing republic inside the French Community."
+      },
+      {
+        "year": "1976",
+        "title": "A crescent that was never raised",
+        "image": "idx:3",
+        "story": "President Jean-Bédel Bokassa briefly converted to Islam in 1976 and proposed a new flag with a crescent and star. Months later he had himself crowned Emperor Bokassa I, and the plan was dropped; the 1958 flag was kept for his short-lived Central African Empire."
+      },
+      {
+        "year": "1958–present",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The 1958 design stayed in use throughout the years of the Central African Empire, alongside Bokassa's imperial standard, and has remained the national flag through every later change of power. Its colours link France and Africa, and the red stripe stands for the blood that ties them together."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag combines the colours of the French tricolour with those of Africa, joined by a red line. Boganda said the colours 'came out of my heart'.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "The first stripe. It recalls the blue of the French flag and also stands for the sky and freedom."
+        },
+        {
+          "part": "White",
+          "meaning": "The second stripe, taken from the French tricolour, standing for peace and dignity."
+        },
+        {
+          "part": "Green",
+          "meaning": "The third stripe, standing for hope and faith, and for the forests of central Africa."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "The fourth stripe, for tolerance and for the savannas and sunshine of the country."
+        },
+        {
+          "part": "Red vertical stripe",
+          "meaning": "A single red band crossing all four stripes. Boganda said it stood for the blood of Africans, and that it joins the other colours in unity."
+        },
+        {
+          "part": "Yellow star",
+          "meaning": "A five-pointed star in the upper left corner, standing for independence."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "For centuries this inland region was home to farming peoples such as the Banda, Baya and Sara, living in villages and chiefdoms rather than large kingdoms. In the 1890s French troops arrived from the Congo, and in 1903 the colony of Ubangi-Shari was created within French Equatorial Africa, where forced labour on plantations made life harsh. In 1958 the territory became a self-governing republic within the French Community, and on 13 August 1960 it became the independent Central African Republic. Its early years were turbulent: President David Dacko was overthrown in 1966 by army officer Jean-Bédel Bokassa, who ruled as emperor from 1976 until he was removed in 1979.",
+    "moments": [
+      {
+        "year": "1903",
+        "event": "France creates the colony of Ubangi-Shari, named after two rivers, as part of French Equatorial Africa."
+      },
+      {
+        "year": "1958",
+        "event": "The territory becomes an autonomous republic in the French Community, and its new flag is adopted on 1 December."
+      },
+      {
+        "year": "1960",
+        "event": "The Central African Republic becomes independent on 13 August, with David Dacko as president."
+      },
+      {
+        "year": "1976",
+        "event": "Jean-Bédel Bokassa has himself crowned Emperor Bokassa I of the Central African Empire, which lasts until 1979."
+      },
+      {
+        "year": "2013",
+        "event": "A rebel coalition called Séléka seizes power, beginning a long period of conflict and foreign peacekeeping."
+      }
+    ]
+  },
+  "capital_note": "Bangui lies on the north bank of the Ubangi River in the south of the country, directly on the border with the Democratic Republic of the Congo. It was founded in 1889 as a French military post and grew into the colony's main town.",
+  "trivia": [
+    "The country's old name, Ubangi-Shari, came from the two rivers that marked its edges: the Ubangi and the Shari.",
+    "In the Dzanga-Sangha reserve, forest elephants gather every day in a clearing called Dzanga Bai, sometimes dozens at a time. Researchers call it the 'village of elephants'.",
+    "The national anthem, 'La Renaissance', has lyrics written by Barthélemy Boganda, the same man who designed the flag.",
+    "The Central African Republic is landlocked and lies at the very heart of the continent, roughly 1,000 km from the nearest ocean, the Atlantic.",
+    "Gold is now the country's most valuable export, with diamonds second; most of the diamonds are mined by small-scale miners using shovels and sieves rather than big machines."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_the_Central_African_Republic",
+    "https://en.wikipedia.org/wiki/Central_African_Republic",
+    "https://en.wikipedia.org/wiki/History_of_the_Central_African_Republic"
+  ]
+}

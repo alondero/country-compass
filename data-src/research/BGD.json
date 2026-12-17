@@ -1,0 +1,88 @@
+{
+  "cca3": "BGD",
+  "flag_story": {
+    "summary": "Bangladesh's flag is a red disc on a dark green field. Students at Dhaka University made it in 1970, a year before independence, and it has been the national flag since 1972.",
+    "timeline": [
+      {
+        "year": "1947",
+        "title": "East Bengal joins Pakistan",
+        "image": "idx:8",
+        "story": "When British India was divided in 1947, the Muslim-majority east of Bengal became part of the new state of Pakistan, 1,600 km away from its other half. The Pakistani flag, green with a white crescent and star, flew over East Pakistan, but many Bengalis felt it did not represent them."
+      },
+      {
+        "year": "1971",
+        "title": "Students add a map of the country",
+        "image": "idx:5",
+        "story": "In 1970 student leaders at Dhaka University designed a new flag in green and red, leaving out the crescent and star they saw as symbols of West Pakistan. They put a golden map of East Pakistan in the red disc, and it was first flown on 2 March 1971."
+      },
+      {
+        "year": "1971",
+        "title": "The freedom fighters' banner",
+        "image": "idx:10",
+        "story": "When the Bangladesh Liberation War broke out in March 1971, the Mukti Bahini (freedom fighters) fought under a red flag with a white circle and a raised fist. Bangladesh won its independence on 16 December 1971 and the green flag with the map became the flag of the new state."
+      },
+      {
+        "year": "1972",
+        "title": "The map is dropped",
+        "image": "current",
+        "story": "On 13 January 1972 the government removed the map from the flag, partly because it was hard to print correctly on both sides. The red disc was moved slightly towards the pole so that it looks centred when the flag is flying. This is the flag used today."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is nicknamed the Lal–Sabuj, 'red and green', and its two colours carry the story of 1971:",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "The lush green landscape of Bangladesh, watered by the delta of the Ganges and Brahmaputra. Some also read it as the country's youth and hope."
+        },
+        {
+          "part": "Red disc",
+          "meaning": "The rising sun, and the blood of the people who died in the Liberation War of 1971."
+        },
+        {
+          "part": "The disc's position",
+          "meaning": "The circle sits slightly to the left of centre so that, when the flag flies, it appears to be in the middle. This makes it look like a sun rising over the flagpole."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Bengal was for centuries a rich trading region, ruled by Buddhist and Muslim dynasties before the Mughals made it one of their richest provinces. The British took control after the Battle of Plassey in 1757. When British India was divided in 1947, the Muslim-majority east became East Pakistan, separated from West Pakistan by 1,600 km of Indian territory. Ties frayed over language and politics; in 1971, after an election was cancelled, a war of independence began. India joined the war in December and Pakistani forces surrendered on 16 December 1971, creating the new country of Bangladesh. After years of military rule, democracy was restored in 1991.",
+    "moments": [
+      {
+        "year": "1757",
+        "event": "The East India Company wins the Battle of Plassey, gaining control of Bengal and the revenue of one of India's richest regions."
+      },
+      {
+        "year": "1947",
+        "event": "The partition of British India creates Pakistan; East Bengal becomes its eastern wing, East Pakistan."
+      },
+      {
+        "year": "1952",
+        "event": "Students are killed in Dhaka while demanding that Bengali be an official language of Pakistan; the day is now marked worldwide as Mother Language Day."
+      },
+      {
+        "year": "1971",
+        "event": "On 26 March, after a cancelled election, Bangladesh declares independence; Pakistani forces surrender on 16 December."
+      },
+      {
+        "year": "1991",
+        "event": "Free elections return Bangladesh to parliamentary democracy after a decade and a half of military rule."
+      }
+    ]
+  },
+  "capital_note": "Dhaka lies near the centre of the country, on the Buriganga river in the Ganges delta. It was the Mughal capital of Bengal from 1608 and grew rich on fine muslin cotton and later jute, and is now one of the fastest-growing megacities in the world.",
+  "trivia": [
+    "Bangladesh is almost completely surrounded by India, sharing a border of about 4,000 km; the only other country it borders is Myanmar.",
+    "Kabaddi, a team sport in which one player must tag opponents while holding their breath, is the national sport, though cricket is the most popular.",
+    "The Sundarbans, on the southern coast, is the largest mangrove forest in the world and the home of the Bengal tiger.",
+    "Cox's Bazar beach is about 120 km long, one of the longest natural sandy beaches in the world.",
+    "The Ganges, Brahmaputra and Meghna rivers join in Bangladesh to form the largest river delta on Earth, and the country has about 700 rivers.",
+    "21 February is International Mother Language Day, created by UNESCO in honour of the Bengali students killed in 1952."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/Bangladesh",
+    "https://en.wikipedia.org/wiki/History_of_Bangladesh"
+  ]
+}

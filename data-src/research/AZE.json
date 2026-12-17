@@ -1,0 +1,97 @@
+{
+  "cca3": "AZE",
+  "flag_story": {
+    "summary": "Azerbaijan's flag is a blue, red and green tricolour with a white crescent and an eight-pointed star. It was created by the short-lived Democratic Republic in 1918, suppressed under Soviet rule for 70 years, and brought back in 1991.",
+    "timeline": [
+      {
+        "year": "1918",
+        "title": "A tricolour for a new republic",
+        "image": "idx:2",
+        "story": "In May 1918, as the Russian Empire collapsed, Azerbaijan declared itself a democratic republic — one of the first Muslim-majority republics in the world. Its leaders chose blue, red and green with a crescent and star to show the country's Turkic, modern and Islamic sides at once."
+      },
+      {
+        "year": "1920",
+        "title": "The Red Army arrives",
+        "image": "idx:5",
+        "story": "In April 1920 Soviet troops entered Baku and the independent republic ended after less than two years. The new Soviet republic used a red flag with a crescent and star at first, marking a break with the tricolour."
+      },
+      {
+        "year": "1921–1922",
+        "title": "Letters in Arabic script",
+        "image": "idx:7",
+        "story": "The next Soviet flag added a green panel with the name Azerbaijan written in Arabic letters, plus a hammer and sickle. Within a few years Latin and then Cyrillic letters replaced the Arabic script as the Soviet Union changed its alphabets."
+      },
+      {
+        "year": "1952–1991",
+        "title": "The Soviet flag with a blue band",
+        "image": "idx:13",
+        "story": "In 1952 the Azerbaijan Soviet Socialist Republic adopted the standard Soviet pattern: a red flag with a blue band near the bottom and the hammer and sickle in the corner. It flew until the Soviet Union began to break up."
+      },
+      {
+        "year": "1991",
+        "title": "The tricolour comes back",
+        "image": "current",
+        "story": "On 5 February 1991, months before the Soviet Union ended, Azerbaijan's parliament restored the 1918 blue, red and green flag, and the 1995 constitution described it again. The design has not changed since, and independence was declared that October."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours were explained by the republic's founders as three goals for the nation, and that reading is still taught today:",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "Turkic identity: the blue of the sky was a sacred colour to the Turkic peoples of Central Asia, from whom most Azerbaijanis descend."
+        },
+        {
+          "part": "Red",
+          "meaning": "Modernisation, progress and democracy — the wish to build a modern European-style state. Many people also read it as the blood of those who died for freedom."
+        },
+        {
+          "part": "Green",
+          "meaning": "Islam, the religion of the great majority of Azerbaijanis."
+        },
+        {
+          "part": "Crescent and star",
+          "meaning": "The crescent is a symbol of Islam, as on the flags of Turkey and many other Muslim countries. The star has eight points, which stand for the eight branches of the Turkic peoples."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Azerbaijan was part of the ancient kingdom of Caucasian Albania and was later fought over by the Persian, Ottoman and Russian empires. Russia took the lands north of the Aras river from Persia in two wars, in 1813 and 1828, and oil drilled near Baku from the 1870s made the city a world oil centre. In May 1918, after the Russian Empire fell, Azerbaijan declared a democratic republic that lasted less than two years before the Red Army took over. It was a Soviet republic from 1920 and became independent in October 1991. A long conflict with Armenia over the region of Nagorno-Karabakh followed, with a ceasefire in 1994, new fighting in 2020 and again in 2023.",
+    "moments": [
+      {
+        "year": "1813",
+        "event": "The Treaty of Gulistan ends a war with Persia and gives Russia the khanate of Baku and most of northern Azerbaijan."
+      },
+      {
+        "year": "1846",
+        "event": "An oil well is drilled at Bibi-Heybat near Baku, among the first in the world; by 1900 Baku pumps about half the world's oil."
+      },
+      {
+        "year": "1918",
+        "event": "On 28 May the Azerbaijan Democratic Republic is declared with its first capital at Ganja; Baku becomes the capital in September 1918. It is one of the first Muslim-majority parliamentary republics."
+      },
+      {
+        "year": "1920",
+        "event": "The Red Army enters Baku in April, and Azerbaijan becomes a Soviet republic."
+      },
+      {
+        "year": "1991",
+        "event": "Azerbaijan declares independence from the Soviet Union on 18 October and restores its 1918 tricolour."
+      }
+    ]
+  },
+  "capital_note": "Baku lies on the western shore of the Caspian Sea, on the Absheron Peninsula. At about 28 metres below sea level it is the lowest-lying national capital in the world, and its old walled centre is a World Heritage Site.",
+  "trivia": [
+    "Azerbaijan gave women the vote in 1918, two years before the United States and earlier than many countries in Europe.",
+    "The country has about 300 mud volcanoes, more than anywhere else on Earth; they bubble cold grey mud and sometimes catch fire.",
+    "The Caspian Sea, the largest lake in the world, lies along Azerbaijan's eastern edge.",
+    "The Ateshgah fire temple on the edge of Baku was built by Indian Zoroastrian traders, who worshipped flames fed by natural gas seeping from the ground.",
+    "Azerbaijan is the largest country in the South Caucasus, with an area of about 86,600 square kilometres."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Azerbaijan",
+    "https://en.wikipedia.org/wiki/Azerbaijan",
+    "https://www.fotw.info/flags/az.html"
+  ]
+}

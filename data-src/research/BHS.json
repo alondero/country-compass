@@ -1,0 +1,91 @@
+{
+  "cca3": "BHS",
+  "flag_story": {
+    "summary": "The Bahamas spent nearly 300 years marking its fleet with a British blue ensign that showed a ship chasing pirates. On independence in 1973 the country chose a bright new flag: aquamarine water, a golden sun and a black triangle pointing forward.",
+    "timeline": [
+      {
+        "year": "1869",
+        "title": "Ships chasing pirates on a blue ensign",
+        "image": "idx:3",
+        "story": "As a British colony, the Bahamas flew a blue ensign carrying a badge designed around 1850. It showed a British ship chasing two pirate ships, with the Latin motto 'Expulsis piratis restituta commercia': pirates expelled, commerce restored. The badge was a reminder of the piracy that had once filled Nassau's harbour."
+      },
+      {
+        "year": "1904",
+        "title": "Changing the crown",
+        "image": "idx:4",
+        "story": "The badge was updated several times as the royal crown changed shape. In 1904 the crown above the badge was replaced with a Tudor crown, and the islands kept using the blue ensign until independence."
+      },
+      {
+        "year": "1953",
+        "title": "A crown for a new queen",
+        "image": "idx:6",
+        "story": "When Elizabeth II came to the throne in 1952, colonies across the empire updated their badges to show St Edward's Crown, the traditional coronation crown. The Bahamas followed in 1953, keeping the ship-and-pirates scene inside."
+      },
+      {
+        "year": "1973",
+        "title": "Independence and a new design",
+        "image": "current",
+        "story": "The Bahamas became independent on 10 July 1973 and raised its new flag at midnight. It came from a national competition, but instead of picking one winner the judges blended parts of several entries. The design is credited to Hervis Bain."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is a picture of the islands themselves: shallow sea, sun and land, with the people at the flagpole.",
+      "elements": [
+        {
+          "part": "Aquamarine",
+          "meaning": "The shallow water that surrounds the islands and gives them their famous turquoise look."
+        },
+        {
+          "part": "Gold",
+          "meaning": "The sun on a bright Bahamian day, and the wealth that comes from the land."
+        },
+        {
+          "part": "Black",
+          "meaning": "The strength, energy and force of the Bahamian people."
+        },
+        {
+          "part": "Black triangle",
+          "meaning": "Pointing forward from the flagpole, it stands for the enterprising, determined character of the people."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Bahamas is a chain of hundreds of islands and cays off the east coast of Florida. The Lucayan people arrived around AD 500 to 800 and numbered perhaps 40,000 when Christopher Columbus landed on San Salvador in 1492. Spain took most of the Lucayans into slavery and left the islands nearly empty. From 1648 settlers tried again, and Nassau became a pirate base until a royal governor took control in 1718, making the Bahamas a British crown colony. After slavery was abolished in 1834 the islands stayed poor but survived on wrecking, sponges and fruit. They won internal self-government in 1964 and independence on 10 July 1973, and remain a Commonwealth realm.",
+    "moments": [
+      {
+        "year": "1492",
+        "event": "Christopher Columbus makes his first landing in the Americas on San Salvador, an island in the Bahamas."
+      },
+      {
+        "year": "1648",
+        "event": "Settlers from Bermuda known as the Eleutheran Adventurers found the first lasting European settlement on Eleuthera."
+      },
+      {
+        "year": "1718",
+        "event": "Woodes Rogers arrives as the first royal governor and ends Nassau's pirate era, making the Bahamas a crown colony."
+      },
+      {
+        "year": "1964",
+        "event": "The islands win internal self-government with their own elected premier."
+      },
+      {
+        "year": "1973",
+        "event": "The Bahamas becomes independent on 10 July, with Sir Lynden Pindling as prime minister."
+      }
+    ]
+  },
+  "capital_note": "Nassau sits on New Providence, a small, crowded island in the middle of the chain. Once a pirate town called Charles Town, it became Nassau in 1695 and now holds roughly two-thirds of the country's people.",
+  "trivia": [
+    "The Bahamas has more than 700 islands and cays, but only about 30 of them are inhabited.",
+    "Blackbeard used Nassau as a base around 1715, and the town had so many pirates that people called it the Republic of Pirates.",
+    "Great Inagua, the southernmost island, is home to one of the world's largest colonies of West Indian flamingos, with tens of thousands of birds.",
+    "Andros is the largest island in the Bahamas, but most of it is wetland, mangrove and pine forest rather than towns.",
+    "The islands are made of limestone, so rainwater sinks straight through the rock to caves and blue holes underground."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_the_Bahamas",
+    "https://en.wikipedia.org/wiki/History_of_the_Bahamas",
+    "https://en.wikipedia.org/wiki/The_Bahamas"
+  ]
+}

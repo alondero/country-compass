@@ -1,0 +1,98 @@
+{
+  "cca3": "CAN",
+  "flag_story": {
+    "summary": "For almost a century after Confederation, Canada had no flag of its own: it flew the British Union Jack and a red colonial ensign. In 1964 a furious debate over a new design ended with the red-and-white maple leaf, raised in February 1965.",
+    "timeline": [
+      {
+        "year": "1867",
+        "title": "The Union Jack after Confederation",
+        "image": "idx:20",
+        "story": "When Canada became a self-governing dominion on 1 July 1867, it had no national flag. As a British country, it used the Union Jack, while ships flew the Red Ensign. Many Canadians were proud of the Union Jack and saw no need for anything else."
+      },
+      {
+        "year": "1921",
+        "title": "A red ensign with a new shield",
+        "image": "idx:19",
+        "story": "Canada's coat of arms was granted in 1921 and replaced the old shield of the provinces on the Red Ensign. The new shield had nine quarters, among them three green maple leaves for Quebec. The Red Ensign became the flag Canadians flew at home and abroad, though Britain never approved it as a national flag."
+      },
+      {
+        "year": "1957",
+        "title": "Red leaves on the ensign",
+        "image": "idx:18",
+        "story": "In 1957 the Red Ensign's shield was updated so that its maple leaves were red rather than green. It was the closest thing Canada had to a national flag, but it still looked like a British colonial flag, and pressure grew for a design of Canada's own."
+      },
+      {
+        "year": "1964",
+        "title": "The Pearson Pennant",
+        "image": "idx:12",
+        "story": "Prime Minister Lester Pearson proposed a flag with two blue bars and three red maple leaves, nicknamed the Pearson Pennant. A long and angry debate, the Great Flag Debate, followed in Parliament, and the committee rejected his design in favour of a simpler one with a single leaf."
+      },
+      {
+        "year": "1965",
+        "title": "The maple leaf is raised",
+        "image": "current",
+        "story": "The new flag, designed by George Stanley and John Matheson, was proclaimed by Queen Elizabeth II and raised on Parliament Hill on 15 February 1965. Red and white are Canada's official colours, and the eleven-pointed maple leaf stands for the country's forests and its people. It is now Canada's best-known symbol."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag takes Canada's two official colours and one national symbol: the sugar maple leaf.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "On Canada's coat of arms red is the national colour; the two red bands also echo the old red ensigns that Canadian ships and soldiers used."
+        },
+        {
+          "part": "White",
+          "meaning": "The colour taken from the French royal emblem; together red and white were the colours used by the Royal Canadian Navy."
+        },
+        {
+          "part": "Maple leaf",
+          "meaning": "A stylised sugar maple leaf with eleven points. It has been a Canadian emblem since the 1800s and stands for the country's forests and people."
+        },
+        {
+          "part": "Two equal bands",
+          "meaning": "The red bands are half the width of the flag each, leaving a white square in the centre: the proportions were fixed so the leaf and the bands look balanced."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Indigenous peoples have lived in the land that is now Canada for thousands of years. Norse sailors reached Newfoundland around the year 1000, and after the Seven Years' War France gave nearly all its North American territory to Britain in the Treaty of Paris of 1763. In 1867 three British colonies joined to form the Dominion of Canada on 1 July: the Province of Canada, which was split into Ontario and Quebec, plus Nova Scotia and New Brunswick. Other colonies joined as the country spread west, with Newfoundland last in 1949. The Statute of Westminster in 1931 made Canada equal with Britain, and the Constitution Act of 1982 gave it full control of its own constitution.",
+    "moments": [
+      {
+        "year": "1763",
+        "event": "The Treaty of Paris ends the Seven Years' War and hands France's North American lands to Britain."
+      },
+      {
+        "year": "1867",
+        "event": "On 1 July, Ontario, Quebec, Nova Scotia and New Brunswick unite as the Dominion of Canada."
+      },
+      {
+        "year": "1931",
+        "event": "The Statute of Westminster recognises Canada as an independent country, equal with Britain, though sharing the same monarch."
+      },
+      {
+        "year": "1982",
+        "event": "The Constitution Act brings the constitution home from Britain and adds the Charter of Rights and Freedoms."
+      },
+      {
+        "year": "1999",
+        "event": "Nunavut is carved out of the Northwest Territories, creating a new territory with an Inuit majority."
+      }
+    ]
+  },
+  "capital_note": "Ottawa stands on the Ottawa River in eastern Ontario, right on the border with Quebec. Queen Victoria chose it as capital in 1857 because it was inland and safe from attack, and it sits between English-speaking Ontario and French-speaking Quebec.",
+  "trivia": [
+    "Canada has the longest coastline of any country in the world, about 202,000 km, and borders three oceans: the Atlantic, the Pacific and the Arctic.",
+    "The name Canada comes from the Huron word kanata, meaning 'village', which Jacques Cartier heard in 1535 and wrote on his maps.",
+    "Canada shares the longest land border in the world with the United States: 8,891 km, including the boundary through Alaska.",
+    "Basketball was invented in 1891 by James Naismith, a Canadian-born physical education teacher working in the United States.",
+    "Canada has more lakes than any other country, and the Great Lakes, shared with the United States, hold about a fifth of the world's fresh surface water.",
+    "Canada's highest mountain is Mount Logan in Yukon, at 5,959 metres, and its coldest recorded temperature was -63°C at Snag in 1947."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Canada",
+    "https://en.wikipedia.org/wiki/History_of_Canada",
+    "https://en.wikipedia.org/wiki/Canada"
+  ]
+}

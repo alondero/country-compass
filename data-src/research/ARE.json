@@ -1,0 +1,93 @@
+{
+  "cca3": "ARE",
+  "flag_story": {
+    "summary": "The United Arab Emirates flag was chosen in a national competition in 1971, the year the country was founded. Its red, green, white and black are the pan-Arab colours, and the vertical red band at the pole stands out from the horizontal stripes.",
+    "timeline": [
+      {
+        "year": "1700s–1820",
+        "title": "The flag of the Al Qasimi sheikhs",
+        "image": "idx:25",
+        "story": "The ruling family of Sharjah and Ras al-Khaimah, the Al Qasimi (or Qawasim), flew a green, white and red flag bearing a verse from the Quran. In 1820 a British fleet attacked their ports and forced the coastal sheikhs to sign a treaty."
+      },
+      {
+        "year": "1820–1971",
+        "title": "Red flags with a white band",
+        "image": "idx:2",
+        "story": "The 1820 treaty with Britain required each sheikhdom to add a white panel to its red flag, making them easy to tell apart. Dubai and Ajman used this red flag with a white band at the pole; Abu Dhabi put a white rectangle in the corner instead."
+      },
+      {
+        "year": "1968",
+        "title": "A flag for the Trucial States",
+        "image": "idx:12",
+        "story": "The seven sheikhdoms, known as the Trucial States, ran a joint council. In 1968 the council adopted its own flag: red, white and red stripes with a green seven-pointed star, one point for each of the seven emirates."
+      },
+      {
+        "year": "1971",
+        "title": "Drafts for a new country",
+        "image": "idx:21",
+        "story": "When Britain said it would leave the Gulf in 1968, the rulers planned a single state. Several designs were drawn up for its flag, including this one with a wide white band, before a nationwide competition was held to choose the final design."
+      },
+      {
+        "year": "1971",
+        "title": "The flag used today",
+        "image": "current",
+        "story": "On 2 December 1971 six emirates joined to form the United Arab Emirates and raised the new flag. The winning entry is credited to Abdullah Mohammed Al Maainah, a 19-year-old student, and the flag has not changed since."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours are the pan-Arab colours, shared with flags such as those of Jordan, Kuwait and Sudan, but each colour also has its own meaning in the UAE:",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "The vertical band at the pole stands for courage and the sacrifices made for the country. It also recalls the red flags the sheikhdoms flew for centuries."
+        },
+        {
+          "part": "Green",
+          "meaning": "Growth and prosperity, and also the green of the land after rain."
+        },
+        {
+          "part": "White",
+          "meaning": "Peace and purity."
+        },
+        {
+          "part": "Black",
+          "meaning": "Dignity, and the dark contrast that makes the other colours stand out."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The United Arab Emirates is a union of seven sheikhdoms on the Persian Gulf. From 1820 the local rulers signed treaties with Britain, which brought the coast under British protection and gave it the name Trucial Coast. Oil was found under Abu Dhabi in 1958 and the small, poor sheikhdoms became rich. When Britain announced in 1968 that it would withdraw, the rulers planned a federation with Bahrain and Qatar; those two chose to become independent instead. On 2 December 1971 six emirates formed the United Arab Emirates, and Ras al-Khaimah joined on 10 February 1972. Each emirate keeps its own ruler, while defence and foreign policy are handled by the federal government.",
+    "moments": [
+      {
+        "year": "1820",
+        "event": "The General Maritime Treaty is signed with Britain, beginning a series of agreements that make the sheikhdoms a British protected territory."
+      },
+      {
+        "year": "1958",
+        "event": "Oil is discovered beneath Abu Dhabi; exports begin in 1962 and change the poor desert sheikhdoms completely."
+      },
+      {
+        "year": "1968",
+        "event": "Britain announces it will withdraw from the Gulf, and the sheikhs begin talks on forming a single state."
+      },
+      {
+        "year": "1971",
+        "event": "On 2 December, six emirates unite as the United Arab Emirates; Ras al-Khaimah joins the federation in February 1972."
+      }
+    ]
+  },
+  "capital_note": "Abu Dhabi, the capital, is a city on an island in the Persian Gulf, linked to the mainland by bridges. The emirate of the same name holds most of the country's oil and is by far the largest of the seven.",
+  "trivia": [
+    "The Burj Khalifa in Dubai is 828 metres tall with 163 floors, the tallest building in the world since it opened in 2010.",
+    "About 88 per cent of people who live in the UAE are foreign nationals, one of the highest shares of any country.",
+    "The UAE has no permanent rivers or natural lakes; most of its drinking water comes from desalinating seawater.",
+    "Before becoming the UAE, the region was known as the Trucial States, a name taken from the sea truces signed with Britain.",
+    "There is no personal income tax in the UAE, which is one reason so many people from other countries go there to work."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_United_Arab_Emirates",
+    "https://en.wikipedia.org/wiki/United_Arab_Emirates",
+    "https://en.wikipedia.org/wiki/Trucial_States"
+  ]
+}

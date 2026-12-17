@@ -1,0 +1,109 @@
+{
+  "cca3": "ARG",
+  "flag_story": {
+    "summary": "Argentina's flag is a light blue and white triband with a golden Sun of May in the middle. It was created during the war of independence by General Manuel Belgrano in 1812 and was flying as the national flag by 1816.",
+    "timeline": [
+      {
+        "year": "1785–1810",
+        "title": "The Spanish flag rules in Buenos Aires",
+        "image": "idx:11",
+        "story": "Before independence, Argentina was a Spanish colony ruled from the Viceroyalty of the Río de la Plata. Its last Spanish flag was the red and yellow one set by King Charles III in 1785, which kept flying over Buenos Aires for two years after the 1810 revolution."
+      },
+      {
+        "year": "1812",
+        "title": "Belgrano raises a blue-and-white flag",
+        "image": "idx:9",
+        "story": "General Manuel Belgrano noticed that his soldiers carried the same colours as the enemy, so on 27 February 1812 he raised a new light blue and white flag at Rosario. The government, still claiming to rule for the captive Spanish king, ordered him to stop using it."
+      },
+      {
+        "year": "1818",
+        "title": "The Sun of May is added",
+        "image": "idx:3",
+        "story": "After independence was declared in 1816, Congress made the blue-and-white flag the national flag. In 1818 the government replaced an earlier war flag with a golden sun in the centre, copied from the first Argentine coin."
+      },
+      {
+        "year": "1836–1852",
+        "title": "Rosas darkens the colours",
+        "image": "idx:5",
+        "story": "Governor Juan Manuel de Rosas, leader of the Federalist Party, changed the pale blue to a dark turquoise and made the sun red, with red liberty caps in the corners. Opponents in the civil war used the light blue flag, so the two colours became political badges."
+      },
+      {
+        "year": "1852–1861",
+        "title": "Buenos Aires keeps its own flag",
+        "image": "idx:14",
+        "story": "After Rosas was defeated in 1852, the province of Buenos Aires broke away from the rest of the country and formed its own state. It kept the light blue and white bands but put the national coat of arms in the middle, marking it as separate."
+      },
+      {
+        "year": "1861",
+        "title": "The light blue flag is restored",
+        "image": "idx:4",
+        "story": "Buenos Aires was defeated at the Battle of Pavón in 1861 and rejoined the country. The reunited republic restored the light blue bands with the golden sun, the design that has been used ever since."
+      },
+      {
+        "year": "2010",
+        "title": "The flag today",
+        "image": "current",
+        "story": "Argentina's flag is still the 1861 design. In 2010 a presidential decree fixed the exact shade of sky blue and the official proportions, ending years of variation between flags."
+      }
+    ],
+    "meaning": {
+      "intro": "The blue and white bands and the golden sun are Argentina's national colours and its national emblem. Historians still argue about where the colours came from.",
+      "elements": [
+        {
+          "part": "Light blue",
+          "meaning": "Planners of the 1812 flag may have chosen it from the ribbon of the Spanish Order of Charles III, or from the colours of the Buenos Aires coat of arms. Many people like to think it stands for the sky."
+        },
+        {
+          "part": "White",
+          "meaning": "The second colour of the 1812 cockade (a badge worn on hats and lapels). White and light blue together matched the cockade Belgrano's soldiers already wore."
+        },
+        {
+          "part": "Sun of May",
+          "meaning": "A golden sun with a face and 32 rays, 16 straight and 16 wavy. It copies the sun printed on Argentina's first coin of 1813 and is named after the May Revolution of 1810."
+        },
+        {
+          "part": "Three bands",
+          "meaning": "Three equal horizontal stripes. The plain flag without the sun is an official alternative, but it must always be flown below the version with the sun."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Argentina was a Spanish colony until 1810, when the May Revolution in Buenos Aires set up a local government in the name of Ferdinand VII. Independence was declared at Tucumán on 9 July 1816. For forty years after that, the provinces fought over whether a strong capital or local autonomy should win: Unitarians wanted one central government, Federalists wanted provincial power, and the governor of Buenos Aires, Juan Manuel de Rosas, dominated the 1830s and 1840s. After his defeat in 1852 a constitution was adopted in 1853, but Buenos Aires only rejoined the country in 1861. Waves of European immigrants then reshaped the country, and today it is a federal republic with 23 provinces.",
+    "moments": [
+      {
+        "year": "1776",
+        "event": "Spain creates the Viceroyalty of the Río de la Plata, with Buenos Aires as its capital."
+      },
+      {
+        "year": "1810",
+        "event": "The May Revolution removes the Spanish viceroy and sets up a local government in Buenos Aires."
+      },
+      {
+        "year": "1816",
+        "event": "The Congress of Tucumán declares independence from Spain on 9 July."
+      },
+      {
+        "year": "1853",
+        "event": "A national constitution is adopted, although Buenos Aires stays outside the union for several years."
+      },
+      {
+        "year": "1861",
+        "event": "After the Battle of Pavón, Buenos Aires rejoins Argentina and the country is united under one government."
+      }
+    ]
+  },
+  "capital_note": "Buenos Aires sits on the southern bank of the Río de la Plata, about 300 km from where the river meets the Atlantic Ocean. It became the national capital in 1880, when the city was separated from its surrounding province.",
+  "trivia": [
+    "Aconcagua, in the Andes on the border with Chile, is 6,961 metres high – the highest mountain in the Americas and outside Asia.",
+    "Argentina is the second-largest country in South America, after Brazil, and the eighth-largest in the world.",
+    "The tango began in the working-class districts of Buenos Aires in the late 1800s. UNESCO added it to its list of intangible heritage in 2009.",
+    "Avenida 9 de Julio in Buenos Aires is often called the widest avenue in the world: up to 14 lanes cross it, and its name celebrates Independence Day.",
+    "Flag Day is a national holiday on 20 June, the date Manuel Belgrano died in 1820, rather than the date the flag was first raised."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Argentina",
+    "https://en.wikipedia.org/wiki/Argentina",
+    "https://en.wikipedia.org/wiki/History_of_Argentina"
+  ]
+}

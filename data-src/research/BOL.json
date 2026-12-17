@@ -1,0 +1,101 @@
+{
+  "cca3": "BOL",
+  "flag_story": {
+    "summary": "Bolivia's flag is a horizontal tricolour of red, yellow and green, with the country's coat of arms in the middle when it is used by the state. It was adopted in 1851 and is one of the oldest unchanged national flags in South America.",
+    "timeline": [
+      {
+        "year": "1825",
+        "title": "The first flag of a new republic",
+        "image": "idx:2",
+        "story": "Bolivia became independent in August 1825 and was named after the liberator Simón Bolívar. Its first flag was red with green bands at each end and a wreath of stars around a golden star, a design that was soon found impractical."
+      },
+      {
+        "year": "1826",
+        "title": "A three-band flag",
+        "image": "idx:4",
+        "story": "Under Bolívar's deputy Antonio José de Sucre the new country was given a second flag, with horizontal bands of yellow, red and green. The order looked too much like the flag of Spain for some, and it lasted only 25 years."
+      },
+      {
+        "year": "1836",
+        "title": "The Peru–Bolivian Confederation",
+        "image": "idx:7",
+        "story": "For three years Bolivia joined Peru in a single state led by General Andrés de Santa Cruz, and a red flag was created for the union. When the confederation collapsed in 1839 after a war with Chile and Argentina, Bolivia returned to its own flag."
+      },
+      {
+        "year": "1851",
+        "title": "Red, yellow and green",
+        "image": "idx:5",
+        "story": "On 31 October 1851 President Manuel Isidoro Belzu put the bands in the order still used today: red on top, yellow in the middle, green at the bottom. The state version carries the coat of arms with Mount Potosí, a llama and the national symbols."
+      },
+      {
+        "year": "2009",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The red, yellow and green tricolour has not changed since 1851. Bolivia's new constitution of 2009 confirmed it as the national flag and made the Wiphala, a rainbow-checkered banner of the Andean peoples, a second national symbol flown beside it."
+      }
+    ],
+    "meaning": {
+      "intro": "Bolivia's colours were given an official meaning by decree in 1888 and are today fixed by law. The state flag adds the coat of arms in the yellow band.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Officially linked to the blood shed by those who fought for independence. Red sits at the top of the flag."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "Described in the 1888 decree as standing for mineral wealth and generosity. Bolivia's silver, tin and gold mines have shaped its history."
+        },
+        {
+          "part": "Green",
+          "meaning": "A symbol of the fertile fields and forests of the country, from the Amazon lowlands to the valleys of the Andes."
+        },
+        {
+          "part": "Coat of arms",
+          "meaning": "The centre of the state flag shows Mount Potosí with the sun rising over it, a llama, wheat and a tree. The nine stars around it stand for Bolivia's nine departments."
+        },
+        {
+          "part": "Wiphala",
+          "meaning": "A square patchwork of seven rainbow colours, used by Aymara and Quechua communities. Since 2009 it is flown beside the tricolour on official buildings."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The high Andes of Bolivia were home to the Tiwanaku culture and later part of the Inca Empire, before Spain conquered the region in the 1530s. Its silver mountain at Potosí became one of the richest mines in the world. After centuries of Spanish rule, Upper Peru was declared an independent republic on 6 August 1825 and named Bolivia in honour of Simón Bolívar. The country then lost territory: its Pacific coast to Chile in the War of the Pacific in the 1880s, and a large part of the Chaco to Paraguay in the 1930s. A revolution in 1952 ended the old landowning system, decades of military rule followed, and a new constitution in 2009 renamed the country the Plurinational State of Bolivia.",
+    "moments": [
+      {
+        "year": "1825",
+        "event": "Bolivia declares independence from Spain on 6 August, and takes its name from Simón Bolívar."
+      },
+      {
+        "year": "1879–1884",
+        "event": "The War of the Pacific ends with Bolivia losing its Pacific coastline to Chile."
+      },
+      {
+        "year": "1932–1935",
+        "event": "The Chaco War with Paraguay costs Bolivia a large area of its lowland territory."
+      },
+      {
+        "year": "1952",
+        "event": "A national revolution gives voting rights to indigenous people and breaks up the great estates."
+      },
+      {
+        "year": "2009",
+        "event": "A new constitution takes effect, creating the Plurinational State of Bolivia."
+      }
+    ]
+  },
+  "capital_note": "Bolivia has two capitals: Sucre, the constitutional capital, lies in a valley in the south-central Andes, while La Paz, about 410 km to the north-west, is the seat of government. La Paz sits at around 3,600 m above sea level, making it the highest capital city in the world.",
+  "trivia": [
+    "The Salar de Uyuni is the world's largest salt flat, covering more than 10,000 square kilometres of the Altiplano.",
+    "Bolivia has 37 official languages: Spanish and 36 indigenous languages, more than any other country in the Americas.",
+    "Although Bolivia has had no coastline since the 1880s, it still keeps a navy that patrols its rivers and Lake Titicaca.",
+    "Lake Titicaca, shared with Peru, is the highest large lake in the world that ships can navigate, at 3,812 m above sea level.",
+    "The country's silver mountain, Cerro Rico in Potosí, was mined for so long that it helped fill the Spanish treasury for over two centuries."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Bolivia",
+    "https://en.wikipedia.org/wiki/Bolivia",
+    "https://en.wikipedia.org/wiki/History_of_Bolivia"
+  ]
+}

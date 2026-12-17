@@ -1,0 +1,97 @@
+{
+ "cca3": "AUS",
+ "flag_story": {
+  "summary": "Australia's flag is a blue field with the British Union Jack in the corner, a large seven-pointed Commonwealth Star beneath it and the Southern Cross constellation on the other side. It came from a public design competition held at federation in 1901 and was given its present form in 1908.",
+  "timeline": [
+   {
+    "year": "1901",
+    "title": "A competition for a new nation",
+    "image": "idx:5",
+    "story": "When the six colonies joined to form Australia on 1 January 1901, the government ran a competition that drew 32,823 designs. Five people submitted the winning entry and shared the prize; one was Ivor Evans, a 14-year-old schoolboy. The flag first flew in Melbourne on 3 September 1901."
+   },
+   {
+    "year": "1901–1953",
+    "title": "The red ensign most people flew",
+    "image": "idx:37",
+    "story": "For decades the blue flag was meant only for the government and navy, while the public flew a red version of the same design. Australians used both in the two world wars. It took until the Flags Act of 1953 to settle which one was the national flag."
+   },
+   {
+    "year": "1903",
+    "title": "King Edward VII approves a simpler flag",
+    "image": "idx:6",
+    "story": "The winning design gave each Southern Cross star a different number of points to match its brightness, which was hard to sew. The British Admiralty made the four outer stars equal, with seven points each, and King Edward VII approved the simplified flag in 1903."
+   },
+   {
+    "year": "1908",
+    "title": "A seventh point for the territories",
+    "image": "idx:1",
+    "story": "The large Commonwealth Star had six points for the six original states. In 1908 it gained a seventh point to stand for the Territory of Papua and any future territories, which gave the flag the design it still has today."
+   },
+   {
+    "year": "1954",
+    "title": "The flag today",
+    "image": "current",
+    "story": "The Flags Act 1953 came into force in 1954 and declared the blue ensign the Australian National Flag, ranking it above the Union Jack for the first time. The design itself had not changed since 1908."
+   }
+  ],
+  "meaning": {
+   "intro": "The flag combines a British symbol, a star for the states and a constellation of the southern sky. All three have been explained in official flag guides for over a century.",
+   "elements": [
+    {
+     "part": "Union Jack",
+     "meaning": "The flag of the United Kingdom, in the top corner next to the flagpole. It recalls that Australia was settled as a British colony and still shares the British monarch as head of state."
+    },
+    {
+     "part": "Commonwealth Star",
+     "meaning": "The large seven-pointed star under the Union Jack. Its six original points stood for the six states that federated in 1901; the seventh, added in 1908, stands for the territories."
+    },
+    {
+     "part": "Southern Cross",
+     "meaning": "Five stars marking the constellation that can be seen across the southern sky. It has been used as a sign of Australia since early colonial days and appears on the flags of several other southern countries."
+    },
+    {
+     "part": "Blue field",
+     "meaning": "The blue comes from the British Blue Ensign, the flag used on official and naval ships of the empire. The plain red version is the Australian Red Ensign, still used by merchant ships."
+    }
+   ]
+  }
+ },
+ "formation": {
+  "summary": "Australia has been home to Aboriginal and Torres Strait Islander peoples for at least 65,000 years. Britain claimed the east coast in 1770 and sent its first convict ships to Sydney in 1788, and over the next century six separate colonies grew up around the coast. Gold discoveries in the 1850s brought a rush of settlers. After years of talks about trade, defence and immigration, the six colonies voted to unite and the Commonwealth of Australia was created on 1 January 1901. A new capital, Canberra, was built inland as a compromise between Sydney and Melbourne, and the Australia Act of 1986 removed the last remaining legal powers of the British Parliament over the country.",
+  "moments": [
+   {
+    "year": "1788",
+    "event": "The First Fleet arrives at Sydney Cove and Britain begins a penal colony in New South Wales."
+   },
+   {
+    "year": "1851",
+    "event": "Gold is found in New South Wales and Victoria, bringing a huge wave of immigrants."
+   },
+   {
+    "year": "1901",
+    "event": "The six colonies unite as the Commonwealth of Australia on 1 January."
+   },
+   {
+    "year": "1927",
+    "event": "Canberra becomes the seat of government, replacing Melbourne as the temporary capital."
+   },
+   {
+    "year": "1986",
+    "event": "The Australia Act ends the remaining legal authority of British laws and courts in Australia."
+   }
+  ]
+ },
+ "capital_note": "Canberra lies in the Australian Capital Territory, about 150 km inland from the coast and roughly halfway between Sydney and Melbourne. It was planned from 1913 as a compromise capital because the two largest cities could not agree which should have the title.",
+ "trivia": [
+  "Australia is the only country that covers an entire continent, and it also includes the island of Tasmania.",
+  "The Great Barrier Reef off Queensland is the largest coral reef system on Earth, more than 2,300 km long and visible from space.",
+  "The Dingo Fence in South Australia and Queensland runs for more than 5,600 km, making it one of the longest fences ever built.",
+  "Uluru, the great red sandstone rock in the centre of the country, is 348 m high and is a sacred site for the Anangu people.",
+  "The 1956 Summer Olympics in Melbourne were the first ever held south of the equator."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Flag_of_Australia",
+  "https://en.wikipedia.org/wiki/Australia",
+  "https://en.wikipedia.org/wiki/History_of_Australia"
+ ]
+}

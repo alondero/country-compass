@@ -1,0 +1,108 @@
+{
+  "cca3": "CMR",
+  "flag_story": {
+    "summary": "Cameroon's flag is a vertical tricolour of green, red and yellow with a single yellow star in the middle of the red band. The tricolour dates from 1957, the star was added in 1961 when two territories united, and the two stars became one in 1975 when the country became a unitary state.",
+    "timeline": [
+      {
+        "year": "1884–1916",
+        "title": "The German colonial flag",
+        "image": "idx:34",
+        "story": "Germany claimed Kamerun in 1884. The colony flew the black, white and red flag of the German Empire. A separate design with a silver elephant on a red shield was proposed for the colony but was never officially adopted."
+      },
+      {
+        "year": "1916–1960",
+        "title": "Split between France and Britain",
+        "image": "idx:21",
+        "story": "British and French forces took the colony during the First World War. Under League of Nations mandates the larger eastern part was ruled by France, which flew its tricolour, while a strip along the Nigerian border was ruled by Britain."
+      },
+      {
+        "year": "1922–1961",
+        "title": "British Cameroons",
+        "image": "idx:8",
+        "story": "The British part was governed from Nigeria and flew a blue ensign: the British flag with a round badge showing the territory's emblem. In 1961 its people voted in two separate plebiscites on their future: the north chose Nigeria and the south chose Cameroon."
+      },
+      {
+        "year": "1957",
+        "title": "A tricolour without a star",
+        "image": "idx:12",
+        "story": "On 26 October 1957 the assembly of French Cameroun adopted a green, red and yellow tricolour, using the pan-African colours then spreading across the continent. When the country became independent on 1 January 1960, the plain tricolour was kept."
+      },
+      {
+        "year": "1961",
+        "title": "Two stars for two states",
+        "image": "idx:13",
+        "story": "When the southern part of British Cameroons joined the republic on 1 October 1961, the country became a federation of two parts. Two gold stars were added to the green band, one for East Cameroon and one for West Cameroon."
+      },
+      {
+        "year": "1975",
+        "title": "One star of unity",
+        "image": "current",
+        "story": "A 1972 referendum replaced the federation with a single unitary state, and on 20 May 1975 the two stars were swapped for one star in the centre. The green band was left plain, and the flag has stayed that way ever since."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag uses the pan-African colours that Ghana made popular in the 1950s, with the central star described officially as the 'star of unity'.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "The strip next to the flagpole. It stands for the tropical forests of southern Cameroon."
+        },
+        {
+          "part": "Red",
+          "meaning": "The middle strip, standing for unity and for the blood shared by the country's peoples. The star sits on it."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "The outer strip, standing for the sun and for the savannas of the northern part of the country."
+        },
+        {
+          "part": "Yellow star",
+          "meaning": "The star of unity. One star replaced the two that represented the two states of the old federation."
+        },
+        {
+          "part": "Vertical stripes",
+          "meaning": "Cameroon was the second country to use the pan-African colours, after Ghana adopted red, gold and green in 1957."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "People have lived in the region for thousands of years: the Sao culture flourished near Lake Chad, the Kanem-Bornu Empire ruled the north, and the Bamum kingdom and Grassfields chiefdoms held the west. Portuguese sailors reached the coast in the 1470s. In 1884 Germany made Kamerun a colony, and after the First World War Britain and France divided it as League of Nations mandates. French Cameroun became independent on 1 January 1960. A year later the southern part of British Cameroons voted to join it, while the northern part joined Nigeria. The two parts formed a federation, which became a unitary state in 1972.",
+    "moments": [
+      {
+        "year": "1884",
+        "event": "Germany declares Kamerun a protectorate, beginning a German colony that lasts until 1916."
+      },
+      {
+        "year": "1922",
+        "event": "After the First World War, Britain and France officially rule the territory as League of Nations mandates."
+      },
+      {
+        "year": "1960",
+        "event": "French Cameroun becomes independent on 1 January, with Ahmadou Ahidjo as president."
+      },
+      {
+        "year": "1961",
+        "event": "Plebiscites are held in British Cameroons; the south chooses Cameroon and joins it on 1 October, the north chooses Nigeria."
+      },
+      {
+        "year": "1972",
+        "event": "A referendum ends the federation and creates a single unitary Republic of Cameroon."
+      }
+    ]
+  },
+  "capital_note": "Yaoundé lies in the south-central part of Cameroon, among hills about 750 metres above sea level. It became the capital of French Cameroun in 1922 and stayed the capital after independence, while the much larger port city of Douala remained the commercial hub.",
+  "trivia": [
+    "Cameroon's name comes from 'Rio dos Camarões', Portuguese for 'river of shrimps', the name sailors gave the Wouri estuary in the 1470s.",
+    "Mount Cameroon, at about 4,040 metres, is the highest mountain in West Africa and an active volcano that has erupted several times, most recently in 2000.",
+    "The country is nicknamed 'Africa in miniature' because within one set of borders it has desert, savanna, rainforest, mountains and coastline.",
+    "Cameroon's football team, the Indomitable Lions, became the first African team to reach the quarter-finals of a World Cup, in 1990.",
+    "Baka hunter-gatherers still live in the rainforests of the south-east, moving between forest camps and villages.",
+    "Lake Chad touches Cameroon's far northern tip, more than 1,000 km from the Atlantic coast."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Cameroon",
+    "https://en.wikipedia.org/wiki/Cameroon",
+    "https://en.wikipedia.org/wiki/History_of_Cameroon"
+  ]
+}
