@@ -1,0 +1,97 @@
+{
+  "cca3": "IND",
+  "flag_story": {
+    "summary": "India's flag is a saffron, white and green tricolour with a navy-blue wheel in the middle. The colours came from the flag of the freedom movement; the wheel is the Ashoka Chakra, taken from a stone pillar carved in the 200s BC.",
+    "timeline": [
+      {
+        "year": "1907",
+        "title": "The Vande Mataram flag",
+        "image": "idx:5",
+        "story": "After the British split Bengal in 1905, protesters of the Swadeshi movement made a flag of green, yellow and red bands with eight lotuses for the eight provinces and the words 'Vande Mataram'. The writer Bhikaji Cama carried a version of it to a socialist congress in Germany in 1907."
+      },
+      {
+        "year": "1917",
+        "title": "The Home Rule flag",
+        "image": "idx:8",
+        "story": "Annie Besant and Bal Gangadhar Tilak, who campaigned for self-government, used this flag with the Union Jack in the corner, a crescent and star, seven stars, and red and green bands. It tried to speak to Hindus and Muslims alike."
+      },
+      {
+        "year": "1931",
+        "title": "Gandhi's spinning wheel",
+        "image": "idx:2",
+        "story": "Mahatma Gandhi asked Pingali Venkayya for a flag with the charkha, the hand spinning wheel, at its centre, to show that Indians would spin their own cloth. The Congress adopted the saffron, white and green version with the wheel as its official flag in 1931."
+      },
+      {
+        "year": "1947",
+        "title": "A last proposal with the Union Jack",
+        "image": "idx:10",
+        "story": "Just before independence, Viceroy Lord Mountbatten suggested a flag that joined the British Union Jack to the Indian tricolour with the spinning wheel. Few Indians wanted the British symbol on their new flag, and the idea was dropped."
+      },
+      {
+        "year": "1947",
+        "title": "The Tricolour",
+        "image": "current",
+        "story": "On 22 July 1947 the Constituent Assembly voted for the tricolour of saffron, white and green. The spinning wheel was replaced by the Ashoka Chakra, a 24-spoke wheel taken from the Lion Capital at Sarnath, so that the flag would look the same from both sides; it became the flag of independent India on 15 August 1947."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours were explained by India's first leaders, and the wheel links the flag to the country's oldest monuments:",
+      "elements": [
+        {
+          "part": "Saffron",
+          "meaning": "Courage and sacrifice, and the colour of the robes of many holy men."
+        },
+        {
+          "part": "White",
+          "meaning": "Truth, purity and peace, with room in the centre for the wheel."
+        },
+        {
+          "part": "Green",
+          "meaning": "Life, growth and the fertility of the land."
+        },
+        {
+          "part": "Ashoka Chakra",
+          "meaning": "A navy-blue wheel with 24 spokes, carved on the Lion Capital of the emperor Ashoka at Sarnath around 250 BC. The 24 spokes are said to stand for the 24 hours of a day."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "India's oldest cities lie in the Indus Valley, where the cities of Harappa and Mohenjo-daro were built around 2600 BC. From the Mauryan empire of the 300s BC onwards, a succession of great states ruled the north: the Mauryas under Ashoka, the Guptas, the Delhi Sultanate and from 1526 the Mughals, who built the Taj Mahal. The British East India Company took control piece by piece, and after a great rebellion in 1857 the British Crown ruled India directly. India became independent on 15 August 1947, but the country was divided and Pakistan was created on the same day. A new constitution in 1950 made India a republic.",
+    "moments": [
+      {
+        "year": "2600 BC",
+        "event": "Cities such as Harappa and Mohenjo-daro flourish in the Indus Valley, with brick streets, drains and planned houses."
+      },
+      {
+        "year": "321 BC",
+        "event": "Chandragupta founds the Mauryan empire; his grandson Ashoka spreads Buddhism across Asia from stone pillars."
+      },
+      {
+        "year": "1526",
+        "event": "Babur, a ruler from Central Asia, defeats the Delhi Sultan and founds the Mughal empire, which rules most of India for two centuries."
+      },
+      {
+        "year": "1857",
+        "event": "A large rebellion against Company rule fails; in 1858 the British Crown takes India over and rules it directly until 1947."
+      },
+      {
+        "year": "1947–1950",
+        "event": "On 15 August 1947 India becomes independent and is divided from Pakistan; on 26 January 1950 the constitution makes it a republic."
+      }
+    ]
+  },
+  "capital_note": "New Delhi lies in northern India on the Yamuna river, and is the centre of a much larger built-up area, Delhi, which has been a capital for more than 1,000 years. The planned city of New Delhi was designed by the British architect Edwin Lutyens and opened in 1931.",
+  "trivia": [
+    "The Ashoka Chakra has 24 spokes, which are said to stand for the 24 hours of a day and to show that life is in movement.",
+    "India has 22 official languages and hundreds more are spoken; Hindi and English are the two languages used by the government.",
+    "The game of chess is thought to have begun in India in the 6th century as chaturanga, a war game played with four kinds of pieces.",
+    "India has been the world's most populous country since 2023, with more than 1.4 billion people.",
+    "For many years Indian law said the flag could only be made of khadi, hand-spun cloth; in 2021 the rule was relaxed to allow machine-made fabric."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_India",
+    "https://en.wikipedia.org/wiki/India",
+    "https://en.wikipedia.org/wiki/History_of_India"
+  ]
+}

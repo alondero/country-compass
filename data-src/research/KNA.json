@@ -1,0 +1,96 @@
+{
+  "cca3": "KNA",
+  "flag_story": {
+    "summary": "Saint Kitts and Nevis flies a flag drawn by a student: a black band edged in yellow cuts the flag into green and red, and two white stars stand for the two islands. It was chosen in 1983 when the three-island state of Saint Christopher-Nevis-Anguilla split apart.",
+    "timeline": [
+      {
+        "year": "1871",
+        "title": "A badge of the Leeward Islands",
+        "image": "idx:2",
+        "story": "Saint Kitts and Nevis were run together with other small British islands as the colony of the Leeward Islands. Its flag was a blue ensign with a badge of the sea, showing a ship and an island. The badge was updated in 1952, but it belonged to a group of islands rather than to Kitts and Nevis alone."
+      },
+      {
+        "year": "1958",
+        "title": "Three islands on one flag",
+        "image": "idx:5",
+        "story": "In 1958 Saint Kitts, Nevis and Anguilla were joined into one province of the West Indies Federation. Their new flag was a blue ensign with a badge carrying the arms of the three islands. When the federation collapsed in 1962 the three stayed together as a single British colony."
+      },
+      {
+        "year": "1967",
+        "title": "An associated state's own colours",
+        "image": "idx:6",
+        "story": "In 1967 the colony became an associated state with its own government, and it dropped the blue ensign for a flag of green, yellow and blue vertical bands. In 1969 Anguilla rebelled and asked to leave; Britain confirmed the separation in 1980, which left the flag's three-part design out of date."
+      },
+      {
+        "year": "1983",
+        "title": "A student's design for two islands",
+        "image": "current",
+        "story": "With Anguilla gone, a competition was held for a new flag and 258 designs were sent in. The winner was Edrice Lewis, a student, whose black diagonal band and two stars were first raised one minute after midnight on 19 September 1983, the day the country became independent."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag keeps the colours of the Pan-African movement but gives them meanings of its own, chosen by the designer.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "The fertile land of the two islands."
+        },
+        {
+          "part": "Red",
+          "meaning": "The struggle against slavery and colonial rule."
+        },
+        {
+          "part": "Black band",
+          "meaning": "The African origins of the people; the band runs diagonally across the flag, separating green from red."
+        },
+        {
+          "part": "Yellow edges",
+          "meaning": "The sunshine the islands have all year round."
+        },
+        {
+          "part": "Two white stars",
+          "meaning": "Saint Kitts and Nevis themselves, and the hope and liberty of their people."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Christopher Columbus sighted Saint Kitts and Nevis in 1493 and named the larger island San Cristóbal, after himself. English settlers arrived in 1623 and shared Saint Kitts with the French for a time while they fought the Island Caribs; Britain took full control in 1713. Sugar made both islands rich, and from 1882 they were governed as one colony with Anguilla. In 1958 the three islands entered the West Indies Federation together. They became an associated state in 1967, but Anguilla broke away in 1969 and the separation was confirmed in 1980. Saint Kitts and Nevis became independent on 19 September 1983, and remains the smallest sovereign state in the Americas.",
+    "moments": [
+      {
+        "year": "1623",
+        "event": "Thomas Warner starts the first English settlement in the Leeward Islands on Saint Kitts."
+      },
+      {
+        "year": "1713",
+        "event": "The Treaty of Utrecht makes Britain the sole ruler of Saint Kitts and Nevis."
+      },
+      {
+        "year": "1967",
+        "event": "Saint Christopher-Nevis-Anguilla becomes an associated state with its own elected government."
+      },
+      {
+        "year": "1980",
+        "event": "Anguilla's separation is formally agreed, leaving two islands in the state."
+      },
+      {
+        "year": "1983",
+        "event": "Saint Kitts and Nevis becomes independent on 19 September."
+      }
+    ]
+  },
+  "capital_note": "Basseterre is on the south coast of Saint Kitts, facing the channel that separates it from Nevis. Founded in 1627, it is one of the oldest towns in the eastern Caribbean and the country's main port.",
+  "trivia": [
+    "Saint Kitts and Nevis is the smallest country in the Americas, with about 50,000 people on two islands that add up to just 261 square kilometres.",
+    "Brimstone Hill Fortress on Saint Kitts, built by British and enslaved workers in the 1700s, is a UNESCO World Heritage Site and was called the Gibraltar of the West Indies.",
+    "Alexander Hamilton, one of the founders of the United States, was born on Nevis in 1755.",
+    "Nevis takes its name from 'Nuestra Señora de las Nieves', Our Lady of the Snows, because the cloud on Nevis Peak looked like snow to Spanish sailors.",
+    "The two islands are only about 3 km apart, across a channel called The Narrows.",
+    "Nevis voted on independence from Saint Kitts in 1998; about 61% said yes, short of the two-thirds needed to break away."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Saint_Kitts_and_Nevis",
+    "https://en.wikipedia.org/wiki/History_of_Saint_Kitts_and_Nevis",
+    "https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis"
+  ]
+}

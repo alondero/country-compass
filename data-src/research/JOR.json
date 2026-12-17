@@ -1,0 +1,89 @@
+{
+  "cca3": "JOR",
+  "flag_story": {
+    "summary": "Jordan's flag is black, white and green with a red triangle at the pole and a white seven-pointed star in the triangle. It is the banner of the Arab Revolt of 1916, made official on 16 April 1928 and still flown today.",
+    "timeline": [
+      {
+        "year": "1916",
+        "title": "The banner of the Arab Revolt",
+        "image": "idx:2",
+        "story": "In 1916 Sharif Hussein of Mecca raised the Arab Revolt against the Ottoman Empire, with British help. His son Faisal had chosen the flag: the black, white and green of the Arab caliphates with a red triangle for the Hashemite family and the revolt itself."
+      },
+      {
+        "year": "1921",
+        "title": "The Emirate of Transjordan",
+        "image": "idx:7",
+        "story": "After the war Britain created the Emirate of Transjordan and invited Abdullah, another son of Sharif Hussein, to rule it. The Arab Revolt flag, with a white star in the red triangle, became the flag of the emirate."
+      },
+      {
+        "year": "1928",
+        "title": "The flag used today",
+        "image": "current",
+        "story": "On 16 April 1928 the Transjordan government fixed the design in law, setting the size of the bands, the triangle and the seven-pointed star. When the emirate became the Hashemite Kingdom of Jordan in 1946 the flag was kept without change."
+      }
+    ],
+    "meaning": {
+      "intro": "Each colour and shape on the flag stands for a period of Arab history or for the royal family:",
+      "elements": [
+        {
+          "part": "Black",
+          "meaning": "The Abbasid caliphate, which ruled from Baghdad and carried black banners."
+        },
+        {
+          "part": "White",
+          "meaning": "The Umayyad caliphate, which ruled from Damascus and carried white banners."
+        },
+        {
+          "part": "Green",
+          "meaning": "The Fatimid caliphate and the early followers of the Prophet, whose banners were green."
+        },
+        {
+          "part": "Red triangle",
+          "meaning": "The Hashemite dynasty, the family of the Prophet Muhammad who rule Jordan today, and the Arab Revolt that they led."
+        },
+        {
+          "part": "White star",
+          "meaning": "The seven points stand for the seven verses of Al-Fatiha, the opening chapter of the Quran, and for the unity of the Arab people."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Jordan is the Arab state created east of the Jordan river after the First World War. Its lands were part of the Ottoman Empire until 1918, when British and Arab forces took them. In 1921 Britain set up the Emirate of Transjordan and invited Abdullah, a son of Sharif Hussein of Mecca, to rule it. In 1946 the emirate became the independent Hashemite Kingdom of Jordan, and Abdullah took the title of king. Jordan fought in the 1948 war that followed Israel's creation and then held the West Bank, ruling it until 1967 and formally giving up its claim in 1988. King Hussein ruled from 1953 to 1999 and signed a peace treaty with Israel in 1994; his son Abdullah II has been king since.",
+    "moments": [
+      {
+        "year": "1921",
+        "event": "Britain sets up the Emirate of Transjordan and Emir Abdullah arrives at Amman to rule it."
+      },
+      {
+        "year": "1946",
+        "event": "The emirate ends its treaty with Britain and becomes the independent Hashemite Kingdom of Jordan."
+      },
+      {
+        "year": "1948",
+        "event": "Jordan joins the war after Israel declares independence and takes control of the West Bank, including East Jerusalem."
+      },
+      {
+        "year": "1988",
+        "event": "King Hussein announces that Jordan will give up its claims to the West Bank, leaving it to the Palestinians."
+      },
+      {
+        "year": "1994",
+        "event": "Jordan signs a peace treaty with Israel, the second Arab state after Egypt to do so."
+      }
+    ]
+  },
+  "capital_note": "Amman lies in the north-west of the country on a plateau about 750 metres above sea level, where the desert meets the hills of the Jordan valley. It became the capital of Transjordan in 1921, on the site of the Roman city of Philadelphia.",
+  "trivia": [
+    "Petra, in southern Jordan, was carved directly into red sandstone cliffs by the Nabataean people more than 2,000 years ago and is one of the New Seven Wonders of the World.",
+    "The desert of Wadi Rum, where film makers shot parts of many space films, has towering sandstone cliffs and was used by Lawrence of Arabia during the Arab Revolt.",
+    "Jordan is one of the most water-scarce countries on Earth: it has very little rain and few rivers, and Amman has no river at all.",
+    "The Roman city of Jerash, north of Amman, has streets, temples and a theatre from about 2,000 years ago and is one of the best-preserved Roman sites in the Middle East.",
+    "Jordan takes its name from the River Jordan, which flows along its western border into the Dead Sea."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Jordan",
+    "https://en.wikipedia.org/wiki/Jordan",
+    "https://en.wikipedia.org/wiki/History_of_Jordan"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "cca3": "LBN",
+  "flag_story": {
+    "summary": "Lebanon's flag is red and white with a green cedar tree in the middle. The cedar has been a symbol of the country for thousands of years; the flag dates from independence in 1943 and took its present form in 1990.",
+    "timeline": [
+      {
+        "year": "1918",
+        "title": "A cedar on white",
+        "image": "idx:2",
+        "story": "When Ottoman rule ended in 1918, Lebanese nationalists raised a white flag with a green cedar, the tree that had stood for the country since ancient times. It flew while Lebanon was briefly part of the Arab Kingdom of Syria."
+      },
+      {
+        "year": "1920",
+        "title": "The French mandate",
+        "image": "idx:4",
+        "story": "In 1920 France received a mandate over Lebanon and created Greater Lebanon. The flag was changed to the French blue, white and red tricolour with the cedar on the white stripe, showing both French authority and Lebanese identity."
+      },
+      {
+        "year": "1943",
+        "title": "Independence",
+        "image": "idx:5",
+        "story": "In 1943 Lebanon's parliament abolished the French mandate and declared independence. The new flag kept the cedar but replaced the French blue with red at the top, a colour linked to the blood of those who had died for the country. It was written into the constitution on 7 December 1943."
+      },
+      {
+        "year": "1990",
+        "title": "The flag used today",
+        "image": "current",
+        "story": "Before 1990 the constitution did not say what colour the cedar's trunk should be, and many flags showed it brown. An amendment of 21 September 1990, made as the long civil war ended, stated that the whole tree must be green."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag combines the national tree with colours that have been read in several ways:",
+      "elements": [
+        {
+          "part": "Green cedar",
+          "meaning": "The cedar of Lebanon, a tree famous since ancient times for its strong wood. It stands for strength, immortality and the unity of the country, and is mentioned 103 times in the Bible."
+        },
+        {
+          "part": "White",
+          "meaning": "The snow on the Lebanon mountains, and also peace and purity."
+        },
+        {
+          "part": "Red",
+          "meaning": "The blood shed for independence and sacrifice for the country."
+        },
+        {
+          "part": "The stripes",
+          "meaning": "The white band in the middle is twice as wide as each red band, so the cedar fills the centre of the flag."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Lebanon was home to the Phoenicians, whose ports of Tyre, Sidon and Byblos sent ships across the Mediterranean and who developed one of the first alphabets. It was later ruled by the Roman, Byzantine and Ottoman empires, and its mountains became a refuge for Maronite Christians and Druze. In 1920, after the Ottoman defeat, France created the State of Greater Lebanon, joining the mainly Muslim coast to the Christian mountains. Lebanon became independent in 1943 and the last French troops left in 1946. A civil war divided the country from 1975 to 1990. In 2020 an explosion at Beirut's port killed more than 200 people and damaged much of the city, deepening a severe economic crisis.",
+    "moments": [
+      {
+        "year": "1500 BC",
+        "event": "Phoenician cities such as Byblos, Sidon and Tyre grow rich on trade across the Mediterranean and spread their alphabet."
+      },
+      {
+        "year": "1920",
+        "event": "France creates Greater Lebanon under a League of Nations mandate, fixing borders close to today's."
+      },
+      {
+        "year": "1943",
+        "event": "Lebanon declares independence and the constitution of 7 December sets out the flag and the sharing of power between religious groups."
+      },
+      {
+        "year": "1975–1990",
+        "event": "A civil war between armed groups and foreign armies tears the country apart; the Taif agreement of 1989 leads to peace."
+      },
+      {
+        "year": "2020",
+        "event": "An explosion of stored fertiliser at Beirut port on 4 August kills more than 200 people and damages large parts of the capital."
+      }
+    ]
+  },
+  "capital_note": "Beirut stands on a triangular promontory on the Mediterranean coast, about halfway along the country's short shoreline. It has been a trading port for thousands of years and has been rebuilt many times, most recently after the civil war of 1975–1990.",
+  "trivia": [
+    "The word Bible comes from the Greek 'biblia', meaning books, which comes from Byblos, the ancient Lebanese port that sold papyrus to Greece.",
+    "Lebanon is one of the few countries in the Middle East with no desert; its mountains get so much snow that people can ski in the morning and swim in the sea in the afternoon.",
+    "Lebanon's parliament has 128 seats, divided equally between Christian and Muslim members, and the president must always be a Maronite Christian.",
+    "The country has five World Heritage Sites, including the Roman ruins of Baalbek, one of the largest temple complexes the Romans ever built.",
+    "The Lebanese alphabet of 22 letters was spread by Phoenician traders and became the ancestor of the Greek, Latin and Arabic scripts."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Lebanon",
+    "https://en.wikipedia.org/wiki/Lebanon",
+    "https://en.wikipedia.org/wiki/History_of_Lebanon"
+  ]
+}

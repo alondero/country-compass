@@ -1,0 +1,95 @@
+{
+  "cca3": "ISL",
+  "flag_story": {
+    "summary": "Iceland's flag is a blue field with a white cross and a red cross inside the white one. The cross is the Nordic cross used by Denmark, Sweden and Norway, and the colours are usually explained as a picture of the island: blue sea, white ice and red volcanic fire.",
+    "timeline": [
+      {
+        "year": "1897",
+        "title": "A white cross on blue",
+        "image": "idx:9",
+        "story": "In the late 19th century Icelandic nationalists began flying a white cross on a blue field, and it was first shown in public in 1897. At the time Iceland was ruled by Denmark, and this was an unofficial flag used by the home-rule movement rather than by any government."
+      },
+      {
+        "year": "1915",
+        "title": "A red cross is added",
+        "image": "idx:2",
+        "story": "On 19 June 1915 King Christian X of Denmark allowed Icelanders to fly their own flag in their waters, where the Danish flag had been required before. The king's decree also ordered a red cross inside the white one, so the flag would not be confused with other flags that had a white cross on blue."
+      },
+      {
+        "year": "1918",
+        "title": "Sovereignty",
+        "image": "idx:2",
+        "story": "On 1 December 1918 Iceland became a sovereign state, still sharing the Danish king. The blue, white and red cross was adopted as the national flag, and the swallow-tailed state flag was first flown that day from the government offices."
+      },
+      {
+        "year": "1944",
+        "title": "The flag today",
+        "image": "current",
+        "story": "On 17 June 1944 Iceland became a republic while Denmark was occupied by Germany. The new parliament passed a law on the flag the same day, keeping the design exactly as it was; the colours were only given precise technical values in 1991."
+      }
+    ],
+    "meaning": {
+      "intro": "The Icelandic flag is a Nordic cross, the same pattern as the flags of Denmark, Sweden and Norway, but it adds a second cross of a different colour inside the first.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "The mountains and the sea that surround the island, according to the usual explanation."
+        },
+        {
+          "part": "White cross",
+          "meaning": "The snow and the glaciers that cover parts of Iceland all year."
+        },
+        {
+          "part": "Red cross",
+          "meaning": "The fire of Iceland's volcanoes. It was added in 1915 chiefly to distinguish the flag from other blue-and-white designs."
+        },
+        {
+          "part": "The Nordic cross",
+          "meaning": "The arms run to the edges of the flag and the upright bar sits nearer the flagpole. The cross is traditionally linked to Christianity, like the Danish Dannebrog it comes from."
+        },
+        {
+          "part": "Proportions",
+          "meaning": "The flag is 18:25, and the red cross is half as wide as the white cross around it."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Iceland was settled around the year 870, mainly by Norse farmers and their Irish slaves and wives. In 930 the settlers founded the Althing at Þingvellir, one of the oldest parliaments in the world. Norway took control in 1262 and Denmark in 1380. Iceland remained Danish for centuries, poor and dependent on fishing; in 1874 it won home rule and in 1918 it became a sovereign state under the Danish king. During the Second World War Denmark was occupied by Germany, and on 17 June 1944 Iceland declared itself a republic. It has no standing army, joined NATO in 1949, and is one of the world's largest fishing nations.",
+    "moments": [
+      {
+        "year": "874",
+        "event": "Norse settlers begin to colonise Iceland, according to the medieval book of settlements."
+      },
+      {
+        "year": "930",
+        "event": "The Althing, the island's parliament, is founded at Þingvellir."
+      },
+      {
+        "year": "1262",
+        "event": "Iceland accepts the rule of the king of Norway, ending the medieval republic."
+      },
+      {
+        "year": "1918",
+        "event": "Iceland becomes a sovereign state in union with the Danish king."
+      },
+      {
+        "year": "1944",
+        "event": "Iceland declares itself a republic, on 17 June, while Denmark is occupied."
+      }
+    ]
+  },
+  "capital_note": "Reykjavik (spelled Reykjavík in Icelandic) sits in the south-west of the island on Faxaflói bay. It is the northernmost capital of a sovereign state, and although Norse settlers built a farm there in the 870s, the city only grew large in the 20th century.",
+  "trivia": [
+    "Iceland sits on the Mid-Atlantic Ridge and has about 130 active volcanoes, so eruptions happen every few years.",
+    "Almost all of Iceland's electricity comes from geothermal heat and hydroelectric dams, and about nine out of ten homes are heated with geothermal water.",
+    "The Icelandic language has changed so little that modern Icelanders can still read sagas written in the 1200s.",
+    "Glaciers cover about 11% of Iceland; Vatnajökull is the largest by volume in Europe.",
+    "With a population of under 400,000, Iceland is the smallest nation ever to reach the quarter-finals of the men's football European Championship, in 2016."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Iceland",
+    "https://en.wikipedia.org/wiki/Iceland",
+    "https://en.wikipedia.org/wiki/History_of_Iceland"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "cca3": "LIE",
+  "flag_story": {
+    "summary": "Liechtenstein's flag is two horizontal bands of blue and red with a gold crown in the upper corner near the flagpole. The blue-and-red colours date from the 1800s, but the crown was only added in 1937, after the country discovered at an Olympics that its flag was the same as Haiti's.",
+    "timeline": [
+      {
+        "year": "1719–1852",
+        "title": "Gold and red by custom",
+        "image": "idx:5",
+        "story": "The principality was created in 1719 out of two small imperial counties, Schellenberg and Vaduz. Its flag followed its coat of arms, which was gold and red, and this bicolour was used by custom rather than by any written law."
+      },
+      {
+        "year": "1852",
+        "title": "Blue replaces gold",
+        "image": "idx:6",
+        "story": "Prince Joseph Wenzel I had used blue and red as his personal colours from 1764. In 1852 the country chose those colours for the national flag instead of the gold and red of the coat of arms, and the early flags hung vertically as a red-and-blue banner."
+      },
+      {
+        "year": "1921",
+        "title": "Blue over red in the constitution",
+        "image": "idx:7",
+        "story": "A new constitution proclaimed in October 1921 gave the blue-and-red banner official status. The flag now hung horizontally, with blue on top, but at this stage it carried no crown and looked exactly like the flag of Haiti."
+      },
+      {
+        "year": "1937",
+        "title": "The crown is added",
+        "image": "idx:8",
+        "story": "At the 1936 Summer Olympics in Berlin the Liechtenstein team found out that Haiti flew the same blue-and-red flag. The government rid itself of the confusion by adding the prince's crown to the corner next to the flagpole on 24 June 1937, which also marked the country as a principality."
+      },
+      {
+        "year": "1982",
+        "title": "A revised crown",
+        "image": "current",
+        "story": "On 30 June 1982 the design of the crown was slightly changed to its present form, with the arch and jewels drawn more precisely. The blue-and-red flag with the golden crown has been unchanged since."
+      }
+    ],
+    "meaning": {
+      "intro": "Liechtenstein's flag is one of the simplest in Europe, with two colours and one symbol, and its colours are explained by the landscape and by the night sky.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "The blue sky above the Alps. It is the upper half of the flag."
+        },
+        {
+          "part": "Red",
+          "meaning": "The 'evening fires': the red glow of lamps and hearths lit in houses across the country after dark."
+        },
+        {
+          "part": "Gold crown",
+          "meaning": "The crown of the Prince of Liechtenstein in the corner near the flagpole. It was added in 1937 to show that the country is a principality and to avoid confusion with Haiti."
+        },
+        {
+          "part": "The crown's position",
+          "meaning": "The crown sits on the blue band, close to the flagpole. On the state flag it is replaced by the full coat of arms."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "For centuries the land that is now Liechtenstein was made up of small lordships under the Holy Roman Empire. In 1699 and 1712 the wealthy Prince of Liechtenstein bought the counties of Schellenberg and Vaduz, and in 1719 the emperor united them into a principality named after the family. The princes never lived there at first; they owned the land to gain a seat in the imperial diet. The Holy Roman Empire ended in 1806 and the principality became fully sovereign, joining the German Confederation until its dissolution in 1866. Since 1923 Liechtenstein has used the Swiss franc and a customs union with Switzerland. It joined the United Nations in 1990.",
+    "moments": [
+      {
+        "year": "1719",
+        "event": "Schellenberg and Vaduz are united into the Principality of Liechtenstein."
+      },
+      {
+        "year": "1806",
+        "event": "The Holy Roman Empire ends and Liechtenstein becomes a sovereign state."
+      },
+      {
+        "year": "1866",
+        "event": "The German Confederation dissolves, confirming Liechtenstein's independence."
+      },
+      {
+        "year": "1923",
+        "event": "A customs union with Switzerland begins, and Switzerland represents Liechtenstein abroad."
+      },
+      {
+        "year": "1990",
+        "event": "Liechtenstein joins the United Nations."
+      }
+    ]
+  },
+  "capital_note": "Vaduz sits on the east bank of the Rhine in the west of the country, with the prince's castle on a wooded hill above the town. It has fewer than 6,000 residents and lies directly across the river from Switzerland.",
+  "trivia": [
+    "Liechtenstein and Uzbekistan are the only two countries in the world that are doubly landlocked: all their neighbours are landlocked too.",
+    "Liechtenstein has had no army since 1868, when its small force was disbanded because it was too expensive.",
+    "The princes did not live in the country until 1938; the family had bought the land to get a seat in the imperial parliament.",
+    "More companies have their headquarters in Liechtenstein than there are citizens living there.",
+    "The country has no airport; the nearest international airports are in Switzerland and Austria."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Liechtenstein",
+    "https://en.wikipedia.org/wiki/Liechtenstein",
+    "https://en.wikipedia.org/wiki/History_of_Liechtenstein"
+  ]
+}

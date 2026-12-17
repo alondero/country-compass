@@ -1,0 +1,94 @@
+{
+  "cca3": "HRV",
+  "flag_story": {
+    "summary": "Croatia's flag is a red-white-blue tricolour with a shield of red and white checks in the centre. The colours have been used since 1848, but the shield has been added, removed and replaced by a red star at different times. The present design dates from December 1990, just before independence.",
+    "timeline": [
+      {
+        "year": "1848",
+        "title": "A tricolour for the Croatian lands",
+        "image": "idx:8",
+        "story": "In 1848, during a wave of revolutions across Europe, the Croatian ban (governor) Josip Jelačić had a red-white-blue tricolour raised. The colours came from the old kingdoms: red and white for Croatia, blue and white for Slavonia, and blue for Dalmatia."
+      },
+      {
+        "year": "1939–1941",
+        "title": "Checks on the flag",
+        "image": "idx:2",
+        "story": "After Croatia was given its own self-governing region, the Banovina of Croatia, within Yugoslavia in 1939, a red-and-white chequered shield was placed on the tricolour. It came from the medieval Croatian coat of arms."
+      },
+      {
+        "year": "1941–1945",
+        "title": "The wartime state",
+        "image": "idx:3",
+        "story": "In 1941, after Yugoslavia was invaded, a wartime Independent State of Croatia was set up under Axis control. Its flag put a 'U' for the Ustaša movement in the top corner and changed the colour of the first square of the checks from red to white."
+      },
+      {
+        "year": "1945–1990",
+        "title": "A red star replaces the shield",
+        "image": "idx:5",
+        "story": "After the Second World War Croatia became a republic of socialist Yugoslavia. Its flag kept the tricolour but replaced the coat of arms with a single five-pointed red star edged in gold, and that is how the flag stayed for 45 years."
+      },
+      {
+        "year": "1990",
+        "title": "The shield returns",
+        "image": "current",
+        "story": "Soon after Croatia's first free elections in 1990, the red star was replaced by the checkered shield. The present flag, with a crown of five smaller shields above the main shield, was adopted on 21 December 1990, a few months before the country declared independence from Yugoslavia on 25 June 1991."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag combines the colours of Croatia's old regions and a coat of arms that goes back to the Middle Ages.",
+      "elements": [
+        {
+          "part": "Red, white and blue",
+          "meaning": "Red and white were the colours of the Kingdom of Croatia, blue and white of Slavonia, and blue also appeared in Dalmatia's flag. The three were joined in the national revival of the 1800s."
+        },
+        {
+          "part": "Chequered shield",
+          "meaning": "The red and white checks (šahovnica) are the oldest known symbol of Croatia, said to date from the 15th century, and stand for the Croatian people."
+        },
+        {
+          "part": "Crown of five shields",
+          "meaning": "The five smaller shields above the main one stand for Central Croatia, Dubrovnik, Dalmatia, Istria and Slavonia."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Croats settled in the region in the 7th century and founded a kingdom that was crowned under King Tomislav in 925. In 1102 Croatia entered a union with Hungary that lasted until 1918, though it kept its own laws and parliament. Much of it passed to the Habsburgs as the Ottoman Empire advanced. In the 1800s a national revival made the tricolour a popular symbol. After the First World War Croatia joined the new Kingdom of Yugoslavia. After a wartime Axis-allied state in 1941–45, Croatia became a republic of socialist Yugoslavia. In May 1991 a large majority voted for independence, which was declared on 25 June 1991 and led to a war that ended in 1995. Croatia joined the EU in 2013.",
+    "moments": [
+      {
+        "year": "925",
+        "event": "Tomislav is crowned king, making Croatia an independent kingdom."
+      },
+      {
+        "year": "1102",
+        "event": "Croatia enters a personal union with Hungary, which lasts for more than 800 years."
+      },
+      {
+        "year": "1918",
+        "event": "Croatia joins the new Kingdom of Serbs, Croats and Slovenes, later Yugoslavia."
+      },
+      {
+        "year": "1991",
+        "event": "Croatia declares independence on 25 June after a referendum, starting a war that lasts until 1995."
+      },
+      {
+        "year": "2013",
+        "event": "Croatia becomes the 28th member of the European Union."
+      }
+    ]
+  },
+  "capital_note": "Zagreb sits in the north-west of the country on the Sava river, at the foot of the Medvednica mountain about 120 km from the Adriatic coast. It grew around two medieval hill towns and has been the seat of the Croatian parliament and governor since the 1700s.",
+  "trivia": [
+    "Croatia has 1,246 islands, islets and reefs, though only about 50 are inhabited.",
+    "The necktie is said to come from Croatia: Croatian soldiers wore patterned neck cloths in 17th-century France, and the French called it 'cravate'.",
+    "Croatia has ten UNESCO World Heritage sites, including the old walled city of Dubrovnik and the lakes of Plitvice.",
+    "The Dalmatian dog is named after Dalmatia, the long coastal region of Croatia.",
+    "According to a popular legend, the chequered coat of arms comes from a chess game played by a Croatian king with a Venetian doge.",
+    "The Republic of Dubrovnik was an independent trading state for centuries until 1808, and its walls are still almost complete."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Croatia",
+    "https://en.wikipedia.org/wiki/Croatia",
+    "https://en.wikipedia.org/wiki/History_of_Croatia"
+  ]
+}

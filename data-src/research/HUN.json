@@ -1,0 +1,119 @@
+{
+  "cca3": "HUN",
+  "flag_story": {
+    "summary": "Hungary's flag is three equal horizontal bands of red, white and green, known in Hungarian as piros-fehér-zöld. The colours come from the medieval coat of arms, but the flag itself is a product of the 1848 revolution. It has carried a coat of arms, a communist star and, in 1956, a hole cut in the middle.",
+    "timeline": [
+      {
+        "year": "1100s–1300s",
+        "title": "The striped banner of the Árpáds",
+        "image": "idx:2",
+        "story": "The first Hungarian kings, the Árpád dynasty, fought under a banner of red and white horizontal stripes, the same pattern as their coat of arms. It is the ancestor of today's red-white-green tricolour, and red, white and green began to appear together in the 1400s."
+      },
+      {
+        "year": "1848",
+        "title": "The revolution's tricolour",
+        "image": "idx:6",
+        "story": "During the revolution of 1848 against the Habsburgs, Act XXI of 1848 made red-white-green the national flag for the first time. The stripes were laid horizontally so that Hungary's flag would not be confused with Italy's vertical tricolour. When the revolution was crushed in 1849, the flag was banned."
+      },
+      {
+        "year": "1867",
+        "title": "The Compromise brings it back",
+        "image": "idx:6",
+        "story": "The Compromise of 1867 turned the Habsburg Empire into the dual monarchy of Austria-Hungary. Hungary's tricolour became legal and official again, and from then on it usually carried the crown-topped coat of arms with two angels as supporters."
+      },
+      {
+        "year": "1918–1919",
+        "title": "Republic, then a red flag",
+        "image": "idx:14",
+        "story": "When the Habsburg Empire collapsed in 1918 Hungary became a republic and kept the tricolour with a new coat of arms. In March 1919 a communist Soviet Republic took power and replaced the tricolour with a plain red flag for the four and a half months until it fell."
+      },
+      {
+        "year": "1946",
+        "title": "The crown comes off",
+        "image": "idx:15",
+        "story": "After the Second World War Hungary was declared a republic in 1946. The royal crown was removed from the top of the coat of arms on the flag, to show that the country was no longer a kingdom."
+      },
+      {
+        "year": "1949",
+        "title": "The communists add their emblem",
+        "image": "idx:16",
+        "story": "The Communist Party seized power in 1947–48, and in 1949 a new coat of arms with a red star, hammer and wheat appeared in the centre of the flag. Opponents of the regime were arrested, and the flag became a daily reminder of who ruled the country."
+      },
+      {
+        "year": "1956",
+        "title": "The flag with a hole",
+        "image": "idx:17",
+        "story": "In October 1956 students and workers rose against the communist government and Soviet control. Protesters cut the communist emblem out of the middle of the flag, and the tricolour with a hole became the symbol of the revolution. Soviet troops crushed the uprising in November."
+      },
+      {
+        "year": "1957",
+        "title": "The flag today",
+        "image": "current",
+        "story": "On 23 May 1957 the new government settled on a plain red-white-green tricolour with no emblem at all. Because the flag never carried a communist badge after that, it did not need to change when communism ended in 1989."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours are much older than the flag: they come from the medieval coat of arms. The meanings now given to them were written into the constitution in 2011.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Strength, according to the official interpretation in the 2011 constitution. Older folklore says it stands for the blood shed for the homeland."
+        },
+        {
+          "part": "White",
+          "meaning": "Faithfulness, or fidelity, in the official interpretation. It lies between the red and the green."
+        },
+        {
+          "part": "Green",
+          "meaning": "Hope, in the official reading; another popular explanation says it stands for the green pastures of Hungary."
+        },
+        {
+          "part": "Horizontal bands",
+          "meaning": "Hungary's stripes are horizontal so the flag is not confused with Italy's, which uses the same three colours in vertical bands."
+        },
+        {
+          "part": "No coat of arms",
+          "meaning": "The national flag is plain. A state flag carrying the coat of arms may be used officially, and on special occasions."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Hungarians, a people from the Urals, arrived in the Carpathian Basin in the late 9th century and built a kingdom that became Christian under King Stephen I in 1000. At Mohács in 1526 the Ottomans defeated the Hungarian king, and the country was split between Ottoman and Habsburg rule for 150 years. The Habsburgs ruled until 1918, though Hungary became an equal partner in the dual monarchy in 1867. Defeat broke the empire apart, and the Treaty of Trianon in 1920 took away two-thirds of Hungary's territory. After the Second World War a communist government took power, and an uprising in 1956 was crushed by Soviet troops. Hungary ended one-party rule in 1989 and joined the EU in 2004.",
+    "moments": [
+      {
+        "year": "1000",
+        "event": "Stephen I is crowned king and makes Hungary a Christian kingdom."
+      },
+      {
+        "year": "1526",
+        "event": "The Ottomans defeat the Hungarian army at Mohács, and the kingdom is divided."
+      },
+      {
+        "year": "1867",
+        "event": "The Compromise creates Austria-Hungary, with Hungary as an equal partner."
+      },
+      {
+        "year": "1956",
+        "event": "An uprising against communist rule is put down by Soviet troops."
+      },
+      {
+        "year": "1989",
+        "event": "Hungary ends one-party rule and opens its border with Austria, helping to bring down the Iron Curtain."
+      }
+    ]
+  },
+  "capital_note": "Budapest sits in the north of the country on the Danube, which divides it into hilly Buda on the west bank and flat Pest on the east. The city was created in 1873 by joining Buda, Pest and Óbuda.",
+  "trivia": [
+    "Hungarian is not related to the languages spoken by its neighbours; it belongs to the Uralic family, along with Finnish and Estonian.",
+    "The first underground railway in continental Europe opened in Budapest in 1896, and it is still running as Line M1.",
+    "The Rubik's Cube was invented by Ernő Rubik in Budapest in 1974.",
+    "Lake Balaton, about 77 km long, is the largest lake in Central Europe.",
+    "Budapest is built over more than 100 hot springs, and its thermal baths are used all year round."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Hungary",
+    "https://en.wikipedia.org/wiki/Hungary",
+    "https://en.wikipedia.org/wiki/History_of_Hungary"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "cca3": "MDV",
+  "flag_story": {
+    "summary": "The Maldives flag is red with a green rectangle holding a white crescent. For centuries the islands used a red flag with a striped hoist; the crescent came in the 1920s and the stripes were dropped in 1965, when the country became independent.",
+    "timeline": [
+      {
+        "year": "before 1903",
+        "title": "Red with a striped hoist",
+        "image": "idx:6",
+        "story": "The earliest Maldivian flag was a plain red field. At some point a black and white striped band, called the dhandimathi, was added at the hoist, and this flag flew over the islands for centuries."
+      },
+      {
+        "year": "1926–1932",
+        "title": "The crescent appears",
+        "image": "idx:11",
+        "story": "While Abdul Majeed Didi was prime minister, a white crescent was added to the flag and a separate state flag was created with the crescent on a green rectangle. Green and crescent had long been the colours of Islam in the islands."
+      },
+      {
+        "year": "1953",
+        "title": "A republic changes the flag",
+        "image": "idx:5",
+        "story": "In 1953 the Maldives became a republic, and the old national flag was dropped. The crescent was turned round so that its open side faced the pole, and the state flag with the green rectangle became the country's only flag."
+      },
+      {
+        "year": "1965",
+        "title": "The flag used today",
+        "image": "current",
+        "story": "The Maldives became fully independent from Britain on 26 July 1965. The black and white striped hoist was removed to mark the change, leaving the red field, the green rectangle and the white crescent that are still used today."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag has three parts, each with a simple meaning:",
+      "elements": [
+        {
+          "part": "Red field",
+          "meaning": "The blood of the nation's heroes, who were willing to give their lives in defence of their country."
+        },
+        {
+          "part": "Green rectangle",
+          "meaning": "Peace and prosperity, and the green of the islands and the sea."
+        },
+        {
+          "part": "White crescent",
+          "meaning": "Islam, the religion of the country since the 1100s and the state religion today. Its open side faces the right, away from the pole."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Maldives is a chain of about 1,200 coral islands grouped in 26 atolls in the Indian Ocean. The islands were settled by speakers of Dhivehi, an Indo-Aryan language, more than 1,000 years ago, and in 1153 the king converted to Islam, which remains the state religion. For centuries the country was ruled by sultans. The Portuguese and then the Dutch tried to control the islands, and in 1887 the sultan accepted British protection. In 1953 the Maldives became a republic, but the sultan returned in 1954. Full independence came on 26 July 1965, and the country became a republic again in 1968. Tourism from the 1970s turned a poor fishing economy into one of the most prosperous in South Asia.",
+    "moments": [
+      {
+        "year": "1153",
+        "event": "King Dhovemi converts to Islam; a series of sultans then rules the islands for more than 700 years."
+      },
+      {
+        "year": "1558–1573",
+        "event": "The Portuguese seize Malé and rule for 15 years before being driven out by Mohamed Thakurufaanu."
+      },
+      {
+        "year": "1887",
+        "event": "The sultan accepts British protection, although the islands keep their own rulers."
+      },
+      {
+        "year": "1965",
+        "event": "Britain grants full independence on 26 July, and the Maldives joins the United Nations in the same year."
+      },
+      {
+        "year": "1968",
+        "event": "A referendum abolishes the sultanate and the Maldives becomes a republic."
+      }
+    ]
+  },
+  "capital_note": "Malé is built on a single small island in the central part of the atoll chain, about 2 square kilometres in size. It is one of the most crowded capitals in the world, and a bridge now joins it to the airport island and to newly built islands nearby.",
+  "trivia": [
+    "The Maldives is the lowest-lying country in the world: its highest natural point is less than 3 metres above sea level.",
+    "The archipelago has about 1,200 islands, but only around 200 of them have people living on them.",
+    "In 2009 the country's cabinet held a meeting six metres underwater, in diving gear, to draw attention to rising sea levels.",
+    "The Maldives is the smallest country in Asia by land area, only about 300 square kilometres in total.",
+    "Fishing, above all for tuna, was the main industry until tourism took over in the 1970s; today tourism provides a third of the country's jobs."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Maldives",
+    "https://en.wikipedia.org/wiki/Maldives",
+    "https://en.wikipedia.org/wiki/History_of_the_Maldives"
+  ]
+}

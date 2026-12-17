@@ -1,0 +1,91 @@
+{
+  "cca3": "MAR",
+  "flag_story": {
+    "summary": "Morocco's flag is red with a green five-pointed star in the middle. It has been in use since 1915, when the sultan added the star so that his plain red flag could not be confused with the red flags of other states and sea powers.",
+    "timeline": [
+      {
+        "year": "1666–1915",
+        "title": "A plain red flag",
+        "image": "idx:2",
+        "story": "The Alawi dynasty took power in the 1600s and used a plain red banner, the colour long associated with the ruling family and with the sharifs of Mecca. By the early 1900s this simple flag looked like several other red flags used at sea, and Moroccan ships were sometimes mistaken for others."
+      },
+      {
+        "year": "1912–1956",
+        "title": "Flags of the protectorates",
+        "image": "idx:11",
+        "story": "In 1912 France and Spain made Morocco a protectorate, keeping the sultan as a figurehead while a French resident-general ruled. Moroccan merchant ships had to fly a red flag with the French tricolour in the corner, while the Spanish zone used a red flag with its own green badge."
+      },
+      {
+        "year": "1915",
+        "title": "The green star is added",
+        "image": "idx:1",
+        "story": "On 17 November 1915 Sultan Yusef signed a decree adding a green five-pointed star to the centre of the red flag. The seal of Solomon, as the star is called, made Morocco's flag unmistakable; it was chosen while the country was still a protectorate, which is why it has become a national symbol of continuity."
+      },
+      {
+        "year": "1915",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The 1915 design is still the flag of Morocco. During the protectorate it could legally be flown only on land, but after independence in 1956 the ban at sea was lifted and the flag began to fly on Moroccan ships and embassies."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours of the flag are tied to Morocco's royal family and to Islam, and the star is one of the best-known five-pointed stars on any flag.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Stands for the blood of the ancestors and for unity, and is the historic colour of the Alawi dynasty and of the sharifs of Mecca."
+        },
+        {
+          "part": "Green pentagram",
+          "meaning": "The five-pointed star, or seal of Solomon, stands for the five pillars of Islam. It is made of continuous lines woven through the cloth so that it shows on both sides."
+        },
+        {
+          "part": "The star's shape",
+          "meaning": "The star is drawn open and without a border, and one point must face straight up, as the law on the flag requires."
+        },
+        {
+          "part": "The colour green",
+          "meaning": "Green is the traditional colour of Islam and is described in Moroccan law as palm green."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Morocco traces its state to Idris I, who founded the Idrisid dynasty in 788. Later Berber dynasties, the Almoravids and Almohads, ruled an empire that stretched into Spain in the 1000s and 1100s. The Alawi family took power in 1631 and still reigns today, one of the oldest ruling dynasties in the world. In 1912 France and Spain divided the country into protectorates while the sultan kept his title. Independence came in 1956, and Muhammad VI has reigned since 1999, introducing a new constitution in 2011 after large protests. Morocco claims Western Sahara, a former Spanish territory to the south, while a local independence movement wants a separate state there.",
+    "moments": [
+      {
+        "year": "788",
+        "event": "Idris I founds the Idrisid dynasty, the first Moroccan state, with its capital at Fez."
+      },
+      {
+        "year": "1912",
+        "event": "France and Spain set up protectorates over Morocco; Tangier becomes an international zone."
+      },
+      {
+        "year": "1956",
+        "event": "Morocco becomes independent and reunites its territory under Sultan Mohammed V."
+      },
+      {
+        "year": "1975",
+        "event": "Spain withdraws from Western Sahara, which Morocco occupies and claims; the dispute is still unresolved."
+      },
+      {
+        "year": "2011",
+        "event": "Large protests lead to a new constitution that limits the king's powers and strengthens parliament."
+      }
+    ]
+  },
+  "capital_note": "Rabat sits on the Atlantic coast, on the north bank of the Bou Regreg river, with the old town of Salé facing it across the water. The French made it the capital in 1912, and it stayed the capital after independence; about 1.9 million people live in the wider city.",
+  "trivia": [
+    "Morocco was the only country in North Africa that was never part of the Ottoman Empire.",
+    "The University of al-Qarawiyyin in Fez was founded in 859 by a woman, Fatima al-Fihri, and is often called the oldest working university in the world.",
+    "Morocco holds most of the world's known phosphate reserves, and phosphate products are one of its biggest exports.",
+    "In 2022 Morocco became the first African team to reach a World Cup semi-final.",
+    "Morocco's Alawi dynasty has reigned since 1631, which makes it one of the oldest ruling families in the world.",
+    "Tangier, on the strait between Europe and Africa, was run as an international zone by several countries from 1923 until 1956."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Morocco",
+    "https://en.wikipedia.org/wiki/Morocco"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "cca3": "KOR",
+  "flag_story": {
+    "summary": "South Korea's flag, the Taegeukgi, is a white field with a red-and-blue circle, the taegeuk, in the middle and four black groups of lines in the corners. It was created in 1882 for the old Korean kingdom and was taken up again as the country's flag in 1948.",
+    "timeline": [
+      {
+        "year": "1800s",
+        "title": "A royal standard but no national flag",
+        "image": "idx:22",
+        "story": "Until the 1870s Korea had no national flag: the Joseon king flew his own richly decorated standard. When Japan sent a flag to negotiations in 1876 and Korea had nothing to raise in reply, officials began to think one was needed."
+      },
+      {
+        "year": "1882–1883",
+        "title": "The first Taegeukgi",
+        "image": "idx:6",
+        "story": "During talks with the United States in 1882, King Gojong ordered a flag to be designed. Official Lee Eung-jun sketched a red and blue taegeuk with four trigrams, and the king approved it. Korea announced it as the national flag on 27 January 1883."
+      },
+      {
+        "year": "1897–1910",
+        "title": "Flag of the Korean Empire",
+        "image": "idx:5",
+        "story": "In 1897 King Gojong declared Korea an empire and took the title emperor, partly to resist foreign pressure. The taegeukgi continued as the empire's flag until Japan annexed the country in 1910."
+      },
+      {
+        "year": "1919–1945",
+        "title": "A flag in exile",
+        "image": "idx:16",
+        "story": "Under Japanese rule the taegeukgi was banned in Korea but used abroad by the Korean Provisional Government, set up in Shanghai in 1919. It became a symbol of the independence movement, including the peaceful protests of 1 March 1919."
+      },
+      {
+        "year": "1945–1948",
+        "title": "Liberation and division",
+        "image": "idx:8",
+        "story": "Japan surrendered in August 1945 and Korea was divided at the 38th parallel, with American troops governing the south. The taegeukgi was flown again there, alongside the United States flag, while the north adopted a new flag of its own."
+      },
+      {
+        "year": "1948",
+        "title": "Flag of the new republic",
+        "image": "idx:9",
+        "story": "The Republic of Korea was proclaimed on 15 August 1948. Its Constituent National Assembly had chosen the taegeukgi as the national flag on 12 July, and a committee was set up in 1949 to settle its exact shape and proportions."
+      },
+      {
+        "year": "1949",
+        "title": "The flag today",
+        "image": "current",
+        "story": "On 15 October 1949 Korea's education ministry announced the rules fixing the diagrams and proportions of the flag. Those proportions were codified again in 1984, and the exact shades of red and blue were set by presidential decree in 1997."
+      }
+    ],
+    "meaning": {
+      "intro": "The Taegeukgi is built from Korean ideas about balance: light and dark, heaven and earth, fire and water, all held in harmony.",
+      "elements": [
+        {
+          "part": "White field",
+          "meaning": "White was the everyday colour of Korean dress in the 1800s, and it stands for peace and purity."
+        },
+        {
+          "part": "Taegeuk circle",
+          "meaning": "The red and blue swirl is the taegeuk, the Korean form of yin and yang. Red is the active, warm force and blue the calm, cool one; together they show balance."
+        },
+        {
+          "part": "Four trigrams",
+          "meaning": "The groups of long and broken lines in the corners are trigrams from the I Ching, an old Chinese book of wisdom. They stand for heaven, earth, fire and water."
+        },
+        {
+          "part": "Name Taegeukgi",
+          "meaning": "Literally 'the flag of the great polarity'. The name came into use around 1942, during the independence struggle."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Korean peninsula has been ruled as one state for most of its history. After the Three Kingdoms period, Silla united the peninsula in 668, and later dynasties, Goryeo and Joseon, ruled from 918 and 1392. In 1910 Japan annexed Korea and governed it until 1945, when Japan's defeat in the Second World War ended colonial rule. The United States and the Soviet Union then divided the peninsula at the 38th parallel, and in 1948 two governments were set up, one in the north and one in the south. The Korean War of 1950 to 1953 ended in a truce rather than a peace treaty, so the two Koreas remain divided. From the 1960s South Korea industrialised rapidly and became a democracy in 1987.",
+    "moments": [
+      {
+        "year": "918",
+        "event": "The Goryeo dynasty is founded; its name is the origin of the word Korea."
+      },
+      {
+        "year": "1392",
+        "event": "General Yi Seong-gye founds the Joseon dynasty, which rules Korea for over 500 years."
+      },
+      {
+        "year": "1910",
+        "event": "Japan annexes Korea, beginning 35 years of colonial rule."
+      },
+      {
+        "year": "1945",
+        "event": "Japan's defeat ends colonial rule; the peninsula is divided at the 38th parallel by the USSR and the United States."
+      },
+      {
+        "year": "1953",
+        "event": "The Korean War ends with an armistice, leaving the peninsula divided into two states."
+      }
+    ]
+  },
+  "capital_note": "Seoul lies in the north-west of South Korea, on the Han River about 40 km from the Yellow Sea. It has been the capital since the Joseon dynasty moved there in 1394, and since 2012 many government offices have moved to a new planned city, Sejong.",
+  "trivia": [
+    "The Korean alphabet, Hangul, was invented in 1443 under King Sejong the Great. It has 24 letters and can be learned in a few hours, which is why South Korea has almost no illiteracy.",
+    "The Demilitarised Zone between the two Koreas is about 250 km long and 4 km wide. Because nobody has farmed or built there for decades, it has become an accidental haven for rare cranes and other wildlife.",
+    "South Korea's flag was given an exact set of colours only in 1997, when a presidential decree fixed the shades of red and blue.",
+    "South Korea has one of the world's fastest average internet connections and the highest share of households with fibre-optic broadband.",
+    "The country's fertility rate — the average number of babies born to each woman — has fallen to around 0.7, one of the lowest figures ever recorded for a country.",
+    "Seoul's subway carries about 7 million passengers a day, and its network is one of the longest in the world."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_South_Korea",
+    "https://en.wikipedia.org/wiki/South_Korea",
+    "https://en.wikipedia.org/wiki/History_of_South_Korea"
+  ]
+}

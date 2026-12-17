@@ -1,0 +1,116 @@
+{
+  "cca3": "KHM",
+  "flag_story": {
+    "summary": "Cambodia's flag shows the temple of Angkor Wat in white on a red band, between two blue bands. It has been used since 1948, but was banned for 23 years while the country fought a civil war and then lived under the Khmer Rouge and a Vietnamese-backed government.",
+    "timeline": [
+      {
+        "year": "1863–1948",
+        "title": "A temple under French protection",
+        "image": "idx:2",
+        "story": "From 1863 Cambodia was a protectorate ruled through France. Its flag was red, the traditional colour of the Khmer kingdom, and from about 1875 it carried a white picture of Angkor Wat, the great temple of the old Khmer Empire."
+      },
+      {
+        "year": "1948",
+        "title": "Blue borders are added",
+        "image": "idx:1",
+        "story": "In 1948, five years before independence, Cambodia adopted the design still used today: a wide red band with the white temple, framed by blue bands above and below. Blue was the colour of the king, red of the nation."
+      },
+      {
+        "year": "1970",
+        "title": "The republic's stars",
+        "image": "idx:6",
+        "story": "In 1970 General Lon Nol overthrew Prince Sihanouk and declared a republic. The new Khmer Republic replaced the royal flag with a blue one that had a red corner bearing Angkor Wat and three white stars for the republic's motto of nation, religion and republic."
+      },
+      {
+        "year": "1975–1979",
+        "title": "The Khmer Rouge flag",
+        "image": "idx:5",
+        "story": "The Khmer Rouge took Phnom Penh in April 1975 and set up Democratic Kampuchea. From 1976 its flag was red with a yellow, three-towered Angkor Wat, a nod to a banner used by anti-French fighters in the 1940s. Its rule caused the deaths of an estimated 1.5 to 2 million people."
+      },
+      {
+        "year": "1979–1989",
+        "title": "After the Vietnamese invasion",
+        "image": "idx:7",
+        "story": "In 1979 Vietnamese forces invaded and drove the Khmer Rouge from power, and a new People's Republic of Kampuchea was set up. Its flag kept the red field and yellow temple but showed all five towers of Angkor Wat."
+      },
+      {
+        "year": "1989–1992",
+        "title": "Half red, half blue",
+        "image": "idx:8",
+        "story": "In 1989 the government renamed the country the State of Cambodia and began market reforms. It changed the flag again: the red field now had a blue lower half, and the temple was drawn in more detail in gold."
+      },
+      {
+        "year": "1992–1993",
+        "title": "The United Nations takes over",
+        "image": "idx:4",
+        "story": "Under the 1991 Paris peace agreement, the United Nations ran Cambodia until elections could be held. For about a year the blue UN flag with a white map of Cambodia flew alongside the State of Cambodia flag."
+      },
+      {
+        "year": "1993",
+        "title": "The 1948 flag returns",
+        "image": "current",
+        "story": "Elections in 1993 led to a new constitution and the restoration of the monarchy under King Norodom Sihanouk. Cambodia went back to its 1948 flag of blue, red and blue with the white temple, which was confirmed by royal decree in 1993."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag joins the country's two oldest symbols: the temple of Angkor Wat and the colours of the king and the nation.",
+      "elements": [
+        {
+          "part": "Red band",
+          "meaning": "The colour of the Cambodian nation and of the Khmer kingdom's old banners. It is twice as wide as each blue band."
+        },
+        {
+          "part": "Blue bands",
+          "meaning": "The colour of the monarchy. Its placement above and below the red frames the nation between the king and the sky."
+        },
+        {
+          "part": "Angkor Wat",
+          "meaning": "The largest religious building in the world, built in the 1100s by King Suryavarman II. It has stood for Cambodia since the 1800s."
+        },
+        {
+          "part": "White temple",
+          "meaning": "The temple is shown in white. Cambodia is one of only four countries whose national flag shows a building, along with Portugal, San Marino and Spain."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The first states in the Mekong delta were Funan and Chenla, and in 802 Jayavarman II founded the Khmer Empire. For 600 years its kings built the temples of Angkor, which was then the largest city in the world. In the 1400s the Thai kingdom of Ayutthaya attacked Angkor repeatedly and the Khmer court moved south. Faced with pressure from Thailand and Vietnam, King Norodom accepted a French protectorate in 1863. Cambodia gained independence in 1953, but was drawn into the Vietnam War, and in 1975 the Khmer Rouge seized power. Their rule was ended by a Vietnamese invasion in 1979. After UN-supervised elections in 1993 the monarchy was restored.",
+    "moments": [
+      {
+        "year": "802",
+        "event": "Jayavarman II is crowned at Angkor, founding the Khmer Empire that rules much of mainland Southeast Asia."
+      },
+      {
+        "year": "1431",
+        "event": "After repeated Thai attacks, the Khmer court abandons Angkor and later settles at Phnom Penh."
+      },
+      {
+        "year": "1863",
+        "event": "King Norodom signs an agreement making Cambodia a French protectorate."
+      },
+      {
+        "year": "1953",
+        "event": "Cambodia gains independence from France on 9 November under King Norodom Sihanouk."
+      },
+      {
+        "year": "1993",
+        "event": "UN-organised elections lead to a new constitution and the restoration of the monarchy."
+      }
+    ]
+  },
+  "capital_note": "Phnom Penh sits in the south of the country where the Tonle Sap, Mekong and Bassac rivers meet. It became the royal capital in 1865 under King Norodom and has been the seat of government ever since, apart from 1975–1979.",
+  "trivia": [
+    "Angkor Wat is the largest religious monument in the world. Its walls enclose an area of about 162 hectares, more than three times the size of the Vatican City.",
+    "Cambodia is one of only four countries whose flag shows a building. The others are Portugal, San Marino and Spain.",
+    "The Tonle Sap river reverses twice a year: in the wet season the Mekong pushes water up into the lake, and in the dry season it flows back out.",
+    "The Khmer Empire's capital at Angkor may have had over a million residents in the 1100s, when London had fewer than 20,000.",
+    "Most Cambodian houses on the Tonle Sap lake and its river are built on stilts or on floating platforms, and are moved as the water level rises and falls.",
+    "Between 1970 and 1993 Cambodia used at least five different national flags, one for each change of government."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Cambodia",
+    "https://en.wikipedia.org/wiki/Cambodia",
+    "https://en.wikipedia.org/wiki/History_of_Cambodia"
+  ]
+}

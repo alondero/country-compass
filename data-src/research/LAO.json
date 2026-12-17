@@ -1,0 +1,94 @@
+{
+  "cca3": "LAO",
+  "flag_story": {
+    "summary": "Laos's flag has two red stripes with a wide blue band between them and a white circle in the middle. It was designed in 1945 by a Lao scholar for the independence movement, was later flown by the Pathet Lao communists, and in 1975 became the national flag.",
+    "timeline": [
+      {
+        "year": "1707–1893",
+        "title": "The kingdom of Luang Prabang",
+        "image": "idx:6",
+        "story": "After the great kingdom of Lan Xang split in 1707, Laos became three kingdoms. Luang Prabang flew red banners with a white elephant under a many-tiered parasol, symbols of Buddhist royalty. In 1893 these kingdoms accepted a French protectorate."
+      },
+      {
+        "year": "1893–1952",
+        "title": "The French protectorate",
+        "image": "idx:2",
+        "story": "Under French rule the flag kept the red field and the three-headed elephant but added the French tricolour in the top corner. The three heads stood for the three old kingdoms, and the umbrella and tiered base for the monarchy."
+      },
+      {
+        "year": "1945–1946",
+        "title": "A new flag for independence",
+        "image": "idx:1",
+        "story": "In 1945, when French rule collapsed, the Lao Issara movement declared independence and adopted a new flag. Its designer, Maha Sila Viravong, wanted a design unlike the royal elephant banner, and took ideas from Thailand's red, white and blue stripes. France took the region back in 1946."
+      },
+      {
+        "year": "1952–1975",
+        "title": "The royal kingdom's flag returns",
+        "image": "idx:3",
+        "story": "France returned the Lao Issara leaders to power, and the Kingdom of Laos was recognised as an independent state in 1953. The red elephant flag with the French tricolour removed became the royal government's flag, while the Pathet Lao rebels went on using Viravong's design."
+      },
+      {
+        "year": "1975",
+        "title": "The communist flag becomes national",
+        "image": "current",
+        "story": "In 1975 the Pathet Lao took power, the king abdicated and the Lao People's Democratic Republic was declared on 2 December. Their movement's flag, the blue-and-red stripes with the white circle, became the national flag."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag was drawn by the scholar Maha Sila Viravong in 1945, and he explained each part in terms of the Mekong River and the freedom struggle.",
+      "elements": [
+        {
+          "part": "Blue band",
+          "meaning": "The Mekong River, which runs through the country and forms much of its border with Thailand. Blue is twice as wide as each red stripe."
+        },
+        {
+          "part": "White circle",
+          "meaning": "The unity of the Lao people. Viravong said it also recalls a full moon shining over the Mekong."
+        },
+        {
+          "part": "Red stripes",
+          "meaning": "The blood shed by Lao people in their struggle for freedom, on both banks of the Mekong."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "In 1353 Fa Ngum founded Lan Xang, the 'kingdom of a million elephants', which ruled much of the interior of mainland Southeast Asia for more than 300 years. It split into three kingdoms in 1707, and by the 1800s they were vassals of Siam (Thailand). In 1893 France took the region as a protectorate, and Laos became an independent kingdom in 1953 after the Second World War. From the 1950s a civil war ran alongside the Vietnam War, during which the United States dropped more than 2 million tonnes of bombs on the country. In 1975 the Pathet Lao movement took power, the monarchy was abolished and the Lao People's Democratic Republic was founded on 2 December.",
+    "moments": [
+      {
+        "year": "1353",
+        "event": "Fa Ngum founds the kingdom of Lan Xang and makes Luang Prabang its capital."
+      },
+      {
+        "year": "1707",
+        "event": "Lan Xang breaks up into three kingdoms: Luang Prabang, Vientiane and Champasak."
+      },
+      {
+        "year": "1893",
+        "event": "France forces Siam to give up its claim, and Laos becomes a French protectorate."
+      },
+      {
+        "year": "1953",
+        "event": "The Kingdom of Laos gains full independence from France on 22 October, with a king as head of state."
+      },
+      {
+        "year": "1975",
+        "event": "The Pathet Lao take power, the king abdicates, and the Lao People's Democratic Republic is declared on 2 December."
+      }
+    ]
+  },
+  "capital_note": "Vientiane lies on the Mekong in the west of the country, across the river from Thailand. It became the capital in 1563 when King Setthathirath moved the royal court there from Luang Prabang, and has grown into the largest city in the country.",
+  "trivia": [
+    "Laos is the only landlocked country in Southeast Asia. Its neighbours are Myanmar, China, Vietnam, Cambodia and Thailand.",
+    "Between 1964 and 1973 the United States dropped over 2 million tonnes of bombs on Laos — more per person than on any other country. Some 80 million bomblets failed to explode, and about 50 people are hurt each year.",
+    "The Plain of Jars in central Laos is scattered with hundreds of huge carved stone jars, some weighing several tonnes, which are around 2,000 years old.",
+    "The old kingdom was called Lan Xang, which means 'a million elephants'. Laos is sometimes still called the land of a million elephants.",
+    "Laos has three UNESCO World Heritage sites: the old town of Luang Prabang, the temple of Vat Phou, and the Plain of Jars.",
+    "The white circle on the flag is said by its designer to be a full moon over the Mekong River, as well as the unity of the Lao people."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Laos",
+    "https://en.wikipedia.org/wiki/Laos",
+    "https://en.wikipedia.org/wiki/History_of_Laos"
+  ]
+}

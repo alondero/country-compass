@@ -1,0 +1,85 @@
+{
+  "cca3": "KIR",
+  "flag_story": {
+    "summary": "Kiribati's flag shows a golden frigatebird flying over a rising sun, above three wavy white lines on blue. The design began as the badge of the British Gilbert and Ellice Islands colony and was kept, almost unchanged, when the country became independent.",
+    "timeline": [
+      {
+        "year": "1937",
+        "title": "Badge of the Gilbert and Ellice colony",
+        "image": "idx:37",
+        "story": "Britain ruled the Gilbert and Ellice Islands as one colony. In 1937 the College of Arms granted it a coat of arms designed by Arthur Grimble, a colonial officer who had studied the islands' culture: a frigatebird above a rising sun and blue and white waves. The badge went onto a blue ensign."
+      },
+      {
+        "year": "1976",
+        "title": "The Ellice Islands leave",
+        "image": "idx:38",
+        "story": "In 1975 the Ellice Islands voted to separate and became the country of Tuvalu. The remaining Gilbert Islands were renamed, and in 1976 they took a new colonial flag with a rounded badge showing the same bird, sun and sea."
+      },
+      {
+        "year": "1979",
+        "title": "Independence, and the badge becomes the flag",
+        "image": "current",
+        "story": "Kiribati became independent on 12 July 1979. A competition was held for a national flag, and the winning entry was the old colonial badge turned into a full flag. Britain's College of Arms wanted the bird and sun made bigger, but i-Kiribati insisted on the original design, which was raised in Tarawa on independence day."
+      }
+    ],
+    "meaning": {
+      "intro": "Almost every part of the flag is a picture of where Kiribati is and how its people live.",
+      "elements": [
+        {
+          "part": "Frigatebird",
+          "meaning": "A seabird that can soar for days and steal food from other birds. In Kiribati culture it stands for power, freedom and the patterns of Kiribati dance."
+        },
+        {
+          "part": "Rising sun",
+          "meaning": "Kiribati lies on the Equator, so the sun rises and sets almost straight overhead. Its 17 rays stand for the 16 Gilbert Islands plus Banaba."
+        },
+        {
+          "part": "Blue and white waves",
+          "meaning": "The Pacific Ocean, which surrounds the country, and the three island groups: the Gilbert, Phoenix and Line Islands."
+        },
+        {
+          "part": "Red upper half",
+          "meaning": "The sky above the ocean, giving the flag the colours of a tropical sunrise."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Gilbert Islands have been settled for around 2,000 years by the I-Kiribati, a Micronesian people who also mixed with later Polynesian arrivals. Britain made the islands a protectorate in 1892 and joined them with the Ellice Islands as a colony in 1916, later adding the Phoenix and Line Islands. In 1975 the Ellice Islands broke away to become Tuvalu, and on 12 July 1979 the rest of the colony became independent as Kiribati — a local pronunciation of 'Gilbert'.",
+    "moments": [
+      {
+        "year": "1892",
+        "event": "Britain declares a protectorate over the Gilbert Islands."
+      },
+      {
+        "year": "1916",
+        "event": "The Gilbert and Ellice Islands become a single British colony."
+      },
+      {
+        "year": "1975",
+        "event": "The Ellice Islands separate and become Tuvalu."
+      },
+      {
+        "year": "1979",
+        "event": "Kiribati becomes independent on 12 July."
+      },
+      {
+        "year": "1999",
+        "event": "Kiribati joins the United Nations."
+      }
+    ]
+  },
+  "capital_note": "South Tarawa is a chain of narrow islets joined by causeways on Tarawa atoll, in the west of the country. More than half of all i-Kiribati live in this one crowded strip of land, which is rarely more than a few hundred metres wide.",
+  "trivia": [
+    "Kiribati is spread across 3.5 million square kilometres of ocean — about the same area as India — but its land would fit inside the city of Rome.",
+    "The name Kiribati is how 'Gilbert' is pronounced in the Gilbertese language, where the letter combination 'ti' sounds like 's'.",
+    "Kiribati is the only country to have land in all four hemispheres: north, south, east and west of the lines that divide the globe.",
+    "Until 1995 Kiribati's Line Islands were a day behind its Gilbert Islands. The government had the date line moved east so the whole country shares one date.",
+    "Most of Kiribati's atolls are only a few metres above sea level, but its highest point is on Banaba, a raised coral island that reaches 81 metres.",
+    "Banaba, a raised coral island, was mined for phosphate for decades. Most of its people were moved to Fiji, where their descendants still live."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Kiribati",
+    "https://en.wikipedia.org/wiki/Kiribati"
+  ]
+}

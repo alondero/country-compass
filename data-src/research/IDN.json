@@ -1,0 +1,88 @@
+{
+  "cca3": "IDN",
+  "flag_story": {
+    "summary": "Indonesia's flag is simply red over white, two horizontal bands. The colours come from the banners of the old kingdoms of the archipelago, were taken up by students and nationalists fighting Dutch rule in the 1900s, and became the flag of an independent republic in 1945.",
+    "timeline": [
+      {
+        "year": "1200s–1500s",
+        "title": "Red and white banners of the old kingdoms",
+        "image": "idx:8",
+        "story": "Long before Indonesia was one country, kingdoms such as Majapahit and Kediri flew red and white banners, sometimes in alternating stripes. Red dye came from teak leaves or mangosteen skin and white was the natural colour of cotton, so the two were easy to make anywhere."
+      },
+      {
+        "year": "1923",
+        "title": "Students add a wild bull",
+        "image": "idx:5",
+        "story": "Indonesian students in the Netherlands put a red over white flag on the cover of a magazine marking their association's fifteenth anniversary, with the head of a banteng (wild bull) over the stripes. It was an early sign that the old colours were being revived to mean a nation."
+      },
+      {
+        "year": "1928",
+        "title": "The plain red-white flies in Java",
+        "image": "idx:1",
+        "story": "In 1928 the plain red and white flag was flown in Java for the first time. The Dutch colonial authorities banned it, which turned the colours into a symbol of independence movements across the archipelago."
+      },
+      {
+        "year": "1945",
+        "title": "Flying at the declaration of independence",
+        "image": "current",
+        "story": "On 17 August 1945 Sukarno read out Indonesia's declaration of independence at his house in Jakarta. A red and white flag sewn by his wife Fatmawati was raised beside him, and the 1945 constitution made it the national flag, Sang Saka Merah Putih."
+      }
+    ],
+    "meaning": {
+      "intro": "The constitution gives no fixed meaning to the colours, and Indonesians explain them in more than one way. The simplest pairing is courage and purity.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Courage. Sukarno also linked red to the body and to physical life, and nationalists tied it to the blood shed for independence."
+        },
+        {
+          "part": "White",
+          "meaning": "Purity and honesty. In the pair of readings given by Sukarno, white stands for the soul or spiritual life, so that red and white together make a whole person."
+        },
+        {
+          "part": "Two bands",
+          "meaning": "The red sits above the white in two equal horizontal stripes. The flag is also called Sang Dwiwarna, 'the bicolour'."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Indonesia is an archipelago of more than 17,000 islands, and for centuries it was a group of separate kingdoms rather than one country. Hindu and Buddhist states such as Srivijaya and Majapahit ruled its sea routes, and Islam spread through the ports from the 1200s. From 1602 the Dutch East India Company took control of trade, and by the early 1900s the Netherlands ruled almost the whole archipelago as the Dutch East Indies. Japan occupied the islands from 1942, and when Japan surrendered in August 1945 Sukarno and Hatta proclaimed independence. After four years of fighting and negotiation, the Netherlands transferred sovereignty in December 1949.",
+    "moments": [
+      {
+        "year": "1602",
+        "event": "The Dutch East India Company (VOC) is founded and begins taking control of the spice trade between the islands."
+      },
+      {
+        "year": "1942",
+        "event": "Japan occupies the Dutch East Indies during the Second World War, ending Dutch rule."
+      },
+      {
+        "year": "1945",
+        "event": "Sukarno and Hatta proclaim independence on 17 August, days after Japan surrenders; the Dutch try to return."
+      },
+      {
+        "year": "1949",
+        "event": "After a war of independence, the Netherlands recognises Indonesian sovereignty on 27 December."
+      },
+      {
+        "year": "2002",
+        "event": "East Timor, which Indonesia had taken over in 1976, becomes an independent country after a 1999 vote."
+      }
+    ]
+  },
+  "capital_note": "Jakarta sits on the north coast of the island of Java, at the mouth of the Ciliwung River on Jakarta Bay. It is the largest city in Southeast Asia; in 2022 the government began building a new capital, Nusantara, in East Kalimantan.",
+  "trivia": [
+    "Indonesia has more than 17,000 islands, spread across roughly 5,000 km — about the same east-to-west distance as the United States.",
+    "At independence the first flag was sewn by Fatmawati, Sukarno's wife. The 'heirloom flag' is now too fragile to fly and a copy is used instead.",
+    "Indonesia's flag is identical to Monaco's except for its shape: Monaco's is almost square. Monaco complained after independence, but nothing changed.",
+    "Indonesia has the fourth-largest population in the world, after India, China and the United States.",
+    "Komodo dragons are found in the wild only on a handful of Indonesian islands, including Komodo and Rinca.",
+    "Borobudur in central Java is the largest Buddhist temple in the world, built from about 2 million stone blocks in the 800s."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Indonesia",
+    "https://en.wikipedia.org/wiki/Indonesia",
+    "https://en.wikipedia.org/wiki/History_of_Indonesia"
+  ]
+}

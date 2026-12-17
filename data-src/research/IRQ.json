@@ -1,0 +1,97 @@
+{
+  "cca3": "IRQ",
+  "flag_story": {
+    "summary": "Iraq's flag is red, white and black with the words 'God is great' in green. These are the pan-Arab colours. The country has changed its flag several times since 1921, and the present design dates from 2008.",
+    "timeline": [
+      {
+        "year": "1921",
+        "title": "The flag of the kingdom",
+        "image": "idx:4",
+        "story": "After the First World War Britain created the Kingdom of Iraq and made Faisal I its first king. The 1921 flag used the black, white and green of the Arab Revolt, with a plain red wedge at the pole. Two stars for the Tigris and Euphrates rivers were added in 1924."
+      },
+      {
+        "year": "1959",
+        "title": "A republic's new flag",
+        "image": "idx:5",
+        "story": "In 1958 a military revolution led by Abd al-Karim Qasim overthrew the monarchy. The republic adopted a vertical black, white and green flag with a red eight-pointed star and yellow sun, a design meant to include Iraq's Kurdish and Assyrian peoples."
+      },
+      {
+        "year": "1963",
+        "title": "The Arab Liberation Flag",
+        "image": "idx:6",
+        "story": "In 1963 the Ba'ath Party seized power and replaced Qasim's flag with the red, white and black of the Arab Liberation Flag, first used in Egypt. Three green stars stood for unity with Egypt and Syria."
+      },
+      {
+        "year": "2004",
+        "title": "A design that was rejected",
+        "image": "idx:12",
+        "story": "After the 2003 invasion, a US-appointed administration proposed a completely new flag: white with a blue crescent and blue and yellow bands. Many Iraqis objected that it looked too much like the flag of Israel and that it threw away their history, so the idea was dropped."
+      },
+      {
+        "year": "2008",
+        "title": "The flag used today",
+        "image": "current",
+        "story": "In 2004 the old tricolour was kept but the words 'Allahu Akbar' were rewritten in a flowing Kufic script instead of the handwriting of Saddam Hussein. On 22 January 2008 parliament removed the three green stars, which many Kurds associated with the Ba'ath Party, leaving only the words on the white band."
+      }
+    ],
+    "meaning": {
+      "intro": "The design follows the pattern shared by several Arab countries, with one addition that came in 1991:",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Courage and sacrifice, and the blood shed for the Arab cause."
+        },
+        {
+          "part": "White",
+          "meaning": "Peace and purity, and the band where the writing sits."
+        },
+        {
+          "part": "Black",
+          "meaning": "The dark past of foreign rule, and the colour of the banners of the Abbasid caliphs who ruled from Baghdad."
+        },
+        {
+          "part": "The green writing",
+          "meaning": "The takbir, 'Allahu Akbar' ('God is great'), added by Saddam Hussein in 1991 and kept in a new script in 2004. Green is the traditional colour of Islam."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Iraq is the land of ancient Mesopotamia, where Sumer, Akkad, Babylon and Assyria built the world's first cities between the Tigris and Euphrates. Baghdad was founded in 762 as the capital of the Abbasid caliphs and became one of the world's great cities. The Mongols sacked it in 1258 and the Ottoman Turks ruled from 1534. After the First World War Britain took over and in 1921 made Faisal I king of a new state of Iraq; it became fully independent in 1932. The monarchy fell in 1958 and the Ba'ath Party took power in 1968. Under Saddam Hussein Iraq fought a long war with Iran and invaded Kuwait in 1990. A US-led invasion in 2003 toppled the government; a new constitution came in 2005.",
+    "moments": [
+      {
+        "year": "3500 BC",
+        "event": "The Sumerian city of Uruk grows into a city of thousands, with the first writing and the first wheeled carts."
+      },
+      {
+        "year": "762",
+        "event": "The Abbasid caliph al-Mansur founds Baghdad on the Tigris as his capital, the Round City."
+      },
+      {
+        "year": "1921",
+        "event": "Britain creates the Kingdom of Iraq and places Faisal I, a leader of the Arab Revolt, on the throne."
+      },
+      {
+        "year": "1958",
+        "event": "A revolution on 14 July ends the monarchy and declares Iraq a republic."
+      },
+      {
+        "year": "2003",
+        "event": "A US-led invasion removes Saddam Hussein; a new constitution is approved in 2005."
+      }
+    ]
+  },
+  "capital_note": "Baghdad lies in the centre of the country on both banks of the Tigris river, where the river comes closest to the Euphrates. It was founded in 762 and was for centuries one of the largest cities in the world.",
+  "trivia": [
+    "Writing was invented in Mesopotamia around 3300 BC, first with picture signs and then with wedge-shaped marks pressed into clay, called cuneiform.",
+    "Baghdad was probably the largest city in the world around the year 900, with perhaps a million people inside and outside its walls.",
+    "Erbil, in northern Iraq, has been lived in for more than 6,000 years and is one of the oldest continuously inhabited cities on Earth.",
+    "The Mesopotamian Marshes in the south are home to the Marsh Arabs, who build floating houses and travel by reed canoe, just as their ancestors did in Sumerian times.",
+    "Iraq is one of the world's largest producers of dates; date palms have grown along the Tigris and Euphrates for thousands of years."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Iraq",
+    "https://en.wikipedia.org/wiki/Iraq",
+    "https://en.wikipedia.org/wiki/History_of_Iraq"
+  ]
+}

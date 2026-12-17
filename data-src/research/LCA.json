@@ -1,0 +1,94 @@
+{
+  "cca3": "LCA",
+  "flag_story": {
+    "summary": "Saint Lucia's flag is a picture of its two volcanic peaks, the Pitons, rising from a blue field. The artist Dunstan St Omer designed it in 1967, the year the island became self-governing, and it has been adjusted only slightly since.",
+    "timeline": [
+      {
+        "year": "1875",
+        "title": "A badge for a colony that kept changing hands",
+        "image": "idx:3",
+        "story": "Saint Lucia passed between Britain and France many times before Britain finally took it in 1814. As a British colony it then flew a blue ensign with a badge showing the island's hills and sea, the first flag to be used for Saint Lucia alone."
+      },
+      {
+        "year": "1939",
+        "title": "A coat of arms with both heritages",
+        "image": "idx:4",
+        "story": "In August 1939 Saint Lucia was granted its own coat of arms, and it replaced the old badge on the blue ensign. The shield was black, with two sticks of bamboo crossed in the middle and four small charges around them: two English Tudor roses and two French fleurs-de-lis, for the two countries that had fought over the island."
+      },
+      {
+        "year": "1967",
+        "title": "The Pitons take the flag",
+        "image": "idx:5",
+        "story": "On 1 March 1967 Saint Lucia became an associated state and could design a flag of its own. The artist Dunstan St Omer replaced the British blue ensign with a field of bright blue and a black triangle edged in white, with a golden triangle in front: the Pitons, the island's twin volcanic peaks."
+      },
+      {
+        "year": "1979",
+        "title": "Independence, with small changes",
+        "image": "idx:6",
+        "story": "Saint Lucia became independent on 22 February 1979. The flag was kept, but the shade of blue and the sizes of the triangles were adjusted so the design would stand out better, and the Union Jack was lowered for the last time at the independence ceremony."
+      },
+      {
+        "year": "2002",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The last changes came in 2002, when the proportions of the triangles were fixed and the flag took the look it has now. The blue is the sea and sky, the black and white stand for the harmony of the island's people, and the yellow for sunshine and prosperity."
+      }
+    ],
+    "meaning": {
+      "intro": "A blue field with a dark peak behind a golden one: the island's landscape reduced to two triangles.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "The sky and the sea, with the Atlantic Ocean on one side of the island and the Caribbean Sea on the other."
+        },
+        {
+          "part": "Black triangle",
+          "meaning": "One of the Pitons, the twin volcanic peaks in the south-west of the island that are a national symbol."
+        },
+        {
+          "part": "White edging",
+          "meaning": "The outline around the black triangle lets it stand out, and white stands for the harmony between the island's people."
+        },
+        {
+          "part": "Yellow triangle",
+          "meaning": "The sunshine and the prosperity of the island, and the second of the two Pitons in front."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The first people to settle Saint Lucia were Arawak-speaking farmers from South America, who called the island Iouanalao, 'land of the iguanas'; Kalinago people took it over around 800 AD. Neither Spain nor early English settlers could hold the island, and France and Britain fought over it for more than 150 years. Britain finally gained it by the Treaty of Paris of 1814. Saint Lucia joined the West Indies Federation in 1958 and became an associated state in 1967, with Dunstan St Omer's flag. It became fully independent on 22 February 1979 and remains a Commonwealth realm with the British monarch as head of state.",
+    "moments": [
+      {
+        "year": "1650",
+        "event": "French settlers build a fort at the mouth of the Carenage river, the beginning of Castries."
+      },
+      {
+        "year": "1814",
+        "event": "The Treaty of Paris gives Saint Lucia to Britain for the last time, ending decades of fighting with France."
+      },
+      {
+        "year": "1967",
+        "event": "Saint Lucia becomes an associated state, with its own government and its new flag."
+      },
+      {
+        "year": "1979",
+        "event": "The island becomes independent on 22 February, with John Compton as prime minister."
+      }
+    ]
+  },
+  "capital_note": "Castries sits on the north-west coast around a deep natural harbour, with the Pitons to the south. It was founded by the French in 1650 as Carénage and renamed in 1756 after a French war minister; today about a third of the island's people live in its area.",
+  "trivia": [
+    "Two Saint Lucians have won Nobel Prizes: W. Arthur Lewis in economics in 1979 and the poet Derek Walcott in literature in 1992, an unusual record for a small island.",
+    "The Pitons, Gros Piton and Petit Piton, rise 771 and 743 metres straight out of the sea and are a UNESCO World Heritage Site.",
+    "The volcano at Soufrière, near the Pitons, has boiling mud pools and steam vents that visitors can drive right up to; it last erupted around 1766.",
+    "Saint Lucia changed hands between Britain and France about 14 times before 1814, which is why its place names and coat of arms mix both languages.",
+    "The island's original Kalinago name, Hewanorra, means 'there where iguanas are found', and it is still the name of the international airport.",
+    "Saint Lucia is one of the few countries named after a woman: Saint Lucy of Syracuse, a Christian martyr of the 4th century."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Saint_Lucia",
+    "https://en.wikipedia.org/wiki/History_of_Saint_Lucia",
+    "https://en.wikipedia.org/wiki/Saint_Lucia"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "cca3": "ITA",
+  "flag_story": {
+    "summary": "Italy's flag is the Tricolore: three vertical bands of green, white and red. It was first adopted by a short-lived republic set up by Napoleon in 1797, became the flag of the united Kingdom of Italy in 1861, and lost the royal coat of arms when Italy became a republic in 1946.",
+    "timeline": [
+      {
+        "year": "1797",
+        "title": "The first Tricolore",
+        "image": "idx:16",
+        "story": "The Cispadane Republic, a small state created in northern Italy by Napoleon's army, voted on 7 January 1797 at Reggio Emilia to adopt a green, white and red flag. Its colours copied the French tricolour but kept green in place of blue, and the date is still celebrated as Italy's Flag Day."
+      },
+      {
+        "year": "1848",
+        "title": "The tricolour with the Savoy shield",
+        "image": "idx:20",
+        "story": "During the revolutions of 1848 the Kingdom of Sardinia — the state of the House of Savoy that led the struggle for Italian unity — put its red-and-white shield with a blue border in the middle of the tricolour and declared it the flag of a free Italy."
+      },
+      {
+        "year": "1861",
+        "title": "Flag of a united Italy",
+        "image": "idx:9",
+        "story": "On 17 March 1861 Italy was proclaimed a single kingdom under King Victor Emmanuel II. The tricolour became the national flag, with the Savoy shield in the centre topped by a royal crown."
+      },
+      {
+        "year": "1946",
+        "title": "The shield is removed",
+        "image": "idx:10",
+        "story": "After the Second World War Italians voted in a referendum on 2 June 1946 to abolish the monarchy. When the last king left on 13 June, the tricolour with the Savoy arms was taken down and a plain green-white-red flag was raised instead."
+      },
+      {
+        "year": "1948",
+        "title": "Written into the constitution",
+        "image": "current",
+        "story": "The new constitution, which came into force on 1 January 1948, states in Article 12 that 'the flag of the Republic is the Italian tricolour: green, white and red, in three vertical bands of equal size'. New official colour shades were fixed in 2003 and 2006."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours copy the French tricolour, and their meanings have changed since the 1790s.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "In Napoleonic times it stood for hope, and before that for natural rights, nature and freedom. Some also link it to the green countryside of Italy."
+        },
+        {
+          "part": "White",
+          "meaning": "Came to stand for faith, and in the French flag it had been the colour of the monarchy."
+        },
+        {
+          "part": "Red",
+          "meaning": "Linked with love and with the blood shed in the wars of Italian unification."
+        },
+        {
+          "part": "Three equal vertical bands",
+          "meaning": "The 1948 constitution fixes them as equal in size, unlike the older royal flag, which carried a coat of arms on the white band."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "After the Roman Empire fell, the Italian peninsula was divided into many states for more than a thousand years: cities such as Venice, Florence and Milan, the Papal States, and southern kingdoms ruled from Naples and Sicily. The French Revolution and Napoleon brought new ideas of nationhood, and in 1797 a small state in the north adopted the green-white-red tricolour. During the Risorgimento, the Kingdom of Sardinia led the struggle to merge the peninsula into one country. Italy was proclaimed a united kingdom on 17 March 1861, and Rome became its capital in 1870. Italy became a republic after a referendum in 1946 and was a founder member of the European Economic Community in 1957.",
+    "moments": [
+      {
+        "year": "1861",
+        "event": "The Kingdom of Italy is proclaimed on 17 March with Victor Emmanuel II as king."
+      },
+      {
+        "year": "1870",
+        "event": "Italian troops take Rome, which becomes the capital of the united country."
+      },
+      {
+        "year": "1922",
+        "event": "Benito Mussolini's Fascist Party takes power, leading to a dictatorship until 1943."
+      },
+      {
+        "year": "1946",
+        "event": "A referendum abolishes the monarchy and Italy becomes a republic."
+      },
+      {
+        "year": "1957",
+        "event": "Italy signs the Treaty of Rome, founding the European Economic Community with five other countries."
+      }
+    ]
+  },
+  "capital_note": "Rome lies in the Lazio region on the River Tiber, about 25 km from the Tyrrhenian Sea, built across seven hills. It was the capital of the ancient empire, became the capital of united Italy in 1870, and completely surrounds the independent state of Vatican City.",
+  "trivia": [
+    "Italy has more UNESCO World Heritage sites than any other country — around 60 in total.",
+    "The pizza Margherita is said to have been created in Naples in 1889 for Queen Margherita, with tomato, mozzarella and basil in the colours of the Italian flag.",
+    "Mount Etna in Sicily is the highest active volcano in Europe, rising more than 3,300 metres.",
+    "Italy is one of the world's largest wine producers, and almost all of its wine comes from family-run vineyards.",
+    "Two independent states lie inside Italy: San Marino, on a mountain near the Adriatic coast, and Vatican City, inside Rome.",
+    "The Italian peninsula has around 7,600 km of coastline, from the Alps in the north to Sicily in the south."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Italy",
+    "https://en.wikipedia.org/wiki/Italy",
+    "https://en.wikipedia.org/wiki/History_of_Italy"
+  ]
+}

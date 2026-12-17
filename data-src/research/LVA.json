@@ -1,0 +1,103 @@
+{
+  "cca3": "LVA",
+  "flag_story": {
+    "summary": "Latvia's flag is carmine red with a narrow white stripe between two wider red bands. The design is described in a medieval chronicle as early as 1279, which makes it one of the oldest flags in Europe. It was banned for fifty years of Soviet rule and restored in 1990.",
+    "timeline": [
+      {
+        "year": "1279",
+        "title": "A red flag with a white stripe",
+        "image": "idx:1",
+        "story": "The Rhymed Chronicle of Livonia, written in the late 1200s, describes Latgalian tribes from Cēsis going to war under a 'red flag with a white stripe'. Because the description is so early, the design is counted among the oldest flags in the world."
+      },
+      {
+        "year": "1916–1918",
+        "title": "Revived by nationalists",
+        "image": "idx:16",
+        "story": "Latvian nationalists in the 1800s looked back to the chronicle for a flag of their own. In 1916 a teacher in Valmiera, Marianna Strautmane, sewed a red-white-red flag from a sketch by the journalist Jānis Lapiņš. Their first version had a golden sun in the corner, but the plain striped flag was carried at meetings from 1917."
+      },
+      {
+        "year": "1921",
+        "title": "The national flag is confirmed",
+        "image": "idx:1",
+        "story": "Latvia declared independence on 18 November 1918 and fought a war of independence against Soviet Russia and German forces. The red-white-red flag flew over Riga Castle during the fighting, and the Constitutional Assembly confirmed it by decree on 15 June 1921."
+      },
+      {
+        "year": "1940–1953",
+        "title": "Banned by the Soviet Union",
+        "image": "idx:14",
+        "story": "Soviet troops occupied Latvia in June 1940 and displaying the national flag became a crime. Soviet Latvia was given a red flag with a gold hammer and sickle and the letters LPSR in the corner. Many Latvians fled abroad, and their government-in-exile kept using the red-white-red flag."
+      },
+      {
+        "year": "1953",
+        "title": "The Soviet republic's flag",
+        "image": "idx:15",
+        "story": "In 1953 the Latvian Soviet Socialist Republic received a new flag: the red Soviet banner with six wavy blue bands along the bottom, said to represent the waves of the Baltic Sea. The national flag stayed illegal until the late 1980s."
+      },
+      {
+        "year": "1990",
+        "title": "The flag comes back",
+        "image": "current",
+        "story": "In February 1990, while Soviet troops were still in the country, the Latvian parliament voted to restore the red-white-red flag as the national flag. Independence was restored in August 1991, and the flag's 2:1:2 proportions and dark carmine red were written into law in the 1990s."
+      }
+    ],
+    "meaning": {
+      "intro": "The Latvian flag has only two colours, but its dark red is a shade of its own, often called Latvian red.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "A dark carmine red. One explanation says it stands for the readiness of Latvians to give the blood from their hearts for freedom."
+        },
+        {
+          "part": "White stripe",
+          "meaning": "A legend tells of a wounded Latgalian chief laid on a white sheet: the two edges were stained red by his blood, leaving only the middle white. The sheet was then carried as a battle flag."
+        },
+        {
+          "part": "The proportions",
+          "meaning": "The white stripe is half as wide as each red band, a ratio of 2:1:2, and the flag itself is 1:2. That narrow stripe is what makes the flag easy to recognise at a distance."
+        },
+        {
+          "part": "No emblem",
+          "meaning": "The national flag is plain. The president and government ministers have separate flags based on the same red-white-red pattern with their symbols added."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Latvia's Baltic tribes were conquered in the 1200s by German crusaders, who founded Riga in 1201 and ruled the land for centuries. Later the territory passed to Poland, to Sweden, and in 1710 to Russia. A national awakening in the 1800s revived the Latvian language and the old red-white-red flag. Latvia declared independence on 18 November 1918 and won a war of independence, but the Soviet Union occupied it in 1940. Nazi Germany occupied it from 1941 to 1944, and Soviet rule returned until the late 1980s. The flag was restored in 1990, independence in 1991, and Latvia joined the EU and NATO in 2004.",
+    "moments": [
+      {
+        "year": "1201",
+        "event": "German traders found Riga, which becomes the base for the conquest of the Baltic tribes."
+      },
+      {
+        "year": "1918",
+        "event": "Latvia declares independence on 18 November as the Russian Empire collapses."
+      },
+      {
+        "year": "1940",
+        "event": "The Soviet Union occupies Latvia, and tens of thousands of people are deported."
+      },
+      {
+        "year": "1991",
+        "event": "Latvia restores its independence in August as the Soviet Union breaks up."
+      },
+      {
+        "year": "2004",
+        "event": "Latvia joins the European Union and NATO."
+      }
+    ]
+  },
+  "capital_note": "Riga sits at the southern end of the Gulf of Riga, where the River Daugava meets the sea. It was founded by German traders in 1201 and grew rich as a port of the Hanseatic League; its old town is a UNESCO World Heritage site.",
+  "trivia": [
+    "Latvian is a Baltic language, closely related to Lithuanian and not to Russian, even though Russian is widely spoken.",
+    "About half of Latvia is covered by forest, one of the highest proportions in Europe.",
+    "Ventas rumba, on the Venta river, is often called the widest waterfall in Europe: it is 110 metres wide but only about 2 metres high.",
+    "Riga Central Market is housed in five giant hangars built for zeppelins in the 1920s.",
+    "The Latvian Song and Dance Festival, held every five years, brings together tens of thousands of singers and was listed by UNESCO in 2003."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Latvia",
+    "https://en.wikipedia.org/wiki/Latvia",
+    "https://en.wikipedia.org/wiki/History_of_Latvia"
+  ]
+}
