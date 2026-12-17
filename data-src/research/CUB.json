@@ -1,0 +1,86 @@
+{
+  "cca3": "CUB",
+  "flag_story": {
+    "summary": "Cuba's flag was designed in the 1850s by exiles in New York, long before the island was free. Its three blue stripes, two white stripes, red triangle and single white star came through two wars of independence to become the national flag in 1902.",
+    "timeline": [
+      {
+        "year": "1850",
+        "title": "The Lone Star raised at Cárdenas",
+        "image": "idx:3",
+        "story": "Venezuelan exile Narciso López and the poet Miguel Teurbe Tolón designed this flag in New York for the cause of Cuban independence. López raised it at Cárdenas on 19 May 1850 during a raid against Spanish rule, and although the raid failed, the Lone Star flag became the symbol of the movement."
+      },
+      {
+        "year": "1868",
+        "title": "The flag of Demajagua",
+        "image": "idx:8",
+        "story": "On 10 October 1868 Carlos Manuel de Céspedes freed his enslaved workers and proclaimed Cuba's independence, starting the Ten Years' War. His own flag, known as the Demajagua flag, had red and blue sections and a white star. When leaders met at Guáimaro to settle on one national banner, they chose López's Lone Star design instead, honouring where the struggle began."
+      },
+      {
+        "year": "1902",
+        "title": "The flag of the new republic",
+        "image": "current",
+        "story": "On 20 May 1902, when Cuba became an independent republic after Spain's defeat in the Spanish–American War, General Máximo Gómez raised the Lone Star flag over Havana's Morro Castle. A 1906 decree fixed its dark blue, and the flag has stayed the same through the 1959 revolution and the constitutions that followed."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag draws on both battle colours and freemasonry, and it was designed when Cuba was still three provinces under Spanish rule.",
+      "elements": [
+        {
+          "part": "Three blue stripes",
+          "meaning": "The three departments into which Cuba was divided when the flag was designed: Occidental, Central and Oriental."
+        },
+        {
+          "part": "Two white stripes",
+          "meaning": "The purity of the cause of independence."
+        },
+        {
+          "part": "Red triangle",
+          "meaning": "Strength and constancy. The triangle is also a Masonic symbol of equality, and many of the independence leaders were Freemasons."
+        },
+        {
+          "part": "White star",
+          "meaning": "The Lone Star, standing for absolute freedom and the hope of the independence movement."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Christopher Columbus reached Cuba on 27 October 1492, and Spain began settling it in 1511, making Havana a busy port for treasure fleets sailing to Europe. Cuba stayed under Spanish rule for nearly 400 years while sugar and enslaved African labour built great wealth. A ten-year war for independence began in 1868, and a second war broke out in 1895. The Spanish–American War of 1898 ended Spanish rule; after three years of American occupation Cuba became independent on 20 May 1902. A revolution led by Fidel Castro took power on 1 January 1959, and a socialist constitution followed in 1976. Cuba is still a one-party state, now led by Miguel Díaz-Canel, who became president in 2019.",
+    "moments": [
+      {
+        "year": "1492",
+        "event": "Christopher Columbus lands in Cuba and claims the island for Spain."
+      },
+      {
+        "year": "1868",
+        "event": "Carlos Manuel de Céspedes proclaims independence at Demajagua, beginning the Ten Years' War."
+      },
+      {
+        "year": "1898",
+        "event": "Spain loses the Spanish–American War and gives up Cuba; American forces occupy the island for three years."
+      },
+      {
+        "year": "1902",
+        "event": "Cuba becomes an independent republic on 20 May, with Tomás Estrada Palma as president."
+      },
+      {
+        "year": "1959",
+        "event": "Fidel Castro's forces overthrow Fulgencio Batista on 1 January, and Cuba becomes a socialist state."
+      }
+    ]
+  },
+  "capital_note": "Havana is on the north-west coast, facing the Florida Straits across the Gulf of Mexico. Founded in 1519, its deep harbour made it the meeting point of Spain's treasure fleets, and it is still the country's main port and largest city.",
+  "trivia": [
+    "Cuba is the largest island in the Caribbean, stretching about 1,250 km from east to west, with more than 4,000 smaller islands and cays around it.",
+    "The bee hummingbird, which weighs less than a 1p coin and is only about 6 cm long, lives only in Cuba and is the smallest bird in the world.",
+    "Cuba's literacy rate is close to 100%, and it sends doctors to work in dozens of other countries.",
+    "Ernest Hemingway lived near Havana for more than 20 years; his house, Finca Vigía, is now a museum and his fishing boat sits beside it.",
+    "Baseball, not football, is the national sport: Cuba has won more Olympic baseball medals than any other country.",
+    "Many of the cars on Cuban roads are pre-1959 American models, kept running for decades because new cars were hard to import."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Cuba",
+    "https://en.wikipedia.org/wiki/History_of_Cuba",
+    "https://en.wikipedia.org/wiki/Cuba"
+  ]
+}

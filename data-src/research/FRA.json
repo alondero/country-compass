@@ -1,0 +1,122 @@
+{
+  "cca3": "FRA",
+  "flag_story": {
+    "summary": "France's flag is the tricolour: three vertical bands of blue, white and red. It was born in the French Revolution and has survived every attempt to replace it, which is why it is one of the most influential flag designs in the world.",
+    "timeline": [
+      {
+        "year": "1100s–1200s",
+        "title": "Golden lilies on blue",
+        "image": "idx:9",
+        "story": "Medieval French kings carried a blue banner scattered with golden fleurs-de-lis (stylised lilies). The lily was linked to the Christian faith and to French royalty, and blue was the colour of the royal robes."
+      },
+      {
+        "year": "1300s–1500s",
+        "title": "Three lilies",
+        "image": "idx:10",
+        "story": "Around 1376 the kings simplified the banner to three lilies, a sign of the Trinity. This is still the royal coat of arms of France today, and the fleur-de-lis still appears on the flags of several Canadian provinces."
+      },
+      {
+        "year": "1790",
+        "title": "A revolutionary three-colour flag",
+        "image": "idx:5",
+        "story": "During the Revolution, Paris wore blue and red (the colours of the city's coat of arms) and the monarchy was represented by white. In 1790 the three colours were joined into one flag, with red next to the flagpole."
+      },
+      {
+        "year": "1794",
+        "title": "The tricolour takes its modern shape",
+        "image": "idx:6",
+        "story": "In 1794 the revolutionary government swapped the first two bands so that blue sat against the pole, and fixed the order as blue, white and red. That order has been the national flag ever since, with just one long break: the white royal flag of 1814–1830."
+      },
+      {
+        "year": "1814–1830",
+        "title": "The white flag returns",
+        "image": "idx:7",
+        "story": "After Napoleon was defeated, the royal family was restored and brought back the plain white flag of the old monarchy. Many people disliked it because it looked like a rejection of the Revolution."
+      },
+      {
+        "year": "1830",
+        "title": "Back to the tricolour",
+        "image": "idx:6",
+        "story": "In the July Revolution of 1830 crowds tore the white flags down and raised the tricolour again. The new king, Louis-Philippe, kept it, and it has flown ever since."
+      },
+      {
+        "year": "1940–1944",
+        "title": "Free France adds the Cross of Lorraine",
+        "image": "idx:13",
+        "story": "When Germany occupied France in 1940, the Vichy government kept the tricolour as the national flag, while Marshal Pétain used a personal standard with an added axe badge. General de Gaulle's Free France added the red Cross of Lorraine to the tricolour as a symbol of resistance, and in 1944 the plain tricolour returned."
+      },
+      {
+        "year": "1974–2020",
+        "title": "A lighter blue",
+        "image": "idx:8",
+        "story": "In 1974 President Giscard d'Estaing lightened the dark navy blue to a brighter shade. In 2020 President Macron restored the original navy, saying it stood for the France of the Resistance and the original Revolution."
+      },
+      {
+        "year": "2020",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The current flag is the 1794 tricolour in its dark navy shade, restored in 2020. France's navy and air force still use a version with a lighter blue, so you may see both shades."
+      }
+    ],
+    "meaning": {
+      "intro": "The tricolour mixes two traditions: the colours of the city of Paris and the white of the monarchy.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "One of the two colours of Paris, and the colour of the old royal robes. The dark navy shade in use since 2020 dates back to the 1794 flag."
+        },
+        {
+          "part": "White",
+          "meaning": "The colour of the French monarchy. Placed between blue and red, it links the royal past with the revolutionary present."
+        },
+        {
+          "part": "Red",
+          "meaning": "The second colour of Paris. Together, blue, white and red came to stand for the Republic's motto: liberty, equality, fraternity."
+        },
+        {
+          "part": "Three vertical bands",
+          "meaning": "Vertical stripes were unusual in the 1700s, when most flags had horizontal stripes. The design was copied by many other countries, especially in Europe and Africa."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "France grew out of the Frankish kingdom that united the tribes of what is now northern France and Belgium in the early Middle Ages. In 843 the great Frankish empire was split between three grandsons of Charlemagne, and the western part, West Francia, became the core of France. From 987 the Capetian kings slowly pulled the scattered feudal lords under one crown, and by the 1500s France was one of Europe's strongest centralised states. The 1789 Revolution then swept away the monarchy's absolute power and created the modern idea of French citizenship. Since then France has seen two empires, three monarchies and five republics; the Fifth Republic, set up in 1958, is the system it has today.",
+    "moments": [
+      {
+        "year": "481",
+        "event": "Clovis I becomes king of the Franks and unites the Frankish tribes."
+      },
+      {
+        "year": "843",
+        "event": "The Treaty of Verdun splits Charlemagne's empire; the western part becomes West Francia, the basis of modern France."
+      },
+      {
+        "year": "987",
+        "event": "Hugh Capet is crowned, starting the Capetian dynasty that gradually unites the country."
+      },
+      {
+        "year": "1789",
+        "event": "The French Revolution begins, ending absolute monarchy and spreading the ideas of liberty, equality and fraternity."
+      },
+      {
+        "year": "1958",
+        "event": "The Fifth Republic is founded, with a president elected by the people."
+      }
+    ]
+  },
+  "capital_note": "Paris sits in northern France on the River Seine, about 150 km south of the English Channel. It became the royal capital in 987 and has been the country's political centre ever since.",
+  "trivia": [
+    "The Eiffel Tower is 330 metres tall. It was built for the 1889 World's Fair and was meant to be taken down after 20 years, but it was saved because it was useful as a radio tower.",
+    "France is the most visited country in the world, with roughly 100 million international visitors a year.",
+    "France has more time zones than any other country: 12, because its overseas territories are spread across the globe.",
+    "The national anthem, 'La Marseillaise', was written in Strasbourg in 1792. It got its name because volunteers from Marseille sang it as they marched to Paris.",
+    "The metric system was created in France in the 1790s, during the Revolution, to replace hundreds of different local weights and measures.",
+    "France is the largest country in the European Union by area, almost twice the size of the United Kingdom."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_France",
+    "https://en.wikipedia.org/wiki/France",
+    "https://en.wikipedia.org/wiki/History_of_France"
+  ]
+}

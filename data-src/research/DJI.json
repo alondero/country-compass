@@ -1,0 +1,98 @@
+{
+  "cca3": "DJI",
+  "flag_story": {
+    "summary": "Djibouti's flag has two horizontal bands — light blue over light green — with a white triangle and red star at the hoist. It was first raised at independence in 1977, but its design came from the movement that fought for that independence.",
+    "timeline": [
+      {
+        "year": "1415–1577",
+        "title": "The Adal Sultanate",
+        "image": "idx:2",
+        "story": "Before any modern state, the port of Zeila and the surrounding coast were part of the Adal Sultanate, a Muslim trading state. Its red-and-white banner is counted as an early flag of the area that is now Djibouti."
+      },
+      {
+        "year": "1577",
+        "title": "Under Ottoman influence",
+        "image": "idx:6",
+        "story": "In the late 1500s the Ottoman Empire extended its rule down the Red Sea coast, and Ottoman flags began to appear in the region. Ottoman control here was loose, but the crescent and star became common symbols in the area."
+      },
+      {
+        "year": "1883",
+        "title": "French Somaliland",
+        "image": "idx:4",
+        "story": "France signed treaties with local sultans in the 1880s and set up the colony of French Somaliland. From 1896 the only official flag there was the French tricolour, and the port town of Djibouti became the capital."
+      },
+      {
+        "year": "1967",
+        "title": "A new name, same flag",
+        "image": "idx:4",
+        "story": "After a referendum in 1966, France renamed the colony the French Territory of the Afars and the Issas and gave it more self-government in 1967. The flag did not change: it was still the tricolour."
+      },
+      {
+        "year": "1977",
+        "title": "The flag today",
+        "image": "current",
+        "story": "Djibouti became independent on 27 June 1977. The flag raised that day had been created in the 1960s by the Front for the Liberation of the Somali Coast (FLCS), a movement that campaigned for independence."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag joins the colours of the two main peoples of the country, the Somalis and the Afars, around a star for unity.",
+      "elements": [
+        {
+          "part": "Light blue",
+          "meaning": "Stands for the sky and the sea, and for the Somali people, who make up most of the population."
+        },
+        {
+          "part": "Light green",
+          "meaning": "Stands for the earth and its greenness, and for the Afar people, the other large group in the country."
+        },
+        {
+          "part": "White triangle",
+          "meaning": "White means peace. The triangle points into the middle of the flag from the hoist, the side nearest the pole."
+        },
+        {
+          "part": "Red star",
+          "meaning": "Stands for national unity, and for the blood of those who died in the struggle for independence."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Djibouti's coast was home to Afar and Somali (Issa) herders and traders for centuries. In the Middle Ages it was part of the Adal Sultanate, and from the 1500s the Ottoman Empire claimed influence along the Red Sea coast. France began signing treaties with local rulers in the 1880s and built the port of Djibouti from 1888, making it the capital of French Somaliland. The colony stayed French after a 1966 referendum but was renamed the French Territory of the Afars and the Issas in 1967, and it became independent on 27 June 1977. A civil war between the government and Afar rebels ended with a peace deal in 2001.",
+    "moments": [
+      {
+        "year": "1415",
+        "event": "The Adal Sultanate rises around the port of Zeila and controls much of the surrounding coast."
+      },
+      {
+        "year": "1883",
+        "event": "France signs treaties with local sultans and establishes French Somaliland."
+      },
+      {
+        "year": "1967",
+        "event": "The colony is renamed the French Territory of the Afars and the Issas."
+      },
+      {
+        "year": "1977",
+        "event": "Djibouti becomes independent on 27 June."
+      },
+      {
+        "year": "2001",
+        "event": "A peace agreement ends the civil war with Afar rebels."
+      }
+    ]
+  },
+  "capital_note": "Djibouti city sits on the south side of the Gulf of Tadjoura, close to the strait where the Red Sea meets the Gulf of Aden. It was built as a port by the French from 1888 and holds most of the country's population.",
+  "trivia": [
+    "Lake Assal, west of the capital, is the lowest point in Africa, about 155 metres below sea level.",
+    "Djibouti lies on the Bab-el-Mandeb strait, one of the world's busiest sea routes, linking the Red Sea to the Indian Ocean.",
+    "Several countries keep military bases in Djibouti, including France, the United States, China and Japan.",
+    "A railway runs from Djibouti city to Addis Ababa in Ethiopia; the modern line opened in 2018.",
+    "Djibouti is one of Africa's smallest countries, covering about 23,200 sq km, and much of it is dry, rocky desert.",
+    "Arabic and French are the official languages, while most people speak Somali or Afar at home."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Djibouti",
+    "https://en.wikipedia.org/wiki/Djibouti",
+    "https://en.wikipedia.org/wiki/History_of_Djibouti"
+  ]
+}

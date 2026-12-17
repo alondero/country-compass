@@ -1,0 +1,109 @@
+{
+  "cca3": "FJI",
+  "flag_story": {
+    "summary": "Fiji's flag is a light blue British-style ensign with the Union Jack in one corner and the shield of its coat of arms on the other side. The design grew out of the British colonial flag, and apart from a lighter blue it has barely changed since 1970.",
+    "timeline": [
+      {
+        "year": "1871",
+        "title": "The flag of the Kingdom of Fiji",
+        "image": "idx:36",
+        "story": "Before Britain took over, Fiji's first unified state was the Kingdom of Fiji, led by the chief Seru Epenisa Cakobau. Its flag had a white and light blue field with a red shield showing a white dove holding an olive branch, under a crown. The kingdom lasted only three years."
+      },
+      {
+        "year": "1877",
+        "title": "First flag of the British colony",
+        "image": "idx:15",
+        "story": "Fiji was ceded to Britain in 1874, and for three years the Union Jack was the colony's only official flag. In 1877 the colony got its own blue ensign with a badge on a white disc: leaves, crossed war clubs and a mermaid looking at herself in a hand mirror, taken from the seal of Fiji's Supreme Court."
+      },
+      {
+        "year": "1883",
+        "title": "A crown and a lion",
+        "image": "idx:16",
+        "story": "The mermaid badge was replaced in 1883 by a simpler design: St Edward's Crown above a crowned lion, with the word FIJI underneath. Colonies often changed their badge to make it clearer and easier to recognise on a flag."
+      },
+      {
+        "year": "1903",
+        "title": "A new crown",
+        "image": "idx:17",
+        "story": "In 1903 the badge was redrawn with the Tudor Crown in place of St Edward's Crown. The Tudor Crown was the crown used after Queen Victoria died in 1901, under her son King Edward VII. Otherwise the flag stayed the same."
+      },
+      {
+        "year": "1908",
+        "title": "A coat of arms is granted",
+        "image": "idx:18",
+        "story": "In 1908 Fiji was granted a proper coat of arms by royal warrant: a white shield with a red cross, a British lion holding a cocoa pod, and four quarters showing sugar cane, a coconut palm, a dove and bananas. The flag's badge became the whole coat of arms on a white disc."
+      },
+      {
+        "year": "1924",
+        "title": "The coat of arms on blue",
+        "image": "idx:19",
+        "story": "In 1924 the white disc was dropped so the full coat of arms, including the two warrior supporters and the motto, sat directly on the dark blue flag. This is the colonial flag that flew until independence."
+      },
+      {
+        "year": "1970",
+        "title": "Independence brings today's flag",
+        "image": "current",
+        "story": "Fiji became independent on 10 October 1970. The new national flag kept the same shield and Union Jack but changed the background from dark navy to a bright light blue for the Pacific Ocean, and dropped the warrior supporters. It stayed the same when Fiji became a republic in 1987."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag combines British symbols from Fiji's colonial past with the islands' own agriculture and landscape.",
+      "elements": [
+        {
+          "part": "Light blue field",
+          "meaning": "Stands for the Pacific Ocean, which shapes island life through fishing, travel and tourism."
+        },
+        {
+          "part": "Union Jack",
+          "meaning": "Recalls the 96 years Fiji spent as a British colony. Fiji is the only republic whose national flag still carries the Union Jack."
+        },
+        {
+          "part": "White shield",
+          "meaning": "The centre of Fiji's coat of arms, granted in 1908. It shows a red cross and a red band at the top holding a lion with a cocoa pod."
+        },
+        {
+          "part": "Four crops and a dove",
+          "meaning": "The quarters show sugar cane, a coconut palm, a dove of peace and a bunch of bananas — the island's farms and its wish for peace."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "People have lived in Fiji for more than 3,000 years, arriving by canoe from island Southeast Asia and later from Melanesia. For centuries the islands were divided between warring chiefdoms until the chief Cakobau pulled them into one kingdom in 1871. A year later he asked Britain for help and in 1874 Fiji was handed over as a British colony. Fiji gained independence in 1970, became a republic after military coups in 1987, and has had democratic elections again since 2014.",
+    "moments": [
+      {
+        "year": "1000 BC",
+        "event": "Austronesian and Lapita voyagers settle the islands, followed later by Melanesian migrants."
+      },
+      {
+        "year": "1871",
+        "event": "Chief Seru Epenisa Cakobau unites the islands as the Kingdom of Fiji."
+      },
+      {
+        "year": "1874",
+        "event": "Fiji is ceded to Britain and becomes a Crown colony."
+      },
+      {
+        "year": "1970",
+        "event": "Fiji becomes independent on 10 October."
+      },
+      {
+        "year": "1987",
+        "event": "Military coups lead to Fiji being declared a republic."
+      }
+    ]
+  },
+  "capital_note": "Suva is on the south-east coast of Viti Levu, Fiji's largest island. It became the capital in 1882 and is the country's largest city, with about a fifth of all Fijians living in or around it.",
+  "trivia": [
+    "Fiji is made up of more than 330 islands, but only about 110 are inhabited. Most people live on just two of them: Viti Levu and Vanua Levu.",
+    "Rugby union is close to a national religion in Fiji. The national team's seven-a-side side has won Olympic gold twice, in 2016 and 2020.",
+    "The international date line bends around Fiji so the whole country shares one time zone, and Taveuni island has a sign marking the 180th meridian.",
+    "Kava, a drink made from the root of a pepper plant, is offered at ceremonies across Fiji. It numbs the mouth slightly and is drunk from a bowl called a tanoa.",
+    "Fiji's national flag almost changed: a competition in 2015 drew more than 2,000 designs, but the plan was dropped in 2016 after the country's first Olympic gold medal win boosted support for the old flag."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Fiji",
+    "https://en.wikipedia.org/wiki/Fiji",
+    "https://en.wikipedia.org/wiki/History_of_Fiji"
+  ]
+}

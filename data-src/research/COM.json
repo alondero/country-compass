@@ -1,0 +1,108 @@
+{
+  "cca3": "COM",
+  "flag_story": {
+    "summary": "Comoros has changed its flag more often than almost any other country: six designs in under forty years. The modern flag, adopted in 2001, combines a green triangle with a crescent and four stars, plus four stripes that stand for the country's four islands.",
+    "timeline": [
+      {
+        "year": "1963",
+        "title": "A green flag for a French colony",
+        "image": "idx:5",
+        "story": "Local leaders designed this green flag in 1963, while Comoros was still a French colony. Its white crescent and four stars stood for Islam and for the four islands, including Mayotte. It stayed in use after independence on 6 July 1975."
+      },
+      {
+        "year": "1975",
+        "title": "A red flag after the revolution",
+        "image": "idx:6",
+        "story": "Less than a month after independence, President Ahmed Abdallah was overthrown and Ali Soilih took power. The new flag made two thirds of the field red to mark the new government's socialist ideas and rearranged the stars into a diamond."
+      },
+      {
+        "year": "1978",
+        "title": "Back to green",
+        "image": "idx:7",
+        "story": "In 1978 Ali Soilih was overthrown and Ahmed Abdallah returned to power. The flag was changed back to plain green, with the crescent moved to the centre and the four stars set in a line between its horns."
+      },
+      {
+        "year": "1992",
+        "title": "Turning the crescent upright",
+        "image": "idx:8",
+        "story": "A new constitution in 1992 turned the crescent and stars so that they face upward. Until then most versions of the flag had shown them tilted towards the fly end."
+      },
+      {
+        "year": "1996",
+        "title": "Words on the flag",
+        "image": "idx:10",
+        "story": "After another coup in 1996 the flag was turned around and Arabic writing was added: 'Muhammad' near the hoist and 'Allah' near the fly. Many printed flags got these words wrong, and in 2000 a Comorian ambassador rejected one of them."
+      },
+      {
+        "year": "2001",
+        "title": "The flag today",
+        "image": "current",
+        "story": "A referendum on 23 December 2001 approved a new constitution and a new flag. Four stripes were added for the four islands, and the crescent and stars were placed in a green triangle. This is the flag in use today."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is built from the country's four islands: each stripe and each star stands for one of them.",
+      "elements": [
+        {
+          "part": "Yellow stripe",
+          "meaning": "Stands for Mohéli, the smallest of the three islands that make up the country."
+        },
+        {
+          "part": "White stripe",
+          "meaning": "Stands for Mayotte, the fourth island. Mayotte voted to stay with France, but Comoros still claims it."
+        },
+        {
+          "part": "Red stripe",
+          "meaning": "Stands for Anjouan, the island that tried to break away in 1997."
+        },
+        {
+          "part": "Blue stripe",
+          "meaning": "Stands for Grande Comore, the largest island, which holds the capital, Moroni."
+        },
+        {
+          "part": "Green triangle",
+          "meaning": "Green is the colour of Islam, the religion of nearly the whole population, and the triangle fills the hoist end of the flag."
+        },
+        {
+          "part": "Crescent and four stars",
+          "meaning": "The white crescent and the four stars also stand for Islam and the four islands. The stars are five-pointed and usually point upwards."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Comoros are four volcanic islands in the Mozambique Channel, the sea between Madagascar and mainland Africa. By the 1500s Arab, African and Malagasy traders had settled the islands, which were ruled by local sultanates. France made them a protectorate in 1886 and a colony in 1912. Comoros declared independence on 6 July 1975, but Mayotte voted in referendums to remain French and is still claimed by the Comoros. The following decades brought several coups, and in 1997 Anjouan and Mohéli pushed for independence. A 2001 constitution created the Union of the Comoros, giving each of the three islands its own president.",
+    "moments": [
+      {
+        "year": "1886",
+        "event": "France establishes a protectorate over the islands."
+      },
+      {
+        "year": "1975",
+        "event": "Comoros declares independence on 6 July; Mayotte stays under French control."
+      },
+      {
+        "year": "1997",
+        "event": "Anjouan and Mohéli declare independence, sparking a political crisis."
+      },
+      {
+        "year": "2001",
+        "event": "A new constitution sets up the Union of the Comoros with a rotating presidency."
+      }
+    ]
+  },
+  "capital_note": "Moroni lies on the west coast of Grande Comore, the largest and most mountainous island. It sits at the foot of Mount Karthala, an active volcano, and is the country's main port.",
+  "trivia": [
+    "Comoros is one of the world's biggest producers of ylang-ylang, a flower whose oil is used in perfume.",
+    "The name Comoros probably comes from the Arabic word qamar, meaning 'moon'.",
+    "Mount Karthala on Grande Comore is one of the most active volcanoes in the world and has erupted many times in the last 200 years.",
+    "Shikomori, the Comorian language, is a Bantu language closely related to Swahili; most people also speak French or Arabic.",
+    "At about 1,860 sq km, Comoros is one of Africa's smallest countries, yet it is among the most densely populated.",
+    "There are no railways in Comoros; the islands are linked by boats and small aircraft."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Comoros",
+    "https://en.wikipedia.org/wiki/Comoros",
+    "https://en.wikipedia.org/wiki/History_of_the_Comoros"
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "cca3": "ETH",
+  "flag_story": {
+    "summary": "Ethiopia's flag is a green, yellow and red tricolour with a golden star on a blue disc at its centre. Those three colours are among the oldest national colours in the world and were later copied across Africa. The flag has carried different emblems as the country changed from an empire to a republic.",
+    "timeline": [
+      {
+        "year": "1270–1897",
+        "title": "Three colours, no national flag",
+        "image": "idx:12",
+        "story": "For centuries Ethiopian emperors carried red, yellow and green pennants into battle, and the Ethiopian Orthodox Church used the same colours in processions. There was no single national flag until the late 1800s."
+      },
+      {
+        "year": "1897",
+        "title": "Menelik II's tricolour",
+        "image": "idx:2",
+        "story": "A year after defeating Italy at Adwa, Emperor Menelik II ordered the three colours made into one rectangular flag on 11 October 1897. It ran red, yellow, green and carried the Amharic letter ም, the first letter of his name."
+      },
+      {
+        "year": "1914",
+        "title": "The Lion of Judah",
+        "image": "idx:3",
+        "story": "Under Menelik's successors the flag took the Lion of Judah, a crowned lion carrying a cross, on its yellow stripe. The lion was the symbol of the Solomonic dynasty, which claimed descent from King Solomon."
+      },
+      {
+        "year": "1974",
+        "title": "The emperor is overthrown",
+        "image": "idx:4",
+        "story": "In 1974 Emperor Haile Selassie was overthrown by the army. The new rulers kept the Lion of Judah but removed its crown and changed the cross to a spear, a sign that the monarchy was gone."
+      },
+      {
+        "year": "1975",
+        "title": "A plain tricolour",
+        "image": "idx:5",
+        "story": "The military government, known as the Derg, dropped the lion altogether in 1975. For the next twelve years the country used a plain green, yellow and red tricolour without any emblem in the middle."
+      },
+      {
+        "year": "1987",
+        "title": "A republic's emblem",
+        "image": "idx:6",
+        "story": "In 1987 Ethiopia became the People's Democratic Republic, under the Derg's leader Mengistu Haile Mariam. A new emblem was placed in the centre of the tricolour, and the flag's proportions were changed to 1:2."
+      },
+      {
+        "year": "1992",
+        "title": "The transitional flag",
+        "image": "idx:8",
+        "story": "After the Derg was defeated in 1991, a transitional government took power. On 28 May 1992 it put a new emblem on the tricolour: a blue disc with a gold star and rays."
+      },
+      {
+        "year": "1996",
+        "title": "The star emblem becomes permanent",
+        "image": "idx:10",
+        "story": "A new constitution in 1995 set up the Federal Democratic Republic, and on 31 October 1996 the flag received the blue disc and gold pentagram it still has. The rays stand for the equality of all Ethiopians."
+      },
+      {
+        "year": "2009",
+        "title": "The flag today",
+        "image": "current",
+        "story": "In 2009 parliament changed the emblem slightly and made it illegal to fly the plain tricolour without the star. That law is why Ethiopia's flag today always has the blue disc in the middle."
+      }
+    ],
+    "meaning": {
+      "intro": "The three stripes are among the oldest national colours in the world, and the star on blue was added to give the flag a modern emblem.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "Stands for development and the fertility of the land. It is the top stripe."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "Stands for hope, and is the middle stripe."
+        },
+        {
+          "part": "Red",
+          "meaning": "Stands for the blood shed in defence of the country, and is the bottom stripe."
+        },
+        {
+          "part": "Blue disc",
+          "meaning": "The round blue background of the emblem stands for peace."
+        },
+        {
+          "part": "Gold star",
+          "meaning": "The five-pointed star and its rays stand for Ethiopia's bright future and for the equality of all its people."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Ethiopia is one of the oldest countries in the world: the Kingdom of Aksum traded on the Red Sea from around the first century, and the Solomonic dynasty took the throne in 1270. In 1896 Ethiopia defeated an invading Italian army at the Battle of Adwa, which kept the country independent. Italy occupied Ethiopia from 1936 to 1941, but was driven out and Emperor Haile Selassie returned. In 1974 the army overthrew the emperor and ruled as the Derg, a military council backed by the Soviet Union. The Derg was defeated in 1991 by the Ethiopian People's Revolutionary Democratic Front, and a new constitution in 1995 created the federal system of regional states used today.",
+    "moments": [
+      {
+        "year": "1270",
+        "event": "The Solomonic dynasty comes to power and rules Ethiopia for most of the next 700 years."
+      },
+      {
+        "year": "1896",
+        "event": "Ethiopia defeats Italy at the Battle of Adwa, keeping the country independent."
+      },
+      {
+        "year": "1974",
+        "event": "The army overthrows Emperor Haile Selassie and the Derg military government takes power."
+      },
+      {
+        "year": "1991",
+        "event": "The Derg is defeated and the Ethiopian People's Revolutionary Democratic Front takes control."
+      },
+      {
+        "year": "1995",
+        "event": "A new constitution sets up the Federal Democratic Republic with regional states."
+      }
+    ]
+  },
+  "capital_note": "Addis Ababa lies near the middle of the country, at about 2,350 metres in the foothills of the Entoto mountains. It was founded in 1886 by Emperor Menelik II and is one of the highest capitals in the world.",
+  "trivia": [
+    "Addis Ababa is home to the headquarters of the African Union, which was set up in 2002.",
+    "Ethiopia has its own calendar. It has 13 months — twelve of 30 days and a short 13th — and runs about seven to eight years behind the calendar used in Europe.",
+    "Coffee was first discovered in Ethiopia; the name coffee probably comes from Kaffa, the region where the plant grows wild.",
+    "Ethiopia has more than 80 ethnic groups and more than 80 languages.",
+    "Ethiopia became landlocked in 1993 when Eritrea became independent, and it is now one of the most populous landlocked countries in the world."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Ethiopia",
+    "https://en.wikipedia.org/wiki/Ethiopia",
+    "https://en.wikipedia.org/wiki/History_of_Ethiopia"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "cca3": "GNQ",
+  "flag_story": {
+    "summary": "Equatorial Guinea's flag is a horizontal tricolour of green, white and red with a blue triangle at the flagpole and the national coat of arms in the white band. It was raised at independence from Spain in 1968 and was altered for a year and a half in the 1970s by the dictator Macías Nguema.",
+    "timeline": [
+      {
+        "year": "1778–1968",
+        "title": "The flag of Spain in the Gulf of Guinea",
+        "image": "idx:3",
+        "story": "Spain claimed the islands and mainland near the Equator in 1778 and slowly built the colony of Spanish Guinea, based on cocoa and coffee plantations. The red and yellow flag of Spain flew over the territory until independence on 12 October 1968."
+      },
+      {
+        "year": "1968",
+        "title": "A new flag for an independent republic",
+        "image": "idx:5",
+        "story": "At independence the country chose a green, white and red tricolour with a blue triangle at the flagpole. The design had no coat of arms at first; the shield with a silk-cotton tree was added to the white band shortly afterwards."
+      },
+      {
+        "year": "1978–1979",
+        "title": "The dictator's new emblem",
+        "image": "idx:2",
+        "story": "President Francisco Macías Nguema replaced the coat of arms in 1978 with a strange new emblem of a sword, axe, club, hoe and pickaxe topped by a chicken, and the flag changed with it. When he was overthrown on 21 August 1979, the old flag and arms were restored."
+      },
+      {
+        "year": "1979",
+        "title": "The flag today",
+        "image": "current",
+        "story": "Since the 1979 coup the flag has kept the 1968 design: green, white and red bands with the blue triangle, now bearing the coat of arms with its silk-cotton tree and six stars for the mainland and the islands."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag combines three bands with a blue triangle, a shape used by no other national flag. Its coat of arms carries a tree with a story attached.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "The top band, standing for the country's tropical vegetation and forests."
+        },
+        {
+          "part": "White",
+          "meaning": "The middle band, standing for peace. The coat of arms sits on it."
+        },
+        {
+          "part": "Red",
+          "meaning": "The bottom band, standing for the blood shed in the struggle for independence."
+        },
+        {
+          "part": "Blue triangle",
+          "meaning": "A triangle at the flagpole, standing for the ocean that links the mainland with the islands of Bioko and Annobón."
+        },
+        {
+          "part": "Coat of arms",
+          "meaning": "A grey shield with a silk-cotton tree, said to commemorate the first treaty signed under such a tree, with six stars for the five islands and the mainland."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Portuguese navigators reached the island of Fernando Po (now Bioko) in the 1470s, and Portugal later held it and Annobón. In 1778 Spain exchanged territory in South America for Portuguese rights to the coast, though Spain only began to occupy the islands seriously in the 1800s. In 1900 borders were fixed with France, and the colony of Spanish Guinea grew rich on cocoa and coffee. It became independent on 12 October 1968, with Francisco Macías Nguema as president. His rule was harsh and many thousands fled. He was overthrown in 1979 by his nephew Teodoro Obiang Nguema, who has governed since. Offshore oil, discovered in the 1990s, made the country a significant oil producer.",
+    "moments": [
+      {
+        "year": "1778",
+        "event": "Spain and Portugal sign a treaty giving Spain rights to the mainland coast and the islands near the Equator."
+      },
+      {
+        "year": "1900",
+        "event": "France and Spain sign a treaty fixing the borders of Spanish Guinea between the mainland and Gabon and Cameroon."
+      },
+      {
+        "year": "1968",
+        "event": "Equatorial Guinea becomes independent on 12 October, with Francisco Macías Nguema as president."
+      },
+      {
+        "year": "1979",
+        "event": "Macías Nguema is overthrown by his nephew Teodoro Obiang, who becomes president and restores the old national symbols."
+      },
+      {
+        "year": "1996",
+        "event": "Oil begins to flow from fields off Bioko, changing the country's economy."
+      }
+    ]
+  },
+  "capital_note": "Ciudad de la Paz has been the capital since January 2026. It stands in the forested interior of the mainland, Río Muni, about 100 km east of the coast, and was known as Oyala until it was renamed in 2017. The old capital, Malabo, is on Bioko Island.",
+  "trivia": [
+    "Spanish is the main official language, a legacy of Spanish rule, and Equatorial Guinea is the only country in Africa where Spanish is an official language.",
+    "The country's three official languages are Spanish, French and Portuguese, and it joined the community of Portuguese-speaking countries in 2014.",
+    "Pico Basilé on Bioko Island rises to about 3,011 metres and is the country's highest point.",
+    "Annobón, a small island settled by the Portuguese in the 1500s, lies south of the Equator and several hundred kilometres from the mainland.",
+    "The new capital, Ciudad de la Paz, was planned from 2011 as a replacement for Malabo and built on a cleared site in the rainforest."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Equatorial_Guinea",
+    "https://en.wikipedia.org/wiki/Equatorial_Guinea",
+    "https://en.wikipedia.org/wiki/History_of_Equatorial_Guinea"
+  ]
+}

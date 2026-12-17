@@ -1,0 +1,85 @@
+{
+  "cca3": "GMB",
+  "flag_story": {
+    "summary": "The Gambia's flag has red, blue and green horizontal bands separated by two thin white stripes. It replaced the British blue ensign in 1965 and has never been changed since, not even during the seven years when the country was joined to Senegal.",
+    "timeline": [
+      {
+        "year": "1888–1965",
+        "title": "The colony's blue ensign",
+        "image": "idx:6",
+        "story": "Britain first took James Island in 1661 and slowly extended its control up the Gambia River. In 1888 the small coastal strip became a crown colony of its own, which gave it the right to fly a blue ensign with a badge showing an elephant, a palm tree and the letter G."
+      },
+      {
+        "year": "1965",
+        "title": "A flag with no party colours",
+        "image": "idx:1",
+        "story": "The Gambia became independent on 18 February 1965, and the new flag was hoisted at midnight. It was designed by Louis Thomasi, an accountant, in a public competition and deliberately contains no colours of any political party, which is unusual among African flags."
+      },
+      {
+        "year": "1965",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The same design has been in use ever since independence, through the Senegambia Confederation with Senegal (1982–89) and the change of government in 2017. The blue band with its white edges is placed in the middle to make the flag look like a river running through fields of red and green."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag echoes the country's coat of arms, which also uses red, blue, green and white.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "Stands for the Gambia River, which runs down the middle of the country and gives the country its name."
+        },
+        {
+          "part": "White stripes",
+          "meaning": "The two thin lines that edge the blue band stand for unity and peace between the peoples of the country."
+        },
+        {
+          "part": "Red",
+          "meaning": "Stands for the sun, which is strong so close to the Equator, and for the dry savanna land further up the river."
+        },
+        {
+          "part": "Green",
+          "meaning": "Stands for the forests and the crops that most Gambians live from, such as groundnuts and rice."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Gambia River has been a trade route for centuries, linking the coast to the Sahara and to the old empires of Mali and Songhai. Portuguese sailors reached it in 1455, and the British built a fort on James Island in 1661. Britain's small colony was run from Sierra Leone for much of the 1800s before becoming a separate crown colony in 1888. The Gambia became independent in February 1965 under Dawda Jawara, who won several elections. From 1982 to 1989 the country was joined in a confederation with Senegal, but the union broke up. In 1994 Yahya Jammeh took power in a coup and ruled until 2016, when he lost an election to Adama Barrow and left office after West African neighbours sent troops.",
+    "moments": [
+      {
+        "year": "1661",
+        "event": "Britain captures James Island from the Dutch and builds a fort at the mouth of the Gambia River."
+      },
+      {
+        "year": "1888",
+        "event": "The Gambia becomes a separate British crown colony, with its own governor and colonial flag."
+      },
+      {
+        "year": "1965",
+        "event": "The Gambia becomes independent on 18 February under Dawda Jawara."
+      },
+      {
+        "year": "1982–89",
+        "event": "The Gambia and Senegal form the Senegambia Confederation, joining their armed forces and economies."
+      },
+      {
+        "year": "2017",
+        "event": "After losing the 2016 election, Yahya Jammeh leaves office and Adama Barrow is sworn in as president."
+      }
+    ]
+  },
+  "capital_note": "Banjul sits on St Mary's Island at the mouth of the Gambia River, on the Atlantic coast, and is the country's smallest and oldest city. Called Bathurst under British rule, it was renamed in 1973 and holds about 31,000 people, though the built-up area spreads far inland.",
+  "trivia": [
+    "The Gambia is the smallest country on the African mainland, never more than 48 km wide and stretching a few hundred kilometres along the river.",
+    "Its official short name takes an article — The Gambia — something no other country does. The 'the' is often said to help avoid confusion with Zambia.",
+    "The country is very flat: its highest point is only about 53 metres above sea level.",
+    "Kunta Kinteh Island in the river holds the ruins of a British fort from the 1660s and is a UNESCO World Heritage Site.",
+    "Fish and groundnuts are the main exports, while tourism on the Atlantic beaches brings in a large share of the country's income.",
+    "The Gambia is almost completely surrounded by Senegal: the only way out of the country by land is through Senegalese territory."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_the_Gambia",
+    "https://en.wikipedia.org/wiki/The_Gambia"
+  ]
+}

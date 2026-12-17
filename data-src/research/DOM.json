@@ -1,0 +1,98 @@
+{
+  "cca3": "DOM",
+  "flag_story": {
+    "summary": "The Dominican flag was designed by Juan Pablo Duarte for the independence movement of the 1840s. A white cross splits it into red and blue quarters, and its centre holds a coat of arms with an open Bible: the only national flag in the world with a Bible on it.",
+    "timeline": [
+      {
+        "year": "1844",
+        "title": "The first flag is raised",
+        "image": "idx:8",
+        "story": "The secret society La Trinitaria, founded by Juan Pablo Duarte, planned the break from Haitian rule. When independence was declared on 27 February 1844, Duarte's flag was raised: a white cross over a blue upper half and a red lower half. Four women, including María Trinidad Sánchez and Concepción Bona, sewed the first examples."
+      },
+      {
+        "year": "1861",
+        "title": "Spain takes the country back",
+        "image": "idx:5",
+        "story": "President Pedro Santana, facing debt and fear of Haiti, asked Queen Isabella II to make the country a Spanish province again. For four years the Dominican flag was replaced by the flag of Spain, until a revolt known as the War of Restoration drove Spanish troops out in 1865."
+      },
+      {
+        "year": "1865",
+        "title": "The four quarters and the coat of arms",
+        "image": "idx:7",
+        "story": "After the restoration of independence, the flag took its modern form: the quarters were rearranged so that red and blue alternate across the white cross, and the coat of arms was placed in the middle. The arms show an open Bible, a cross and the motto 'Dios, Patria, Libertad': God, Fatherland, Liberty."
+      },
+      {
+        "year": "1916",
+        "title": "The American occupation",
+        "image": "idx:10",
+        "story": "In 1916 the United States sent troops to Santo Domingo, saying it needed to protect debts and customs revenue. For eight years the stars and stripes was the flag of the government, while Dominicans kept their own flag as a sign of nationhood."
+      },
+      {
+        "year": "1924",
+        "title": "The flag returns",
+        "image": "current",
+        "story": "American troops left in 1924 and the Dominican flag was raised again over the capital. It has been the national flag ever since, surviving the dictatorship of Rafael Trujillo from 1930 to 1961 and the civil war of 1965."
+      }
+    ],
+    "meaning": {
+      "intro": "Duarte's flag combines the colours of the neighbouring Haitian flag with a cross and a coat of arms full of Christian imagery.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "Liberty, and in the original reading the protection of God over the country."
+        },
+        {
+          "part": "Red",
+          "meaning": "The blood of the heroes who died fighting for freedom."
+        },
+        {
+          "part": "White cross",
+          "meaning": "Peace and the unity of the Dominican people; it is a Saint George's cross, dividing the flag into four quarters."
+        },
+        {
+          "part": "Coat of arms",
+          "meaning": "An open Bible showing John 8:31–32, a cross and a green branch above a ribbon reading 'Dios, Patria, Libertad'. Dominicans call the Bible in the centre 'the book'."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The island of Hispaniola, shared today by Haiti and the Dominican Republic, was home to Taíno chiefdoms when Christopher Columbus arrived in 1492. Santo Domingo became Spain's Caribbean capital. In 1697 the Treaty of Ryswick gave the western third to France, and the halves grew apart. In 1822 Haiti took control of the east, and resentment of that rule helped Juan Pablo Duarte's movement. On 27 February 1844 the Dominican Republic declared independence. Spain annexed it again from 1861 to 1865, and the United States occupied it from 1916 to 1924. Rafael Trujillo ruled as a dictator from 1930 until 1961, and after a civil war in 1965 the country settled into regular democratic elections.",
+    "moments": [
+      {
+        "year": "1492",
+        "event": "Christopher Columbus lands on Hispaniola, which Spain names La Española."
+      },
+      {
+        "year": "1697",
+        "event": "The Treaty of Ryswick splits the island, giving its western third to France."
+      },
+      {
+        "year": "1844",
+        "event": "On 27 February the Dominican Republic declares independence from Haiti."
+      },
+      {
+        "year": "1861",
+        "event": "President Pedro Santana hands the country back to Spain; the War of Restoration ends Spanish rule in 1865."
+      },
+      {
+        "year": "1961",
+        "event": "Dictator Rafael Trujillo, in power since 1930, is assassinated, opening the way to democracy."
+      }
+    ]
+  },
+  "capital_note": "Santo Domingo sits on the Caribbean coast at the mouth of the Ozama River, in the south of the country. Founded in 1496, it is the oldest European-built city in the Americas to have been lived in continuously, and its colonial quarter is a UNESCO World Heritage Site.",
+  "trivia": [
+    "Hispaniola is the only Caribbean island divided between two independent countries: Haiti in the west and the Dominican Republic in the east.",
+    "Pico Duarte, 3,098 metres high, is the tallest mountain in the Caribbean.",
+    "Baseball is the country's great passion: more Major League Baseball players come from the Dominican Republic than from any other country outside the United States.",
+    "Merengue and bachata both began in the Dominican Republic, and in 2019 bachata was added to UNESCO's list of intangible cultural heritage.",
+    "The country has some of the world's clearest amber, some of it containing insects and plants preserved for millions of years.",
+    "The Dominican Republic has the largest economy in the Caribbean and earns more from tourism than any other island in the region."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_the_Dominican_Republic",
+    "https://en.wikipedia.org/wiki/History_of_the_Dominican_Republic",
+    "https://en.wikipedia.org/wiki/Dominican_Republic"
+  ]
+}

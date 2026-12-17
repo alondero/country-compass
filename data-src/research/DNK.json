@@ -1,0 +1,97 @@
+{
+  "cca3": "DNK",
+  "flag_story": {
+    "summary": "The Danish flag, the Dannebrog ('red cloth'), is a white cross on a red field. Legend says it fell from the sky during a battle in 1219, and a banner of that design has been used by Danish kings since the 1300s. It is recognised as the oldest national flag in continuous use.",
+    "timeline": [
+      {
+        "year": "1219",
+        "title": "The flag that fell from the sky",
+        "image": "idx:1",
+        "story": "Legend says that on 15 June 1219 the Danes were close to defeat at the Battle of Lindanise, near modern Tallinn in Estonia, when a red flag with a white cross dropped from the sky. King Valdemar II took it, the Danes rallied and won. The story was first written down in the 1520s, so historians treat it as legend rather than record."
+      },
+      {
+        "year": "1340s",
+        "title": "The first real evidence",
+        "image": "idx:1",
+        "story": "The Gelre Armorial, a book of coats of arms made between about 1340 and 1370, shows a white cross on red beside the arms of the king of Denmark. From roughly the same time Danish royal seals display the cross, which is the earliest firm proof that the Dannebrog was a royal banner."
+      },
+      {
+        "year": "1834",
+        "title": "Ordinary Danes are told to stop",
+        "image": "idx:1",
+        "story": "The flag had long belonged to the king and the army, but by the 1830s, in a wave of national feeling, private citizens had begun flying it. The government tried to stop this with a circular of 7 January 1834 that banned private use of the Dannebrog."
+      },
+      {
+        "year": "1854",
+        "title": "The ban is lifted",
+        "image": "idx:1",
+        "story": "Crowds had flown the flag throughout the First Schleswig War of 1848–50, and on 7 July 1854 the government gave way. Ordinary Danes were allowed to fly the rectangular flag, while the swallow-tailed version stayed reserved for the state and the navy."
+      },
+      {
+        "year": "1854",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The Dannebrog has not changed its design since the Middle Ages, and its shape is still fixed by a regulation of 1748 that is in force today. Guinness World Records calls it the oldest continuously used national flag, dating its use to 1625."
+      }
+    ],
+    "meaning": {
+      "intro": "The Dannebrog is a white cross on red. The cross reaches the edges of the flag and its upright bar sits nearer the flagpole, a pattern later copied by Sweden, Norway, Finland and Iceland.",
+      "elements": [
+        {
+          "part": "White cross",
+          "meaning": "It stands for Christianity. Danish tradition says the cross appeared in the sky as a sign of God's favour in battle, and the design belongs to the age of the Crusades."
+        },
+        {
+          "part": "Red field",
+          "meaning": "The name Dannebrog means 'red cloth' or 'Danish cloth'. Red was also the colour of the royal banner with the three blue lions."
+        },
+        {
+          "part": "The Nordic cross",
+          "meaning": "Unlike the free-standing cross on the Swiss flag, the arms run all the way to the edges. The upright bar is shifted toward the flagpole, which makes the flag look longer when it flies."
+        },
+        {
+          "part": "The swallow-tail",
+          "meaning": "State buildings and warships use a version ending in two points, or tails. Private citizens may normally fly only the rectangular flag."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Denmark takes its name from the Danes, who settled its peninsula and islands in the early centuries AD. In the 900s the kingdom was unified, and King Harald Bluetooth had the Jelling stones carved to announce that he had made the Danes Christian. In 1397 Denmark, Norway and Sweden were joined in the Kalmar Union under one queen, with Denmark as the strongest partner until Sweden left in 1523. Norway was handed to Sweden in 1814 because Denmark had sided with Napoleon. In 1849 a peaceful change replaced the king's absolute rule with a constitution and a parliament. Denmark stayed neutral in the First World War but was occupied by Germany from 1940 to 1945.",
+    "moments": [
+      {
+        "year": "965",
+        "event": "Harald Bluetooth is baptised and has the Jelling stones carved, marking the conversion of Denmark."
+      },
+      {
+        "year": "1397",
+        "event": "The Kalmar Union joins Denmark, Norway and Sweden under Queen Margaret I."
+      },
+      {
+        "year": "1523",
+        "event": "Sweden leaves the Kalmar Union, and Denmark begins to rule Norway alone."
+      },
+      {
+        "year": "1849",
+        "event": "King Frederik VII signs a constitution that turns Denmark into a constitutional monarchy."
+      },
+      {
+        "year": "1940–1945",
+        "event": "Germany occupies Denmark during the Second World War."
+      }
+    ]
+  },
+  "capital_note": "Copenhagen lies on the east coast of the island of Zealand, facing Sweden across the Øresund strait. Its name means 'merchants' harbour', and it became the seat of the kings in the 1400s.",
+  "trivia": [
+    "Denmark's royal family is one of the oldest in Europe, tracing its line back to King Gorm the Old in the 900s.",
+    "At Danish birthdays and Christmas the flag is used as decoration: people plant little Dannebrog flags in cakes and flowers.",
+    "Greenland and the Faroe Islands are self-governing parts of the Kingdom of Denmark, and each has its own official flag.",
+    "Denmark is one of the flattest countries in Europe. Its highest natural point, Møllehøj, is only 171 metres above sea level.",
+    "Wind turbines usually supply around half of Denmark's electricity, and in windy years more than that."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Denmark",
+    "https://en.wikipedia.org/wiki/Denmark",
+    "https://en.wikipedia.org/wiki/History_of_Denmark"
+  ]
+}

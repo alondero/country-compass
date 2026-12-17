@@ -1,0 +1,125 @@
+{
+  "cca3": "DEU",
+  "flag_story": {
+    "summary": "Germany's flag is a horizontal tricolour of black, red and gold. The colours were carried by students and revolutionaries in the 1800s as a badge of a free and united Germany, and they became the flag of the republic in 1919 and again in 1949. For decades a rival set of colours, black, white and red, stood for the empire and for the right.",
+    "timeline": [
+      {
+        "year": "1815–1832",
+        "title": "Students and revolutionaries",
+        "image": "idx:14",
+        "story": "The colours spread first through the Lützow Free Corps, a Prussian volunteer unit of 1813 whose uniforms were black with red facings and gold buttons, and then through student fraternities. At the Wartburg festival of 1817 and the Hambach Festival of 1832, where 30,000 people demanded unity and free speech, black, red and gold were the colours of the crowd."
+      },
+      {
+        "year": "1848",
+        "title": "The revolution's tricolour",
+        "image": "idx:1",
+        "story": "When revolutions broke out across Germany in March 1848, the federal diet rushed to adopt the black-red-gold tricolour on 9 March, and the Frankfurt Parliament declared it the flag of Germany. The parliament's attempt to build a united country failed within a year, but the colours kept their meaning."
+      },
+      {
+        "year": "1867",
+        "title": "Black, white and red",
+        "image": "idx:4",
+        "story": "Prussia's victory over Austria in 1866 led to the North German Confederation, whose 1867 constitution made black-white-red the flag: black and white for Prussia, red and white for the Hanseatic ports. The missing gold was a signal that this new Germany would not include the black-and-gold Austrian Empire."
+      },
+      {
+        "year": "1919",
+        "title": "A republic chooses the tricolour",
+        "image": "idx:1",
+        "story": "After the emperor fled in November 1918, the new Weimar Republic wrote black-red-gold into its constitution in 1919 to link the democracy with the revolutionaries of 1848. Many conservatives and monarchists disliked it and kept flying the old black-white-red."
+      },
+      {
+        "year": "1933",
+        "title": "The Nazis restore the old colours",
+        "image": "idx:5",
+        "story": "Hitler became chancellor in January 1933, and the black-white-red tricolour was brought back as a national flag beside the Nazi Party's swastika flag. The two flew side by side for two years."
+      },
+      {
+        "year": "1935",
+        "title": "Only the swastika",
+        "image": "idx:6",
+        "story": "In September 1935 the Nazi government made the swastika flag the only national flag of Germany and dropped the black-white-red tricolour. After the war the swastika was banned, and black-white-red survives only in the hands of a few right-wing groups."
+      },
+      {
+        "year": "1949",
+        "title": "Two states, one tricolour",
+        "image": "idx:2",
+        "story": "Defeat in 1945 left Germany occupied and divided. In May 1949 the Federal Republic of Germany was founded in the west and in October the German Democratic Republic in the east; both chose black-red-gold, so for ten years the two German flags looked the same."
+      },
+      {
+        "year": "1959",
+        "title": "The East adds an emblem",
+        "image": "idx:3",
+        "story": "In 1959 East Germany added a hammer, a compass and a ring of rye to its flag, standing for the workers, the educated classes and the farmers. The change was meant to make the socialist state's flag clearly different from West Germany's."
+      },
+      {
+        "year": "1990",
+        "title": "One country, one flag",
+        "image": "current",
+        "story": "The Berlin Wall opened in November 1989. On 3 October 1990 the five eastern states joined the Federal Republic, the eastern emblem was dropped, and the plain black-red-gold tricolour became the flag of all Germany."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag has only three bands, but for more than a century the choice of colours was a political statement: black-red-gold for unity and democracy, black-white-red for the empire.",
+      "elements": [
+        {
+          "part": "Black",
+          "meaning": "For the student movement the black stood for the darkness of oppression; for the volunteers of 1813 it was simply the cheapest dye for a uniform."
+        },
+        {
+          "part": "Red",
+          "meaning": "For the radicals of the 1800s, the blood shed in the struggle for freedom. In the student flag the two colours were arranged red-black-red with gold trim."
+        },
+        {
+          "part": "Gold",
+          "meaning": "The golden dawn of freedom, according to a radical student explanation. German law insists the colour is gold, not yellow: calling it 'black-red-yellow' was once treated as an insult to the state."
+        },
+        {
+          "part": "Three horizontal bands",
+          "meaning": "Equal bands, and a flag that is wider than it is tall: officials use 3:5, while the Weimar Republic used 2:3."
+        },
+        {
+          "part": "The federal eagle",
+          "meaning": "Government buildings and the army fly a version with the eagle shield in the centre. The eagle has been a German symbol since the medieval empire."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Germany as a single state dates only from 1871. In the early Middle Ages the region was divided among many dukes and princes, and from 962 it formed the core of the Holy Roman Empire, a loose union with an elected emperor. Napoleon ended that empire in 1806. The Congress of Vienna linked the German states in a new confederation dominated by Austria, until Prussia defeated Austria in 1866 and France in 1870. In January 1871 the princes proclaimed the German Empire at Versailles. After the First World War the empire became a republic, which lasted only 14 years before the Nazi Party took power in 1933. Defeat in 1945 left the country divided in two until reunification on 3 October 1990.",
+    "moments": [
+      {
+        "year": "962",
+        "event": "Otto I is crowned emperor, and the Holy Roman Empire takes shape around the German lands."
+      },
+      {
+        "year": "1871",
+        "event": "The German Empire is proclaimed in the Hall of Mirrors at Versailles on 18 January."
+      },
+      {
+        "year": "1919",
+        "event": "The Weimar Republic is founded after the emperor abdicates."
+      },
+      {
+        "year": "1949",
+        "event": "Germany is split into the Federal Republic in the west and the German Democratic Republic in the east."
+      },
+      {
+        "year": "1990",
+        "event": "Reunification takes effect on 3 October."
+      }
+    ]
+  },
+  "capital_note": "Berlin lies in the east of the country on the River Spree. From 1961 to 1989 the Berlin Wall cut the city in two, and Berlin only became the capital of a united Germany in 1990; parliament and the government moved there from Bonn in 1999.",
+  "trivia": [
+    "Germany has 16 federal states, and three of them are city-states: Berlin, Hamburg and Bremen.",
+    "The most populous country in the European Union is Germany, with about 84 million people.",
+    "German inventors gave the world the printing press with movable type (Johannes Gutenberg, around 1450), the petrol car (Karl Benz, 1886) and X-rays (Wilhelm Röntgen, 1895).",
+    "Many stretches of the Autobahn have no speed limit, and German traffic law advises a maximum speed of 130 km/h on them.",
+    "The first Oktoberfest was held in Munich in 1810 to celebrate a royal wedding, and it now draws about six million visitors a year."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Germany",
+    "https://en.wikipedia.org/wiki/Germany",
+    "https://en.wikipedia.org/wiki/History_of_Germany"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "cca3": "GHA",
+  "flag_story": {
+    "summary": "Ghana's flag is red, gold and green with a black star in the middle. It was designed by artist Theodosia Okoh for independence in 1957, briefly replaced in 1964 by a red, white and green version in the colours of the ruling party, and restored after a coup in 1966.",
+    "timeline": [
+      {
+        "year": "1877–1957",
+        "title": "The Gold Coast's blue ensign",
+        "image": "idx:4",
+        "story": "Britain united its forts and settlements into the Gold Coast colony in 1874. Like other British colonies it flew a blue ensign with the Union Jack in one corner and a badge showing an elephant and a palm tree. Ashanti, the Northern Territories and British Togoland each had separate status until independence."
+      },
+      {
+        "year": "1957",
+        "title": "The black star is born",
+        "image": "idx:1",
+        "story": "Ghana became independent on 6 March 1957, the first British colony in sub-Saharan Africa to do so. Artist and teacher Theodosia Okoh designed the red, gold and green flag with a black star, and it was hoisted at midnight as the Union Jack came down."
+      },
+      {
+        "year": "1958–1962",
+        "title": "Stars for a union of African states",
+        "image": "idx:5",
+        "story": "Kwame Nkrumah and Guinea's Sékou Touré agreed a union of their two countries in 1958 and adopted a joint flag with two black stars. A third star was added in May 1959 for a hoped-for union with Liberia and again after Mali joined in 1961, though the union never became one state."
+      },
+      {
+        "year": "1964",
+        "title": "White replaces gold",
+        "image": "idx:2",
+        "story": "After a referendum in January 1964 Ghana became a one-party state under Nkrumah's Convention People's Party. The gold band was changed to white to match the party's colours, which made the flag look like Hungary's."
+      },
+      {
+        "year": "1966",
+        "title": "The 1957 flag returns",
+        "image": "current",
+        "story": "In February 1966 army and police officers overthrew Nkrumah while he was abroad. The new government restored the 1957 flag, with its gold band and single black star, and it has been the national flag ever since."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours are Pan-African colours, used in Ethiopia's flag long before 1957; the black star carries its own separate message.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Stands for the blood shed by those who struggled for independence from British rule."
+        },
+        {
+          "part": "Gold",
+          "meaning": "Stands for the country's mineral wealth, especially the gold that gave the Gold Coast its colonial name."
+        },
+        {
+          "part": "Green",
+          "meaning": "Stands for the forests, farmland and crops such as cocoa that make up much of Ghana's wealth."
+        },
+        {
+          "part": "Black star",
+          "meaning": "A symbol of African freedom and unity, taken from the black star on the ships of Marcus Garvey's Black Star Line. It also gives Ghana's football team its nickname, the Black Stars."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Several kingdoms grew up in the area, among them the Akan kingdom of Bonoman and the Dagbon kingdom in the north. In about 1701 the Ashanti Empire was founded by Osei Tutu, whose Golden Stool became the symbol of its unity. European traders built forts along the coast from the 1480s, and after a series of wars Britain created the Gold Coast colony in 1874. The colony grew to include Ashanti, the Northern Territories and, after a 1956 vote, British Togoland. Kwame Nkrumah led the campaign for independence, which came on 6 March 1957; three years later Ghana became a republic. A coup in 1966 began decades of military governments, until a new constitution and free elections in 1992.",
+    "moments": [
+      {
+        "year": "1701",
+        "event": "Osei Tutu founds the Ashanti Empire, and the Golden Stool becomes its symbol of unity."
+      },
+      {
+        "year": "1874",
+        "event": "Britain declares the Gold Coast a colony after defeating Ashanti armies and later joins it with Ashanti and the Northern Territories."
+      },
+      {
+        "year": "1957",
+        "event": "Ghana becomes independent on 6 March, the first colony in sub-Saharan Africa to do so."
+      },
+      {
+        "year": "1960",
+        "event": "Ghana becomes a republic with Kwame Nkrumah as its first president."
+      },
+      {
+        "year": "1992",
+        "event": "A new constitution and multi-party elections end a long stretch of military rule."
+      }
+    ]
+  },
+  "capital_note": "Accra sits on the Gulf of Guinea in the south-east of the country, with the Atlantic directly to its south. It replaced Cape Coast as the colonial capital in 1877 and is now the largest city, with about 5.5 million people in its metropolitan area.",
+  "trivia": [
+    "Ghana's name comes from a medieval empire in what is now Mali and Mauritania, hundreds of kilometres to the north-west, not from any kingdom inside its own borders.",
+    "The black star on the flag was inspired by the black star on the funnels of Marcus Garvey's Black Star Line ships, and the national football team is named after it.",
+    "Lake Volta, behind the Akosombo Dam, has the largest surface area of any reservoir in the world, about 8,500 square kilometres.",
+    "Ghana is the world's second-largest producer of cocoa beans after Ivory Coast.",
+    "The word 'cedi', the name of Ghana's currency, comes from the Akan word for cowrie shells, which were used as money before coins.",
+    "Kente cloth, woven in bright strips by Ashanti and other Akan weavers, was once worn only by kings and is now used for graduation and celebration dress."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Ghana",
+    "https://en.wikipedia.org/wiki/Ghana"
+  ]
+}

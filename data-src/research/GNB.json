@@ -1,0 +1,89 @@
+{
+  "cca3": "GNB",
+  "flag_story": {
+    "summary": "Guinea-Bissau's flag has a red band at the pole with a black star, and yellow over green on the other half. It was adopted when the country declared independence from Portugal in 1973 and is almost the same as the flag of the party that fought for that independence.",
+    "timeline": [
+      {
+        "year": "1879–1951",
+        "title": "Portuguese Guinea",
+        "image": "idx:8",
+        "story": "Portugal claimed the coast in the 1400s but only controlled the interior in the 1900s, after long wars with the Kaabu kingdom and its neighbours. The territory became a separate colony in 1879, and the Portuguese flag was the only official flag flown there; in this period it was the blue-and-white royal flag, as the green-and-red design dates only from 1911."
+      },
+      {
+        "year": "1951–1973",
+        "title": "An overseas province at war",
+        "image": "idx:7",
+        "story": "Portugal renamed its colonies 'overseas provinces' to argue that they were part of Portugal itself. In 1956 Amílcar Cabral and friends founded the PAIGC, and from 1963 its fighters took control of much of the countryside. The Portuguese flag still flew over Bissau, but not over the liberated areas."
+      },
+      {
+        "year": "1973",
+        "title": "Independence declared",
+        "image": "current",
+        "story": "On 24 September 1973 the PAIGC-controlled National Assembly declared independence in the eastern town of Madina do Boé, and the new flag was adopted the same day. Portugal recognised the country only in September 1974, after its own revolution the previous April."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is based on the standard of the PAIGC, with its initials left off, and mixes geography with the history of the independence struggle.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Stands for the blood shed in the long war against Portuguese rule and for the struggle that won independence."
+        },
+        {
+          "part": "Black star",
+          "meaning": "The 'Black Star of Africa' stands for the African people and for the leadership of the PAIGC, which ran the independence movement."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "Stands for the dry savannas of the north of the country, and more widely for the fruits of agriculture and the sun."
+        },
+        {
+          "part": "Green",
+          "meaning": "Stands for the tropical forests of the south and for the rice, cashew and other crops grown there."
+        },
+        {
+          "part": "The vertical red band",
+          "meaning": "The red strip sits at the hoist side of the flag, which is also a way of marking the country's position on the west coast of Africa."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The region was part of the Mali Empire and then of the kingdom of Kaabu, which ruled the coast and inland trade until the 1860s. Portuguese traders had forts on the coast from the 1500s, but they only controlled the whole area after campaigns in the early 1900s, when it became Portuguese Guinea. In 1956 Amílcar Cabral founded the PAIGC and began a guerrilla war in 1963 that took most of the countryside; independence was declared in 1973 and recognised by Portugal in 1974. The PAIGC then ruled as a one-party state, and since the first free elections in 1994 the country has seen several coups, the latest in 2025.",
+    "moments": [
+      {
+        "year": "1867",
+        "event": "Kaabu, the last inland kingdom in the region, falls to Fulani forces, leaving Portugal as the main power on the coast."
+      },
+      {
+        "year": "1956",
+        "event": "Amílcar Cabral and five others found the PAIGC in Bissau to fight for independence."
+      },
+      {
+        "year": "1973",
+        "event": "The PAIGC declares independence on 24 September; Portugal recognises it in 1974 after its own revolution."
+      },
+      {
+        "year": "1994",
+        "event": "The first multi-party elections end 20 years of one-party and military rule."
+      },
+      {
+        "year": "2025",
+        "event": "Army officers seize power again, and the country's membership of regional bodies is suspended."
+      }
+    ]
+  },
+  "capital_note": "Bissau sits on the north bank of the Geba River estuary, about 60 km from the Atlantic, where the river widens into a muddy, island-studded inlet. It replaced Bolama as capital in 1942 and grew fast after independence; the town's name was added to the country's to tell it apart from Guinea.",
+  "trivia": [
+    "The Bijagós Archipelago has 88 islands and islets, of which only about 20 are inhabited; UNESCO made the whole group a biosphere reserve in 1996.",
+    "Portuguese is the official language but only about 2% of people speak it at home. Guinea-Bissau Creole, a Portuguese-based language, is spoken by most of the population.",
+    "Cashew nuts are the country's main export, and rice is the main food crop.",
+    "The country is called Guinea-Bissau after its capital, to distinguish it from Guinea-Conakry next door.",
+    "Amílcar Cabral, who led the independence campaign with ideas of African unity and rural self-rule, was assassinated in January 1973, months before independence.",
+    "Guinea-Bissau was the first territory in Portuguese Africa to win independence, and its war of 1963–74 was one of the longest fought in that region."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Guinea-Bissau",
+    "https://en.wikipedia.org/wiki/Guinea-Bissau"
+  ]
+}

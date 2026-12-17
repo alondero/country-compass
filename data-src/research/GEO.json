@@ -1,0 +1,105 @@
+{
+  "cca3": "GEO",
+  "flag_story": {
+    "summary": "Georgia's flag is white with one large red cross and four smaller red crosses in the corners. It is called the Five-Cross Flag and is based on the banner of the medieval Kingdom of Georgia, brought back in 2004 after the Rose Revolution.",
+    "timeline": [
+      {
+        "year": "1200s",
+        "title": "The banner of the medieval kingdom",
+        "image": "idx:15",
+        "story": "A large red cross with four small crosses in the corners is the oldest known Georgian state symbol. A 1367 map by the Pizzigano brothers shows the flag of Tbilisi this way, and tradition also connects the design with Queen Tamar, who died in 1213."
+      },
+      {
+        "year": "1918",
+        "title": "A new flag for a free republic",
+        "image": "idx:2",
+        "story": "When Georgia declared independence from the Russian Empire on 26 May 1918, it held a competition for a national flag. The winner was the painter Iakob Nikoladze, whose design had a dark wine-red field with a black and white corner."
+      },
+      {
+        "year": "1921",
+        "title": "The Soviet red flag",
+        "image": "idx:10",
+        "story": "In February 1921 the Red Army invaded and Georgia became a Soviet republic. The wine-red flag was banned and replaced by a red flag with the letters of the Soviet republic's name in gold."
+      },
+      {
+        "year": "1937",
+        "title": "Letters in the Georgian alphabet",
+        "image": "idx:12",
+        "story": "Under Stalin, who was born in Georgia, the Soviet republic's flag was changed again. The name of the Georgian SSR now appeared in Georgian script under a hammer and sickle, following the pattern of the other Soviet flags."
+      },
+      {
+        "year": "1951",
+        "title": "A blue stripe and a rising sun",
+        "image": "idx:13",
+        "story": "In 1951 the Georgian Soviet Socialist Republic adopted a new flag: a red field with a blue band near the top and a hammer and sickle inside a blue sun. It flew until the Soviet system collapsed."
+      },
+      {
+        "year": "1990",
+        "title": "The wine-red flag returns",
+        "image": "idx:3",
+        "story": "In November 1990, before the Soviet Union ended, the Georgian parliament brought back the 1918 wine-red flag. After independence it lost popularity, as many people connected it with the violent years that followed the fall of communism."
+      },
+      {
+        "year": "2004",
+        "title": "The Five-Cross Flag",
+        "image": "current",
+        "story": "The peaceful Rose Revolution of 2003 brought a new government to power, and on 14 January 2004 parliament made the medieval five-cross design the national flag. The date is now marked every year as Georgia's Flag Day."
+      }
+    ],
+    "meaning": {
+      "intro": "The design is one of the oldest in the world still in use, and its parts are read in more than one way:",
+      "elements": [
+        {
+          "part": "The large red cross",
+          "meaning": "The cross of St George, the soldier-saint of Georgia who is pictured on the President's standard. It also stands for Christ."
+        },
+        {
+          "part": "The four small crosses",
+          "meaning": "They represent the four Evangelists, the writers of the Gospels, or alternatively the Five Holy Wounds of Christ when counted with the large cross."
+        },
+        {
+          "part": "White field",
+          "meaning": "The white background makes the red crosses stand out and has been used on Georgian banners since the early medieval kingdom."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Georgians descend from the peoples of Colchis and Iberia, kingdoms in the Caucasus linked by Greek writers to Jason and the Golden Fleece. Georgia adopted Christianity in 337, and its church still shapes the country's identity. The kingdom reached a golden age in the 11th and 12th centuries, especially under Queen Tamar. Later invasions broke it into smaller states; Russia took control in 1801, and Georgia was part of the Russian Empire until 1918. After a brief independence it was a Soviet republic from 1921 to 1991. It has been independent since 1991, though Abkhazia and South Ossetia have been outside the government's control since wars in the 1990s and 2008.",
+    "moments": [
+      {
+        "year": "337",
+        "event": "King Mirian III makes Christianity the state religion, and the Georgian Orthodox Church becomes central to the country's identity."
+      },
+      {
+        "year": "1089–1213",
+        "event": "Under David IV and Queen Tamar the Kingdom of Georgia reaches its golden age, and Tbilisi becomes a centre of learning."
+      },
+      {
+        "year": "1801",
+        "event": "Russia abolishes the Georgian kingdom and absorbs it into the Russian Empire, where it stays for more than a century."
+      },
+      {
+        "year": "1918–1921",
+        "event": "Georgia declares independence on 26 May 1918; in February 1921 the Red Army takes Tbilisi and it becomes a Soviet republic."
+      },
+      {
+        "year": "1991",
+        "event": "Georgia declares independence from the Soviet Union in April, and a new constitution follows in 1995."
+      }
+    ]
+  },
+  "capital_note": "Tbilisi lies in the south-east of the country, built along a gorge of the Mtkvari (Kura) river. Its name comes from the Georgian word for warm, because of the hot sulphur springs that first drew people to the site in the 5th century.",
+  "trivia": [
+    "Georgian is written in its own alphabet, Mkhedruli, which has 33 letters and no capital letters at all.",
+    "Winemaking in Georgia goes back about 8,000 years; wine is still made in large clay jars called qvevri buried in the ground.",
+    "The Georgian language is not related to Russian, Turkish or any other major language family; it forms the small Kartvelian family on its own.",
+    "Georgia's highest peak, Shkhara, is 5,193 metres high, and the country stretches from the Black Sea coast to dry hills in the east.",
+    "The ancient city of Mtskheta, not far from Tbilisi, was the capital of the medieval kingdom and is still the seat of the Georgian Orthodox Church."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Georgia_(country)",
+    "https://en.wikipedia.org/wiki/Georgia_(country)",
+    "https://en.wikipedia.org/wiki/History_of_Georgia"
+  ]
+}

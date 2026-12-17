@@ -1,0 +1,97 @@
+{
+  "cca3": "DZA",
+  "flag_story": {
+    "summary": "Algeria's flag is green beside white with a red crescent and star in the middle. The design was used by the independence movement during the war against France and became the national flag in 1962; its colours, however, had been raised in Algiers for centuries before that.",
+    "timeline": [
+      {
+        "year": "1516–1830",
+        "title": "The Regency's three-colour banner",
+        "image": "idx:15",
+        "story": "When Aruj Barbarossa took Algiers from Spain in 1516 he raised banners of red, green and yellow. The Regency of Algiers kept these colours: witnesses in the 1500s and 1600s describe red, yellow and green stripes flying over the Dey's palace. The flag marked a new Muslim state that was part of the Ottoman world but largely ruled itself."
+      },
+      {
+        "year": "1830",
+        "title": "The Dey's red flag is lowered",
+        "image": "idx:16",
+        "story": "By the early 1800s the ruler of Algiers used a plain red flag from the Dey's palace and the Kasbah. When French troops captured Algiers on 5 July 1830 the Dey went into exile and the tricolour of France replaced it."
+      },
+      {
+        "year": "1830–1954",
+        "title": "French Algeria",
+        "image": "idx:6",
+        "story": "France annexed the country in 1848 and ruled it as departments of France rather than a colony. Resistance continued for decades, led first by Emir Abdelkader, then by Mokrani in 1871, and later by new nationalist groups that preferred green banners to the French tricolour."
+      },
+      {
+        "year": "1954–1962",
+        "title": "The flag of the revolution",
+        "image": "idx:19",
+        "story": "The National Liberation Front (FLN) began the war of independence in 1954 under a green and white flag with a red crescent and star. From 1958 the government-in-exile, based in Tunis, used the same design, and it was flown by Algerian students at protests in Paris in 1961."
+      },
+      {
+        "year": "1962",
+        "title": "The national flag",
+        "image": "current",
+        "story": "Algeria became independent after the Evian Accords in March 1962. The FLN's green and white flag with the red crescent and star was adopted as the national flag on 3 July 1962, days before the official independence day on 5 July."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours and symbols come from Islamic and Ottoman tradition, and all three colours had appeared on Algerian banners long before 1962.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "The band at the flagpole is the traditional colour of Islam. It was used by corsair captains, by Emir Abdelkader and by the 1871 Kabyle uprising."
+        },
+        {
+          "part": "White",
+          "meaning": "The band on the fly side is also linked to Islam: white was the colour of banners carried in early Muslim battles, and it appeared on the flags of Algerian leaders from the 1700s."
+        },
+        {
+          "part": "Red crescent and star",
+          "meaning": "The crescent and five-pointed star are symbols of Islam. The star may stand for the five pillars of Islam or the five daily prayers."
+        },
+        {
+          "part": "Red",
+          "meaning": "Red is the colour of the flag used in holy war and of the struggle for independence, and is associated with the blood of those who died fighting for the country."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The land was home to Amazigh (Berber) kingdoms such as Numidia, then part of the Roman Empire before Arab armies brought Islam in the 600s. In 1516 the Regency of Algiers was founded and became an Ottoman province that was often a power in the Mediterranean in its own right. France invaded in 1830 and only finished conquering the country around 1903. After a long war of independence, which began in 1954, Algeria became a republic in 1962. One-party rule ended in 1989, and a cancelled election in 1992 led to a civil war that lasted until about 2002. Large protests in 2019 ended the rule of president Abdelaziz Bouteflika, who had been in office for 20 years.",
+    "moments": [
+      {
+        "year": "1516",
+        "event": "Aruj Barbarossa takes Algiers and founds the Regency, which becomes an autonomous Ottoman province."
+      },
+      {
+        "year": "1830",
+        "event": "France captures Algiers; the country is annexed to France in 1848 and fully conquered by about 1903."
+      },
+      {
+        "year": "1954",
+        "event": "The National Liberation Front begins the war of independence, which lasts eight years."
+      },
+      {
+        "year": "1962",
+        "event": "Algeria becomes independent on 5 July after the Evian Accords, ending 132 years of French rule."
+      },
+      {
+        "year": "2019",
+        "event": "Mass peaceful protests lead the army to withdraw support and president Bouteflika resigns after 20 years."
+      }
+    ]
+  },
+  "capital_note": "Algiers sits on the Mediterranean coast in the north, on the curves of a wide bay, with the hills of the Sahel behind it. Founded in the 900s on the site of a Roman town, it became the seat of the Dey, then of French Algeria, and now of the republic.",
+  "trivia": [
+    "Algeria is the largest country in Africa, covering 2.38 million square kilometres, about four times the size of France.",
+    "More than four-fifths of Algeria is Sahara desert; almost all Algerians live in a narrow belt along the Mediterranean coast.",
+    "The Hoggar mountains in the far south rise to Mount Tahat at 3,003 metres, making it the highest point in Algeria.",
+    "Tassili n'Ajjer in the south-east holds thousands of prehistoric rock paintings, some of them around 8,000 years old, and is a World Heritage Site.",
+    "Algeria is Africa's biggest producer of natural gas and sells much of it to Europe through pipelines under the Mediterranean and as liquefied gas.",
+    "Algerian Arabic, Tamazight and French all sound on the streets: Arabic and Amazigh are official, while French has never been official but is widely used."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Algeria",
+    "https://en.wikipedia.org/wiki/Algeria"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "cca3": "GIN",
+  "flag_story": {
+    "summary": "Guinea's flag is a vertical tricolour of red, yellow and green. It was adopted in November 1958, weeks after Guinea voted to leave the French empire, and its stripes keep the shape of the French tricolour while swapping the colours for Pan-African ones.",
+    "timeline": [
+      {
+        "year": "1700s–1896",
+        "title": "Flag of the Futa Djallon imamate",
+        "image": "idx:5",
+        "story": "In the highlands of Futa Djallon a Fulani state was founded in the early 1700s, ruled by a religious leader called the almami and defended by its cavalry. Its flag was a white triangle with Arabic writing, the kind of banner used by Islamic states across West Africa."
+      },
+      {
+        "year": "1896–1912",
+        "title": "Protectorate flag",
+        "image": "idx:4",
+        "story": "As French troops pushed inland from the coast, the imamate signed a treaty accepting French protection in 1896. Its flag kept its green Arabic inscription but gained the French tricolour in the corner, the usual sign that a state had become a protectorate."
+      },
+      {
+        "year": "1898–1958",
+        "title": "French Guinea",
+        "image": "idx:3",
+        "story": "France defeated the Wassoulou empire of Samori Touré in 1898 and ruled the whole area as the colony of French Guinea. The only official flag was the French tricolour, flown over Conakry and the new railway towns."
+      },
+      {
+        "year": "1958",
+        "title": "A flag for a country that said no",
+        "image": "current",
+        "story": "In the September 1958 referendum Guinea was the only French colony to vote against joining the French Community. It became independent on 2 October, and its new constitution adopted the red, yellow and green tricolour on 10 November 1958, reversing the colours of the French flag into Pan-African ones."
+      }
+    ],
+    "meaning": {
+      "intro": "President Sékou Touré explained the colours as matching the country's motto: Work, Justice, Solidarity.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Stands for the blood of those who died resisting colonial rule, for the work of ordinary people and for the wish for progress."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "Stands for Guinea's gold and other minerals, and for the sun, which lights everyone equally."
+        },
+        {
+          "part": "Green",
+          "meaning": "Stands for the country's plants and farmland, and for the prosperity that could come from them."
+        },
+        {
+          "part": "The three colours together",
+          "meaning": "Red, yellow and green are Pan-African colours, chosen to match the flag of Ghana and used by the African Democratic Rally, the political movement that led the campaign for independence."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "In the early 1700s a Fulani Muslim state, the imamate of Futa Djallon, was founded in the highlands and ruled for nearly two centuries. In the 1800s the Wassoulou empire of Samori Touré fought French expansion but was defeated in 1898, and the region became French Guinea. After the Second World War Sékou Touré's Democratic Party took control of the colony's politics, and in 1958 Guinea voted 'no' to remaining inside the French Community, becoming independent on 2 October. Sékou Touré ruled until his death in 1984; a coup then brought Lansana Conté to power for 24 years. The country's first genuinely free election was held in 2010, and in 2021 the army overthrew president Alpha Condé.",
+    "moments": [
+      {
+        "year": "1720s",
+        "event": "The imamate of Futa Djallon is founded in the western highlands by Fulani leaders."
+      },
+      {
+        "year": "1898",
+        "event": "French forces defeat Samori Touré's Wassoulou empire and complete the conquest of the colony."
+      },
+      {
+        "year": "1958",
+        "event": "Guinea votes 'no' in the French referendum and becomes independent on 2 October."
+      },
+      {
+        "year": "1984",
+        "event": "After Sékou Touré dies, a military coup brings Lansana Conté to power; the country's first multi-party vote follows in 1993."
+      },
+      {
+        "year": "2021",
+        "event": "Army officers overthrow president Alpha Condé and suspend the constitution."
+      }
+    ]
+  },
+  "capital_note": "Conakry is built on the coast, starting on Tombo Island and spreading along a long narrow peninsula into the Atlantic. It became the capital of French Guinea in 1904 and stayed the capital after independence in 1958.",
+  "trivia": [
+    "Guinea is the world's largest producer of bauxite, the ore used to make aluminium, with some of the biggest reserves on Earth.",
+    "The Niger, Senegal and Gambia rivers all rise in the Futa Djallon highlands, which is why the region is called the water tower of West Africa.",
+    "Guinea's flag is the mirror image of Mali's: red-yellow-green against green-yellow-red, the same colours arranged the other way round.",
+    "In 1958 Guinea was the only French colony to vote against joining the French Community; France withdrew its officials and aid almost at once.",
+    "Mount Nimba, on the border with Ivory Coast and Liberia, rises to 1,752 metres and is home to a rare population of tool-using chimpanzees.",
+    "About 24 languages are spoken in Guinea, with Susu, Pular and Maninka as the largest, though French is the language of school and government."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Guinea",
+    "https://en.wikipedia.org/wiki/Guinea"
+  ]
+}

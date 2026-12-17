@@ -1,0 +1,97 @@
+{
+  "cca3": "COL",
+  "flag_story": {
+    "summary": "Colombia's flag is a horizontal tricolour of yellow, blue and red, with the yellow band twice as wide as the other two. The colours come from the flag of Gran Colombia, the republic that once included Colombia, Venezuela, Ecuador and Panama.",
+    "timeline": [
+      {
+        "year": "1811–1814",
+        "title": "The first flags of New Granada",
+        "image": "idx:7",
+        "story": "As Spanish rule broke down after 1810, provinces declared themselves independent and raised their own flags. Cartagena used a red flag with green and yellow stripes and a white star, while other provinces chose different designs, all before any single national flag existed."
+      },
+      {
+        "year": "1819",
+        "title": "Gran Colombia's tricolour",
+        "image": "idx:4",
+        "story": "After Simón Bolívar's victory at Boyacá in 1819, the Congress of Angostura created Gran Colombia, uniting Venezuela, New Granada and later Ecuador and Panama. On 17 December 1819 it approved the yellow, blue and red tricolour first proposed by the Venezuelan Francisco de Miranda."
+      },
+      {
+        "year": "1830–1834",
+        "title": "A separate republic",
+        "image": "idx:9",
+        "story": "Gran Colombia fell apart in 1830 when Venezuela and Ecuador left. The remaining country, called the Republic of New Granada, kept the tricolour and officially adopted it again on 9 May 1834, adding a coat of arms to the official flag."
+      },
+      {
+        "year": "1858–1861",
+        "title": "A federal flag with stars",
+        "image": "idx:11",
+        "story": "A new federal constitution in 1858 turned the country into the United States of New Granada, and a flag appeared with vertical yellow, blue and red bands and a ring of white stars for the states. It was complex to make and was soon replaced."
+      },
+      {
+        "year": "1861",
+        "title": "The flag today",
+        "image": "current",
+        "story": "On 26 November 1861, after victory in the civil war under President Tomás Cipriano de Mosquera, the country returned to the horizontal tricolour and made the yellow band twice the height of the others. That arrangement has been the national flag ever since."
+      }
+    ],
+    "meaning": {
+      "intro": "Colombia's three colours were explained officially in the 1800s and are repeated in simplified form on government websites.",
+      "elements": [
+        {
+          "part": "Yellow",
+          "meaning": "Stands for Colombia's gold, its rich soil and the country's resources, as well as liberty and sovereignty. It takes up half the flag, which makes the Colombian tricolour easy to recognise."
+        },
+        {
+          "part": "Blue",
+          "meaning": "Represents the two oceans that touch Colombia – the Pacific and the Caribbean – and the rivers of the country. It also stands for loyalty."
+        },
+        {
+          "part": "Red",
+          "meaning": "Stands for the blood spilled by those who fought for independence, and for love of country."
+        },
+        {
+          "part": "Tricolour of Miranda",
+          "meaning": "The colours were chosen by Francisco de Miranda around 1801 for Venezuela. He said they were inspired by a conversation about primary colours with the German writer Goethe and by the Hamburg city guard flag."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Spain's main South American base grew up around Santa Fe de Bogotá, founded in the Andes in 1538, and the region became the Viceroyalty of New Granada in 1717. On 20 July 1810 Bogotá's leaders set up their own junta, and by 1819 Simón Bolívar had driven the Spanish out at the Battle of Boyacá and created Gran Colombia. That union of Colombia, Venezuela, Ecuador and Panama collapsed in 1830. After decades of federal experiments and civil war, the 1886 constitution created the centralised Republic of Colombia we know. The twentieth century was marked by the long conflict between the state and armed guerrilla groups, which a peace agreement with the FARC in 2016 began to end.",
+    "moments": [
+      {
+        "year": "1538",
+        "event": "Gonzalo Jiménez de Quesada founds Bogotá as the capital of Spanish New Granada."
+      },
+      {
+        "year": "1810",
+        "event": "On 20 July a local junta takes power in Bogotá, starting the move toward independence."
+      },
+      {
+        "year": "1819",
+        "event": "Bolívar wins at Boyacá and Gran Colombia is created out of the former Spanish provinces."
+      },
+      {
+        "year": "1886",
+        "event": "A new constitution turns the federal states into a centralised Republic of Colombia."
+      },
+      {
+        "year": "2016",
+        "event": "A peace agreement is signed with the FARC guerrillas, ending their 52-year insurgency."
+      }
+    ]
+  },
+  "capital_note": "Bogotá sits high in the Andes on a plateau called the Sabana, about 2,640 m above sea level, near the centre of Colombia. Founded in 1538, it is one of the highest capitals in the world and the country's largest city.",
+  "trivia": [
+    "Colombia is the only country in South America with coastlines on both the Caribbean Sea and the Pacific Ocean.",
+    "Colombia has more species of bird than any other country, around 1,900, including the flightless Andean condor and many kinds of hummingbird.",
+    "Most of the emeralds sold in the world come from Colombia, where they have been mined since pre-Columbian times.",
+    "Caño Cristales, a river in the Serranía de la Macarena, turns red, yellow, blue and green between June and November because of its aquatic plants.",
+    "The name Colombia comes from the explorer Christopher Columbus. It was first used as a poetic name for the whole of the Americas before it became the name of this country."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Colombia",
+    "https://en.wikipedia.org/wiki/Colombia",
+    "https://en.wikipedia.org/wiki/History_of_Colombia"
+  ]
+}
