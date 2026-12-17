@@ -1,0 +1,113 @@
+{
+  "cca3": "BRA",
+  "flag_story": {
+    "summary": "Brazil's flag is a green field with a yellow diamond and a blue globe showing the stars of the Southern sky. A white band across the globe carries the motto 'Ordem e Progresso' – order and progress. It was adopted in 1889, days after Brazil became a republic.",
+    "timeline": [
+      {
+        "year": "1815–1822",
+        "title": "A kingdom inside a European empire",
+        "image": "idx:23",
+        "story": "Portugal had no separate flag for its colony of Brazil. In 1815, after the Portuguese court fled to Rio de Janeiro to escape Napoleon, Brazil was raised to a kingdom and joined Portugal in one state, the United Kingdom of Portugal, Brazil and the Algarves, which had a single royal flag."
+      },
+      {
+        "year": "1822",
+        "title": "The empire's green and yellow",
+        "image": "idx:2",
+        "story": "Prince Pedro declared Brazil independent on 7 September 1822 and became its first emperor. His new flag kept green and yellow from his family's royal standard: green for the Portuguese House of Braganza and yellow for the Austrian House of Habsburg, the family of his wife, Empress Maria Leopoldina."
+      },
+      {
+        "year": "1889",
+        "title": "Four days of a very different flag",
+        "image": "idx:11",
+        "story": "When the army overthrew Emperor Pedro II on 15 November 1889, the lawyer Ruy Barbosa proposed a flag closely copied from the United States, with green and yellow stripes and a starry square. It flew for only four days before the new president, Deodoro da Fonseca, rejected it as too close to another country's flag."
+      },
+      {
+        "year": "1889",
+        "title": "Order and progress",
+        "image": "idx:4",
+        "story": "Fonseca wanted a flag that looked like the old imperial one to show that the country was still united. Teixeira Mendes's group replaced the crown and coat of arms with a blue globe and a white band, and the new flag became official on 19 November 1889, with 21 stars."
+      },
+      {
+        "year": "1960",
+        "title": "A new capital, a new star",
+        "image": "idx:5",
+        "story": "Brazil moved its capital from Rio de Janeiro to the new city of Brasília in 1960, and the old Federal District became the state of Guanabara. The flag gained a 22nd star to represent it."
+      },
+      {
+        "year": "1968",
+        "title": "Acre joins the stars",
+        "image": "idx:6",
+        "story": "Acre had been made a state in 1962, and on 30 May 1968 a 23rd star was added to the globe for it. The law says the flag must be updated whenever a state is created or abolished."
+      },
+      {
+        "year": "1992",
+        "title": "The flag today",
+        "image": "current",
+        "story": "Four states created between 1982 and 1991 – Amapá, Roraima, Rondônia and Tocantins – brought the number of stars to 27 on 11 May 1992. The stars and their positions were also adjusted, giving Brazil the flag it uses today."
+      }
+    ],
+    "meaning": {
+      "intro": "Brazil's design mixes family colours from its monarchy with a star map and a motto from philosophy. Almost every element has an official explanation.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "Originally the colour of the House of Braganza, the family of Emperor Pedro I. After 1889 it was kept to show continuity and is now simply the Brazilian national colour."
+        },
+        {
+          "part": "Yellow diamond",
+          "meaning": "A rhombus that came from the Habsburg yellow of Empress Maria Leopoldina's family. It stands out against the green and has been part of the flag since 1822."
+        },
+        {
+          "part": "Blue globe and stars",
+          "meaning": "A star chart with 27 five-pointed stars, one for each state and the Federal District. They are arranged as the sky over Rio de Janeiro looked on the morning of 15 November 1889."
+        },
+        {
+          "part": "White band",
+          "meaning": "The diagonal band crossing the globe. It holds the national motto in green letters and is linked to the armillary sphere used as an emblem of Portugal and colonial Brazil."
+        },
+        {
+          "part": "Ordem e Progresso",
+          "meaning": "'Order and Progress'. The phrase comes from the French philosopher Auguste Comte, whose ideas of positivism – science and social order guiding progress – influenced Brazil's new republic."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Brazil was claimed for Portugal in 1500 and ruled as a colony for three centuries, first through sugar plantations on the coast and later through gold and diamonds inland. When Napoleon invaded Portugal in 1807, the Portuguese royal family fled to Rio de Janeiro, the only European monarchy to rule from the Americas. In 1822 the prince left behind, Pedro, declared Brazil an independent empire. That empire lasted until 1889, when the army and republican politicians ended the monarchy and founded the United States of Brazil. Military rule from 1964 to 1985 was followed by a democratic constitution in 1988, and today Brazil is a federal republic of 26 states plus the Federal District.",
+    "moments": [
+      {
+        "year": "1500",
+        "event": "Pedro Álvares Cabral lands on the coast and claims the land for Portugal."
+      },
+      {
+        "year": "1808",
+        "event": "The Portuguese royal family moves its court to Rio de Janeiro ahead of Napoleon's invasion of Portugal."
+      },
+      {
+        "year": "1822",
+        "event": "Pedro declares independence on 7 September and is crowned Emperor of Brazil."
+      },
+      {
+        "year": "1889",
+        "event": "The army and republicans overthrow Emperor Pedro II and proclaim the republic on 15 November."
+      },
+      {
+        "year": "1985",
+        "event": "Military rule ends; civilian government returns, leading to the 1988 constitution."
+      }
+    ]
+  },
+  "capital_note": "Brasília is in the Federal District, a small territory carved out of Goiás state, about 1,000 km inland from Rio de Janeiro. It was built in four years and opened as the capital on 21 April 1960, so that the capital would sit in the centre of the country rather than on the crowded coast.",
+  "trivia": [
+    "The Amazon River carries more water than any other river in the world, and roughly 60% of the Amazon rainforest lies in Brazil.",
+    "Brazil borders every country in South America except Chile and Ecuador.",
+    "Brazil has won the men's football World Cup five times, more than any other country, in 1958, 1962, 1970, 1994 and 2002.",
+    "Brazil is the largest Portuguese-speaking country in the world, with about 200 million speakers – more than Portugal and all other Portuguese-speaking nations combined.",
+    "The Amazon rainforest is home to about one in ten of all the known species on Earth."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Brazil",
+    "https://en.wikipedia.org/wiki/Brazil",
+    "https://en.wikipedia.org/wiki/History_of_Brazil"
+  ]
+}

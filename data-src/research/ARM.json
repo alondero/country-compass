@@ -1,0 +1,100 @@
+{
+  "cca3": "ARM",
+  "flag_story": {
+    "summary": "Armenia's flag is a red, blue and orange tricolour. The design was chosen in 1918, when the country first became independent, was banned under Soviet rule, and was brought back in 1990 as the Soviet system collapsed.",
+    "timeline": [
+      {
+        "year": "1885",
+        "title": "A priest designs a flag for the diaspora",
+        "image": "idx:27",
+        "story": "Armenian students in Paris asked the priest Ghevont Alishan for a national flag to carry at the funeral of the writer Victor Hugo. He chose red, green and white: red and green came from the Armenian Church's Red and Green Sundays, and white was added as a third colour."
+      },
+      {
+        "year": "1918",
+        "title": "The first republic chooses red, blue and orange",
+        "image": "idx:3",
+        "story": "When Armenia declared independence from the collapsing Russian Empire in 1918, a parliament debated several designs. Its members chose a red, blue and orange tricolour; some wanted green instead of orange, but orange cloth was scarce and the matter was argued over again in 1919."
+      },
+      {
+        "year": "1922",
+        "title": "Soviet Armenia raises a red flag",
+        "image": "idx:19",
+        "story": "In 1920 the Red Army took over Armenia and it became a Soviet republic. Its first flag was plain red, with the republic's initials in Armenian letters and later a hammer and sickle, the symbols of the Soviet state and of communism."
+      },
+      {
+        "year": "1940–1952",
+        "title": "Initials, hammer and sickle",
+        "image": "idx:21",
+        "story": "The Armenian Soviet Socialist Republic changed its flag more than once. Under Stalin's constitution the flag carried the Armenian initials and a gold hammer and sickle beneath a red star, like the flags of the other Soviet republics."
+      },
+      {
+        "year": "1952–1990",
+        "title": "A blue stripe for the USSR",
+        "image": "idx:22",
+        "story": "In 1952 the Soviet republic replaced the initials with a wide blue stripe near the bottom of its flag, following a pattern used by several Soviet republics. The red star, hammer and sickle stayed in the upper corner."
+      },
+      {
+        "year": "1990",
+        "title": "The tricolour returns",
+        "image": "current",
+        "story": "On 24 August 1990, as the Soviet Union began to break apart, Armenia's parliament restored the 1918 red, blue and orange tricolour, replacing the Soviet flag. A 2006 law fixed the exact shades and meanings of the colours."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours were given a set of meanings in a 2006 law, though people also read them their own way:",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "The Armenian highland and the people's long struggle to survive, to keep their Christian faith and to win independence and freedom."
+        },
+        {
+          "part": "Blue",
+          "meaning": "The will of the Armenian people to live under peaceful skies."
+        },
+        {
+          "part": "Orange",
+          "meaning": "The creative talent and hard work of the Armenian people. It is often called apricot colour."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Armenia lies in the South Caucasus, and Armenians trace their state to the kingdom of Urartu in the 800s BC. In 301 AD it became the first country to make Christianity its state religion. Medieval Armenian kingdoms rose and fell, and from the 1500s the land was divided between the Ottoman and Persian empires. In 1915, during the First World War, hundreds of thousands of Armenians were killed or deported by the Ottoman authorities, an event now widely called the Armenian genocide. A short-lived republic was declared in 1918 and taken over by Soviet Russia in 1920. Armenia was a Soviet republic until 1991, when it became independent again.",
+    "moments": [
+      {
+        "year": "800s BC",
+        "event": "The kingdom of Urartu rises around Lake Van, planting the roots of Armenian statehood."
+      },
+      {
+        "year": "301",
+        "event": "King Tiridates III makes Christianity the state religion, the first country in the world to do so."
+      },
+      {
+        "year": "885",
+        "event": "The Bagratid family wins Armenian independence from the Arabs and founds a kingdom whose capital is Ani."
+      },
+      {
+        "year": "1918–1920",
+        "event": "An independent republic is declared after the First World War; in 1920 the Red Army takes it over and it becomes a Soviet republic."
+      },
+      {
+        "year": "1991",
+        "event": "Armenia declares independence as the Soviet Union breaks up, and joins the United Nations the next year."
+      }
+    ]
+  },
+  "capital_note": "Yerevan, the capital, stands on a high plain in the Hrazdan river valley, about 1,000 metres above sea level. Mount Ararat rises across the Turkish border to the south-west and is visible from much of the city.",
+  "trivia": [
+    "Chess is a compulsory subject in Armenian primary schools, and Armenia has won the European chess team championship more than once.",
+    "The Armenian alphabet was invented in 405 by the monk Mesrop Mashtots, and it is still the script used in Armenia today.",
+    "Yerevan was founded in 782 BC as the fortress of Erebuni, which makes it 29 years older than Rome.",
+    "The apricot's scientific name is Prunus armeniaca, meaning 'Armenian plum', and apricots are a national symbol of Armenia.",
+    "Lake Sevan, at about 1,900 metres above sea level, is one of the largest high-altitude freshwater lakes in the world.",
+    "Armenia is one of the world's smallest countries with its own national language, church and alphabet, and it has no coastline."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Armenia",
+    "https://en.wikipedia.org/wiki/Armenia",
+    "https://en.wikipedia.org/wiki/History_of_Armenia"
+  ]
+}

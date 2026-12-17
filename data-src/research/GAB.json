@@ -1,0 +1,85 @@
+{
+  "cca3": "GAB",
+  "flag_story": {
+    "summary": "Gabon's flag is a horizontal tricolour of green, yellow and blue. It was adopted in 1959 with the French tricolour in the corner, a link with France that was removed a week before independence in 1960, when the yellow band was widened to match the others.",
+    "timeline": [
+      {
+        "year": "1839–1959",
+        "title": "Under the flag of France",
+        "image": "idx:30",
+        "story": "France signed a treaty with a local ruler in 1839 and later made Gabon a colony inside French Equatorial Africa. As in other French colonies, the authorities did not allow a separate colonial flag, so the French tricolour flew over Libreville."
+      },
+      {
+        "year": "1959",
+        "title": "A green, yellow and blue flag with a French corner",
+        "image": "idx:3",
+        "story": "After a 1958 referendum gave Gabon self-government within the French Community, a new flag was adopted in 1959. Its yellow band was deliberately narrower than the other two, and the French tricolour sat in the corner as a sign of the link with France."
+      },
+      {
+        "year": "1960",
+        "title": "The French corner is removed",
+        "image": "current",
+        "story": "On 9 August 1960, just over a week before independence on 17 August, the flag was changed: the French tricolour was taken out of the corner and the yellow band was widened to equal width. That is the flag Gabon uses today."
+      }
+    ],
+    "meaning": {
+      "intro": "The three bands stand for the country's landscape, from the rainforest to the ocean, with the yellow line of the Equator between them.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "The top band, standing for Gabon's vast forests and their timber, on which many people have relied for work."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "The middle band, standing for the Equator, which crosses Gabon, and for the sun."
+        },
+        {
+          "part": "Blue",
+          "meaning": "The bottom band, representing the Atlantic Ocean along Gabon's long coast."
+        },
+        {
+          "part": "Proportions",
+          "meaning": "The flag's ratio is 3:4, an unusual shape shared by only a few other countries, including Papua New Guinea and San Marino."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Portuguese traders reached the Gabon coast in the 1470s, and the area was later home to the Orungu kingdom and to Mpongwe and Fang peoples. In 1839 a local ruler signed a treaty with France, and in 1849 the French founded Libreville as a settlement for freed slaves. France's claim was confirmed at the Berlin Conference of 1884–85, and Gabon became part of French Equatorial Africa in 1910. It became self-governing in 1958 and independent on 17 August 1960, with Léon M'ba as president. Offshore oil found in the 1970s brought new wealth. Omar Bongo ruled from 1967 until 2009, and in 2023, after a disputed election, the army seized power and set up a transitional government.",
+    "moments": [
+      {
+        "year": "1839",
+        "event": "A local coastal ruler signs a treaty handing sovereignty to France, the start of French control."
+      },
+      {
+        "year": "1849",
+        "event": "The French found Libreville as a settlement for freed slaves, giving the later capital its name."
+      },
+      {
+        "year": "1910",
+        "event": "Gabon becomes one of the four territories of French Equatorial Africa."
+      },
+      {
+        "year": "1960",
+        "event": "Gabon becomes independent on 17 August, with Léon M'ba as its first president."
+      },
+      {
+        "year": "2023",
+        "event": "After a disputed presidential election, army officers seize power and install a transitional government."
+      }
+    ]
+  },
+  "capital_note": "Libreville sits on the northern shore of the Gabon Estuary, a wide river mouth on the Atlantic coast. It was founded in 1849 as a settlement for liberated slaves, and its name means 'free town' in French.",
+  "trivia": [
+    "Gabon is covered by rainforest over almost 90% of its land, the highest share of any African country.",
+    "At Loango National Park, hippos can be seen walking on Atlantic beaches and surfing in the waves, while humpback whales pass offshore.",
+    "The doctor Albert Schweitzer set up his hospital at Lambaréné in 1913 and worked there for decades, receiving the Nobel Peace Prize in 1952.",
+    "Gabon is one of the world's leading producers of manganese, a metal used to make steel stronger.",
+    "The equator crosses Gabon, which is why the yellow band of its flag is said to stand for the Equator."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Gabon",
+    "https://en.wikipedia.org/wiki/Gabon",
+    "https://en.wikipedia.org/wiki/History_of_Gabon"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "cca3": "BTN",
+  "flag_story": {
+    "summary": "Bhutan's flag shows a white dragon on a field divided diagonally into yellow and orange. The dragon is the Druk ('thunder dragon') of Bhutanese legend. The design was first made in 1949 and took its present form in 1969.",
+    "timeline": [
+      {
+        "year": "1949",
+        "title": "A square flag for a treaty",
+        "image": "idx:2",
+        "story": "Bhutan's first national flag was made in 1947 for King Jigme Wangchuck and shown in 1949 when Bhutan signed its treaty with India. It was a square, divided diagonally into yellow and red, with a green dragon in the middle."
+      },
+      {
+        "year": "1956",
+        "title": "The dragon turns white",
+        "image": "idx:9",
+        "story": "A second version was made for the visit of the third king, Jigme Dorji Wangchuck, to eastern Bhutan in 1956. The dragon changed from green to white, the colour associated with purity in Bhutanese art."
+      },
+      {
+        "year": "1969",
+        "title": "The flag used today",
+        "image": "current",
+        "story": "In the late 1960s the king's secretary, Dasho Shingkhar Lam, redesigned the flag. He made it the same size as India's flag because he thought that one flew better, changed the red field to orange, kept the white dragon, and the design has not changed since 1969. The National Assembly set out its rules in 1972."
+      }
+    ],
+    "meaning": {
+      "intro": "Every part of the flag points to a part of Bhutanese life, as formally set out by the National Assembly:",
+      "elements": [
+        {
+          "part": "Yellow",
+          "meaning": "Civil tradition and royal authority, the colour of the Dragon King's scarf and one half of the country's traditions."
+        },
+        {
+          "part": "Orange",
+          "meaning": "The Buddhist spiritual tradition, especially the Drukpa Kagyu and Nyingma schools of Tibetan Buddhism."
+        },
+        {
+          "part": "The white dragon",
+          "meaning": "Druk, the thunder dragon, which gives Bhutan its name 'Druk Yul'. Its white colour stands for the purity of thoughts and deeds that unite Bhutan's many peoples."
+        },
+        {
+          "part": "The jewels",
+          "meaning": "The dragon holds a precious jewel (norbu) in each claw, standing for the country's wealth and for the protection of its people."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Bhutan was united in the 1600s by Zhabdrung Ngawang Namgyal, a lama of the Drukpa school of Buddhism, who built a chain of fortress-monasteries called dzongs and gave the country the name Druk, 'thunder dragon'. In 1907 a council of monks and officials made Ugyen Wangchuck the first hereditary king, the Druk Gyalpo. Treaties with Britain in 1910 and with India in 1949 guaranteed Bhutan's independence, and the country joined the United Nations in 1971. The kings later gave up absolute power: in 2008 Bhutan held its first parliamentary elections and became a constitutional monarchy. Since then the government has made 'Gross National Happiness' its main measure of progress.",
+    "moments": [
+      {
+        "year": "1616",
+        "event": "Zhabdrung Ngawang Namgyal arrives from Tibet and begins uniting the valleys of Bhutan under one rule."
+      },
+      {
+        "year": "1865",
+        "event": "After a war with Britain, Bhutan signs the Treaty of Sinchula and gives up parts of its southern borderlands."
+      },
+      {
+        "year": "1907",
+        "event": "Ugyen Wangchuck is chosen as Bhutan's first hereditary king, founding the Wangchuck dynasty."
+      },
+      {
+        "year": "1971",
+        "event": "Bhutan joins the United Nations, ending centuries of isolation from most of the world."
+      },
+      {
+        "year": "2008",
+        "event": "The country votes in its first parliamentary elections and becomes a constitutional monarchy with the king as head of state."
+      }
+    ]
+  },
+  "capital_note": "Thimphu lies in a steep valley of the Wang Chhu river in western Bhutan, about 2,300 metres above sea level. It became the permanent capital in 1961 and has grown quickly since, though it is still one of Asia's smallest capitals.",
+  "trivia": [
+    "Bhutan measures its progress by Gross National Happiness, an idea introduced by King Jigme Singye Wangchuck in the 1970s, instead of looking only at money.",
+    "Bhutan is carbon negative: its forests, which cover about 70 per cent of the country, absorb more carbon dioxide than the country produces.",
+    "The national sport is archery, and competitions are held on a long field with targets at each end; players celebrate by dancing and singing.",
+    "Gangkhar Puensum, at 7,570 metres, is the highest mountain in Bhutan and the highest unclimbed mountain in the world, as climbing peaks over 6,000 metres is not allowed.",
+    "Thimphu is one of very few capital cities without traffic lights; an experiment with them in the 1990s was dropped and traffic is directed by hand.",
+    "In 2004 Bhutan became the first country in the world to ban the sale of tobacco."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Bhutan",
+    "https://en.wikipedia.org/wiki/Bhutan",
+    "https://en.wikipedia.org/wiki/History_of_Bhutan"
+  ]
+}

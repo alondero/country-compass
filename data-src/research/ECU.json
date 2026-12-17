@@ -1,0 +1,115 @@
+{
+  "cca3": "ECU",
+  "flag_story": {
+    "summary": "Ecuador's flag is a yellow, blue and red tricolour with a wide yellow band and the national coat of arms in the centre. The colours are the same as those of Colombia and Venezuela because all three were once part of Gran Colombia.",
+    "timeline": [
+      {
+        "year": "1809–1812",
+        "title": "A red flag for the Quito junta",
+        "image": "idx:13",
+        "story": "On 10 August 1809 Quito's leaders set up a junta in the name of the captive Spanish king, then moved toward independence. Their flag was red with a white cross. Spanish troops defeated the movement in 1812, and the red banner was banned."
+      },
+      {
+        "year": "1820–1822",
+        "title": "Guayaquil's blue and white flag",
+        "image": "idx:4",
+        "story": "Guayaquil declared independence from Spain on 9 October 1820 and raised a flag of light blue and white stripes with three white stars for Guayaquil, Portoviejo and Machala. It became the symbol of the coastal independence movement."
+      },
+      {
+        "year": "1822–1830",
+        "title": "Part of Gran Colombia",
+        "image": "idx:11",
+        "story": "After Simón Bolívar's victory at Pichincha in 1822, Ecuador joined Gran Colombia, and the yellow, blue and red flag of that republic replaced the blue and white one across the territory."
+      },
+      {
+        "year": "1830",
+        "title": "A republic with its own tricolour",
+        "image": "idx:6",
+        "story": "When Gran Colombia broke up in 1830, the new state of Ecuador kept the Gran Colombian tricolour as its own flag. A coat of arms was placed in the middle, showing a mountain, a river, a sun and a condor."
+      },
+      {
+        "year": "1845–1860",
+        "title": "The blue and white revolution",
+        "image": "idx:9",
+        "story": "The March Revolution of 1845 overthrew General Juan José Flores and replaced his flag with a vertical blue and white banner carrying white stars for each province. The change marked a break with the general who had ruled since independence."
+      },
+      {
+        "year": "1860",
+        "title": "The tricolour returns",
+        "image": "idx:20",
+        "story": "Gabriel García Moreno took power after the Battle of Guayaquil in September 1860 and brought back the yellow, blue and red flag on 26 September, a date still kept as Flag Day. Ecuador has used the tricolour ever since."
+      },
+      {
+        "year": "1900",
+        "title": "The coat of arms joins the flag",
+        "image": "idx:10",
+        "story": "In 1900 the coat of arms was redrawn in its present form – with the steamship Guayas, Mount Chimborazo and a condor – and placed in the centre of the national flag. The plain tricolour without arms was kept for the merchant marine."
+      },
+      {
+        "year": "2009",
+        "title": "The flag today",
+        "image": "current",
+        "story": "In November 2009 the colours, proportions and coat of arms were standardised by law, settling the flag Ecuador uses today: a yellow, blue and red tricolour with the arms in the centre for official use."
+      }
+    ],
+    "meaning": {
+      "intro": "Ecuador's colours are shared with Colombia and Venezuela, and its coat of arms is packed with national symbols.",
+      "elements": [
+        {
+          "part": "Yellow",
+          "meaning": "The widest band, filling half the flag. It stands for the crops and fertile soil of Ecuador's coastal farms and the gold of its past."
+        },
+        {
+          "part": "Blue",
+          "meaning": "Stands for the Pacific Ocean and the clear skies of the Andes."
+        },
+        {
+          "part": "Red",
+          "meaning": "Represents the blood that was shed by those who died fighting for independence and freedom."
+        },
+        {
+          "part": "Coat of arms",
+          "meaning": "An oval shield showing Mount Chimborazo, the Guayas River and a steamship named Guayas, the first seagoing steamship built in South America. A condor spreads its wings above it, and flags and a Roman bundle of rods (fasces) surround it."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Ecuador's central valleys were home to the Quitu and Caras peoples before the Inca Empire conquered the region in the 1400s. Spain took over in the 1530s, and Quito became an important colonial city. The first uprising for independence came in 1809, but it was crushed; the port of Guayaquil broke away in 1820 and helped free the rest. Ecuador joined Simón Bolívar's Gran Colombia in 1822 and only became a separate republic in 1830, when that union broke apart. Conservative and liberal leaders fought over the country's direction for much of the 1800s, and a liberal revolution in 1895 brought secular government. Oil, found in the Amazon in the 1960s, became a main export.",
+    "moments": [
+      {
+        "year": "1534",
+        "event": "Spanish forces take Quito after the fall of the Inca Empire in the Andes."
+      },
+      {
+        "year": "1822",
+        "event": "At the Battle of Pichincha, independence forces free Quito and Ecuador joins Gran Colombia."
+      },
+      {
+        "year": "1830",
+        "event": "Ecuador becomes an independent republic as Gran Colombia dissolves."
+      },
+      {
+        "year": "1895",
+        "event": "A liberal revolution ends the Catholic Church's control over schools and government records."
+      },
+      {
+        "year": "2008",
+        "event": "A new constitution is approved, the first in the world to grant rights to nature."
+      }
+    ]
+  },
+  "capital_note": "Quito lies in a narrow valley in the Andes at about 2,850 m above sea level, on the eastern slope of the Pichincha volcano, close to the Equator. It was founded by the Incas and rebuilt by the Spanish in 1534.",
+  "trivia": [
+    "Ecuador is named after the Equator, which runs across the country about 20 km north of Quito.",
+    "The Galápagos Islands, about 1,000 km west of the mainland, belong to Ecuador; their wildlife helped Charles Darwin shape his theory of evolution.",
+    "Chimborazo in Ecuador is the farthest point on Earth from the Earth's centre, because of the bulge at the Equator, even though Aconcagua is higher.",
+    "Ecuador was the first country in the world to write the rights of nature into its constitution, in 2008.",
+    "Ecuador is the world's largest banana exporter, though India grows more bananas, and its biggest export is oil."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Ecuador",
+    "https://en.wikipedia.org/wiki/Ecuador",
+    "https://en.wikipedia.org/wiki/History_of_Ecuador"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "cca3": "TCD",
+  "flag_story": {
+    "summary": "Chad's flag is a vertical tricolour of indigo, yellow and red, adopted on 6 November 1959 a few months before independence. It combines the shape of the French tricolour with pan-African colours, and it is so close to the flag of Romania that the two are often confused.",
+    "timeline": [
+      {
+        "year": "1339",
+        "title": "The banner of the Kanem Empire",
+        "image": "idx:5",
+        "story": "The Kanem Empire, centred on Lake Chad, was one of the oldest states in the region. A 1339 map by the cartographer Angelino Dulcert shows its emblem as a green palm tree on a white banner, giving a rare glimpse of an early flag from this part of Africa."
+      },
+      {
+        "year": "1900–1960",
+        "title": "The French flag in Chad",
+        "image": "idx:2",
+        "story": "French troops reached the area in the 1890s and defeated the armies of the kingdoms around Lake Chad. Chad was made a French territory in 1900 and a colony in 1920, inside French Equatorial Africa, and the French tricolour flew over it until independence."
+      },
+      {
+        "year": "1940–1942",
+        "title": "Chad joins Free France",
+        "image": "idx:7",
+        "story": "In August 1940, after France had fallen to Germany, Chad was the first French colony to declare its support for General de Gaulle's Free France. Its administration used a blue flag with the Cross of Lorraine and the words 'Honneur, Patrie' until 1942."
+      },
+      {
+        "year": "1959",
+        "title": "The flag today",
+        "image": "current",
+        "story": "Chad became self-governing in 1958, and a legislative commission proposed a green, yellow and red flag in June 1959. That was changed to indigo, yellow and red in November 1959 to avoid confusion with Mali's flag, and the design was kept at independence on 11 August 1960."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag takes the layout of France's tricolour but uses colours linked to Africa. Each colour has been given a meaning tied to Chad's landscape and history.",
+      "elements": [
+        {
+          "part": "Indigo blue",
+          "meaning": "The stripe next to the flagpole. It stands for Lake Chad, which gives the country its name, and for the African heritage of its people."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "The middle stripe, standing for the sands of the Sahara desert, which covers much of the north."
+        },
+        {
+          "part": "Red",
+          "meaning": "The stripe on the outer edge, standing for the blood shed in the struggle for independence from France."
+        },
+        {
+          "part": "Vertical stripes",
+          "meaning": "The three bands follow the layout of the French flag, a reminder of the colonial tie that was ended in 1960."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Kanem Empire arose north-east of Lake Chad in the first millennium and merged with Bornu, while the Sao and later the Bagirmi and Ouaddai kingdoms held other parts of the region. In the 1890s French troops pushed in from the south, and in 1900 Chad became a French territory, later a colony inside French Equatorial Africa. In 1940 it was the first French colony to join Free France. Chad became independent on 11 August 1960 under François Tombalbaye. A civil war from 1965, repeated coups and wars with Libya marked the following decades. Idriss Déby ruled from 1990 until 2021, when he died fighting rebels; his son Mahamat took over and elections were held in 2024.",
+    "moments": [
+      {
+        "year": "1900",
+        "event": "French troops win the Battle of Kousséri, and Chad becomes part of French Africa."
+      },
+      {
+        "year": "1940",
+        "event": "Chad declares for Free France, becoming the first French colony to join General de Gaulle."
+      },
+      {
+        "year": "1960",
+        "event": "Chad becomes independent on 11 August, with François Tombalbaye as president."
+      },
+      {
+        "year": "1994",
+        "event": "After years of conflict, the International Court of Justice rules that the Aouzou Strip belongs to Chad, and Libya withdraws."
+      },
+      {
+        "year": "2021",
+        "event": "President Idriss Déby dies in battle against rebels; his son Mahamat becomes leader of a transitional government."
+      }
+    ]
+  },
+  "capital_note": "N'Djamena sits on the Chari River just above where it meets the Logone, on the border with Cameroon. It was founded in 1900 as Fort-Lamy, a French military post, and renamed N'Djamena in 1973; the name means 'place of rest' in Arabic.",
+  "trivia": [
+    "Chad's flag is almost the same as Romania's, and the two are often confused. Chad chose its design in 1959, and its blue is a darker indigo than Romania's.",
+    "Lake Chad has shrunk dramatically since the 1960s, from roughly 25,000 square km to a small fraction of that, as water was used for farming and the climate grew drier.",
+    "Emi Koussi, a volcano in the Tibesti Mountains in the north, rises to about 3,445 metres. It is the highest point in the Sahara.",
+    "More than 120 languages are spoken in Chad, though French and Arabic are the official languages.",
+    "The Ennedi Plateau in the north-east is covered in natural rock arches and towers, and together with the Lakes of Ounianga it is a UNESCO World Heritage Site.",
+    "Chad has one of Africa's last large herds of desert-adapted elephants, protected in Zakouma National Park in the south-east."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Chad",
+    "https://en.wikipedia.org/wiki/Chad",
+    "https://en.wikipedia.org/wiki/History_of_Chad"
+  ]
+}

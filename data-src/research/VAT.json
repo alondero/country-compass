@@ -1,0 +1,99 @@
+{
+  "cca3": "VAT",
+  "flag_story": {
+    "summary": "Vatican City's flag is yellow and white, with the papal tiara and the crossed keys of Saint Peter on the white half. It is square, like Switzerland's, and was adopted in 1929 when the Vatican became an independent state. Its colours come from an older flag of the Papal States.",
+    "timeline": [
+      {
+        "year": "Before 1808",
+        "title": "Yellow and red of the Papal States",
+        "image": "idx:8",
+        "story": "For centuries the Papal States, the territory ruled by the Pope in central Italy, used a yellow-and-red flag. The colours came from the papal coat of arms and from the traditional colours of the city of Rome."
+      },
+      {
+        "year": "1808",
+        "title": "Red turns to white",
+        "image": "idx:6",
+        "story": "In 1808 Pope Pius VII ordered the papal troops to replace red with white, so that they could be told apart from the soldiers of Napoleon, who had occupied Rome. The papal flag became a white field with the tiara and keys in the middle."
+      },
+      {
+        "year": "1825",
+        "title": "Yellow and white",
+        "image": "idx:7",
+        "story": "On 17 September 1825 the Papal States chose a yellow-and-white bicolour, the colours of the gold and silver of Saint Peter's keys. This is the direct ancestor of the modern Vatican flag, and it was used until Italian troops took Rome in 1870."
+      },
+      {
+        "year": "1929",
+        "title": "A flag for a new state",
+        "image": "idx:1",
+        "story": "The Lateran Treaty, signed by Pope Pius XI and Italy on 11 February 1929, created Vatican City as an independent state and ended a dispute of nearly 60 years. The government chose the old yellow-and-white papal flag as the state flag, adding the tiara and keys on the white half."
+      },
+      {
+        "year": "2001",
+        "title": "A redrawn emblem",
+        "image": "idx:2",
+        "story": "A new Fundamental Law in 2000, in force from 2001, redefined the state's constitution and redrew the tiara and keys. The square shape remained, though some Vatican offices used other proportions until the rules were clarified."
+      },
+      {
+        "year": "2023",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The Fundamental Law of Vatican City State of 2023 describes the flag again and attaches an official drawing. The colours and design have not changed: a square flag divided into yellow and white, with the tiara and the crossed keys of Saint Peter on the white side."
+      }
+    ],
+    "meaning": {
+      "intro": "Every part of the flag refers to the office of the Pope and to Saint Peter, the apostle traditionally seen as the first bishop of Rome.",
+      "elements": [
+        {
+          "part": "Yellow and white",
+          "meaning": "The colours of the gold and silver of Saint Peter's keys, which have been used by the Papal States since 1825."
+        },
+        {
+          "part": "Papal tiara",
+          "meaning": "The triple crown worn by popes for centuries, a symbol of the Pope's role as leader of the Catholic Church and ruler of the Vatican state."
+        },
+        {
+          "part": "Crossed keys",
+          "meaning": "The keys of Saint Peter, given to him in the Gospel of Matthew, stand for the authority to open and close the kingdom of heaven. They are crossed on a red cord."
+        },
+        {
+          "part": "Square shape",
+          "meaning": "Vatican City and Switzerland are the only two countries whose national flags are square rather than rectangular."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Vatican City exists as a state because of the papacy. In the Middle Ages the Popes ruled the Papal States, a large part of central Italy, and the territory was traditionally dated from the gift of lands by the Frankish king Pepin in 756. In 1870 Italian troops took Rome and the Papal States, and the Popes refused to accept the loss for nearly 60 years. On 11 February 1929 Pope Pius XI and Italy signed the Lateran Treaty, which created the independent state of Vatican City and settled the dispute. A new Fundamental Law came into force in 2001, and the present one in 2023; the Pope is its head of state.",
+    "moments": [
+      {
+        "year": "756",
+        "event": "The Frankish king Pepin gives lands in central Italy to the Pope, the traditional beginning of the Papal States."
+      },
+      {
+        "year": "1870",
+        "event": "Italian troops take Rome, ending the Papal States and leaving the Popes as 'prisoners in the Vatican'."
+      },
+      {
+        "year": "1929",
+        "event": "The Lateran Treaty between Pope Pius XI and Italy creates the state of Vatican City."
+      },
+      {
+        "year": "2023",
+        "event": "A new Fundamental Law of Vatican City State comes into force."
+      }
+    ]
+  },
+  "capital_note": "Vatican City is a walled enclave inside Rome, on the west bank of the Tiber. The state itself is the capital: at about 49 hectares it is the smallest country in the world, and it contains St Peter's Basilica, the Sistine Chapel and the Vatican Museums.",
+  "trivia": [
+    "Vatican City is the smallest country in the world, covering about 49 hectares — smaller than many parks.",
+    "It is one of only two countries with a square national flag; the other is Switzerland.",
+    "The Swiss Guard, the Pope's personal force, has been protecting the Vatican since 1506 and recruits only Swiss Catholic men.",
+    "St Peter's Basilica is the largest church in the world, with an interior 186 metres long and a dome 42 metres across.",
+    "Vatican City has the shortest railway network of any country: about 850 metres of track, mostly used for freight.",
+    "The whole of Vatican City has been a UNESCO World Heritage site since 1984."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Vatican_City",
+    "https://en.wikipedia.org/wiki/Vatican_City"
+  ]
+}

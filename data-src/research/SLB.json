@@ -1,0 +1,98 @@
+{
+  "cca3": "SLB",
+  "flag_story": {
+    "summary": "The Solomon Islands flag is split by a yellow diagonal stripe into a blue upper half and a green lower half, with five white stars in the corner. It was adopted in 1977, eight months before independence, after two earlier winning designs were rejected.",
+    "timeline": [
+      {
+        "year": "1906",
+        "title": "The protectorate ensign",
+        "image": "idx:42",
+        "story": "Britain declared a protectorate over the southern islands in 1893. The islands were given a Blue Ensign with a badge showing the protectorate's name under a royal crown; like other colonial flags it announced that these islands were governed from London."
+      },
+      {
+        "year": "1947",
+        "title": "A turtle for the whole group",
+        "image": "idx:43",
+        "story": "A new badge was introduced in 1947, with a sea turtle on a red disc. It was meant to represent the islands, but nine years later it was dropped because the turtle was a symbol linked to only one province."
+      },
+      {
+        "year": "1956",
+        "title": "A shield of four symbols",
+        "image": "idx:44",
+        "story": "The 1956 badge put four different creatures on one shield: a lion, an eagle, a turtle and a frigate bird, with local weapons. Sharing the space between several islands was meant to give every part of the protectorate a symbol."
+      },
+      {
+        "year": "1966",
+        "title": "A new coat of arms",
+        "image": "idx:45",
+        "story": "The badge was updated again in 1966 when a new coat of arms was granted, with two flying fish supporting a shield and a frigate bird above it. By then Britain was already preparing the islands for self-government."
+      },
+      {
+        "year": "1977",
+        "title": "Blue, green and a yellow sun-road",
+        "image": "current",
+        "story": "A contest in 1975 produced two winning designs that were both scrapped: one used a frigate bird linked to a single province, and another showed chains that reminded people of blackbirding, the forced labour trade. The final design, by a New Zealander teaching art in Honiara, was adopted on 18 November 1977."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours describe the islands' setting between ocean and land, and the stars stand for the provinces rather than for the Southern Cross.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "The Pacific Ocean and the rain, rivers and water that the islands depend on."
+        },
+        {
+          "part": "Green",
+          "meaning": "The land, with its trees and crops."
+        },
+        {
+          "part": "Yellow stripe",
+          "meaning": "The sun and its rays, separating sea from land."
+        },
+        {
+          "part": "Five stars",
+          "meaning": "The five provinces of the country at independence. New provinces have been created since, but the five stars were kept."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Solomon Islands are a chain of nearly a thousand islands in the south-west Pacific, east of Papua New Guinea. People have lived there for thousands of years, and the Spanish explorer Álvaro de Mendaña named the islands in 1568 after King Solomon. In 1886 Germany and Britain divided the group, and in 1893 Britain made the southern islands a protectorate. During the Second World War the islands were the scene of fierce fighting, including the Battle of Guadalcanal in 1942–43. An independence movement grew after the war, and on 7 July 1978 the Solomon Islands became independent.",
+    "moments": [
+      {
+        "year": "1568",
+        "event": "Spanish explorer Álvaro de Mendaña reaches the islands and names them after King Solomon."
+      },
+      {
+        "year": "1886",
+        "event": "Germany and Britain agree to divide the Solomon Islands between them."
+      },
+      {
+        "year": "1893",
+        "event": "Britain declares a protectorate over the southern islands."
+      },
+      {
+        "year": "1942–43",
+        "event": "The Battle of Guadalcanal is fought as part of the Pacific war."
+      },
+      {
+        "year": "1978",
+        "event": "The Solomon Islands become independent on 7 July, the last British protectorate to do so in the Pacific."
+      }
+    ]
+  },
+  "capital_note": "Honiara lies on the northern coast of Guadalcanal, the largest island of the country. It grew up around a wartime airfield and a supply base after the Second World War, and became the capital in 1952.",
+  "trivia": [
+    "The country is made up of 992 islands, spread over about 1,500 km of ocean.",
+    "The five stars on the flag stand for the five provinces of 1978. There are nine provinces today, but the flag still shows five stars.",
+    "Guadalcanal was the site of one of the first major land battles between Japan and the United States in 1942–43.",
+    "The islands were named after the biblical King Solomon by a Spanish explorer who hoped to find gold there.",
+    "Local languages number around 70, and English is the official language, used in government and schools.",
+    "Solomon Islands' highest point is Mount Popomanaseu on Guadalcanal, about 2,335 metres above sea level."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Solomon_Islands",
+    "https://en.wikipedia.org/wiki/Solomon_Islands",
+    "https://en.wikipedia.org/wiki/Honiara"
+  ]
+}

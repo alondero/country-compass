@@ -1,0 +1,95 @@
+{
+  "cca3": "LKA",
+  "flag_story": {
+    "summary": "Sri Lanka's flag has a golden lion holding a sword on a maroon field, with a green and an orange stripe beside it. The lion belongs to the island's ancient kings; the stripes were added in the early 1950s to include the Tamil and Muslim minorities.",
+    "timeline": [
+      {
+        "year": "162 BC",
+        "title": "The lion banner of the old kings",
+        "image": "idx:5",
+        "story": "A wall painting at the Dambulla cave temple shows King Dutugemunu going to battle under a banner with a lion holding a sword. The lion was already the sign of the Sinhalese kings, and the design is the ancestor of the flag used today."
+      },
+      {
+        "year": "1948",
+        "title": "Independence brings back the lion",
+        "image": "idx:3",
+        "story": "When Ceylon became independent on 4 February 1948, the country adopted the royal lion flag of the Kingdom of Kandy as its national flag. The original banner of the last Kandyan king had been taken to England in 1815 and rediscovered there by Sri Lankan historians."
+      },
+      {
+        "year": "1951",
+        "title": "Stripes for the minorities",
+        "image": "idx:4",
+        "story": "Many Tamil and Muslim citizens said the lion flag spoke only for the Sinhalese majority. In the early 1950s two vertical stripes were added at the pole: orange for the Tamils and green for the Muslims."
+      },
+      {
+        "year": "1972",
+        "title": "The flag used today",
+        "image": "current",
+        "story": "In 1972 Ceylon became a republic and changed its name to Sri Lanka. The flag was redesigned at the same time: the four spearheads at the corners of the lion's panel were replaced by four leaves of the sacred bo tree, and the golden border gave the whole design its frame."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is meant to show the country's different peoples inside one frame:",
+      "elements": [
+        {
+          "part": "Golden lion",
+          "meaning": "The Sinhalese people, and the courage of the ancient kings of the island. The lion carries a kastane, a short Sri Lankan sword."
+        },
+        {
+          "part": "Maroon field",
+          "meaning": "The background colour of the royal standard of the Kingdom of Kandy."
+        },
+        {
+          "part": "Orange stripe",
+          "meaning": "The Tamil-speaking peoples of the island, both Sri Lankan Tamils and those of Indian Tamil descent."
+        },
+        {
+          "part": "Green stripe",
+          "meaning": "The Sri Lankan Moors, the island's Muslim community."
+        },
+        {
+          "part": "Four bo leaves",
+          "meaning": "Buddhist ideals: loving kindness, compassion, joy in others' happiness and peace of mind. The yellow border around the whole flag stands for all the other communities."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Sri Lanka has been settled for more than 2,500 years, and the Sinhalese trace their kings to Prince Vijaya, said to have landed in the 500s BC. Buddhism arrived in the 200s BC and shaped the island's great cities of Anuradhapura and Polonnaruwa. Tamil kingdoms ruled the north, and for a time the whole island was joined under the Kingdom of Kandy. The Portuguese arrived in 1505, the Dutch in 1658 and the British took control by 1815. Ceylon, as the British called it, became independent on 4 February 1948 and a republic named Sri Lanka in 1972. A long civil war with Tamil separatists ended in 2009, and a severe economic crisis struck the island in 2022.",
+    "moments": [
+      {
+        "year": "247 BC",
+        "event": "The monk Mahinda brings Buddhism to Sri Lanka; the king and people adopt it, and a branch of the sacred bo tree is planted."
+      },
+      {
+        "year": "1815",
+        "event": "The Kandyan Convention makes the British rulers of the whole island and ends the last kingdom of Kandy."
+      },
+      {
+        "year": "1948",
+        "event": "Ceylon becomes independent on 4 February, with the lion flag as the national flag."
+      },
+      {
+        "year": "1972",
+        "event": "The country adopts a new constitution, becomes a republic and changes its name to Sri Lanka."
+      },
+      {
+        "year": "2009",
+        "event": "The government defeats the Tamil Tiger army, ending a civil war that began in 1983."
+      }
+    ]
+  },
+  "capital_note": "Colombo, the largest city and commercial capital, spreads along the west coast facing the Indian Ocean and has been a port since ancient times. The official legislative capital is Sri Jayawardenepura Kotte, a suburb just east of Colombo.",
+  "trivia": [
+    "Ceylon tea, one of the world's most famous teas, has been grown on the island's hill country since the 1870s, and Sri Lanka is one of the largest tea exporters.",
+    "The island produces almost all of the world's true cinnamon, the delicate kind known as Ceylon cinnamon.",
+    "Sri Lanka has the oldest tree known to have been planted by a person: a bo tree planted in 288 BC, still growing at Anuradhapura.",
+    "Sigiriya is a rock fortress 200 metres high with a palace on top and frescoes on its side, built by King Kashyapa in the 400s AD — a World Heritage Site.",
+    "Until 1972 the country was called Ceylon, a name the British took from the Portuguese word for the island."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Sri_Lanka",
+    "https://en.wikipedia.org/wiki/Sri_Lanka",
+    "https://en.wikipedia.org/wiki/History_of_Sri_Lanka"
+  ]
+}

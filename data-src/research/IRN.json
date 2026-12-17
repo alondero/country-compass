@@ -1,0 +1,101 @@
+{
+  "cca3": "IRN",
+  "flag_story": {
+    "summary": "Iran's flag is a green, white and red tricolour. For centuries the colours carried a lion and sun emblem; after the 1979 Islamic Revolution that was replaced by a red emblem, and the words 'God is great' were added along the edges of the bands.",
+    "timeline": [
+      {
+        "year": "early 1800s",
+        "title": "The lion and the sun",
+        "image": "idx:9",
+        "story": "For centuries Persian shahs used the lion and sun, a symbol linked to kingship and to the zodiac sign of the sun. Under Fath Ali Shah the emblem, with a sword in the lion's paw, was sewn onto green banners like this one."
+      },
+      {
+        "year": "1907",
+        "title": "A tricolour for a parliament",
+        "image": "idx:12",
+        "story": "The Constitutional Revolution of 1905–1911 forced the shahs to accept a parliament. The new fundamental law of 1907 described the national flag as green, white and red with the lion and sun in the centre — the basis of every Iranian flag since."
+      },
+      {
+        "year": "1933",
+        "title": "The face on the sun disappears",
+        "image": "idx:10",
+        "story": "In 1933, under Reza Shah, the colours were made darker and the emblem was redrawn: the human face on the sun was removed, and the old Kiani crown was replaced by the new Pahlavi crown on naval flags."
+      },
+      {
+        "year": "1964",
+        "title": "A wider flag",
+        "image": "idx:11",
+        "story": "In 1964 the proportions were changed from 1:3 to 4:7, making the flag less long and easier to hang vertically, and the emblem on the navy's flag was made smaller to fit inside the white band."
+      },
+      {
+        "year": "1980",
+        "title": "The Islamic emblem",
+        "image": "current",
+        "story": "After the Islamic Revolution of 1979, the lion and sun — seen by the new government as a symbol of the old monarchy — was replaced. In July 1980 the flag took its present form, with a red emblem in the middle and the Takbir in white along the edges; it has not changed since."
+      }
+    ],
+    "meaning": {
+      "intro": "The green, white and red bands are old, but the emblem and the writing are modern:",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "A colour long associated with Islam and with the Prophet's family; it sits at the top of the flag."
+        },
+        {
+          "part": "White",
+          "meaning": "Peace and purity, and a clear background for the red emblem."
+        },
+        {
+          "part": "Red",
+          "meaning": "Courage and martyrdom, and the colour of the emblem in the centre."
+        },
+        {
+          "part": "The emblem",
+          "meaning": "Four crescents and a sword drawn in a mirror-symmetrical design, forming the word Allah ('God') in Arabic script."
+        },
+        {
+          "part": "The Takbir",
+          "meaning": "The words 'Allahu Akbar' ('God is great') written in white along the edges of the green and red bands, eleven times on each side, for twenty-two in total — a reminder of 22 Bahman, the day of the revolution, 11 February 1979."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Iran is the modern name of Persia, one of the world's oldest states. The Achaemenid empire founded by Cyrus the Great around 550 BC ruled from the Aegean to the Indus; it was followed by the Parthians and the Sassanids. Arab armies brought Islam in the 7th century. In 1501 the Safavid dynasty made Twelver Shi'a Islam the state religion, which still shapes Iranian identity. Weak Qajar kings lost territory to Russia and Britain in the 1800s, and a constitutional revolution in 1906 created a parliament. In 1925 Reza Shah Pahlavi took the throne; his son ruled until the Islamic Revolution of 1979, when a republic led by Ayatollah Khomeini replaced the monarchy.",
+    "moments": [
+      {
+        "year": "550 BC",
+        "event": "Cyrus the Great founds the Achaemenid empire, which becomes the largest the world has yet seen."
+      },
+      {
+        "year": "651",
+        "event": "The last Sassanid shah is defeated and Persia becomes part of the Arab caliphate; Islam spreads over the following centuries."
+      },
+      {
+        "year": "1501",
+        "event": "Shah Ismail I founds the Safavid dynasty and declares Twelver Shi'a Islam the state religion."
+      },
+      {
+        "year": "1906",
+        "event": "The Constitutional Revolution forces the shah to accept a parliament and a constitution."
+      },
+      {
+        "year": "1979",
+        "event": "After months of protests, the shah leaves and an Islamic republic is declared under Ayatollah Khomeini."
+      }
+    ]
+  },
+  "capital_note": "Tehran sits in northern Iran at the foot of the Alborz mountains, about 100 km south of the Caspian Sea and around 1,200 metres above sea level. It became the capital in 1796, when the Qajar king Agha Mohammad Khan moved his court there.",
+  "trivia": [
+    "Until 1935 the country was known in the West as Persia; Reza Shah asked other governments to use the name Iran, which Iranians had used all along.",
+    "Persian is written with the Arabic alphabet, but it is an Indo-European language and is related to English and Hindi, not to Arabic.",
+    "Iran produces about 90 per cent of the world's saffron, the expensive red spice made from crocus flowers.",
+    "Nowruz, the Persian new year, begins on the spring equinox in March and has been celebrated for more than 2,500 years.",
+    "Iran is one of the few countries where the weekend falls on Friday; Thursday is a half day."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Iran",
+    "https://en.wikipedia.org/wiki/Iran",
+    "https://en.wikipedia.org/wiki/History_of_Iran"
+  ]
+}

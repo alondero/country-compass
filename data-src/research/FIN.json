@@ -1,0 +1,103 @@
+{
+  "cca3": "FIN",
+  "flag_story": {
+    "summary": "Finland's flag is a blue cross on a white field, known as the siniristilippu, the 'blue cross flag'. The design grew out of the country's national awakening in the 1800s and was chosen in a competition after independence in 1917. Blue stands for the lakes and sky, white for the snow.",
+    "timeline": [
+      {
+        "year": "1853–1856",
+        "title": "A blue cross at sea",
+        "image": "idx:16",
+        "story": "During the Crimean War Finnish merchant ships flew a white flag with a blue cross, one of the earliest versions of the design. It was related to the Russian navy's white ensign, and it gave the country's sailors a flag of their own at a time when Finland was an autonomous part of the Russian Empire."
+      },
+      {
+        "year": "1861",
+        "title": "The yacht club's flag",
+        "image": "idx:10",
+        "story": "A Helsinki yacht club, Nyländska Jaktklubben, adopted a white flag with a blue cross and a badge in the corner. The poet Zachris Topelius had proposed something similar around 1860, and the design spread because the club's members came from the Swedish-speaking elite who led the national movement."
+      },
+      {
+        "year": "1917–1918",
+        "title": "A red flag for the new state",
+        "image": "idx:2",
+        "story": "Finland declared independence on 6 December 1917. For the first months the government used a red flag with the gold lion of Finland, but many Finns disliked the red, which was associated with socialism and with Russia, and a competition was held for a new design."
+      },
+      {
+        "year": "1918",
+        "title": "Blue and white wins",
+        "image": "idx:3",
+        "story": "Designers sent in dozens of ideas, some using the red and gold of the coat of arms and others blue and white. Akseli Gallen-Kallela's white cross on blue was rejected as too close to Sweden's and Greece's flags. The artists Eero Snellman and Bruno Tuukkanen finished the blue cross design, adopted on 25 May 1918."
+      },
+      {
+        "year": "1920",
+        "title": "Darker blue and a square shield",
+        "image": "idx:1",
+        "story": "In 1920 the blue was darkened to the shade still used and the coat of arms on the state flag was changed from a shield with a coronet to a rectangular shape. The plain blue cross was kept as the flag everyone could fly."
+      },
+      {
+        "year": "1978",
+        "title": "The flag in law today",
+        "image": "current",
+        "story": "Finland's present flag act dates from 1978, and the exact colours were fixed in 1995. The law describes the flag as 11:18, close to the golden ratio, and sets out separate versions for citizens, the state and the armed forces."
+      }
+    ],
+    "meaning": {
+      "intro": "The Finnish flag is called the siniristilippu, the 'blue cross flag'. Its colours are usually explained as a picture of the country itself.",
+      "elements": [
+        {
+          "part": "Blue cross",
+          "meaning": "The thousands of Finnish lakes and the blue sky. The cross is a Nordic cross, the same pattern used by Denmark and Sweden, which shows Finland's place among the Nordic countries."
+        },
+        {
+          "part": "White field",
+          "meaning": "The snow that covers the land in winter. Blue and white had been used in Finnish town and provincial flags long before independence."
+        },
+        {
+          "part": "The lion",
+          "meaning": "The state flag carries Finland's coat of arms in the middle of the cross: a gold lion on red, raising a sword. The plain flag is the one citizens fly."
+        },
+        {
+          "part": "The cross position",
+          "meaning": "The upright bar sits closer to the flagpole than to the outer edge, as in the other Nordic flags, leaving two square fields at the pole and two longer ones at the far end."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Finland was part of Sweden for about 600 years, from the 12th century until 1809, and Swedish is still one of its two official languages. In 1809 Sweden lost Finland to Russia, which made it an autonomous Grand Duchy with its own laws and parliament. A national awakening in the 1800s produced the Kalevala epic and a demand for independence, declared on 6 December 1917. A short civil war in 1918 ended with a republic. Finland fought the Soviet Union in the Winter War of 1939–40 and again in 1941–44, then paid heavy reparations and stayed neutral through the Cold War. It joined the European Union in 1995 and NATO in 2023.",
+    "moments": [
+      {
+        "year": "1809",
+        "event": "Sweden cedes Finland to Russia, which makes it an autonomous Grand Duchy."
+      },
+      {
+        "year": "1917",
+        "event": "Finland declares independence on 6 December, after the Russian Revolution."
+      },
+      {
+        "year": "1918",
+        "event": "A short civil war between Reds and Whites ends in victory for the Whites and a republic."
+      },
+      {
+        "year": "1939–1940",
+        "event": "The Winter War begins when the Soviet Union attacks; Finland loses territory but keeps its independence."
+      },
+      {
+        "year": "1995",
+        "event": "Finland joins the European Union, and in 2023 it joins NATO."
+      }
+    ]
+  },
+  "capital_note": "Helsinki sits on the southern coast on the Gulf of Finland, facing Tallinn across the water. It was founded by the Swedish king Gustav Vasa in 1550, and became the capital in 1812 when Russia moved the government there from Turku.",
+  "trivia": [
+    "Finland has 187,888 lakes larger than 500 square metres, more lakes per person than almost any other country.",
+    "There are about three million saunas in Finland for a population of 5.6 million, roughly one for every two people.",
+    "Nokia is a Finnish company, and the first call on a GSM mobile network was made in Finland in 1991.",
+    "In 2010 Finland became the first country to make fast broadband internet a legal right for every resident.",
+    "Finland has been ranked the happiest country in the world in the World Happiness Report every year since 2018."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Finland",
+    "https://en.wikipedia.org/wiki/Finland",
+    "https://en.wikipedia.org/wiki/History_of_Finland"
+  ]
+}

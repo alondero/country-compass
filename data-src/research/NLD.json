@@ -1,0 +1,95 @@
+{
+  "cca3": "NLD",
+  "flag_story": {
+    "summary": "The Netherlands' flag is a horizontal tricolour of red, white and blue. It began in the 1570s as the orange-white-blue Prince's Flag, used by the rebels against Spain, and red replaced orange within a few decades. This makes it the oldest tricolour still in continuous use.",
+    "timeline": [
+      {
+        "year": "1574–1600",
+        "title": "The Prince's flag",
+        "image": "idx:33",
+        "story": "In 1568 the provinces of the Low Countries revolted against King Philip II of Spain, led by William of Orange. His livery was orange, white and blue, and rebels wore those colours as armbands at the siege of Leiden in 1574. A naval flag in these colours is recorded in 1587, and it later became known as the Prinsenvlag."
+      },
+      {
+        "year": "1630–1664",
+        "title": "Red replaces orange",
+        "image": "idx:34",
+        "story": "From about 1630 the orange band was gradually replaced by red as the republic distanced itself from the House of Orange. In 1664 the States-General gave the flag the name Statenvlag, the States Flag. The red-white-blue tricolour became the naval flag of the Dutch Republic and the basis of later flags from Russia to South Africa."
+      },
+      {
+        "year": "1815",
+        "title": "A kingdom keeps the tricolour",
+        "image": "idx:35",
+        "story": "French troops occupied the Netherlands from 1795 to 1813 and the old republic disappeared. After Napoleon's defeat the Kingdom of the Netherlands was created in 1815, and it kept the red-white-blue flag, which now stood for the whole kingdom rather than for a republic."
+      },
+      {
+        "year": "1937",
+        "title": "The flag today",
+        "image": "current",
+        "story": "In the 1920s and 1930s the orange-white-blue Prince's Flag returned among Orangists and the Dutch Nazi party, and both flags were confusingly flown. A royal decree of 19 February 1937 settled the matter by naming red, white and blue as the national flag, and the colours were defined precisely in 1958."
+      }
+    ],
+    "meaning": {
+      "intro": "The Dutch flag has three plain bands. The orange that once took the place of red still appears in the royal family's colours and in Dutch crowds at sporting events.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "In heraldic tradition, bravery, strength and hardiness. Another explanation says the three colours stood for society: red for the people."
+        },
+        {
+          "part": "White",
+          "meaning": "Peace and honesty in heraldic tradition, or the church in the older explanation of the three bands."
+        },
+        {
+          "part": "Blue",
+          "meaning": "Vigilance, truth, loyalty and justice, or the nobility in the society explanation."
+        },
+        {
+          "part": "Three horizontal bands",
+          "meaning": "Equal bands in a 2:3 flag. The Dutch tricolour was one of the first and has been in continuous use for about 400 years, which makes it the oldest of all."
+        },
+        {
+          "part": "Orange",
+          "meaning": "Orange is not on the flag, but the Prinsenvlag with its orange band is still used by the royal family and by many Dutch sports fans."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "In the 15th century the wealthy provinces of the Low Countries came under the Dukes of Burgundy, and then under the Habsburgs. In 1568 they rose against King Philip II of Spain, and in 1579 seven northern provinces signed the Union of Utrecht. Two years later they declared themselves a republic, and in 1648 the Peace of Westphalia recognised their independence. The 1600s were the Dutch Golden Age of trade, science and painting. French rule from 1795 to 1813 was followed by a kingdom in 1815, which lost Belgium in 1830. The Netherlands was occupied by Germany from 1940 to 1945 and later became a founding member of the European Communities in 1957.",
+    "moments": [
+      {
+        "year": "1579",
+        "event": "Seven northern provinces sign the Union of Utrecht, forming the core of the Dutch Republic."
+      },
+      {
+        "year": "1648",
+        "event": "The Peace of Westphalia recognises the independence of the Dutch Republic."
+      },
+      {
+        "year": "1815",
+        "event": "The Kingdom of the Netherlands is created at the Congress of Vienna under King William I."
+      },
+      {
+        "year": "1940–1945",
+        "event": "Germany occupies the Netherlands during the Second World War."
+      },
+      {
+        "year": "1957",
+        "event": "The Netherlands signs the Treaty of Rome as a founding member of the European Economic Community."
+      }
+    ]
+  },
+  "capital_note": "Amsterdam sits in the west of the country beside the IJ, a waterway linked to the North Sea by the canal called the North Sea Canal. The constitution names it the capital, but the government, parliament and the king's offices are in The Hague.",
+  "trivia": [
+    "Amsterdam is built on millions of wooden poles driven into marshy ground; the Royal Palace rests on about 13,600 of them.",
+    "About a quarter of the Netherlands lies below sea level, and dams and pumps keep the land dry.",
+    "The Netherlands has more bicycles than people, about 23 million of them.",
+    "The Dutch East India Company, founded in 1602, is often called the first company to sell shares to the public.",
+    "There are still more than 1,000 working windmills in the Netherlands, and 19 of them at Kinderdijk are a UNESCO World Heritage site."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_the_Netherlands",
+    "https://en.wikipedia.org/wiki/Netherlands",
+    "https://en.wikipedia.org/wiki/History_of_the_Netherlands"
+  ]
+}

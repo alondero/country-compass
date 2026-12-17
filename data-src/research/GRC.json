@@ -1,0 +1,100 @@
+{
+  "cca3": "GRC",
+  "flag_story": {
+    "summary": "Greece's flag is blue and white: nine alternating stripes with a white cross on blue in the corner. It was adopted during the War of Independence in 1822, and the two versions — a cross for land and striped flag for ships — were only merged into one national flag in 1978.",
+    "timeline": [
+      {
+        "year": "1822",
+        "title": "A cross for the new state",
+        "image": "idx:5",
+        "story": "As Greeks fought for independence from the Ottoman Empire, the First National Assembly met at Epidaurus and on 13 January 1822 abolished the many local rebel flags in favour of one national design: a white cross on blue for land, and a striped version with the cross in the corner for ships."
+      },
+      {
+        "year": "1863",
+        "title": "A crown for King George I",
+        "image": "idx:28",
+        "story": "Greece became a kingdom in 1832, and King Otto had put his royal coat of arms in the middle of the cross. When the Danish prince George I became king in 1863, a decree replaced the arms with a golden crown, which marked the flag out as the state flag."
+      },
+      {
+        "year": "1924",
+        "title": "The crown is removed",
+        "image": "idx:5",
+        "story": "Greece was declared a republic on 25 March 1924, so the royal crown was taken off the flag. The plain white cross on blue, and the striped sea flag, continued without any royal emblem."
+      },
+      {
+        "year": "1935",
+        "title": "The crown comes back",
+        "image": "idx:28",
+        "story": "After a decade of unstable republics and coups, the monarchy was restored in 1935 and the crowned state flag returned. During the Second World War and the occupation of 1941–44 the flag became a symbol of resistance."
+      },
+      {
+        "year": "1969–1973",
+        "title": "The striped flag made official",
+        "image": "idx:7",
+        "story": "The military dictatorship that took power in 1967 changed the rules: in 1969 the striped sea flag was made the single national flag, and in 1970 its proportions became 7:12. When the monarchy was abolished in 1973 the crown was dropped for good."
+      },
+      {
+        "year": "1978",
+        "title": "One flag for the whole country",
+        "image": "current",
+        "story": "After democracy returned in 1974, the plain cross was briefly made the only flag. In 1978 the government reversed that decision, and the nine-striped flag with the cross in the corner has been the single national flag ever since, at a ratio of 2:3."
+      }
+    ],
+    "meaning": {
+      "intro": "Blue and white are explained in different ways, and the cross is the one symbol with an official meaning.",
+      "elements": [
+        {
+          "part": "White cross on blue",
+          "meaning": "The cross stands for the Greek Orthodox Christian faith, which was central to Greek identity under Ottoman rule. It sits in the corner on the striped flag."
+        },
+        {
+          "part": "Blue and white",
+          "meaning": "Widely said to be the colours of the Greek sky and sea. The shade of blue has changed over time, from pale blue to the darker blue used since the late 1960s."
+        },
+        {
+          "part": "Nine stripes",
+          "meaning": "There is no official meaning, but the favourite explanation counts the syllables of the revolutionary slogan 'Freedom or Death': five blue stripes for the syllables of 'Freedom', four white for 'or Death'."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Greece is the heir of the ancient Greek city-states and the Byzantine Empire. After the Ottoman Empire captured Constantinople in 1453, Greece was ruled by the Ottomans for almost 400 years. A war of independence began on 25 March 1821, and the Greeks won recognition by the London Protocol of 1830. The new state became a kingdom in 1832 with the Bavarian prince Otto as king. Greece became a republic in 1924, restored its monarchy in 1935 and fought Italy and Germany in 1940–41, followed by civil war. A military junta ruled from 1967 to 1974, when a referendum established the present republic. Greece joined the European Community in 1981.",
+    "moments": [
+      {
+        "year": "1821",
+        "event": "The Greek War of Independence begins with an uprising in the Peloponnese on 25 March."
+      },
+      {
+        "year": "1830",
+        "event": "The London Protocol recognises Greece as an independent state."
+      },
+      {
+        "year": "1924",
+        "event": "Greece is declared a republic after a referendum; the monarchy is abolished."
+      },
+      {
+        "year": "1974",
+        "event": "The military junta falls and a referendum confirms Greece as a republic."
+      },
+      {
+        "year": "1981",
+        "event": "Greece becomes the tenth member of the European Community."
+      }
+    ]
+  },
+  "capital_note": "Athens sits on a plain near the Saronic Gulf, with the hills of Hymettus, Penteli and Parnitha around it and the Acropolis rock at its centre. It has been inhabited for more than 3,000 years but became the modern capital only in 1834, when the new kingdom moved its government there.",
+  "trivia": [
+    "Greece has about 6,000 islands and islets, though only around 230 of them are inhabited.",
+    "Athens hosted the first modern Olympic Games in 1896, in a stadium built on the site of an ancient one.",
+    "Greeks call their own country Hellas, and the word 'Greece' comes from the Latin name for the Greek people.",
+    "Mount Olympus, at 2,918 metres, is the highest mountain in Greece and was believed by the ancients to be the home of the gods.",
+    "Greece has about 13,700 km of coastline, one of the longest of any country in Europe.",
+    "The first known democracy was set up in Athens around 508 BC, when the citizens began to vote directly on laws."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Greece",
+    "https://en.wikipedia.org/wiki/Greece",
+    "https://en.wikipedia.org/wiki/History_of_Greece"
+  ]
+}

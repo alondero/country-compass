@@ -1,0 +1,91 @@
+{
+  "cca3": "PAK",
+  "flag_story": {
+    "summary": "Pakistan's flag is dark green with a white crescent and star and a white stripe at the pole. It grew out of the flag of the Muslim League, and was adopted on 11 August 1947, three days before independence.",
+    "timeline": [
+      {
+        "year": "1906–1937",
+        "title": "The flag of the Muslim League",
+        "image": "idx:2",
+        "story": "The All-India Muslim League was founded in 1906 to speak for the Muslims of British India. From 1937 it used a plain green banner with a white crescent and star, and in 1940 its leader Muhammad Ali Jinnah called it the 'national flag of Muslim India'."
+      },
+      {
+        "year": "1942",
+        "title": "Five stars for a proposed Pakistan",
+        "image": "idx:9",
+        "story": "Choudhry Rahmat Ali, who had invented the name Pakistan in the 1930s, published a flag for his idea of the new state: green with a white crescent and five stars, one for each of the regions he hoped would join — Punjab, Afghania, Kashmir, Sindh and Balochistan."
+      },
+      {
+        "year": "1947",
+        "title": "Mountbatten's proposal is rejected",
+        "image": "idx:8",
+        "story": "Days before independence, the Viceroy Lord Mountbatten suggested a flag for Pakistan with the British Union Jack in the corner. Jinnah refused: a flag carrying the Christian cross next to an Islamic crescent would not be accepted, he said, so the Muslim League's flag was used instead."
+      },
+      {
+        "year": "1947",
+        "title": "The flag used today",
+        "image": "current",
+        "story": "A team led by Syed Amir-uddin Kedwaii added a white vertical stripe at the pole to the Muslim League's green flag. The Constituent Assembly adopted the design on 11 August 1947, and the white stripe was kept to stand for the non-Muslim minorities of the new country."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag shows both the Islamic identity of the state and the place of its religious minorities:",
+      "elements": [
+        {
+          "part": "Dark green",
+          "meaning": "The colour of Islam and of the Muslim majority of Pakistan."
+        },
+        {
+          "part": "White stripe",
+          "meaning": "The religious minorities of Pakistan — Hindus, Christians, Sikhs and others — who are a quarter of the width of the flag."
+        },
+        {
+          "part": "Crescent",
+          "meaning": "Progress, and the symbol of Islam, taken from the flags of the Ottoman Empire and the Muslim League."
+        },
+        {
+          "part": "Five-pointed star",
+          "meaning": "Light and knowledge, the five senses, and in the words of the national anthem the 'symbol of the protection of the people'."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Pakistan was created in 1947 as a homeland for the Muslims of British India. Its land has one of the oldest histories in the world: the cities of the Indus Valley civilisation, such as Harappa and Mohenjo-daro, flourished there 4,500 years ago, and Islam arrived with Arab armies in the 700s. The region was later ruled by the Mughals and then the British. In 1940 the Muslim League, led by Muhammad Ali Jinnah, demanded a separate state; on 14 August 1947 Pakistan became independent, with two parts separated by 1,600 km of India. The eastern wing broke away as Bangladesh in 1971 after a short war. Pakistan has alternated between elected governments and military rule.",
+    "moments": [
+      {
+        "year": "2600 BC",
+        "event": "The cities of the Indus Valley civilisation, Harappa and Mohenjo-daro, are at their height, with brick streets and drains."
+      },
+      {
+        "year": "1940",
+        "event": "The Muslim League passes the Lahore Resolution, calling for independent states for the Muslims of India."
+      },
+      {
+        "year": "1947",
+        "event": "On 14 August Pakistan becomes independent; Jinnah is its first Governor-General."
+      },
+      {
+        "year": "1971",
+        "event": "After a war with India, East Pakistan becomes the independent state of Bangladesh."
+      },
+      {
+        "year": "1998",
+        "event": "Pakistan carries out its first nuclear tests, joining the small group of nuclear-armed states."
+      }
+    ]
+  },
+  "capital_note": "Islamabad lies in the north of the country at the foot of the Margalla Hills, near the old city of Rawalpindi. It was designed in the 1960s by the Greek planner Konstantinos Doxiadis as a new capital to replace Karachi, and it is one of the greenest cities in Pakistan.",
+  "trivia": [
+    "K2, the second-highest mountain in the world at 8,611 metres, stands in Pakistan's Karakoram range; this is one of the hardest climbs on Earth.",
+    "The name Pakistan was invented in 1933 by the student leader Choudhry Rahmat Ali, using letters from the names of the regions he wanted to join together, plus 'stan', meaning land.",
+    "The Khewra salt mine, near Islamabad, is the second largest salt mine in the world and has been worked for more than 1,000 years.",
+    "Pakistan is the fifth most populous country in the world, with more than 240 million people.",
+    "Pakistan's Indus Basin irrigation system is the largest in the world, watering a vast plain between the Indus and its tributaries."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Pakistan",
+    "https://en.wikipedia.org/wiki/Pakistan",
+    "https://en.wikipedia.org/wiki/History_of_Pakistan"
+  ]
+}

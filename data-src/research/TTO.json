@@ -1,0 +1,86 @@
+{
+  "cca3": "TTO",
+  "flag_story": {
+    "summary": "Trinidad and Tobago's flag is a red field cut by a black diagonal band edged in white. It was designed by the artist Carlisle Chang for independence in 1962, and it replaced a British blue ensign whose badge showed a ship arriving at the island.",
+    "timeline": [
+      {
+        "year": "1889",
+        "title": "A ship arriving, on a blue ensign",
+        "image": "idx:2",
+        "story": "Trinidad and Tobago were joined into one British colony in 1889, when Tobago was attached to Trinidad for administration. The new colony was given a badge showing a ship sailing towards a green mountain, the Trinity Hills, and it went on the blue ensign and the red ensign used by merchant ships."
+      },
+      {
+        "year": "1958",
+        "title": "A larger badge for a self-governing colony",
+        "image": "idx:3",
+        "story": "In 1958 the badge was replaced with a fuller emblem: a shield with two ships, a scarlet ibis and a wreath. In the same year the colony joined the West Indies Federation, and Trinidad's capital, Port of Spain, was chosen as the federation's capital."
+      },
+      {
+        "year": "1962",
+        "title": "Red, black and white for independence",
+        "image": "current",
+        "story": "When the federation collapsed in 1962, Trinidad and Tobago went ahead with independence on 31 August. The independence committee chose a design by the artist Carlisle Chang: a red field with a black diagonal band edged in white. Red stands for the energy of the sun and the courage of the people, black for the earth and dedication, and white for the sea and purity."
+      }
+    ],
+    "meaning": {
+      "intro": "The three colours stand for fire, earth and water, and the diagonal band links the two islands of the country.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Fire and the sun, standing for the courage and energy of the people."
+        },
+        {
+          "part": "Black",
+          "meaning": "Earth, standing for dedication and the strength of the people."
+        },
+        {
+          "part": "White",
+          "meaning": "Water and the sea, standing for purity and equality; it also edges the black band so the colours do not blend."
+        },
+        {
+          "part": "Diagonal band",
+          "meaning": "A band running from corner to corner, which links the islands of Trinidad and Tobago and gives the flag a shape few countries use."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Christopher Columbus reached Trinidad in 1498, and Spain held the island until Britain captured it in 1797. Britain also took Tobago, and the two islands were joined into one colony in 1889. After slavery was abolished in 1834, the plantations brought more than 140,000 people from India as indentured labourers, which is why Trinidad has a large Indian community today. Oil was found in the early 1900s and changed the economy. Trinidad and Tobago joined the West Indies Federation in 1958, became independent on 31 August 1962, and adopted a republican constitution in 1976.",
+    "moments": [
+      {
+        "year": "1498",
+        "event": "Christopher Columbus lands on Trinidad and names it after the Holy Trinity."
+      },
+      {
+        "year": "1797",
+        "event": "A British fleet captures Trinidad from Spain; Tobago passes to Britain in 1802."
+      },
+      {
+        "year": "1889",
+        "event": "Tobago is joined to Trinidad, creating the single colony that later becomes the country."
+      },
+      {
+        "year": "1962",
+        "event": "Trinidad and Tobago becomes independent on 31 August, with Eric Williams as prime minister."
+      },
+      {
+        "year": "1976",
+        "event": "A new constitution makes the country a republic, with a president as head of state."
+      }
+    ]
+  },
+  "capital_note": "Port of Spain sits on the north-west coast of Trinidad, on the sheltered Gulf of Paria. Founded by the Spanish in the 1500s, it has been the capital since 1757 and is the country's main port and business centre.",
+  "trivia": [
+    "The Pitch Lake in the south-west of Trinidad is the largest natural asphalt lake in the world, about 40 hectares of thick black tar that slowly refills itself.",
+    "The steelpan, made from an oil drum hammered into tuned notes, was invented in Trinidad and is the only new acoustic instrument created in the 20th century.",
+    "Trinidad's national bird is the scarlet ibis, and Tobago's is the cocrico; both appear on the country's coat of arms.",
+    "Carnival in Port of Spain is one of the largest in the Caribbean, with calypso and soca competitions held every year.",
+    "Trinidad and Tobago is the largest oil and gas producer in the Caribbean, and natural gas supplies most of its electricity.",
+    "The two islands are only about 11 km apart at their closest point, and together have about 1.4 million people."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Trinidad_and_Tobago",
+    "https://en.wikipedia.org/wiki/History_of_Trinidad_and_Tobago",
+    "https://en.wikipedia.org/wiki/Trinidad_and_Tobago"
+  ]
+}

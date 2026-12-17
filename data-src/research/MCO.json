@@ -1,0 +1,91 @@
+{
+  "cca3": "MCO",
+  "flag_story": {
+    "summary": "Monaco's flag is two equal horizontal bands, red above white. The colours are those of the House of Grimaldi, the family that has ruled the principality since the 1200s, but the simple bicolour only became the flag in 1881.",
+    "timeline": [
+      {
+        "year": "1300s–1600s",
+        "title": "The Grimaldi lozenges",
+        "image": "idx:3",
+        "story": "The red and white of Monaco are the heraldic colours of the House of Grimaldi, recorded from at least 1339. At various times, especially in the 17th century, the family's banner was a pattern of red and white lozenges, the arms of the Grimaldi, and this design still appears in some photographs of the princely family."
+      },
+      {
+        "year": "1700s–1881",
+        "title": "The flag with the coat of arms",
+        "image": "idx:2",
+        "story": "For most of its history Monaco's princely flag showed the full coat of arms on a white field rather than the simple two-colour design. The principality was annexed to France from 1793 to 1814, restored at the Congress of Vienna, and only in 1861 did France recognise its independence and confirm that Monaco would give up its larger towns of Menton and Roquebrune."
+      },
+      {
+        "year": "1881",
+        "title": "A simple bicolour",
+        "image": "idx:1",
+        "story": "On 4 April 1881 Prince Charles III replaced the complicated flag with two equal bands, red above white. The colours were the old Grimaldi colours, but the flag was now simple enough to be flown everywhere, and it matched the growing status of Monaco as a resort and a gambling centre."
+      },
+      {
+        "year": "1881",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The red-over-white bicolour has been Monaco's national flag since 1881. Its proportions are 4:5, unusually tall for a national flag, which helps to tell it apart from Indonesia's red-over-white flag."
+      }
+    ],
+    "meaning": {
+      "intro": "Monaco's flag takes its two colours from the arms of the ruling family. Unlike many flags, it carries no symbol on the ordinary national flag.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "The upper band. Red and white are the colours of the House of Grimaldi, which is said to have come from Genoa in 1297."
+        },
+        {
+          "part": "White",
+          "meaning": "The lower band. White is the second of the Grimaldi colours and the field on which the family's lozenges are placed."
+        },
+        {
+          "part": "Two equal bands",
+          "meaning": "The flag is 4:5, nearly square, and the bands are the same height. Indonesia's flag has the same colours but is 2:3 and a different shade of red."
+        },
+        {
+          "part": "The princely flag",
+          "meaning": "Government buildings and the prince's palace fly a different flag, white with the full coat of arms, including the crown and two monks holding swords."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Monaco grew around a rocky headland on the Mediterranean coast. In 1297 a Genoese nobleman, François Grimaldi, seized the rock disguised as a monk, and his family has ruled most of the time since. Monaco was a Genoese protectorate, then under Spanish and French influence, and from 1793 to 1814 it was part of revolutionary and Napoleonic France. The Congress of Vienna restored it in 1815 under the protection of Sardinia. In 1861 France recognised Monaco's independence, but Monaco gave up almost all its land, keeping only the area around the rock. A constitution in 1911 turned it into a parliamentary monarchy. Monaco joined the United Nations in 1993.",
+    "moments": [
+      {
+        "year": "1297",
+        "event": "François Grimaldi seizes the fortress on the rock of Monaco."
+      },
+      {
+        "year": "1793–1814",
+        "event": "Monaco is annexed to France during the French Revolution and the Napoleonic Wars."
+      },
+      {
+        "year": "1861",
+        "event": "France recognises Monaco's independence, and Monaco gives up Menton and Roquebrune."
+      },
+      {
+        "year": "1911",
+        "event": "A constitution gives Monaco an elected parliament and limits the prince's absolute power."
+      },
+      {
+        "year": "1993",
+        "event": "Monaco joins the United Nations."
+      }
+    ]
+  },
+  "capital_note": "Monaco-Ville, the old town, sits on the Rock of Monaco, a rocky headland above the Mediterranean. The whole country is a single city, and the capital district holds the prince's palace and the cathedral.",
+  "trivia": [
+    "Monaco is the second smallest country in the world after Vatican City, with an area of about 2 square kilometres.",
+    "Monaco has no income tax, and many wealthy people from other countries live there.",
+    "The Monaco Grand Prix has been run on the streets of the principality since 1929.",
+    "Monaco has one of the highest population densities of any country, with about 18,000 people per square kilometre.",
+    "The country has no airport; visitors arrive by helicopter from Nice, by train or by road."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Monaco",
+    "https://en.wikipedia.org/wiki/Monaco",
+    "https://en.wikipedia.org/wiki/History_of_Monaco"
+  ]
+}

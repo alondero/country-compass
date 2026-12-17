@@ -1,0 +1,97 @@
+{
+  "cca3": "MLI",
+  "flag_story": {
+    "summary": "Mali's flag is a vertical tricolour of green, yellow and red, the Pan-African colours. A black human figure called a kanaga stood in the yellow band from 1959, but it was removed in 1961 after objections from Muslims who avoid images of living figures.",
+    "timeline": [
+      {
+        "year": "1890s–1958",
+        "title": "French Sudan",
+        "image": "idx:2",
+        "story": "France conquered the Niger valley in the 1880s and 1890s after a long campaign against the Wassoulou empire of Samori Touré and other rulers. The territory became the colony of French Sudan, and the only official flag was the French tricolour."
+      },
+      {
+        "year": "1958–1959",
+        "title": "A tricolour with a figure",
+        "image": "idx:3",
+        "story": "In November 1958 the colony became the self-governing Sudanese Republic inside the French Community. It kept the French flag's shape but put a black kanaga — a stylised person with raised arms — in the white band, a figure from Malian carving and the country's new coat of arms."
+      },
+      {
+        "year": "1959–1960",
+        "title": "Flag of the Mali Federation",
+        "image": "idx:4",
+        "story": "In January 1959 the Sudanese Republic and Senegal united in the Mali Federation, and the new federation adopted green, yellow and red stripes with the kanaga on the gold band. The three colours were Pan-African colours, matching the flags of Ghana and Guinea."
+      },
+      {
+        "year": "1960",
+        "title": "The federation splits",
+        "image": "idx:4",
+        "story": "When the federation was formed President Senghor of Senegal and Modibo Keïta had failed to agree on how to share power. Senegal left in August 1960 and the federation collapsed. Mali became a separate republic on 22 September 1960 and kept the federation's flag."
+      },
+      {
+        "year": "1961",
+        "title": "The kanaga is removed",
+        "image": "current",
+        "story": "On 1 March 1961 the legislature removed the kanaga and left a plain yellow band. The black human figure was an image of a living being, which many Muslims considered forbidden in religious art, and since about 90% of Malians are Muslim the government chose to take it off."
+      }
+    ],
+    "meaning": {
+      "intro": "The three stripes are the Pan-African colours, described in these terms by Mali's early governments.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "Stands for the fertility of the land and for hope for its future."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "Stands for purity and for the mineral wealth of the country, especially its gold."
+        },
+        {
+          "part": "Red",
+          "meaning": "Stands for the blood shed in the struggle for independence from colonial rule."
+        },
+        {
+          "part": "The three colours",
+          "meaning": "Green, yellow and red echo the flags of Ghana and Guinea, which had adopted the same Pan-African colours just before Mali; Mali's flag reads them in the opposite order to Guinea's, which is red, yellow, green."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Mali's land was home to three great empires in turn: Ghana, Mali and Songhai, all enriched by trade across the Sahara. Medieval Mali, led from the 1230s by Sundiata Keita's family, was famous for its gold and the universities of Timbuktu. Songhai took over in the 1460s and fell to a Moroccan army in 1591. France conquered the area in the 1880s and 1890s and ran it as French Sudan. In 1959 Mali joined Senegal in a federation that broke up a year later, and the Republic of Mali began on 22 September 1960. A 1991 coup opened the way to democracy, but a Tuareg rebellion and a military coup in 2012 plunged the north into conflict, and coups in 2020 and 2021 returned the army to power.",
+    "moments": [
+      {
+        "year": "1235",
+        "event": "Sundiata Keita defeats his rivals at Kirina and founds the Mali Empire, whose capital was eventually at Niani."
+      },
+      {
+        "year": "1591",
+        "event": "A Moroccan army defeats the Songhai Empire at Tondibi, ending its control of the Niger valley and Timbuktu."
+      },
+      {
+        "year": "1960",
+        "event": "The Mali Federation with Senegal breaks up, and the Republic of Mali is declared on 22 September."
+      },
+      {
+        "year": "1991–92",
+        "event": "A coup ends one-party rule and a new constitution brings multi-party elections."
+      },
+      {
+        "year": "2012",
+        "event": "A Tuareg rebellion takes the north and soldiers seize Bamako, leading to a foreign military mission; a peace deal follows in 2015."
+      }
+    ]
+  },
+  "capital_note": "Bamako lies in the south-west of the country, spread across both banks of the Niger River at the point where the river begins to flow north-east towards the desert. Its name comes from Bambara words for 'crocodile river'. It has been the capital since 1960 and has about four million people.",
+  "trivia": [
+    "Mansa Musa, who ruled the Mali Empire from about 1312 to 1337, made a pilgrimage to Mecca in 1324 carrying so much gold that its value fell in Cairo.",
+    "The Great Mosque of Djenné, first built in the 13th century, is the largest building made of mud brick in the world; whole communities replaster it every year.",
+    "Timbuktu was a centre of learning in the 1400s and 1500s, and its libraries still hold thousands of handwritten manuscripts on law, medicine and astronomy.",
+    "Gold is Mali's biggest export, making up about four-fifths of the value of everything the country sells abroad.",
+    "Since a 2023 constitutional change Mali has 13 official languages, with Bambara spoken by most people; French is now only a working language.",
+    "Mali's highest point is the flat-topped Hombori Tondo, only 1,155 metres above sea level."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Mali",
+    "https://en.wikipedia.org/wiki/Mali"
+  ]
+}

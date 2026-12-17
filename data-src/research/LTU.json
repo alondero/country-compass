@@ -1,0 +1,97 @@
+{
+  "cca3": "LTU",
+  "flag_story": {
+    "summary": "Lithuania's flag is a horizontal tricolour of yellow, green and red. The colours were chosen in 1918 from the country's folk weaving to replace the red banner of the medieval Grand Duchy, and the flag was banned for fifty years of Soviet rule before returning in 1988.",
+    "timeline": [
+      {
+        "year": "1410",
+        "title": "The Vytis at Grunwald",
+        "image": "idx:8",
+        "story": "At the Battle of Grunwald in 1410, where the Grand Duchy of Lithuania fought the Teutonic Knights, most Lithuanian regiments carried a red banner with a mounted knight in pursuit. This knight, the Vytis, was the banner of the Grand Duchy until Russia annexed the state in 1795."
+      },
+      {
+        "year": "1905",
+        "title": "Choosing new colours",
+        "image": "idx:2",
+        "story": "At the Great Seimas of Vilnius in 1905, Lithuanians met to demand autonomy and discussed a national flag. They preferred yellow, green and red, which appeared in folk weaving and traditional dress, over the old Vytis banner, partly because a complicated picture was harder to sew and partly because red had become a symbol of revolutionary socialism."
+      },
+      {
+        "year": "1918",
+        "title": "Yellow, green and red",
+        "image": "idx:2",
+        "story": "The Council of Lithuania proclaimed independence on 16 February 1918 and adopted the tricolour on 25 April. Delegates at first disliked a red-and-green design as too dark, so Tadas Daugirdas suggested adding yellow between them: the colour of the rising sun above green fields and red clouds."
+      },
+      {
+        "year": "1988",
+        "title": "The tricolour returns",
+        "image": "idx:3",
+        "story": "The Soviet Union occupied Lithuania in 1940 and banned the tricolour; for decades it was punished to display it. In 1988, as the independence movement grew, the Lithuanian parliament voted to make the yellow-green-red flag the national flag again on 18 November, a year and a half before independence was restored."
+      },
+      {
+        "year": "2004",
+        "title": "The flag today",
+        "image": "current",
+        "story": "Lithuania's flag kept the 1:2 proportions of Soviet-era flags until 2004, when a new law changed the ratio to 3:5 and also made the Vytis banner the state flag. The yellow, green and red tricolour has been the national flag ever since."
+      }
+    ],
+    "meaning": {
+      "intro": "The three colours were taken from Lithuanian folk textiles and then given meanings, which were written into the flag law in 1991.",
+      "elements": [
+        {
+          "part": "Yellow",
+          "meaning": "The sun and prosperity. It was added last, to lighten a darker red-and-green design."
+        },
+        {
+          "part": "Green",
+          "meaning": "The forests and countryside, and also liberty and hope."
+        },
+        {
+          "part": "Red",
+          "meaning": "The blood and bravery of those who died for Lithuania."
+        },
+        {
+          "part": "The Vytis",
+          "meaning": "The state flag shows the old banner of the Grand Duchy: a white knight on a red field, charging with a sword and shield. It became the state flag again in 2004."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Lithuania was a Grand Duchy from the 1200s, and in 1386 its ruler married the queen of Poland, beginning a union that lasted for centuries. At Grunwald in 1410 Lithuanian and Polish forces broke the Teutonic Knights, and by the 1400s the Grand Duchy stretched from the Baltic to the Black Sea. In 1569 it merged with Poland in a new commonwealth, which was destroyed when Russia, Prussia and Austria divided it up between 1772 and 1795. Lithuania became independent in 1918 but was occupied by the Soviet Union in 1940 and by Nazi Germany in 1941. The Soviets returned in 1944; Lithuania declared independence again on 11 March 1990, and the last Soviet troops left in 1993.",
+    "moments": [
+      {
+        "year": "1236",
+        "event": "The Lithuanians defeat the Teutonic Knights at Saule, and the grand duchy grows."
+      },
+      {
+        "year": "1386",
+        "event": "Grand Duke Jogaila becomes king of Poland, joining the two states under one ruler."
+      },
+      {
+        "year": "1569",
+        "event": "The Union of Lublin creates the Polish–Lithuanian Commonwealth."
+      },
+      {
+        "year": "1918",
+        "event": "The Council of Lithuania declares independence on 16 February."
+      },
+      {
+        "year": "1990",
+        "event": "Lithuania declares independence from the Soviet Union on 11 March, the first republic to do so."
+      }
+    ]
+  },
+  "capital_note": "Vilnius sits in the south-east of the country at the meeting point of the Neris and Vilnia rivers. It was the capital of the Grand Duchy in the 1500s, and its old town is a UNESCO World Heritage site.",
+  "trivia": [
+    "The Baltic Way of 23 August 1989 was a chain of about two million people holding hands across Estonia, Latvia and Lithuania, 600 km long.",
+    "The Lithuanian language is one of the oldest surviving Indo-European languages and is closely related to Latvian.",
+    "Vilnius has one of the largest medieval old towns in Europe, with around 1,500 historic buildings.",
+    "The Hill of Crosses near Šiauliai carries more than 100,000 crosses placed by pilgrims.",
+    "Basketball is Lithuania's most popular sport; the national team has won three Olympic bronze medals and the 1937 European Championship."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Lithuania",
+    "https://en.wikipedia.org/wiki/Lithuania",
+    "https://en.wikipedia.org/wiki/History_of_Lithuania"
+  ]
+}

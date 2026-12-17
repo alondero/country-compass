@@ -1,0 +1,91 @@
+{
+  "cca3": "BEL",
+  "flag_story": {
+    "summary": "Belgium's flag is a vertical tricolour of black, yellow and red, the colours of the Duchy of Brabant's coat of arms. It first appeared in horizontal stripes during the revolution of 1830 and was turned upright a few months later, probably copying revolutionary France.",
+    "timeline": [
+      {
+        "year": "1789–1790",
+        "title": "Brabant colours against the emperor",
+        "image": "idx:7",
+        "story": "In 1789 the people of the Austrian Netherlands rose against Emperor Joseph II in the Brabant Revolution. Rebels wore cockades in the Brabant colours and the short-lived United States of Belgium used horizontal red, black and yellow stripes."
+      },
+      {
+        "year": "1830",
+        "title": "A flag made in a fabric shop",
+        "image": "idx:2",
+        "story": "After rioting at the Brussels opera on 25 August 1830, the French flag was raised over the town hall and then quickly pulled down. Rebels replaced it with one of red, yellow and black horizontal stripes, sewn by a nearby fabric shop, and independence was declared on 4 October."
+      },
+      {
+        "year": "1831",
+        "title": "The constitution names the colours",
+        "image": "idx:1",
+        "story": "The new country needed permanent symbols. On 23 January 1831 the National Congress wrote the colours red, yellow and black into the constitution, but the text never said whether the bands should run sideways or upright, and the government chose upright."
+      },
+      {
+        "year": "1831",
+        "title": "Black at the flagpole",
+        "image": "current",
+        "story": "On 12 October 1831 the flag took the form it still has, with the black band next to the pole so that the display would not simply be the mirror image of the 1830 flag. Belgium has kept this tricolour ever since, through two occupations by Germany."
+      }
+    ],
+    "meaning": {
+      "intro": "The three colours are taken from the coat of arms of Brabant, the duchy whose capital was Brussels: a golden lion on a black shield, with red claws and tongue.",
+      "elements": [
+        {
+          "part": "Black",
+          "meaning": "The black field of the Brabant arms, and the colour of the lions of Flanders and Namur. In the flag black is placed against the flagpole."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "The golden lion of Brabant. It sits in the middle band, separating the black and the red."
+        },
+        {
+          "part": "Red",
+          "meaning": "The claws and tongue of the Brabant lion and the lion of Hainaut. The constitution lists the colours as red, yellow and black, which is the reverse of the flag."
+        },
+        {
+          "part": "Three vertical bands",
+          "meaning": "Probably copied from France's revolutionary tricolour. The official flag has unusual 13:15 proportions, measured as height to width, so it is slightly wider than it is tall, while a 2:3 version is used by civilian ships at sea."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Belgium takes its name from the Belgae, the tribes Julius Caesar fought in the 1st century BC. In the Middle Ages its wealthy towns were part of the Burgundian Netherlands, then ruled by Spain and later by Austria. The Congress of Vienna in 1815 pushed the region into the United Kingdom of the Netherlands under a Dutch king. In 1830 a revolution in Brussels broke the country away, and in 1831 the great powers accepted an independent Belgium with a German prince as its king. Reforms between 1970 and 1993 then split the state into Dutch-speaking Flanders, French-speaking Wallonia and bilingual Brussels.",
+    "moments": [
+      {
+        "year": "1556",
+        "event": "Philip II of Spain inherits the Low Countries, beginning almost three centuries of foreign rule."
+      },
+      {
+        "year": "1815",
+        "event": "The Congress of Vienna joins Belgium to the Netherlands under King William I."
+      },
+      {
+        "year": "1830",
+        "event": "Revolution in Brussels in August leads to independence, declared on 4 October."
+      },
+      {
+        "year": "1831",
+        "event": "Leopold of Saxe-Coburg is crowned first King of the Belgians."
+      },
+      {
+        "year": "1970–1993",
+        "event": "A series of constitutional reforms turns Belgium into a federal state with three regions."
+      }
+    ]
+  },
+  "capital_note": "Brussels lies in the middle of Belgium, about 45 km south of Antwerp. It forms its own region inside the Dutch-speaking Flemish area, and its name is officially bilingual: Bruxelles in French and Brussel in Dutch.",
+  "trivia": [
+    "Belgium has three official languages, Dutch, French and German, and six separate governments for the regions and language communities.",
+    "The word 'spa' comes from the town of Spa in eastern Belgium, whose mineral springs were famous across Europe from the 16th century.",
+    "The Belgian coastal tram runs about 67 km along the North Sea shore, the longest tram line in the world.",
+    "The first steam railway on the European mainland opened in Belgium in 1835, between Brussels and Mechelen.",
+    "Brussels hosts the European Commission, the Council, one of the two seats of the European Parliament and the headquarters of NATO."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Belgium",
+    "https://en.wikipedia.org/wiki/Belgium",
+    "https://en.wikipedia.org/wiki/History_of_Belgium"
+  ]
+}

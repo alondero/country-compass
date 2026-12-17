@@ -1,0 +1,91 @@
+{
+  "cca3": "MDG",
+  "flag_story": {
+    "summary": "Madagascar's flag has a white vertical band at the hoist and two horizontal bands, red above green. It was chosen in 1958 just before independence and has stayed the same through every change of government since.",
+    "timeline": [
+      {
+        "year": "1600s–1800s",
+        "title": "A royal flag in the north",
+        "image": "idx:3",
+        "story": "The Antankarana kingdom, in the north of the island, flew a white flag with a red crescent and star. The crescent shows the influence of Arab and Swahili traders, who brought Islam to the coast centuries earlier."
+      },
+      {
+        "year": "1772",
+        "title": "The adventurer king",
+        "image": "idx:4",
+        "story": "In 1772 a Hungarian nobleman, Count Maurice Benyovszky, arrived with 300 soldiers and was proclaimed king by people around Antongil Bay. He is said to have used a blue flag with a white crescent."
+      },
+      {
+        "year": "1810",
+        "title": "The Merina bicolour",
+        "image": "idx:7",
+        "story": "King Radama I of the Merina kingdom combined two royal standards — one white, one red — into a white-and-red bicolour. Red and white became the colours of the Merina kings, who came to rule most of Madagascar in the 1800s."
+      },
+      {
+        "year": "1958",
+        "title": "The flag today",
+        "image": "current",
+        "story": "In 1958 Radio Tananarive held a competition for a national flag as independence approached. A commission chose Andrianome Ranaivosoa's white, red and green design on 15 October, and it was adopted on 21 October 1958, before independence in 1960."
+      }
+    ],
+    "meaning": {
+      "intro": "The three colours recall the island's royal history, its red clay soil and its green landscape.",
+      "elements": [
+        {
+          "part": "White",
+          "meaning": "Stands for purity, freedom and security. It also matches the white clothes traditionally worn by Malagasy women and the colour of rice."
+        },
+        {
+          "part": "Red",
+          "meaning": "Stands for national unity and for the red clay bricks most Malagasy houses are built from. Red was also a colour of the old Merina monarchy."
+        },
+        {
+          "part": "Green",
+          "meaning": "Stands for hope and for the island's green landscape, from coastal palms to highland forests."
+        },
+        {
+          "part": "White vertical band",
+          "meaning": "The white band runs down the hoist side and is the same width as the two horizontal stripes, so all three colours have equal space."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Madagascar was settled by sailors from Borneo, thousands of kilometres away in Southeast Asia, from around 500 CE, followed by Bantu-speaking Africans and Arab traders. By the 1800s the Merina kingdom in the central highlands had conquered most of the island. France fought two wars against the Merina monarchy in the 1880s and 1890s, then made Madagascar a colony in 1896. The island became independent on 26 June 1960. Since then it has had several constitutions and changes of government, but its flag has never changed.",
+    "moments": [
+      {
+        "year": "1810",
+        "event": "Radama I becomes king of Imerina and begins to unite most of Madagascar under Merina rule."
+      },
+      {
+        "year": "1896",
+        "event": "France makes Madagascar a colony after defeating the Merina monarchy."
+      },
+      {
+        "year": "1960",
+        "event": "Madagascar becomes independent on 26 June."
+      },
+      {
+        "year": "1975",
+        "event": "Didier Ratsiraka takes power and sets up the Second Republic."
+      },
+      {
+        "year": "1992",
+        "event": "A new constitution introduces multi-party elections."
+      }
+    ]
+  },
+  "capital_note": "Antananarivo lies in the central highlands, about 1,300 metres above sea level, roughly in the middle of the island. Its name means 'city of the thousand', and it has been the capital since the Merina kings ruled from there in the 1600s.",
+  "trivia": [
+    "Madagascar is the fourth-largest island in the world, after Greenland, New Guinea and Borneo.",
+    "Most of Madagascar's plants and animals live nowhere else—including all of its lemurs and most of its baobab trees.",
+    "Madagascar produces roughly 80% of the world's vanilla, grown on vines that must be pollinated by hand.",
+    "The Malagasy language is most closely related to a language still spoken in Borneo, the island where the first settlers came from.",
+    "Rice is eaten at almost every meal, and it is the main food crop of the island."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Madagascar",
+    "https://en.wikipedia.org/wiki/Madagascar",
+    "https://en.wikipedia.org/wiki/History_of_Madagascar"
+  ]
+}

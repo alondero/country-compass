@@ -1,0 +1,101 @@
+{
+  "cca3": "LUX",
+  "flag_story": {
+    "summary": "Luxembourg's flag is three horizontal bands of red, white and light blue, known in Luxembourgish as Rout-Wäiss-Blo. The colours come from the medieval arms of its counts and were first flown in 1830. It looks almost the same as the flag of the Netherlands, but is longer and uses lighter red and blue.",
+    "timeline": [
+      {
+        "year": "1830",
+        "title": "Colours of the revolution",
+        "image": "idx:1",
+        "story": "When the Belgian Revolution broke out in 1830, patriots in Luxembourg were urged to show the national colours of red, white and pale blue, probably taken from the arms of the counts and dukes of Luxembourg. The revolution also split the old duchy: its western half became a province of the new Kingdom of Belgium."
+      },
+      {
+        "year": "1845–1848",
+        "title": "The horizontal tricolour is fixed",
+        "image": "idx:2",
+        "story": "A decree of 12 June 1845 fixed the arrangement as three horizontal bands, and the flag was defined as the national flag in 1848. Luxembourg was at that time in personal union with the Netherlands, whose flag had the same design in darker colours."
+      },
+      {
+        "year": "1890",
+        "title": "A separate grand duchy",
+        "image": "idx:1",
+        "story": "In 1890 King William III of the Netherlands died without a male heir, and the grand duchy passed to Adolphe of the house of Nassau-Weilburg. The personal union with the Netherlands ended, and Luxembourg now had its own dynasty and its own lighter red and sky-blue tricolour."
+      },
+      {
+        "year": "1940–1945",
+        "title": "A flag to rally round",
+        "image": "idx:1",
+        "story": "Germany occupied Luxembourg in May 1940 and tried to treat the country as part of Germany. The tricolour became a symbol of resistance, and Luxembourgish soldiers fought with the Allies; the flag was restored when the country was liberated in 1944–45."
+      },
+      {
+        "year": "1993",
+        "title": "The flag today",
+        "image": "current",
+        "story": "Although the flag had been flown since the 1830s, it only received full legal status in a law of 1993. That law also settled the argument with the Netherlands by defining the blue as a bright sky blue, and created a separate ensign for Luxembourg's ships: a red lion on stripes of white and blue."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag's three colours come from the coat of arms of the counts and dukes of Luxembourg, which shows a red lion on a field of white and blue stripes.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "The red lion of Luxembourg, which has been the badge of the count's family since the 1200s."
+        },
+        {
+          "part": "White",
+          "meaning": "The white band of the arms. In the flag it sits between the red and the blue."
+        },
+        {
+          "part": "Light blue",
+          "meaning": "The blue of the arms. Since 1993 the law says it must be a bright sky blue, not the dark blue of the Dutch flag."
+        },
+        {
+          "part": "Three horizontal bands",
+          "meaning": "The arrangement was fixed in 1845. Luxembourg's flag is 1:2 or 3:5, while the Dutch flag is squarer, which helps tell them apart."
+        },
+        {
+          "part": "The red lion flag",
+          "meaning": "Luxembourg's ships and aircraft use a different flag, a red lion crowned in gold on white and blue stripes, so that they are never mistaken for Dutch vessels."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Luxembourg began with a small fort called Lucilinburhuc, built in 963 on a rocky height above the Alzette river. Its counts grew powerful, and in 1354 their land became a duchy. The duchy passed to the Burgundians and then to the Habsburgs, and its fortress was fought over for centuries. In 1815 the Congress of Vienna made it a Grand Duchy with the king of the Netherlands as Grand Duke. The Belgian Revolution of 1830 took away the western half, and the Treaty of London in 1839 recognised Luxembourg's independence and neutrality. It gained its own dynasty in 1890. Germany occupied it in both world wars; Luxembourg became a founding member of the European Community in 1957 and of NATO in 1949.",
+    "moments": [
+      {
+        "year": "963",
+        "event": "Count Siegfried builds a fort at Lucilinburhuc, the beginning of Luxembourg."
+      },
+      {
+        "year": "1815",
+        "event": "The Congress of Vienna creates the Grand Duchy of Luxembourg in union with the Netherlands."
+      },
+      {
+        "year": "1839",
+        "event": "The Treaty of London recognises Luxembourg as an independent and neutral state."
+      },
+      {
+        "year": "1890",
+        "event": "The Dutch personal union ends and Adolphe of Nassau becomes Grand Duke."
+      },
+      {
+        "year": "1957",
+        "event": "Luxembourg signs the Treaty of Rome as a founding member of the European Economic Community."
+      }
+    ]
+  },
+  "capital_note": "Luxembourg City sits in the south of the country on high rocky ground above the Alzette and Pétrusse rivers. Its fortifications were so strong that it was called the Gibraltar of the North, and its old town is a UNESCO World Heritage site.",
+  "trivia": [
+    "Luxembourg is the only grand duchy left in the world, and its head of state is the Grand Duke.",
+    "All public transport in Luxembourg has been free since 2020, including trains, trams and buses.",
+    "The country has three official languages: Luxembourgish, French and German.",
+    "About half of the people living in Luxembourg were born outside the country, one of the highest shares in the world.",
+    "Luxembourg has the highest GDP per person in the European Union."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Luxembourg",
+    "https://en.wikipedia.org/wiki/Luxembourg",
+    "https://en.wikipedia.org/wiki/History_of_Luxembourg"
+  ]
+}

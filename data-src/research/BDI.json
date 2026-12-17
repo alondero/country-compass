@@ -1,0 +1,91 @@
+{
+  "cca3": "BDI",
+  "flag_story": {
+    "summary": "Burundi's flag is a white diagonal cross dividing red and green fields, with three red stars in the middle. It was adopted at independence in 1962 and changed twice within the next five years, as the country went from a kingdom to a republic.",
+    "timeline": [
+      {
+        "year": "1962",
+        "title": "A new kingdom's flag",
+        "image": "idx:2",
+        "story": "Burundi became independent from Belgium on 1 July 1962. Its first flag used a white diagonal cross, called a saltire, to separate red and green fields. The white disc at its centre carried the karyenda, a royal drum that the monarchy treated as sacred."
+      },
+      {
+        "year": "1966",
+        "title": "The drum disappears",
+        "image": "idx:5",
+        "story": "On 28 November 1966 the army overthrew King Ntare V and Burundi became a republic. The royal drum was taken off the flag, and for two days the flag flew with an empty white disc in the middle; then a stalk of sorghum was put in its place, a crop that fed the country."
+      },
+      {
+        "year": "1967",
+        "title": "Three stars for three peoples",
+        "image": "idx:6",
+        "story": "On 28 June 1967 a new flag added three red stars to the central disc. They stand for the country's three peoples — the Hutu, the Twa and the Tutsi — and for the national motto: Unity, Work, Progress."
+      },
+      {
+        "year": "1982",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The design has not changed since 1967; only the flag's shape did. On 27 September 1982 the proportions were changed from 2:3 to 3:5, making the flag slightly wider. That is the flag Burundi uses today."
+      }
+    ],
+    "meaning": {
+      "intro": "A white diagonal cross splits the flag into four panels, and the three stars stand for the country's three peoples.",
+      "elements": [
+        {
+          "part": "White cross",
+          "meaning": "A white saltire (diagonal cross) divides the flag into four panels. White means peace and is also the colour of the central disc that holds the stars."
+        },
+        {
+          "part": "Red",
+          "meaning": "The top and bottom panels are red, a symbol of the suffering of the country's people during the struggle for freedom."
+        },
+        {
+          "part": "Green",
+          "meaning": "The left and right panels are green, standing for the nation's hope in future development."
+        },
+        {
+          "part": "Three red stars",
+          "meaning": "The three six-pointed stars stand for the Hutu, the Twa and the Tutsi peoples, and for the national motto: Unity, Work, Progress."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Kingdom of Burundi, ruled by a king called the mwami, was founded by Ntare I around 1680 and lasted for centuries. In the late 1800s the region was drawn into German East Africa; after Germany's defeat in the First World War Belgium governed it as part of Ruanda-Urundi. Burundi became independent on 1 July 1962, first as a kingdom and then as a republic after a coup in November 1966. In 1993 the country held its first multi-party election, but the assassination of the new president that October began a civil war that lasted until 2005. A new constitution in 2005 set up the power-sharing system used today.",
+    "moments": [
+      {
+        "year": "1680",
+        "event": "Ntare I founds the Kingdom of Burundi, ruled by a king known as the mwami."
+      },
+      {
+        "year": "1890s",
+        "event": "Germany claims the region as part of its colony of German East Africa."
+      },
+      {
+        "year": "1923",
+        "event": "Belgium takes over Ruanda-Urundi under a League of Nations mandate after the First World War."
+      },
+      {
+        "year": "1962",
+        "event": "Burundi becomes independent from Belgium on 1 July."
+      },
+      {
+        "year": "2005",
+        "event": "A new constitution ends the civil war and creates a power-sharing government."
+      }
+    ]
+  },
+  "capital_note": "Gitega sits in the middle of the country on the central plateau, about 60 km east of Bujumbura, the old capital on Lake Tanganyika. Gitega became the political capital in 2019.",
+  "trivia": [
+    "Kirundi, French and English are all official languages of Burundi, and most people speak Kirundi at home.",
+    "Lake Tanganyika, on Burundi's western border, is the second-deepest lake in the world, after Lake Baikal in Russia.",
+    "Burundi is about the size of Belgium, but it holds roughly 13 million people, one of the highest population densities in Africa.",
+    "Most of Burundi lies between 1,500 and 2,000 metres above sea level, so the weather is much cooler than you might expect near the Equator.",
+    "Coffee and tea are among Burundi's main crops, grown on the hills of the central plateau."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Burundi",
+    "https://en.wikipedia.org/wiki/Burundi",
+    "https://en.wikipedia.org/wiki/History_of_Burundi"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "cca3": "CHL",
+  "flag_story": {
+    "summary": "Chile's flag has two horizontal bands of white and red, with a blue square in the top corner holding a single white star. It is nicknamed 'La Estrella Solitaria' – the Lone Star – and its basic design has been in use since 1817.",
+    "timeline": [
+      {
+        "year": "1812–1814",
+        "title": "The Patria Vieja flag",
+        "image": "idx:2",
+        "story": "At the start of the independence war, José Miguel Carrera's government created a flag of blue, white and yellow bands, said to be embroidered by his sister Javiera. When Spanish forces won the Battle of Rancagua in 1814, it was taken down and the Spanish flag flew again."
+      },
+      {
+        "year": "1817",
+        "title": "A flag of transition",
+        "image": "idx:10",
+        "story": "After the independence army won at Chacabuco in February 1817, a new flag replaced the yellow band with red. It was dropped only five months later, partly because its blue, white and red looked too much like the flags of the Netherlands and revolutionary France."
+      },
+      {
+        "year": "1817–1818",
+        "title": "The Lone Star appears",
+        "image": "idx:5",
+        "story": "A decree of 18 October 1817 set up the flag still used today: a white band, a red band, and a blue canton with one white star. It was first sworn in public at the independence ceremony of 12 February 1818, and the early version also had the national coat of arms in the centre."
+      },
+      {
+        "year": "1854",
+        "title": "The coat of arms goes, the star stands up",
+        "image": "idx:6",
+        "story": "The 1817 flag was complicated to make, with a tilted star and an embroidered emblem. In 1854 the coat of arms and the decorated seal were dropped, the star was set upright, and the proportions were fixed so the canton was square."
+      },
+      {
+        "year": "1912",
+        "title": "The flag today",
+        "image": "current",
+        "story": "Law No. 2,597 of 11 January 1912 set the size of the star and the order of the colours. The flag has stayed the same since, and it is protected by law: insulting it is a crime in Chile."
+      }
+    ],
+    "meaning": {
+      "intro": "Chile's colours and star have been explained in several ways, mixing Mapuche traditions with ideas from the independence era.",
+      "elements": [
+        {
+          "part": "White",
+          "meaning": "Said to stand for the snow on the Andes mountains that run along Chile's eastern border. It forms the top band."
+        },
+        {
+          "part": "Red",
+          "meaning": "Represents the blood that was shed in the long war for independence from Spain. It forms the bottom band."
+        },
+        {
+          "part": "Blue",
+          "meaning": "The colour of the sky and of the Pacific Ocean along Chile's western coast. It fills the square canton."
+        },
+        {
+          "part": "White star",
+          "meaning": "Nicknamed the Lone Star. It is linked to Venus, the morning star, which the Mapuche people called Guñelve, and is also read as a symbol of an independent state."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Mapuche people held most of central and southern Chile for centuries after the Spanish arrived. Pedro de Valdivia founded Santiago in 1541, but Spain's control never reached far south of the Biobío River. In September 1810 a junta took power in Santiago, starting the war of independence. After the army of José de San Martín crossed the Andes and won at Chacabuco in 1817, Chile declared independence on 12 February 1818. A war with Peru and Bolivia in 1879–1883 added the northern nitrate deserts. The twentieth century brought a stable democracy, then a military coup in 1973 and sixteen years of dictatorship under Augusto Pinochet. Democracy returned in 1990.",
+    "moments": [
+      {
+        "year": "1541",
+        "event": "Pedro de Valdivia founds Santiago, the future capital, in a valley between the Andes and the coast."
+      },
+      {
+        "year": "1818",
+        "event": "Chile formally declares its independence from Spain on 12 February."
+      },
+      {
+        "year": "1883",
+        "event": "Victory in the War of the Pacific lets Chile claim the nitrate-rich northern territories."
+      },
+      {
+        "year": "1973",
+        "event": "A military coup overthrows President Salvador Allende and starts the dictatorship of Augusto Pinochet."
+      },
+      {
+        "year": "1990",
+        "event": "Pinochet steps down after a 1988 referendum, and elected civilian government returns."
+      }
+    ]
+  },
+  "capital_note": "Santiago lies in the central valley, about 100 km inland from the Pacific, with the Andes rising on its eastern edge and the coastal hills to the west. It was founded in 1541 and has been the capital throughout; Chile's Congress sits instead in the port city of Valparaíso.",
+  "trivia": [
+    "Chile is the longest country from north to south: about 4,300 km, yet on average less than 200 km wide.",
+    "The Atacama Desert in northern Chile is one of the driest places on Earth, with some weather stations recording no rain for decades.",
+    "Easter Island (Rapa Nui), famous for its giant stone heads, belongs to Chile even though it lies about 3,500 km out in the Pacific.",
+    "Chile is the world's largest exporter of copper, and mining is a central part of its economy.",
+    "The clear skies over the Atacama make northern Chile one of the best places in the world for astronomy; the ALMA telescope there is the largest of its kind."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Chile",
+    "https://en.wikipedia.org/wiki/Chile",
+    "https://en.wikipedia.org/wiki/History_of_Chile"
+  ]
+}

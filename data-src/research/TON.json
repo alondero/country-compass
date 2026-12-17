@@ -1,0 +1,86 @@
+{
+  "cca3": "TON",
+  "flag_story": {
+    "summary": "Tonga's flag is a red field with a white corner containing a red cross. It was written into the country's constitution in 1875, and Article 47 says that it can never be changed.",
+    "timeline": [
+      {
+        "year": "1858–1862",
+        "title": "The king's letters and four crosses",
+        "image": "idx:4",
+        "story": "In the 1840s and 1850s Tonga used a white flag with four crosses and the letters A and M for the king, Taufa'ahau. As the king tried to give Tonga a modern national identity, new designs were drawn up and this version was used on Tongatapu, the main island."
+      },
+      {
+        "year": "1862",
+        "title": "White with a red cross",
+        "image": "idx:2",
+        "story": "By 1862 a plain white flag with a red cross had replaced the earlier designs, showing that Tonga was a Christian kingdom. It was then discovered that it looked almost the same as the new emblem of the International Red Cross, founded in 1863."
+      },
+      {
+        "year": "1875",
+        "title": "The red flag today",
+        "image": "current",
+        "story": "To avoid confusion with the Red Cross, the cross was moved into a white corner of a red field. The constitution proclaimed on 4 November 1875 fixed the design and ordered that the flag 'can never be altered', so Tonga has kept the same flag ever since."
+      }
+    ],
+    "meaning": {
+      "intro": "Tonga's flag is one of the world's flags that openly uses Christian symbolism, which reflects the role of the Methodist missionaries who arrived in the 1820s.",
+      "elements": [
+        {
+          "part": "Red cross",
+          "meaning": "Christianity, the religion of about 97 per cent of Tongans."
+        },
+        {
+          "part": "White",
+          "meaning": "Purity and the light of faith."
+        },
+        {
+          "part": "Red field",
+          "meaning": "The blood of Jesus Christ, sacrificed on the cross, according to the flag's official symbolism."
+        },
+        {
+          "part": "The white corner",
+          "meaning": "The cross was put in a corner so the flag would not be mistaken for the Red Cross emblem."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Tonga is a group of about 170 islands in the South Pacific, scattered east of Fiji. The Polynesian ancestor of the Tongans arrived about 2,900 years ago, and by the 1200s the islands had a powerful kingdom with an empire that reached as far as Samoa. The first Europeans came with the Dutch in 1643 and with Captain James Cook in the 1770s. In the 1820s Methodist missionaries arrived, and in 1845 Taufa'ahau became King George Tupou I and united the islands under one rule. He gave Tonga a constitution in 1875 and a parliament. Britain made Tonga a protected state in 1900, but never ruled the islands directly, and Tonga became independent in 1970.",
+    "moments": [
+      {
+        "year": "c. 900 BC",
+        "event": "Lapita voyagers settle the islands, beginning the Polynesian history of Tonga."
+      },
+      {
+        "year": "1845",
+        "event": "Taufa'ahau takes the name King George Tupou I and unites the islands into one kingdom."
+      },
+      {
+        "year": "1875",
+        "event": "The king grants a constitution, making Tonga one of the Pacific's first constitutional monarchies."
+      },
+      {
+        "year": "1900",
+        "event": "Tonga becomes a British protected state; Britain handles its foreign affairs but does not govern it."
+      },
+      {
+        "year": "1970",
+        "event": "Tonga becomes fully independent, within the Commonwealth."
+      }
+    ]
+  },
+  "capital_note": "Nuku'alofa is on the northern coast of Tongatapu, the main island. It grew as the royal capital in the 1800s and today holds about a third of Tonga's population.",
+  "trivia": [
+    "Tonga is the only Pacific island country that was never formally colonised, though Britain protected it from 1900 to 1970.",
+    "Tonga's constitution says the national flag 'can never be altered'.",
+    "Tonga has about 170 islands, but only around 36 of them are inhabited.",
+    "The country is a constitutional monarchy; its head of state is King Tupou VI.",
+    "Tonga's highest point is only about 103 metres above sea level, one of the lowest highest points of any country.",
+    "Tonga sits on the Pacific Ring of Fire and has several active undersea volcanoes."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Tonga",
+    "https://en.wikipedia.org/wiki/Tonga",
+    "https://en.wikipedia.org/wiki/Nuku%CA%BBalofa"
+  ]
+}

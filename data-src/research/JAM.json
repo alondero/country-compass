@@ -1,0 +1,88 @@
+{
+  "cca3": "JAM",
+  "flag_story": {
+    "summary": "Jamaica's flag uses a diagonal cross instead of stripes: gold dividing green and black. It was chosen in 1962 by a committee of MPs after a public competition failed to produce a winner, and it is the only national flag in the world with no red, white or blue on it.",
+    "timeline": [
+      {
+        "year": "1875",
+        "title": "A badge for a sugar colony",
+        "image": "idx:3",
+        "story": "Jamaica had been a British colony since 1655, and its ships flew the plain blue ensign. In 1875 the Colonial Office gave the island its own badge showing its coat of arms: two Taíno figures holding a shield with pineapples and crocodiles. From then on the badge went on every official flag."
+      },
+      {
+        "year": "1906",
+        "title": "The badge is tidied up",
+        "image": "idx:4",
+        "story": "In 1906 the badge was redrawn in a simpler round form, part of a general tidying of colonial badges across the British Empire. It was the same coat of arms, but easier to print and recognise at sea."
+      },
+      {
+        "year": "1957",
+        "title": "Another badge, five years before independence",
+        "image": "idx:5",
+        "story": "The badge was changed once more on 8 April 1957, with a clearer drawing of the arms and a different crown. Jamaica was moving towards self-government, and in 1958 it joined the West Indies Federation, which broke up in 1962 when Jamaica left."
+      },
+      {
+        "year": "1962",
+        "title": "The Cross: gold, green and black",
+        "image": "current",
+        "story": "For independence on 6 August 1962 the government ran a competition and received more than 360 designs, but no winner was chosen. A committee of MPs then worked out the flag itself. Its first idea had horizontal stripes, but that looked too much like Tanganyika's flag, so they used a diagonal cross. Gold stands for sunshine, green for the land and black for the hardships the people have overcome."
+      }
+    ],
+    "meaning": {
+      "intro": "The gold cross splits the flag into four triangles, two green and two black, with no colours shared by most other flags.",
+      "elements": [
+        {
+          "part": "Gold cross",
+          "meaning": "The sunshine over the island and the wealth it brings. A diagonal cross like this is called a saltire."
+        },
+        {
+          "part": "Green",
+          "meaning": "The green land and the hope of the people."
+        },
+        {
+          "part": "Black",
+          "meaning": "The strength and creativity that have carried Jamaicans through hard times; until 1996 the government described it simply as hardships."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Taíno people called the island Xaymaca, 'land of wood and water', long before Christopher Columbus arrived in 1494. Spain held it until 1655, when an English fleet captured it. Sugar plantations worked by enslaved Africans made the island wealthy and sparked many revolts, including Tacky's Revolt in 1760. Slavery was abolished in 1834, and after the Morant Bay rebellion of 1865 Britain tightened its rule. A new constitution in 1944 gave Jamaica limited self-government, and the island joined the West Indies Federation in 1958. When Jamaica left the federation in 1962 it was left to go it alone, and became independent on 6 August 1962 with Alexander Bustamante as prime minister.",
+    "moments": [
+      {
+        "year": "1494",
+        "event": "Christopher Columbus lands on Jamaica during his second voyage."
+      },
+      {
+        "year": "1655",
+        "event": "An English fleet under William Penn and Robert Venables captures the island from Spain."
+      },
+      {
+        "year": "1838",
+        "event": "Slavery is fully abolished in Jamaica after the 1834 act, freeing some 300,000 people."
+      },
+      {
+        "year": "1962",
+        "event": "Jamaica leaves the West Indies Federation and becomes independent on 6 August."
+      },
+      {
+        "year": "1944",
+        "event": "A new constitution gives Jamaica an elected House of Representatives and a first taste of self-government."
+      }
+    ]
+  },
+  "capital_note": "Kingston stands on the south-east coast, beside a long harbour sheltered by a thin sand spit. Founded in 1692 after an earthquake sank the old pirate port of Port Royal, it has been the capital since 1872.",
+  "trivia": [
+    "Jamaica gave the world reggae, ska and dancehall music; Bob Marley, born in the village of Nine Mile, made reggae known worldwide in the 1970s.",
+    "Usain Bolt, from Trelawny in the north-west, set the 100 m world record of 9.58 seconds and the 200 m record of 19.19 seconds in Berlin in 2009.",
+    "Jamaica is the third-largest island in the Caribbean, after Cuba and Hispaniola; its Blue Mountains rise to 2,256 metres.",
+    "The island's name comes from the Taíno word Xaymaca, meaning 'land of wood and water'.",
+    "Jamaica's Blue Mountain coffee is grown on steep hillsides where the clouds keep the beans growing slowly, and it is one of the most expensive coffees in the world.",
+    "Port Royal, once a famous pirate town, was struck by an earthquake in 1692 that sank much of it into the sea."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Jamaica",
+    "https://en.wikipedia.org/wiki/History_of_Jamaica",
+    "https://en.wikipedia.org/wiki/Jamaica"
+  ]
+}

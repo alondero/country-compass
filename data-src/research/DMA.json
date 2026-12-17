@@ -1,0 +1,100 @@
+{
+  "cca3": "DMA",
+  "flag_story": {
+    "summary": "Before independence Dominica flew British blue ensigns with its own badge. In 1978 a local playwright, Alwin Bully, designed a flag of green, a three-banded cross and a red disc holding the island's own parrot: one of the very few flags in the world with purple on it.",
+    "timeline": [
+      {
+        "year": "1955",
+        "title": "First badge on a blue ensign",
+        "image": "idx:4",
+        "story": "As a British colony, Dominica used the blue ensign. From 1955 it was given a badge of its own instead of the general Leeward Islands badge: a shield showing a boat, a banana plant and the sea, marking the island's main crops and its coast."
+      },
+      {
+        "year": "1965",
+        "title": "A full coat of arms",
+        "image": "idx:5",
+        "story": "In 1965 the badge was replaced by the island's newly granted coat of arms, with two sisserou parrots as supporters and a motto. Two years later Dominica became an associated state, and in 1968 the queen's representative was given a new flag for the altered status."
+      },
+      {
+        "year": "1978",
+        "title": "Independence and the parrot flag",
+        "image": "idx:6",
+        "story": "For independence on 3 November 1978 Dominica chose a completely new design by the playwright Alwin Bully. The old British blue was replaced by green for the island's forests, a cross for Christianity, and a red disc for justice with the sisserou parrot inside. The ten stars stood for the ten parishes."
+      },
+      {
+        "year": "1990",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The design has changed only in small details. In 1981 and 1988 the stars and the parrot were recoloured, and the version in use since 1990 shows the parrot in purple, close to its real colour. The cross, the disc and the green field have not changed since independence."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is a picture of the island: green forest, three bands of earth and water, and the sisserou parrot that lives nowhere else.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "The thick forests and vegetation that cover the island, which Dominicans call the Nature Island."
+        },
+        {
+          "part": "Yellow band",
+          "meaning": "The Kalinago people, the first inhabitants, and the sunlight that feeds the crops."
+        },
+        {
+          "part": "Black band",
+          "meaning": "The rich dark soil of the island."
+        },
+        {
+          "part": "White band",
+          "meaning": "The pure water of Dominica's many rivers."
+        },
+        {
+          "part": "Cross",
+          "meaning": "The three bands cross in the shape of a cross, standing for the Holy Trinity and the Christian faith of most islanders."
+        },
+        {
+          "part": "Red disc and parrot",
+          "meaning": "The red circle stands for justice and the sisserou parrot for the country's wildlife. The bird is purple, which almost no other national flag uses."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Kalinago people, who came from South America and pushed out earlier Arawak settlers, called the island Wai'tu kubuli, 'tall is her body', until Christopher Columbus arrived on a Sunday in 1493 and renamed it Dominica. Kalinago resistance and the lack of gold kept Spain out, but France planted coffee and brought enslaved Africans, and Britain took the island in 1761. Britain ruled most of the next two centuries; slavery ended in 1834, and by 1838 Dominica had the only Black-controlled legislature in the British West Indies. After a period in the West Indies Federation, Dominica became an associated state in 1967 and independent on 3 November 1978.",
+    "moments": [
+      {
+        "year": "1493",
+        "event": "Christopher Columbus sights Dominica on a Sunday and names it after the day."
+      },
+      {
+        "year": "1763",
+        "event": "The Treaty of Paris gives Britain control of Dominica, which it had captured during the Seven Years' War."
+      },
+      {
+        "year": "1838",
+        "event": "After slavery is abolished, Dominica becomes the only British West Indian colony with a Black-controlled legislature."
+      },
+      {
+        "year": "1967",
+        "event": "Dominica becomes an associated state, running its own internal affairs while Britain handles defence."
+      },
+      {
+        "year": "1978",
+        "event": "The Commonwealth of Dominica becomes independent on 3 November."
+      }
+    ]
+  },
+  "capital_note": "Roseau is on the south-west coast, where the Roseau River meets the Caribbean Sea. It is the island's largest town and main port, and much of it is built on the flat land between steep green hills.",
+  "trivia": [
+    "Dominica is said to have 365 rivers, one for every day of the year, and its rainfall is among the highest in the Caribbean.",
+    "The Kalinago Territory on the east coast is a reserve of about 15 square kilometres with its own elected chief, home to the last large community of the island's first people.",
+    "The Boiling Lake in Morne Trois Pitons National Park is a flooded crater of bubbling grey water, the second-largest hot spring in the world.",
+    "The sisserou parrot appears on the flag and is found nowhere else on Earth; only a few hundred survive in the mountain forests.",
+    "Dominica has about 70,000 people and no large international airport, so most visitors arrive by ferry or small plane.",
+    "Hurricane David struck on 30 August 1979 and damaged or destroyed about three-quarters of the island's homes, rebuilding much of the country."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Dominica",
+    "https://en.wikipedia.org/wiki/History_of_Dominica",
+    "https://en.wikipedia.org/wiki/Dominica"
+  ]
+}

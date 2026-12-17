@@ -1,0 +1,109 @@
+{
+  "cca3": "SYR",
+  "flag_story": {
+    "summary": "Syria's flag is green, white and black with three red stars in the middle. It was first used in the 1930s as the flag of an independent Syria, was dropped when Syria joined the United Arab Republic in 1958, and was brought back in 2025 after the fall of the Assad government.",
+    "timeline": [
+      {
+        "year": "1920",
+        "title": "The flag of the Arab Kingdom",
+        "image": "idx:1",
+        "story": "At the end of the First World War Faisal I was made king of a short-lived Arab Kingdom of Syria. Its flag was the banner of the Arab Revolt, black, white and green with a red triangle, and a white seven-pointed star was added to the triangle."
+      },
+      {
+        "year": "1930",
+        "title": "The independence flag",
+        "image": "idx:2",
+        "story": "France ruled Syria under a mandate and broke it into smaller states. Syrian nationalists, led by Ibrahim Hananu, wrote a constitution in 1930 that gave the country a new flag: green, white and black stripes with three red stars, said to stand for the three regions of Aleppo, Damascus and Deir ez-Zor."
+      },
+      {
+        "year": "1958",
+        "title": "Union with Egypt",
+        "image": "idx:8",
+        "story": "In February 1958 Syria joined Egypt to form the United Arab Republic under Gamal Abdel Nasser. The independence flag was replaced by a red, white and black tricolour with two green stars, one for each part of the new union."
+      },
+      {
+        "year": "1963",
+        "title": "Three stars for the Ba'ath Party",
+        "image": "idx:3",
+        "story": "The union with Egypt ended in 1961, and the independence flag returned briefly. After the Ba'ath Party seized power in 1963 a new flag was adopted on 1 May: the red, white and black stripes stayed, but the stars were green and there were three of them, for Egypt, Syria and Iraq and for the party's motto: unity, freedom, socialism."
+      },
+      {
+        "year": "1972",
+        "title": "An eagle for a new federation",
+        "image": "idx:4",
+        "story": "In 1972 President Hafez al-Assad joined Egypt and Libya in the Federation of Arab Republics. The stars were replaced by the Hawk of Quraish, a golden eagle which is also the emblem of the Ba'ath Party."
+      },
+      {
+        "year": "1980",
+        "title": "Back to two stars",
+        "image": "idx:8",
+        "story": "The federation broke up in 1977. On 29 March 1980 Syria went back to the red, white and black flag with two green stars of the old United Arab Republic, as a sign that it still believed in Arab unity. That flag flew until 2024."
+      },
+      {
+        "year": "2025",
+        "title": "The flag used today",
+        "image": "current",
+        "story": "During the civil war that began in 2011, the Syrian opposition flew the old independence flag with three red stars. After the Assad government fell in December 2024 the caretaker government used it, and on 13 March 2025 a Constitutional Declaration made it the national flag again."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag uses the pan-Arab colours, and the stars have been explained in more than one way:",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "The Rashidun caliphate, the first rulers of the Islamic world after the Prophet Muhammad."
+        },
+        {
+          "part": "White",
+          "meaning": "The Umayyad caliphate, whose capital was Damascus."
+        },
+        {
+          "part": "Black",
+          "meaning": "The Abbasid caliphate, which replaced the Umayyads and ruled from Baghdad."
+        },
+        {
+          "part": "Three red stars",
+          "meaning": "Originally the three states of Aleppo, Damascus and Deir ez-Zor when the flag was designed in 1930; some later readings say they stand for the three ideals of the Syrian revolution."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Syria is one of the oldest inhabited lands in the world. It was ruled in turn by Hittites, Assyrians, Greeks, Romans and Byzantines, and in 636 Arab armies brought Islam. Damascus became the capital of the Umayyad caliphate in 661. After the Crusades and the Mongols, Syria was part of the Ottoman Empire from 1516 to 1918. Britain and France then divided the Middle East, and Syria became a French mandate. The Syrian Republic gained full independence in 1946, joined Egypt in the United Arab Republic in 1958, and left it in 1961. The Ba'ath Party took power in 1963 and the al-Assad family ruled from 1970. A civil war began in 2011 and the Assad government fell in December 2024.",
+    "moments": [
+      {
+        "year": "636",
+        "event": "Arab armies defeat the Byzantines at the Yarmouk river and Syria becomes part of the Islamic caliphate."
+      },
+      {
+        "year": "661",
+        "event": "Damascus becomes the capital of the Umayyad caliphate, which rules an empire from Spain to Central Asia."
+      },
+      {
+        "year": "1920–1946",
+        "event": "The short-lived Arab Kingdom of Syria gives way to a French mandate; Syria gains full independence on 17 April 1946."
+      },
+      {
+        "year": "1963",
+        "event": "The Ba'ath Party takes power in a coup, beginning more than 60 years of one-party rule."
+      },
+      {
+        "year": "2011–2024",
+        "event": "A civil war begins in 2011; the Assad government falls in December 2024, and a transitional government takes over."
+      }
+    ]
+  },
+  "capital_note": "Damascus lies in the south-west of the country on a plain at the foot of Mount Qasioun, watered by the Barada river. It is one of the oldest cities in the world to have been lived in continuously, and the great Umayyad mosque still stands in its old centre.",
+  "trivia": [
+    "Damascus is one of the oldest continuously inhabited cities on Earth, with evidence of settlement going back more than 11,000 years.",
+    "The city of Ugarit, on the Syrian coast, was home to one of the first alphabets, with about 30 signs, written around 1400 BC.",
+    "Palmyra was a desert trading city whose queen, Zenobia, rebelled against Rome in 270 AD and briefly ruled Syria, Egypt and part of Asia Minor.",
+    "Krak des Chevaliers, a castle on a hill in western Syria, was built by Crusaders and is one of the best-preserved medieval castles in the world.",
+    "Syria has six World Heritage Sites, including the old cities of Damascus, Aleppo and Bosra and the ruins of Palmyra."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Syria",
+    "https://en.wikipedia.org/wiki/Syria",
+    "https://en.wikipedia.org/wiki/History_of_Syria"
+  ]
+}

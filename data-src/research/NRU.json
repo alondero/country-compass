@@ -1,0 +1,86 @@
+{
+  "cca3": "NRU",
+  "flag_story": {
+    "summary": "Nauru's flag is dark blue with a thin gold line across the middle and a white 12-pointed star beneath it on the flagpole side. It was chosen from a local competition just before independence in 1968 and has never been changed.",
+    "timeline": [
+      {
+        "year": "1888",
+        "title": "Annexed by Germany",
+        "image": "idx:4",
+        "story": "For centuries Nauru was ruled by its own chiefs. In 1888 Germany annexed the island as part of its Pacific territories, and the black, white and red flag of the German Empire was raised over it. Germany's traders had already made the island depend on coconut oil exports."
+      },
+      {
+        "year": "1920",
+        "title": "Australia's trusteeship",
+        "image": "idx:3",
+        "story": "Australia took Nauru from Germany in 1914, and after the First World War the League of Nations made Australia its administrator, with Britain and New Zealand sharing the role. The Australian flag flew over the island for most of the next 50 years, apart from the Japanese occupation from 1942 to 1945."
+      },
+      {
+        "year": "1968",
+        "title": "A flag for independence",
+        "image": "current",
+        "story": "Nauru became independent on 31 January 1968. A competition was held on the island for a new flag, and the winning design was a simple one: a gold line for the Equator, a star for Nauru's place just below it, and blue for the ocean. No design says 'Nauru' in words — the star does the job."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is a simple map: a line for the Equator, a star for Nauru, and the ocean around it.",
+      "elements": [
+        {
+          "part": "Blue field",
+          "meaning": "The Pacific Ocean, which is the country's only outside neighbour — Nauru has no land border with any other nation."
+        },
+        {
+          "part": "Gold stripe",
+          "meaning": "The Equator. Nauru lies less than one degree south of it, so the stripe runs across the middle of the flag."
+        },
+        {
+          "part": "White 12-pointed star",
+          "meaning": "Nauru's position just below the Equator. The 12 points stand for the island's 12 original tribes, and white stands for phosphate, the mineral that once made the country wealthy."
+        },
+        {
+          "part": "Position of the star",
+          "meaning": "The star sits on the flagpole side, on the left, because Nauru is just west of the International Date Line."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Nauru was settled by Micronesian and Polynesian voyagers around 3,000 years ago, and its people lived in 12 tribes divided by a system of land ownership. Germany annexed the island in 1888, and after phosphate was found in 1896 the tiny island became valuable. Australia took it in 1914, and after the Second World War the United Nations made it a trust territory run by Australia. Nauru became independent on 31 January 1968 — the smallest island country in the world — and phosphate mining still shapes its economy.",
+    "moments": [
+      {
+        "year": "1888",
+        "event": "Germany annexes Nauru; phosphate is later found and mined on a large scale."
+      },
+      {
+        "year": "1914",
+        "event": "Australian troops take Nauru from Germany during the First World War."
+      },
+      {
+        "year": "1920",
+        "event": "The League of Nations gives Australia a mandate to govern the island."
+      },
+      {
+        "year": "1942–45",
+        "event": "Japan occupies Nauru during the Second World War; many Nauruans are deported to work as forced labour."
+      },
+      {
+        "year": "1968",
+        "event": "Nauru becomes independent on 31 January."
+      }
+    ]
+  },
+  "capital_note": "Nauru has no official capital. The government offices, parliament and main port are all in Yaren, a district on the south-west coast, so Yaren is usually listed as the capital. The whole island is only about 21 square kilometres, so everywhere is close by.",
+  "trivia": [
+    "Nauru is the smallest island country in the world: about 21 square kilometres, with a road going round the coast in under an hour's walk.",
+    "The island has no official capital city. Yaren district, where the parliament and airport are, does the job instead.",
+    "Nauru once had one of the highest incomes per person in the world, thanks to phosphate. The mining dug up about four-fifths of the island's surface, leaving a rocky landscape in the middle.",
+    "There are no rivers on Nauru. Fresh water comes from rainwater collected on roofs and from a desalination plant.",
+    "The 12 points on the flag's star stand for the 12 original tribes, which are still part of Nauruan identity today.",
+    "Nauru's flag star has a mathematical shape named after it: the Nauru graph, studied by mathematicians because of its 12-fold pattern."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Nauru",
+    "https://en.wikipedia.org/wiki/Nauru",
+    "https://en.wikipedia.org/wiki/History_of_Nauru"
+  ]
+}

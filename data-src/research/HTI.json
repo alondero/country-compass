@@ -1,0 +1,102 @@
+{
+  "cca3": "HTI",
+  "flag_story": {
+    "summary": "Haiti's flag began as a French tricolour with the white stripe torn out. From that moment of revolt in 1803 the country has kept blue and red, though a dictatorship changed them to black and red for 22 years.",
+    "timeline": [
+      {
+        "year": "1803",
+        "title": "A flag made by tearing up a tricolour",
+        "image": "idx:3",
+        "story": "On 18 May 1803, on the last day of the Congress of Arcahaie, the revolutionary leader Jean-Jacques Dessalines took a French tricolour and ripped out the white stripe, which stood for the European colonists. His god-daughter Catherine Flon sewed the blue and red back together. The flag's motto was 'Liberté ou la mort': liberty or death."
+      },
+      {
+        "year": "1806",
+        "title": "Blue over red, with a coat of arms",
+        "image": "idx:5",
+        "story": "After independence in 1804 the country was soon split between a northern kingdom and a southern republic. In the south, President Alexandre Pétion kept the blue and red, laid them horizontally, and added the new coat of arms. That arrangement is the one Haiti still uses."
+      },
+      {
+        "year": "1849",
+        "title": "An emperor's flag",
+        "image": "idx:7",
+        "story": "In 1849 Faustin Soulouque crowned himself Emperor Faustin I and put his imperial coat of arms on the flag. When he was overthrown in 1859 the empire's symbols were dropped and the plain blue and red with the republic's arms came back."
+      },
+      {
+        "year": "1964",
+        "title": "Black and red under the Duvaliers",
+        "image": "idx:8",
+        "story": "In 1964 the dictator François 'Papa Doc' Duvalier replaced the blue with black, saying he was returning to the colours Dessalines had chosen in 1805. His son Jean-Claude kept the black-and-red flag until he fled the country in 1986, and it is still remembered with dread by many Haitians."
+      },
+      {
+        "year": "1986",
+        "title": "Blue and red restored",
+        "image": "current",
+        "story": "On 26 February 1986, weeks after Jean-Claude Duvalier left, the blue-and-red flag with the coat of arms was restored. The constitution of 1987, revised in 2011, describes the flag and its arms as the symbol of the republic."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours come straight from the French revolution's tricolour, but the white was thrown away. The arms speak of freedom and unity.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "The Black Africans who fought for independence and who make up most of Haiti's people."
+        },
+        {
+          "part": "Red",
+          "meaning": "The mixed-race and mulatto population, so the two colours stand for the whole nation together."
+        },
+        {
+          "part": "Royal palm and cap",
+          "meaning": "A palm tree topped by a liberty cap, the soft cap given to freed Roman slaves: a sign of independence and freedom."
+        },
+        {
+          "part": "Trophy of arms",
+          "meaning": "Cannon, flags, drums and anchors piled on a green hill, showing the country's readiness to defend itself."
+        },
+        {
+          "part": "Motto",
+          "meaning": "'L'Union fait la Force': unity makes strength, a reminder of how the country was won by joining forces."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Haiti occupies the western third of Hispaniola, the island Christopher Columbus reached in 1492. Spain gave that third to France in 1697, and French Saint-Domingue became a huge sugar colony worked by enslaved Africans. In 1791 the enslaved people rose up, and after years of war Jean-Jacques Dessalines declared independence on 1 January 1804 under the Taíno name Haiti. Haiti ruled the whole island from 1822 to 1844. The United States occupied the country from 1915 to 1934, and François Duvalier and then his son Jean-Claude ruled as dictators from 1957 to 1986. An earthquake in 2010 killed more than 200,000 people, and the country has struggled with instability since.",
+    "moments": [
+      {
+        "year": "1697",
+        "event": "The Treaty of Ryswick gives Spain's western third of Hispaniola to France, creating Saint-Domingue."
+      },
+      {
+        "year": "1791",
+        "event": "Enslaved people on the northern plains revolt, beginning the Haitian Revolution."
+      },
+      {
+        "year": "1804",
+        "event": "On 1 January Haiti declares independence, the first country founded by formerly enslaved people."
+      },
+      {
+        "year": "1915",
+        "event": "The United States occupies Haiti and stays until 1934."
+      },
+      {
+        "year": "1986",
+        "event": "Jean-Claude Duvalier flees the country, ending nearly 30 years of family dictatorship."
+      }
+    ]
+  },
+  "capital_note": "Port-au-Prince sits at the eastern end of a deep bay on the west coast, where the flat Cul-de-Sac plain meets the hills. French sugar planters founded it in 1749, and it has been the capital since independence.",
+  "trivia": [
+    "Haiti was the first country in the world to be founded by formerly enslaved people, and the first independent Black republic.",
+    "The name Haiti is the Taíno word for 'land of high mountains', which describes the country's steep terrain.",
+    "The Citadelle Laferrière, built on a mountain top after independence to defend the country, is the largest fortress in the Americas.",
+    "Haitians speak Haitian Creole, which grew out of French and West African languages; it became an official language beside French in 1987.",
+    "Haiti has about 11.5 million people, the largest population of any country in the Caribbean.",
+    "The 2010 earthquake was one of the deadliest in modern history, and its rebuilding was slowed by a hurricane, cholera and political crisis."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Haiti",
+    "https://en.wikipedia.org/wiki/History_of_Haiti",
+    "https://en.wikipedia.org/wiki/Haiti"
+  ]
+}

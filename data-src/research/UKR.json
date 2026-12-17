@@ -1,0 +1,94 @@
+{
+  "cca3": "UKR",
+  "flag_story": {
+    "summary": "Ukraine's flag is two equal horizontal bands of blue over yellow. The colours were used by Ukrainian nationalists in the 1848 revolutions and by the short-lived republic of 1917–21, were banned under Soviet rule, and were officially adopted on 28 January 1992.",
+    "timeline": [
+      {
+        "year": "1917–1921",
+        "title": "Flag of the Ukrainian People's Republic",
+        "image": "idx:36",
+        "story": "When the Russian Empire collapsed in 1917, a Ukrainian People's Republic was proclaimed in Kyiv and used a light blue and yellow flag. In 1918 a rival government under Hetman Pavlo Skoropadsky reversed the bands to yellow over blue, before blue over yellow was restored."
+      },
+      {
+        "year": "1919–1929",
+        "title": "The first Soviet flag",
+        "image": "idx:40",
+        "story": "The Bolsheviks set up a Ukrainian Soviet Socialist Republic, which became one of the founding members of the USSR in 1922. Its flag was plain red with the initials 'УССР' in gold, following the style of the Russian Soviet republic."
+      },
+      {
+        "year": "1937–1949",
+        "title": "Cyrillic initials",
+        "image": "idx:38",
+        "story": "A new constitution in 1937 changed the flag to red with the initials 'УРСР' in gold. The blue-and-yellow flag was banned throughout the Soviet period, though some Ukrainians used it secretly as a national symbol."
+      },
+      {
+        "year": "1949–1991",
+        "title": "Red, with a blue stripe",
+        "image": "idx:37",
+        "story": "In 1949 the Ukrainian SSR adopted the Soviet-style flag that stayed until independence: red with a light blue stripe along the bottom, and a gold hammer, sickle and red star in the corner."
+      },
+      {
+        "year": "1992",
+        "title": "Blue and yellow restored",
+        "image": "current",
+        "story": "On 24 August 1991 the blue-and-yellow flag was carried into parliament as independence was declared, and on 28 January 1992 the Verkhovna Rada adopted it officially. A 2006 standard fixed the colours, and 23 August is now National Flag Day."
+      }
+    ],
+    "meaning": {
+      "intro": "The two colours are among the oldest in Ukrainian folk culture and have been read in many ways.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "Often said to be the clear blue sky, and in older folk tradition to stand for water. It was used with yellow on coats of arms in the days of Kievan Rus'."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "Often said to be the colour of wheat fields, and in folk tradition to stand for fire. Blue and yellow appear in Ukrainian folk dress and ceremonies."
+        },
+        {
+          "part": "Two equal bands",
+          "meaning": "The simple bicolour was used by the Supreme Ruthenian Council in Lviv on 22 April 1848, during the revolutions that swept the Austrian Empire that year."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Kyiv was the centre of Kievan Rus', a powerful state of East Slavs from the 9th to the 13th centuries. The territory was later divided between Poland, Lithuania and the Russian Empire, while Cossack warriors set up a self-governing Hetmanate in the 1600s. After the Russian Revolution a Ukrainian People's Republic existed briefly from 1917 to 1921, and in 1922 Ukraine became a founding republic of the Soviet Union. It suffered the Holodomor famine of 1932–33 and heavy fighting in the Second World War. Ukraine declared independence on 24 August 1991. In 2014 Russia annexed Crimea and a war began in the east; in February 2022 Russia launched a full-scale invasion.",
+    "moments": [
+      {
+        "year": "1648",
+        "event": "Cossacks led by Bohdan Khmelnytsky set up an autonomous Hetmanate in central Ukraine."
+      },
+      {
+        "year": "1917",
+        "event": "The Ukrainian People's Republic is proclaimed after the Russian Revolution."
+      },
+      {
+        "year": "1991",
+        "event": "Ukraine declares independence on 24 August, confirmed in a referendum on 1 December."
+      },
+      {
+        "year": "2014",
+        "event": "Russia annexes Crimea, and a war begins in the eastern Donbas region."
+      },
+      {
+        "year": "2022",
+        "event": "In February Russia launches a full-scale invasion of Ukraine."
+      }
+    ]
+  },
+  "capital_note": "Kyiv lies in the north of the country on both banks of the Dnieper river, which winds through hills and islands in the city. It was the capital of Kievan Rus' in the 9th to 12th centuries and has been the capital of a modern Ukrainian state since 1917–18 and again since 1991.",
+  "trivia": [
+    "Ukraine is the largest country entirely inside Europe, covering about 603,000 square kilometres.",
+    "The explosion at the Chernobyl nuclear power station north of Kyiv on 26 April 1986 spread radioactive material across Europe. The area around it is now a restricted zone.",
+    "Arsenalna, a station on the Kyiv metro, is 105.5 metres below ground — the deepest metro station in the world.",
+    "About a third of the world's most fertile black soil, called chornozem, is found in Ukraine, which is why it has been called the breadbasket of Europe.",
+    "Ukraine's coat of arms is a gold trident, the tryzub, which appears on seals from the 10th century.",
+    "Ukraine has eight UNESCO World Heritage sites, including Saint Sophia's Cathedral in Kyiv, the historic centre of Lviv, the historic centre of Odesa and the beech forests of the Carpathians."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Ukraine",
+    "https://en.wikipedia.org/wiki/Ukraine",
+    "https://en.wikipedia.org/wiki/History_of_Ukraine"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "cca3": "COD",
+  "flag_story": {
+    "summary": "The flag of the Democratic Republic of the Congo is sky blue with a yellow star in the corner and a red band edged in yellow running diagonally across it. Its blue-and-star design dates from the 1800s, but the flag has been changed six times, including a green Zaire flag under the dictator Mobutu.",
+    "timeline": [
+      {
+        "year": "1877–1960",
+        "title": "A blue flag with a gold star",
+        "image": "idx:2",
+        "story": "Explorer Henry Morton Stanley travelled the Congo River in 1877 under the flag of King Leopold II's International African Association, a blue flag with a gold star. At the Berlin Conference of 1884–85 the Congo Free State became Leopold's personal property, and from 1908 Belgium ran it as the Belgian Congo. The blue-and-star flag stayed in use throughout."
+      },
+      {
+        "year": "1960–1963",
+        "title": "Six stars for six provinces",
+        "image": "idx:7",
+        "story": "Belgian Congo became independent on 30 June 1960. The blue flag with the gold star was kept, but six smaller stars were added down the hoist side to stand for the country's six provinces."
+      },
+      {
+        "year": "1963–1966",
+        "title": "The red diagonal appears",
+        "image": "idx:8",
+        "story": "After the turmoil of the Congo Crisis, a new flag was adopted in 1963: the star was moved to the upper corner and a red band bordered in yellow ran diagonally across the blue field, cutting the six stars from the design."
+      },
+      {
+        "year": "1966–1971",
+        "title": "Mobutu adjusts the flag",
+        "image": "idx:3",
+        "story": "Joseph-Désiré Mobutu seized power in 1965 and, keen to mark a fresh start, had the flag slightly altered in 1966. This version, with its star and red diagonal, was the model for the flag the country uses today."
+      },
+      {
+        "year": "1971–1997",
+        "title": "Zaire: green, disc and torch",
+        "image": "idx:1",
+        "story": "In 1971 Mobutu renamed the country Zaire as part of his 'authenticity' campaign, which rejected European names and customs. The flag became light green with a yellow disc containing a black arm holding a burning torch, an emblem of his ruling movement."
+      },
+      {
+        "year": "1997–2006",
+        "title": "Back to the blue and red",
+        "image": "idx:4",
+        "story": "When Laurent-Désiré Kabila's forces took Kinshasa in May 1997 and Mobutu fled, the country was renamed the Democratic Republic of the Congo. The flag of 1960 was brought back: a blue field with one large gold star and six smaller stars down the hoist, one for each of the six provinces of 1960."
+      },
+      {
+        "year": "2006",
+        "title": "Sky blue for the flag today",
+        "image": "current",
+        "story": "A new constitution, approved in December 2005 and in force from February 2006, kept the star and red diagonal but changed the royal blue background to a brighter sky blue. This is the flag flown today."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag's colours are explained in the 2006 constitution. It is one of the few national flags in the world to use a diagonal band.",
+      "elements": [
+        {
+          "part": "Sky blue",
+          "meaning": "The background, standing for peace. It was changed from the older royal blue when the 2006 constitution came into force."
+        },
+        {
+          "part": "Red diagonal",
+          "meaning": "A band running from the lower corner to the upper corner, standing for the blood of the country's martyrs."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "The colour of the band's edging and the star, standing for the country's mineral wealth."
+        },
+        {
+          "part": "Yellow star",
+          "meaning": "The star in the upper left corner, standing for the future of the nation."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The land was once home to the Kingdom of Kongo near the Atlantic coast and the Luba and Lunda empires in the south. In 1877 the explorer Henry Morton Stanley travelled the Congo River for King Leopold II of Belgium, and in 1885 the Congo Free State became Leopold's personal property. Rubber and ivory were taken by force, and many died. Belgium took over in 1908 as the Belgian Congo. Independence came on 30 June 1960, but the country soon slid into the Congo Crisis and its first prime minister, Patrice Lumumba, was killed in 1961. Mobutu Sese Seko seized power in 1965 and ruled for 32 years, renaming the country Zaire. He was overthrown in 1997, and a long regional war followed until 2003.",
+    "moments": [
+      {
+        "year": "1885",
+        "event": "The Berlin Conference recognises the Congo Free State as the personal property of King Leopold II of Belgium."
+      },
+      {
+        "year": "1960",
+        "event": "The Belgian Congo becomes independent on 30 June, with Patrice Lumumba as prime minister and Joseph Kasa-Vubu as president."
+      },
+      {
+        "year": "1971",
+        "event": "Mobutu renames the country Zaire and launches his campaign to replace European names and customs with African ones."
+      },
+      {
+        "year": "1997",
+        "event": "Laurent-Désiré Kabila's forces capture Kinshasa; Mobutu flees and the country is renamed the Democratic Republic of the Congo."
+      },
+      {
+        "year": "2006",
+        "event": "A new constitution comes into force and multi-party elections are held, the first in more than 40 years."
+      }
+    ]
+  },
+  "capital_note": "Kinshasa sits on the south bank of the Congo River at Pool Malebo, a broad stretch of water where the river widens. It faces Brazzaville, the capital of the neighbouring Republic of the Congo, directly across the river.",
+  "trivia": [
+    "The Congo River is the deepest river in the world, reaching about 220 metres in places, and it carries more water than any other river except the Amazon.",
+    "The Democratic Republic of the Congo is the second-largest country in Africa by area, after Algeria.",
+    "The okapi, a striped forest animal that is a relative of the giraffe, is found only in the forests of the DR Congo.",
+    "The DR Congo supplies about 70% of the world's cobalt, a metal used in rechargeable batteries and electric cars.",
+    "Bonobos, the great apes most closely related to chimpanzees, live only in the forests of the DR Congo, on the south side of the Congo River.",
+    "Mount Nyiragongo, near the eastern city of Goma, holds one of the world's largest lava lakes."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_the_Democratic_Republic_of_the_Congo",
+    "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+    "https://en.wikipedia.org/wiki/History_of_the_Democratic_Republic_of_the_Congo"
+  ]
+}

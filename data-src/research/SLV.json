@@ -1,0 +1,96 @@
+{
+  "cca3": "SLV",
+  "flag_story": {
+    "summary": "El Salvador's blue and white began as a protest: a flag of Argentina's colours flown in 1822 against being annexed by Mexico. For nearly fifty years from 1865 the country used a red-starred flag copied from the United States, until anti-imperialist feeling brought the blue and white back.",
+    "timeline": [
+      {
+        "year": "1822",
+        "title": "A blue and white flag raised in wartime",
+        "image": "idx:2",
+        "story": "In February 1822 General Manuel José Arce unveiled a blue and white flag in San Salvador while his province was fighting against the Mexican Empire, which wanted to annex Central America. The colours were copied from Argentina's flag, and his wife María Felipa Aranzamendi and his sister Manuela made the first one. El Salvador kept it for more than 40 years."
+      },
+      {
+        "year": "1865",
+        "title": "The conservative flag with nine stars",
+        "image": "idx:8",
+        "story": "In 1865 the conservative government of President Francisco Dueñas replaced the blue and white with a flag of nine stripes and a red canton holding a star for each of the country's nine departments. The design closely resembled the flag of the United States, which was then fighting the American Civil War, and Salvadorans called it the 'conservative flag'."
+      },
+      {
+        "year": "1912",
+        "title": "Blue and white return",
+        "image": "idx:7",
+        "story": "By 1912 many Salvadoran leaders disliked a flag that looked American while the United States was intervening in Latin America. The assembly voted on 17 May 1912 to bring back the blue-white-blue of Central America, and the new flag was first raised on 15 September 1912."
+      },
+      {
+        "year": "1916",
+        "title": "The coat of arms in the centre",
+        "image": "current",
+        "story": "On 24 March 1916 the assembly placed the country's coat of arms in the middle of the white stripe and settled the modern design. It shows five volcanoes under a rainbow, a Phrygian cap of liberty and a wreath of green leaves, with the date 15 September 1821 on a scroll. The law of 1972 confirmed the flag, its colours and its use."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag borrows the colours of the Central American federation, with the national arms stacked inside the white band.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "The Pacific Ocean on El Salvador's coast and the Atlantic on the other side of Central America, which together stand for the region as a whole."
+        },
+        {
+          "part": "White",
+          "meaning": "Peace between the countries of the region."
+        },
+        {
+          "part": "Coat of arms",
+          "meaning": "Five mountains for the five states of the Central American federation, under a rainbow and a red cap of liberty."
+        },
+        {
+          "part": "Date on the scroll",
+          "meaning": "15 September 1821, the day Central America declared independence from Spain."
+        },
+        {
+          "part": "Wreath",
+          "meaning": "A circle of green leaves around the arms, tied with a blue and white ribbon."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "El Salvador is the smallest country in mainland Central America, on the Pacific coast. Spanish forces under Pedro de Alvarado conquered it in 1524. It declared independence from Spain on 15 September 1821, fought off annexation by Mexico, and joined the United Provinces of Central America before becoming an independent republic in 1841. Coffee replaced indigo as the main export in the late 1800s. In 1932 an uprising and its brutal suppression, known as La Matanza, began decades of military rule. A civil war from 1980 to 1992 was ended by the peace accords of 1992, and the country has held democratic elections since then.",
+    "moments": [
+      {
+        "year": "1524",
+        "event": "Pedro de Alvarado leads the Spanish conquest of the region."
+      },
+      {
+        "year": "1841",
+        "event": "El Salvador becomes an independent republic after the Central American federation breaks up."
+      },
+      {
+        "year": "1932",
+        "event": "An uprising is crushed in an event remembered as La Matanza, and military rule begins."
+      },
+      {
+        "year": "1980",
+        "event": "Civil war breaks out between the government and left-wing guerrillas."
+      },
+      {
+        "year": "1992",
+        "event": "Peace accords signed at Chapultepec end the 12-year war and reforms begin."
+      }
+    ]
+  },
+  "capital_note": "San Salvador lies in the central valley at the foot of the San Salvador volcano, about 570 metres above sea level and a little over 40 km from the Pacific. Spanish settlers founded it in 1525, and today its metro area holds about a third of the country's people.",
+  "trivia": [
+    "El Salvador is the most densely populated country in the Americas, with about 300 people per square kilometre.",
+    "It is the only Central American country with no Caribbean coastline: its whole coast faces the Pacific.",
+    "El Salvador was the first country to make bitcoin legal tender, in 2021, but it dropped that status in January 2025; the US dollar is its currency.",
+    "The volcano Izalco was known as the Lighthouse of the Pacific because its glow could be seen far out at sea by ships.",
+    "The country's name means 'The Saviour' in Spanish, a name given in honour of Jesus Christ.",
+    "El Salvador has more than 20 volcanoes, and earthquakes and volcanic eruptions have repeatedly damaged its towns, including in 2001."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_El_Salvador",
+    "https://en.wikipedia.org/wiki/History_of_El_Salvador",
+    "https://en.wikipedia.org/wiki/El_Salvador"
+  ]
+}

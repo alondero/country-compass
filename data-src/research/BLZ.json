@@ -1,0 +1,96 @@
+{
+  "cca3": "BLZ",
+  "flag_story": {
+    "summary": "Belize is the only country whose flag grew out of a political party's banner. The People's United Party used blue and white from 1950; when independence came in 1981 a red stripe was added for the rival party, so that the new nation's flag belonged to everyone.",
+    "timeline": [
+      {
+        "year": "1870",
+        "title": "The blue ensign of British Honduras",
+        "image": "idx:4",
+        "story": "The colony of British Honduras, as Belize was then called, flew a British blue ensign with a badge in a white disc. The badge of 1870 showed a Union Jack, the tools of the logging trade and a sailing ship. The coat of arms used today came much later, granted in 1907."
+      },
+      {
+        "year": "1919",
+        "title": "A separate badge",
+        "image": "idx:5",
+        "story": "In 1919 the badge was given a new look without the white disc, sitting directly on the blue field. This was the flag Belize kept right through to independence."
+      },
+      {
+        "year": "1950",
+        "title": "A party flag becomes a national symbol",
+        "image": "idx:2",
+        "story": "In 1950 the newly formed People's United Party began flying a blue flag with the coat of arms in the centre. It was not the official flag of the colony, but Belizeans adopted it as their own, and it became the model for the national flag. Some were too poor to print the arms, so they flew a plain white disc instead."
+      },
+      {
+        "year": "1981",
+        "title": "Red stripes for unity",
+        "image": "current",
+        "story": "For independence on 21 September 1981 the government held a competition, won by a design called the Flag of Unity. Officials Everal Waight and Inez Sanchez took the old party flag and added red borders; the borders were narrowed to stripes at top and bottom. Red stood for the opposition party, so that the flag would not belong to one side alone. In 2019 the colours and proportions were officially standardised."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag takes its colours from party politics but its picture from the logging camps that first brought settlers to the coast.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "The party colour of the People's United Party, which led the country to independence."
+        },
+        {
+          "part": "Red stripes",
+          "meaning": "Added in 1981 for the United Democratic Party, then in opposition, so the flag would belong to all Belizeans."
+        },
+        {
+          "part": "White disc",
+          "meaning": "The white was also a party colour; the disc sets off the coat of arms in the centre."
+        },
+        {
+          "part": "Coat of arms",
+          "meaning": "Two woodcutters, one mestizo and one of African descent, hold a shield with tools and a ship. Mahogany trees rise above: the logging trade of the first settlers."
+        },
+        {
+          "part": "Motto",
+          "meaning": "'Sub Umbra Floreo' is Latin for 'Under the shade I flourish': under the mahogany trees, the country grows."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Maya built cities in what is now Belize as early as 1200 BC, and sites such as Caracol and Altun Ha still stand. Spanish soldiers and missionaries arrived in the 1500s but never fully controlled the coast. English and Scottish buccaneers came to cut logwood for dye around 1638, and their settlement grew into a colony defended against Spain at the Battle of St George's Caye in 1798. Britain declared it the colony of British Honduras in 1862. A hurricane in 1961 wrecked Belize City, and the capital was moved inland to Belmopan. Self-government began in 1964 and independence came on 21 September 1981; Guatemala, which had long claimed the territory, recognised Belize in 1992.",
+    "moments": [
+      {
+        "year": "1638",
+        "event": "English and Scottish settlers begin cutting logwood on the Belize River, the start of permanent European settlement."
+      },
+      {
+        "year": "1798",
+        "event": "At the Battle of St George's Caye, British settlers and their allies defeat a Spanish fleet."
+      },
+      {
+        "year": "1862",
+        "event": "Britain formally declares the settlement the colony of British Honduras."
+      },
+      {
+        "year": "1964",
+        "event": "Belize gains internal self-government with an elected government led by George Price."
+      },
+      {
+        "year": "1981",
+        "event": "Belize becomes independent on 21 September, with Guatemala refusing to recognise it until 1992."
+      }
+    ]
+  },
+  "capital_note": "Belmopan is a planned city in the centre of the country, about 80 km inland from the old capital, Belize City. It was built after Hurricane Hattie destroyed Belize City in 1961 and became the capital in 1970; it is one of the smallest capital cities in the Americas.",
+  "trivia": [
+    "The Belize Barrier Reef stretches about 300 km along the coast and is the second-largest reef system in the world after Australia's Great Barrier Reef.",
+    "The Great Blue Hole is a round sinkhole about 300 metres across and 124 metres deep, made famous by underwater explorer Jacques Cousteau.",
+    "English is the official language, the only Central American country where that is true, though most Belizeans also speak Belizean Creole or Spanish.",
+    "With roughly 400,000 people, Belize is the least densely populated country in Central America.",
+    "The Cockscomb Basin became the world's first reserve set up to protect jaguars in 1986, and the big cats still roam the Maya Mountains.",
+    "Nearly half the country is still covered by forest, and about a fifth is protected as reserves or national parks."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Belize",
+    "https://en.wikipedia.org/wiki/History_of_Belize",
+    "https://en.wikipedia.org/wiki/Belize"
+  ]
+}

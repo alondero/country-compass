@@ -1,0 +1,95 @@
+{
+  "cca3": "GBR",
+  "flag_story": {
+    "summary": "The Union Jack is the national flag of the United Kingdom. It combines the red cross of Saint George for England, the white diagonal cross of Saint Andrew for Scotland and the red diagonal cross of Saint Patrick for Ireland. The design dates from 1801 and has not changed since.",
+    "timeline": [
+      {
+        "year": "1606",
+        "title": "Two crosses joined",
+        "image": "idx:18",
+        "story": "In 1603 James VI of Scotland inherited the English throne as James I, joining the two crowns. On 12 April 1606 he ordered a new flag for ships: the red cross of Saint George laid over the white diagonal cross of Saint Andrew. Scottish merchants objected that their cross was hidden underneath, and for a time some Scottish ships flew a version with the saltire on top."
+      },
+      {
+        "year": "1707",
+        "title": "One kingdom, one flag",
+        "image": "idx:18",
+        "story": "The Acts of Union of 1707 merged the English and Scottish parliaments into the Parliament of Great Britain. The 1606 flag, until then mainly a flag for ships, became the flag of the new state. During the republic of 1649–1660 it had been replaced by a design joining the cross with a golden harp, but the union flag returned with the monarchy in 1660."
+      },
+      {
+        "year": "1801",
+        "title": "Ireland's red saltire is added",
+        "image": "idx:36",
+        "story": "The Act of Union of 1800 joined Ireland to Great Britain on 1 January 1801. On the same day a royal proclamation added the red diagonal cross of Saint Patrick, edged in white and set against Saint Andrew's white saltire, so that the flag showed three crosses. The red and white diagonals are deliberately offset, which is why the flag has a right way up."
+      },
+      {
+        "year": "1801",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The Union Jack has not changed its design since 1801, even after most of Ireland left the union in 1922; Northern Ireland stayed and is represented by Saint Patrick's cross. No law has ever made it the national flag: its status rests on custom, and it is flown across the UK and in the corners of many Commonwealth flags."
+      }
+    ],
+    "meaning": {
+      "intro": "The Union Jack is really three flags stacked on top of one another, one for each of the three kingdoms that were joined together by 1801.",
+      "elements": [
+        {
+          "part": "Saint George's cross",
+          "meaning": "The red cross on white of England, the central element of the design."
+        },
+        {
+          "part": "Saint Andrew's saltire",
+          "meaning": "The white diagonal cross on blue of Scotland, the oldest part of the combination, added in 1606."
+        },
+        {
+          "part": "Saint Patrick's saltire",
+          "meaning": "The red diagonal cross on white of Ireland, added in 1801. It never completely covers Saint Andrew's cross; the two are woven together, white beside red."
+        },
+        {
+          "part": "The missing dragon",
+          "meaning": "Wales has no place on the flag because the 1606 design was made when Wales was already part of the Kingdom of England. The red dragon flag of Wales was only made official in 1959."
+        },
+        {
+          "part": "Blue, white and red",
+          "meaning": "The three colours used in the flag: red for Saint George and Saint Patrick, white for Saint Andrew, and blue for the Scottish background."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The United Kingdom is a union of four nations. England and Scotland were separate kingdoms until 1603, when James VI of Scotland also became king of England, though the two parliaments stayed separate. Acts of Union in 1707 merged them into the Kingdom of Great Britain, and the Act of Union of 1800 added Ireland from 1801. After a war of independence, most of Ireland left in 1922, leaving Northern Ireland in the union. The state is a constitutional monarchy with a parliament at Westminster; since 1998 Scotland, Wales and Northern Ireland have had their own devolved assemblies or parliaments.",
+    "moments": [
+      {
+        "year": "1603",
+        "event": "James VI of Scotland becomes King James I of England, uniting the crowns but not the parliaments."
+      },
+      {
+        "year": "1707",
+        "event": "The Acts of Union create the Kingdom of Great Britain with a single parliament in London."
+      },
+      {
+        "year": "1801",
+        "event": "The Act of Union joins Ireland to Great Britain, creating the United Kingdom of Great Britain and Ireland."
+      },
+      {
+        "year": "1922",
+        "event": "The Irish Free State becomes independent; Northern Ireland remains in the United Kingdom."
+      },
+      {
+        "year": "1998–1999",
+        "event": "Devolution gives Scotland, Wales and Northern Ireland their own elected assemblies with powers over local affairs."
+      }
+    ]
+  },
+  "capital_note": "London lies in the south-east of England on the River Thames, about 60 km from the sea. It has been the seat of English kings since the 11th century and the home of the UK Parliament at Westminster, and it is by far the largest city in the country.",
+  "trivia": [
+    "The Union Jack has a right way up: the broad white band of Saint Andrew's cross must sit above the red diagonal on the flagpole side. Flying it upside down is a traditional signal of distress.",
+    "Wales has no symbol on the Union Jack. Its red dragon flag became the official flag of Wales in 1959.",
+    "The United Kingdom has no single written constitution; its rules are spread across acts of parliament, court decisions and customs.",
+    "The London Underground opened in 1863, carrying passengers on steam trains between Paddington and Farringdon, and it was the first underground railway in the world.",
+    "Great Britain is the island that holds England, Scotland and Wales, while the United Kingdom also includes Northern Ireland."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_the_United_Kingdom",
+    "https://en.wikipedia.org/wiki/United_Kingdom",
+    "https://en.wikipedia.org/wiki/History_of_the_United_Kingdom"
+  ]
+}

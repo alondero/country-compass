@@ -1,0 +1,102 @@
+{
+  "cca3": "BEN",
+  "flag_story": {
+    "summary": "Benin's flag is a green vertical band at the pole with yellow over red on the other half. It was designed for the Republic of Dahomey in 1959, replaced by a green flag with a red star when the country turned to Marxist rule in 1975, and restored in 1990 when multi-party democracy returned.",
+    "timeline": [
+      {
+        "year": "1894–1958",
+        "title": "The French tricolour rules",
+        "image": "idx:7",
+        "story": "France conquered the Kingdom of Dahomey in 1894 and made it a colony ruled from Dakar and Paris. The colony had no flag of its own: French law deliberately blocked local flags, fearing they would encourage demands for independence."
+      },
+      {
+        "year": "1958",
+        "title": "Self-government, same flag",
+        "image": "idx:7",
+        "story": "In December 1958 Dahomey became a self-governing republic inside the French Community. The tricolour still flew, but the new assembly immediately began searching for a flag of its own."
+      },
+      {
+        "year": "1959",
+        "title": "A flag for Dahomey",
+        "image": "idx:1",
+        "story": "On 16 November 1959 the assembly chose green, yellow and red. The design stayed when Dahomey became independent on 1 August 1960, and it was the national flag for the first fifteen years of the republic."
+      },
+      {
+        "year": "1975",
+        "title": "The revolution's green flag",
+        "image": "idx:2",
+        "story": "After a 1972 coup the government declared itself Marxist-Leninist, renamed the country the People's Republic of Benin in 1975 and adopted a green flag with a red star in the corner. It was never passed into law, so it was only a de facto flag."
+      },
+      {
+        "year": "1990",
+        "title": "The 1959 flag returns",
+        "image": "current",
+        "story": "With the economy collapsing and Soviet support fading, the one-party state ended in 1990. The restored 1959 flag, first hoisted again on 1 August 1990, signalled the return to multi-party politics."
+      }
+    ],
+    "meaning": {
+      "intro": "The three colours are Pan-African colours, and the national anthem explains what each one is meant to stand for.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "The vertical band at the flagpole stands for hope and for the new democracy that Benin adopted in 1990, as the national anthem says."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "The upper band on the fly side stands for the treasures of the nation, meaning its wealth of land, crops and resources."
+        },
+        {
+          "part": "Red",
+          "meaning": "The lower band stands for the courage of the ancestors, the people who built and defended the country before independence."
+        },
+        {
+          "part": "Pan-African colours",
+          "meaning": "Green, yellow and red are the colours of Ethiopia, the oldest independent country in Africa. They were also used by the African Democratic Rally, the party that led French West Africa towards independence."
+        },
+        {
+          "part": "The layout",
+          "meaning": "The single vertical band beside two horizontal bands is unusual: most flags with these colours use stripes throughout or a star."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The area of modern Benin was home to several kingdoms, most famously the Kingdom of Dahomey, which grew on the Abomey plateau in the 1600s and became wealthy and powerful through war and the slave trade. The city-state of Porto-Novo, rival to Dahomey, also ruled the coast. France took both in the 1890s and ruled the territory as French Dahomey until 1960. After independence the country had many coups and military governments; in 1975 it was renamed Benin and became a one-party Marxist-Leninist state. Since 1990 it has been a multi-party republic, and it is one of the few African countries where an elected leader handed power to an opponent after losing a vote.",
+    "moments": [
+      {
+        "year": "1600s",
+        "event": "The Kingdom of Dahomey forms on the Abomey plateau, later becoming a major West African power."
+      },
+      {
+        "year": "1894",
+        "event": "France defeats Dahomey and makes the area a colony, French Dahomey, within French West Africa."
+      },
+      {
+        "year": "1960",
+        "event": "Dahomey gains independence from France on 1 August."
+      },
+      {
+        "year": "1975",
+        "event": "The military government renames the country Benin and sets up a Marxist-Leninist one-party state."
+      },
+      {
+        "year": "1990–91",
+        "event": "A new constitution and free elections end one-party rule; in 1991 the president loses a vote and steps down peacefully."
+      }
+    ]
+  },
+  "capital_note": "Porto-Novo lies in the far south-east, on a lagoon near the border with Nigeria. It is the official capital, but the government and ministries work in Cotonou, about 30 km away, which is the country's largest city.",
+  "trivia": [
+    "Porto-Novo is the official capital, yet the government and embassies are in Cotonou, the largest city and main port.",
+    "Ganvié, a village of stilt houses built over Lake Nokoué, is home to about 20,000 people and is often called the Venice of Africa.",
+    "The kings of Dahomey kept a corps of several thousand women soldiers. Their own people called them Ahosi, and European visitors called them 'Amazons'.",
+    "Benin is one of the birthplaces of Vodun (vodou), which developed among the Fon and Yoruba peoples. Ouidah holds a festival every 10 January for Vodun Day.",
+    "The clay royal palaces of Abomey, built by the kings of Dahomey, have been a UNESCO World Heritage Site since 1985.",
+    "Benin is only about 120 km wide at its coast, and the country stretches north for more than 600 km into the dry Sahel."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Benin",
+    "https://en.wikipedia.org/wiki/Benin",
+    "https://en.wikipedia.org/wiki/Dahomey"
+  ]
+}

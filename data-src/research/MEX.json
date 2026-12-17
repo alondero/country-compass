@@ -1,0 +1,100 @@
+{
+  "cca3": "MEX",
+  "flag_story": {
+    "summary": "Mexico's green, white and red first flew with the army that won independence in 1821. The eagle in the middle has been redrawn many times since: crowned under the first emperor, uncrowned for the republic, and turned to face sideways in 1916. The version used today dates from 1968.",
+    "timeline": [
+      {
+        "year": "1821",
+        "title": "The colours of the Three Guarantees",
+        "image": "idx:8",
+        "story": "The army that fought for independence marched under the banner of the Three Guarantees: religion, independence and union. Its flag used green, white and red for the first time, with three gold stars for the three promises. These are the colours Mexico has kept ever since."
+      },
+      {
+        "year": "1822",
+        "title": "An emperor's crowned eagle",
+        "image": "idx:22",
+        "story": "Agustín de Iturbide made himself Emperor Agustín I in 1822, and the new national flag showed an eagle on a cactus wearing a crown, the sign of an empire. The eagle did not yet hold a snake: that was added when Mexico became a republic in 1823."
+      },
+      {
+        "year": "1823",
+        "title": "The crown comes off",
+        "image": "idx:2",
+        "story": "When Iturbide was overthrown in 1823 and Mexico became a republic, the crown was removed from the eagle's head and a branch of oak and laurel was added around the coat of arms. This republican flag, in use until 1864 and again after 1867, is the ancestor of the one flying today."
+      },
+      {
+        "year": "1968",
+        "title": "The eagle turns sideways",
+        "image": "current",
+        "story": "In 1916 President Venustiano Carranza had the eagle redrawn in profile rather than facing forward, and the final version was adopted on 16 September 1968, when Mexico City was preparing to host the Olympic Games. The law of 1984 confirmed the design, and it settled that the eagle faces the other way on the back of the flag."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag carries an Aztec picture in its centre: the sign that told the Mexica where to build their capital.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "Independence in the original 1821 reading; today it is also said to stand for hope and for the fertile land."
+        },
+        {
+          "part": "White",
+          "meaning": "Roman Catholicism in the original reading, and today purity and unity."
+        },
+        {
+          "part": "Red",
+          "meaning": "Union in the original reading, and today the blood of the heroes who died for the country."
+        },
+        {
+          "part": "Eagle and snake",
+          "meaning": "An eagle perched on a prickly pear cactus, gripping a snake: the legend of the Mexica, who were told to found their city where they saw this sign. It marks Tenochtitlan, now Mexico City."
+        },
+        {
+          "part": "Cactus and rock",
+          "meaning": "A nopal cactus growing out of a rock in a lake, standing for the island city of Tenochtitlan in Lake Texcoco."
+        },
+        {
+          "part": "Wreath",
+          "meaning": "A branch of oak and one of laurel tied with a ribbon in the national colours: oak for strength and laurel for victory."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Mexico's centre was the Aztec empire, whose capital Tenochtitlan fell to the Spanish conquistador Hernán Cortés in 1521. For 300 years the country was the viceroyalty of New Spain. On 16 September 1810 Miguel Hidalgo called for independence, and after a long war the Plan of Iguala won it in 1821. A brief empire under Agustín de Iturbide gave way to a republic in 1824. Mexico lost Texas in 1836 and, after a war with the United States in 1846–48, about half its territory. France set up a second empire under Maximilian from 1864 to 1867. The revolution that began in 1910 produced the constitution of 1917, and after 71 years of one-party rule the opposition won the presidency in 2000.",
+    "moments": [
+      {
+        "year": "1521",
+        "event": "Hernán Cortés captures Tenochtitlan, and Spain begins three centuries of rule."
+      },
+      {
+        "year": "1810",
+        "event": "On 16 September Miguel Hidalgo calls for independence in the town of Dolores."
+      },
+      {
+        "year": "1821",
+        "event": "The Plan of Iguala wins independence; Agustín de Iturbide crowns himself emperor the next year."
+      },
+      {
+        "year": "1848",
+        "event": "The Treaty of Guadalupe Hidalgo ends the war with the United States and gives up roughly half of Mexico's land."
+      },
+      {
+        "year": "1917",
+        "event": "A new constitution is written after the revolution, and it still governs the country today."
+      }
+    ]
+  },
+  "capital_note": "Mexico City lies in the Valley of Mexico, a high basin 2,240 metres above sea level ringed by mountains. It was built on the drained bed of Lake Texcoco, on the site of the Aztec capital Tenochtitlan, and is one of the largest cities in the world.",
+  "trivia": [
+    "Mexico is the largest Spanish-speaking country in the world, with about 130 million people.",
+    "Mexico has more UNESCO World Heritage Sites than any other country in the Americas, from the ruins of Teotihuacan to the historic centre of Oaxaca.",
+    "Parts of Mexico City are sinking by as much as half a metre a year, because the city was built on a lake bed and water is pumped up from underneath it.",
+    "The Maya and Mexica peoples domesticated cacao in Mexico; chocolate, chilli, maize and tomatoes all reached the rest of the world through the Spanish.",
+    "Mexico is the world's largest producer of silver and has mined it since the 1500s, when its silver made the Spanish empire rich.",
+    "The country's name comes from the Mexica, the people who built Tenochtitlan; the sign on the flag is the legend of how they chose the site."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Mexico",
+    "https://en.wikipedia.org/wiki/History_of_Mexico",
+    "https://en.wikipedia.org/wiki/Mexico"
+  ]
+}

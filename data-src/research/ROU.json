@@ -1,0 +1,109 @@
+{
+  "cca3": "ROU",
+  "flag_story": {
+    "summary": "Romania's flag is a blue-yellow-red vertical tricolour. The colours were used by revolutionaries in 1848, were fixed in their present order in 1867, and survived the communist period with a coat of arms added. That coat of arms was torn off during the revolution of December 1989.",
+    "timeline": [
+      {
+        "year": "1848",
+        "title": "A tricolour for the revolution",
+        "image": "idx:24",
+        "story": "During the revolutions of 1848, Romanian patriots in Wallachia and Transylvania marched under a blue-yellow-red flag, read as liberty (blue), justice (yellow) and fraternity (red). After the revolution was crushed the old flags returned and the tricolour went underground."
+      },
+      {
+        "year": "1859",
+        "title": "The United Principalities",
+        "image": "idx:28",
+        "story": "In 1859 Wallachia and Moldavia elected the same prince, Alexandru Cuza, and became the United Principalities. Though still under Ottoman rule, they used a red-yellow-blue horizontal tricolour as their national flag."
+      },
+      {
+        "year": "1867",
+        "title": "Vertical stripes, blue at the pole",
+        "image": "idx:1",
+        "story": "The 1866 constitution declared the colours to be blue, yellow and red. In March 1867 parliament fixed them as vertical bands with blue at the flagpole, as in 1848. Romania won full independence in 1877–78 and became a kingdom in 1881."
+      },
+      {
+        "year": "1948",
+        "title": "A coat of arms for the people's republic",
+        "image": "idx:20",
+        "story": "On 30 December 1947 the monarchy was abolished and Romania became a socialist people's republic. The tricolour stayed, but a new coat of arms with a tractor, oil derrick, wheat and a red star went in the middle of the yellow band."
+      },
+      {
+        "year": "1952",
+        "title": "A red star above the arms",
+        "image": "idx:21",
+        "story": "In 1952 the coat of arms was redesigned and a large red star was added above it. This flag became the standard of Romania for the next 13 years, during the harshest years of the communist system."
+      },
+      {
+        "year": "1965",
+        "title": "The Socialist Republic",
+        "image": "idx:22",
+        "story": "When Nicolae Ceaușescu took power in 1965 the country was renamed the Socialist Republic of Romania and the coat of arms was redesigned again, with the letters 'RSR'. This was the flag Romanians lived under for the next 24 years."
+      },
+      {
+        "year": "1989",
+        "title": "The flag with the hole",
+        "image": "current",
+        "story": "On 20 December 1989, at Timișoara, protesters cut the communist coat of arms out of the middle of their flags, leaving what people called 'the flag with the hole'. On 27 December 1989 the new government restored the plain 1867 tricolour, which is still the national flag."
+      }
+    ],
+    "meaning": {
+      "intro": "The three colours have been explained in different ways over time, but they are among the oldest national symbols of the Romanians.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "Stands for liberty, and in patriotic songs is linked to faith. It is placed next to the flagpole."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "Stands for justice, and in older versions for the wealth of the land and a golden future."
+        },
+        {
+          "part": "Red",
+          "meaning": "Stands for fraternity (brotherhood), and more recently for the blood of those who fought for the country."
+        },
+        {
+          "part": "Three equal vertical bands",
+          "meaning": "Fixed by parliament in 1867 and repeated in the 1991 constitution. The colours come from the arms and banners of the medieval principalities of Wallachia and Moldavia."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Romans conquered Dacia in 106 AD, and Romanian grew out of the Latin spoken there. In the Middle Ages three principalities appeared: Wallachia, Moldavia and Transylvania. In 1859 Wallachia and Moldavia elected the same prince, Alexandru Cuza, joining into the United Principalities. Romania won full independence from the Ottoman Empire in 1877–78 and became a kingdom in 1881. After the First World War Transylvania, Bessarabia and Bukovina joined. The Soviet Union took Bessarabia in 1940, and in 1947 Romania became a communist republic. The dictatorship of Nicolae Ceaușescu ended in the revolution of December 1989, and Romania joined the European Union in 2007.",
+    "moments": [
+      {
+        "year": "1859",
+        "event": "Wallachia and Moldavia elect the same prince, Alexandru Cuza, creating the United Principalities."
+      },
+      {
+        "year": "1877",
+        "event": "Romania declares independence from the Ottoman Empire and fights alongside Russia."
+      },
+      {
+        "year": "1918",
+        "event": "Transylvania, Bessarabia and Bukovina unite with Romania at the end of the First World War."
+      },
+      {
+        "year": "1947",
+        "event": "The monarchy is abolished and Romania becomes a communist people's republic."
+      },
+      {
+        "year": "1989",
+        "event": "The revolution overthrows Nicolae Ceaușescu in December and ends communist rule."
+      }
+    ]
+  },
+  "capital_note": "Bucharest lies in the south-east of the country on the Dâmbovița river, on the flat Wallachian plain about 65 km north of the Danube. It became the capital of the united principalities in 1862 and grew into a city of wide boulevards and French-style buildings, earning the nickname 'Little Paris'.",
+  "trivia": [
+    "Romania's flag is almost identical to the flag of Chad. They differ only in the exact shade of blue.",
+    "The Palace of the Parliament in Bucharest is the heaviest building in the world, weighing about 4.5 million tonnes.",
+    "Romania has one of the largest populations of brown bears in Europe, with around 6,000 living in the Carpathian mountains.",
+    "The Danube Delta, where the river meets the Black Sea, is the largest wetland in Europe and is home to more than 300 species of birds.",
+    "Gymnast Nadia Comăneci scored the first perfect 10 in Olympic history at Montreal in 1976, when she was 14.",
+    "Romanian is a Romance language descended from Latin, and it is closely related to Italian and French."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Romania",
+    "https://en.wikipedia.org/wiki/Romania"
+  ]
+}

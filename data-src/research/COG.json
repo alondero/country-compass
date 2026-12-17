@@ -1,0 +1,91 @@
+{
+  "cca3": "COG",
+  "flag_story": {
+    "summary": "The flag of the Republic of the Congo is a diagonal tricolour: a yellow band running from corner to corner, with green above and red below. It was adopted in 1959, swept away in 1970 by a Marxist government that raised a red flag, and restored in 1991.",
+    "timeline": [
+      {
+        "year": "1880s–1959",
+        "title": "Under the French flag",
+        "image": "idx:9",
+        "story": "France created the colony of French Congo in the 1880s and later called its central part Middle Congo. The colonial authorities did not allow the colony its own flag, fearing it would stir up demands for independence, so the French tricolour flew over Brazzaville."
+      },
+      {
+        "year": "1959",
+        "title": "A diagonal tricolour",
+        "image": "idx:5",
+        "story": "After a 1958 referendum made Congo a self-governing republic, its assembly chose a new flag, adopted on 15 September 1959. The green, yellow and red were pan-African colours, but the diagonal arrangement was new. It stayed when independence came on 15 August 1960."
+      },
+      {
+        "year": "1970–1991",
+        "title": "Red flag of the People's Republic",
+        "image": "idx:3",
+        "story": "After a 1968 coup, the new government declared the People's Republic of the Congo in 1969, the first stated Marxist-Leninist state in Africa. From 1970 it flew a red flag with a gold star, hammer and hoe, and a wreath of palm branches, modelled on the flag of the Soviet Union."
+      },
+      {
+        "year": "1991",
+        "title": "The 1959 flag returns",
+        "image": "current",
+        "story": "As the Soviet Union weakened and the economy struggled, a national conference moved the country back to multi-party politics and restored the 1959 flag on 10 June 1991. It has been the national flag ever since."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag uses the pan-African colours green, yellow and red, but in a diagonal layout that no other national flag shares.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "The upper triangle, standing for the agriculture and forests of the Congo basin."
+        },
+        {
+          "part": "Yellow diagonal band",
+          "meaning": "The band running from corner to corner, representing the friendship and nobility of the Congolese people."
+        },
+        {
+          "part": "Red",
+          "meaning": "The lower triangle. The official explanation of this colour has never been set out, though red is a traditional pan-African colour."
+        },
+        {
+          "part": "Diagonal layout",
+          "meaning": "Unlike most flags, the three colours run on a diagonal. Congo's is the only pan-African flag with this pattern."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Congo basin was long home to farming and fishing peoples, including the Kongo, Loango and Teke kingdoms. In 1880 the French explorer Pierre Savorgnan de Brazza signed a treaty with the Teke ruler Makoko and founded a post on the north bank of the Congo River. France's colony of Middle Congo followed, and from 1910 Brazzaville was the capital of French Equatorial Africa. In 1940, after France fell to Germany, Brazzaville became Free France's capital in Africa. Congo became self-governing in 1958 and independent on 15 August 1960. In 1969 the government declared a Marxist-Leninist state, which lasted until a national conference restored multi-party politics in 1991.",
+    "moments": [
+      {
+        "year": "1880",
+        "event": "Pierre Savorgnan de Brazza founds a French post at Brazzaville after a treaty with the Teke ruler Makoko."
+      },
+      {
+        "year": "1910",
+        "event": "Middle Congo becomes part of French Equatorial Africa, with Brazzaville as the federation's capital."
+      },
+      {
+        "year": "1940",
+        "event": "Brazzaville becomes the capital of Free France in Africa after the colony joins General de Gaulle's side."
+      },
+      {
+        "year": "1960",
+        "event": "The Republic of the Congo becomes independent on 15 August, with Fulbert Youlou as president."
+      },
+      {
+        "year": "1991",
+        "event": "A national conference ends one-party rule and restores the 1959 flag."
+      }
+    ]
+  },
+  "capital_note": "Brazzaville sits on the north-west bank of the Congo River, directly opposite Kinshasa, the capital of the Democratic Republic of the Congo. The two capitals face each other across the water, the closest pair of capital cities in the world.",
+  "trivia": [
+    "During the Second World War, Brazzaville served as the capital of Free France in Africa, and in 1944 it hosted a conference on the future of France's African colonies.",
+    "Oil fields off the coast near Pointe-Noire provide most of the country's export earnings, making Congo one of Africa's oil producers.",
+    "Odzala-Kokoua National Park protects one of the largest populations of western lowland gorillas in the world.",
+    "To avoid confusion, the Republic of the Congo is often called Congo-Brazzaville and its larger neighbour is called Congo-Kinshasa, after their capitals.",
+    "The Congo River, which forms the country's eastern border for hundreds of kilometres, is the second-longest river in Africa after the Nile."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_the_Republic_of_the_Congo",
+    "https://en.wikipedia.org/wiki/Republic_of_the_Congo",
+    "https://en.wikipedia.org/wiki/History_of_the_Republic_of_the_Congo"
+  ]
+}

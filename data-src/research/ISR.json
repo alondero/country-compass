@@ -1,0 +1,87 @@
+{
+  "cca3": "ISR",
+  "flag_story": {
+    "summary": "Israel's flag is white with two blue stripes and a blue Star of David in the middle. Its colours come from the Jewish prayer shawl, the tallit. It began as the flag of the Zionist movement in the 1890s and was adopted by the new state in 1948.",
+    "timeline": [
+      {
+        "year": "1885",
+        "title": "A blue and white banner in the new villages",
+        "image": "idx:1",
+        "story": "Jewish settlers in the new agricultural villages of Ottoman Palestine flew blue and white banners. In 1885 the village of Rishon LeZion carried a flag with a blue Star of David on white in a procession marking its third year."
+      },
+      {
+        "year": "1897",
+        "title": "The First Zionist Congress chooses a flag",
+        "image": "idx:1",
+        "story": "At the First Zionist Congress in Basel in 1897 the movement needed a flag. David Wolffsohn suggested the colours of the tallit, the Jewish prayer shawl: white with blue stripes. Theodor Herzl had preferred white with seven gold stars, but the blue and white flag with the Star of David was the one that hung over the hall."
+      },
+      {
+        "year": "1948",
+        "title": "A new state debates its flag",
+        "image": "idx:1",
+        "story": "When Israel declared independence in May 1948, its provisional council asked the public for designs and received 164. Some members wanted a completely new flag, fearing that Jews abroad would be accused of loyalty to a foreign country, but on 14 October 1948 the council decided to keep the flag of the Zionist movement."
+      },
+      {
+        "year": "1948",
+        "title": "The flag used today",
+        "image": "current",
+        "story": "The Provisional Council of State proclaimed the flag on 28 October 1948. It is white with two dark sky-blue stripes and a blue Star of David between them, 220 cm long and 160 cm wide. The law calls the shade 'dark sky-blue', so the blue varies slightly from flag to flag."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag takes its design and its colours from Jewish religious tradition:",
+      "elements": [
+        {
+          "part": "White field",
+          "meaning": "In Jewish tradition white stands for purity and kindness, and it is the main colour of the tallit, the prayer shawl."
+        },
+        {
+          "part": "Two blue stripes",
+          "meaning": "The stripes of the tallit. The blue, called tekhelet, was in ancient times a costly dye used in prayer shawls and tassels."
+        },
+        {
+          "part": "Star of David",
+          "meaning": "Magen David, the six-pointed star that has been a symbol of the Jewish people since the Middle Ages. It recalls the legendary Seal of Solomon."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The name Israel comes from the ancient kingdoms of Israel and Judah, which existed around 1000 BC. After the Romans crushed Jewish revolts in 70 and 135 AD, most Jews lived in scattered communities abroad. In the late 1800s the Zionist movement, led by Theodor Herzl, campaigned for a Jewish homeland in Palestine. Britain took control in 1917; the League of Nations mandate began in 1922. In 1947 the United Nations voted to divide the land into Jewish and Arab states; on 14 May 1948 David Ben-Gurion declared the State of Israel. War with its neighbours followed, and the 1949 armistices left Israel holding more land than the UN plan. Israel made peace with Egypt in 1979 and Jordan in 1994.",
+    "moments": [
+      {
+        "year": "1000 BC",
+        "event": "The kingdoms of Israel and Judah arise in the hills of the southern Levant, with Jerusalem as their holy city."
+      },
+      {
+        "year": "1897",
+        "event": "The First Zionist Congress meets in Basel and calls for a Jewish homeland in Palestine."
+      },
+      {
+        "year": "1947–1948",
+        "event": "The UN votes for partition; on 14 May 1948 Israel declares independence, and war breaks out with its neighbours."
+      },
+      {
+        "year": "1949",
+        "event": "Armistices with Egypt, Jordan, Lebanon and Syria fix ceasefire lines, including the division of Jerusalem."
+      },
+      {
+        "year": "1979",
+        "event": "Israel and Egypt sign a peace treaty, the first between Israel and an Arab state."
+      }
+    ]
+  },
+  "capital_note": "Jerusalem sits in the Judaean hills between the Mediterranean and the Dead Sea, and is a holy city for Jews, Christians and Muslims. Israel declares it the capital; most countries keep their embassies in Tel Aviv, and the city's status is one of the most disputed issues in the conflict.",
+  "trivia": [
+    "Hebrew was revived as a spoken language in the late 1800s and early 1900s; it is the only language once used mainly for prayer that is now spoken by millions as a mother tongue.",
+    "Drip irrigation, which runs water directly to the roots of plants and saves up to half the water, was developed in Israel in the 1960s.",
+    "The Dead Sea, on Israel's eastern border, is about 430 metres below sea level, the lowest point on the land surface of the Earth.",
+    "In 1952 Israel offered the office of president to Albert Einstein, who was then the most famous scientist in the world; he declined.",
+    "Israel is about 22,000 square kilometres in area — roughly the size of El Salvador — yet it has one of the world's highest numbers of technology start-ups per person."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Israel",
+    "https://en.wikipedia.org/wiki/Israel",
+    "https://en.wikipedia.org/wiki/History_of_Israel"
+  ]
+}

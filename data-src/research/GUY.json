@@ -1,0 +1,102 @@
+{
+  "cca3": "GUY",
+  "flag_story": {
+    "summary": "Guyana's flag, the Golden Arrowhead, was designed for independence in 1966: a yellow arrow pointing along a green field, with a red triangle at the flagpole. It is one of the few national flags created from scratch by a foreign flag expert rather than by a local campaign.",
+    "timeline": [
+      {
+        "year": "1875",
+        "title": "A colonial Blue Ensign",
+        "image": "idx:2",
+        "story": "Once Britain ran the colony of British Guiana, the colony was given its own Blue Ensign: a dark blue flag with the Union Jack in the corner and a badge showing a sailing ship. Colonies were not allowed to fly their own designs, so this was the flag that marked British rule."
+      },
+      {
+        "year": "1906",
+        "title": "A new badge for the colony",
+        "image": "idx:3",
+        "story": "In 1906 the badge was redrawn again, this time as an oval shield. A badge change looks small, but the badge was the only part of a colonial flag that a colony's own government had any say over."
+      },
+      {
+        "year": "1919",
+        "title": "Yet another badge",
+        "image": "idx:4",
+        "story": "The badge was changed again in 1919, this time to a version closer to the colony's coat of arms. Each new badge kept the same blue field and Union Jack, so the flag still announced that this was a British possession."
+      },
+      {
+        "year": "1955",
+        "title": "The last colonial flag",
+        "image": "idx:5",
+        "story": "In 1955 the badge was replaced by the full coat of arms on a white disc. By then demands for independence were growing, and in 1961 British Guiana was allowed limited self-government, which made the end of these ensigns likely."
+      },
+      {
+        "year": "1966",
+        "title": "The Golden Arrowhead",
+        "image": "current",
+        "story": "On 26 May 1966 British Guiana became independent as Guyana, and the Golden Arrowhead replaced the Blue Ensign. It was designed by Whitney Smith, a young American vexillologist (flag expert); Britain's College of Arms added the thin black and white borders."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is nicknamed the Golden Arrowhead. Its five colours each stand for something the country wanted to celebrate at independence, especially its land and its rivers.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "The forests and farmland that cover most of the country."
+        },
+        {
+          "part": "Gold arrow",
+          "meaning": "Mineral wealth, from gold and bauxite to the oil found offshore since 2015."
+        },
+        {
+          "part": "Red triangle",
+          "meaning": "The energy and drive of the people building the new nation."
+        },
+        {
+          "part": "Black border",
+          "meaning": "Endurance: the ability to keep going through hard times."
+        },
+        {
+          "part": "White border",
+          "meaning": "The rivers and water that run through the country, whose name is said to mean 'land of many waters'."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Guyana lies on the north coast of South America, between Venezuela and Suriname. Its first European colony was Dutch, founded in the 1600s along the rivers of Essequibo and Demerara, and the Dutch brought enslaved Africans to work sugar plantations. Britain took over the Dutch colonies in 1814, and in 1831 they were joined into one colony, British Guiana. After slavery ended in the 1830s, plantation owners brought indentured workers from India, which is why most Guyanese today have Indian or African ancestry. The colony gained independence on 26 May 1966 and became a republic in 1970.",
+    "moments": [
+      {
+        "year": "1621",
+        "event": "The Dutch West India Company begins settling the Essequibo coast, starting Dutch Guiana."
+      },
+      {
+        "year": "1814",
+        "event": "The Anglo-Dutch Treaty hands the Dutch colonies of Berbice, Demerara and Essequibo to Britain."
+      },
+      {
+        "year": "1831",
+        "event": "Britain unites the three colonies into one colony called British Guiana."
+      },
+      {
+        "year": "1838",
+        "event": "Slavery ends in the colony; plantation owners bring indentured labourers from India."
+      },
+      {
+        "year": "1966",
+        "event": "Guyana becomes independent, and in 1970 it becomes a republic within the Commonwealth."
+      }
+    ]
+  },
+  "capital_note": "Georgetown sits on the Atlantic coast at the mouth of the Demerara River. Almost all of Guyana's people live on this narrow coastal strip, so the capital holds a large share of the country's population and trade.",
+  "trivia": [
+    "Guyana is the only country in mainland South America where English is the official language.",
+    "Kaieteur Falls drops about 226 metres in a single leap, roughly five times the height of Niagara Falls.",
+    "Guyana's name is believed to come from an Indigenous word meaning 'land of many waters'.",
+    "About 90 per cent of Guyanese people live on the narrow coast, leaving the forested interior almost empty.",
+    "Since oil was found off the coast in 2015, Guyana's economy has grown faster than any other in the world for a time.",
+    "More than 40 per cent of the country is protected as forest, one of the highest shares of any tropical country."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Guyana",
+    "https://en.wikipedia.org/wiki/Guyana",
+    "https://en.wikipedia.org/wiki/Georgetown,_Guyana"
+  ]
+}

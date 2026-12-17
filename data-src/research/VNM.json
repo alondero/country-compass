@@ -1,0 +1,104 @@
+{
+  "cca3": "VNM",
+  "flag_story": {
+    "summary": "Vietnam's flag is red with one large golden star, called the Red Flag with Golden Star. It first appeared in an uprising against French rule in 1940, was adopted by Ho Chi Minh's government in 1945, and became the flag of the whole country when Vietnam was reunified in 1976.",
+    "timeline": [
+      {
+        "year": "1802–1945",
+        "title": "The yellow flag of the Nguyễn emperors",
+        "image": "idx:18",
+        "story": "The Nguyễn dynasty, which ruled from 1802, used a yellow flag with a red band or circle in the middle. Yellow was the emperor's colour. From the 1860s France took over Vietnam step by step, and the emperors ruled under French supervision."
+      },
+      {
+        "year": "1940",
+        "title": "A red flag with a golden star",
+        "image": "idx:5",
+        "story": "On 23 November 1940 workers and peasants in southern Vietnam rose against French rule in the Cochinchina uprising. The rebels flew a red flag with a big yellow star. The uprising was crushed, but the flag became the symbol of the independence movement."
+      },
+      {
+        "year": "1945",
+        "title": "Ho Chi Minh declares independence",
+        "image": "idx:5",
+        "story": "After Japan's surrender in August 1945 the Việt Minh took power in Hanoi. On 2 September Ho Chi Minh read out the Declaration of Independence, and a decree of 5 September made the red flag with the golden star the flag of the new Democratic Republic of Vietnam."
+      },
+      {
+        "year": "1948–1975",
+        "title": "A second flag in the south",
+        "image": "idx:21",
+        "story": "In 1948, while a war for independence was being fought, a rival government in the south adopted a yellow flag with three red stripes. It stayed the flag of South Vietnam until 1975, and is still flown today in some Vietnamese communities abroad."
+      },
+      {
+        "year": "1955",
+        "title": "The star is straightened",
+        "image": "idx:1",
+        "story": "In the 1945 flag the star's points were slightly rounded and wide. On 30 November 1955 the government of North Vietnam changed the design so that the points were sharper and the star carried the exact proportions it has today."
+      },
+      {
+        "year": "1976",
+        "title": "The flag of a united Vietnam",
+        "image": "current",
+        "story": "The Vietnam War ended in 1975 when the southern capital of Saigon fell in April. On 2 July 1976 the country was formally reunified as the Socialist Republic of Vietnam, and the red flag with the golden star, in its 1955 form, became the national flag of the whole country."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is known in Vietnamese as Cờ đỏ sao vàng, the Red Flag with Golden Star, and it is also called Cờ Tổ quốc, the Flag of the Fatherland.",
+      "elements": [
+        {
+          "part": "Red field",
+          "meaning": "Revolution and the blood shed in the struggle for independence. Red is also a traditional colour of happiness in Vietnam."
+        },
+        {
+          "part": "Golden star",
+          "meaning": "The soul of the nation — the land and the people of Vietnam."
+        },
+        {
+          "part": "Five points",
+          "meaning": "The five main classes of Vietnamese society: intellectuals, farmers, workers, entrepreneurs and soldiers, all joined in one nation."
+        },
+        {
+          "part": "Red and yellow",
+          "meaning": "These have long been Vietnam's national colours. The flag of Vietnam is the only flag in ASEAN that contains no white."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Vietnam was ruled by Chinese emperors for about a thousand years until a Vietnamese state broke free in the 900s. The Nguyễn dynasty ruled from 1802, and in the 1860s France began taking the country, making it part of French Indochina. In 1945 the Việt Minh, led by Ho Chi Minh, took power and declared independence. War with France followed, and in 1954 the country was divided at the 17th parallel into a communist north and a non-communist south. The United States, allied with the south's government, sent troops in 1965. The war ended in 1975 and Vietnam was reunified in 1976. In 1986 the government began Đổi Mới, market reforms that made Vietnam one of Asia's fastest-growing economies.",
+    "moments": [
+      {
+        "year": "938",
+        "event": "Vietnamese forces defeat the Chinese at the Battle of Bạch Đằng, ending a thousand years of Chinese rule."
+      },
+      {
+        "year": "1884",
+        "event": "France completes its conquest of Vietnam, dividing it into Cochinchina, Annam and Tonkin within French Indochina."
+      },
+      {
+        "year": "1945",
+        "event": "Ho Chi Minh declares independence on 2 September, after the August Revolution takes power from the Japanese."
+      },
+      {
+        "year": "1954",
+        "event": "The Geneva Accords divide Vietnam at the 17th parallel after the defeat of French forces at Điện Biên Phủ."
+      },
+      {
+        "year": "1986",
+        "event": "At its Sixth Congress the Communist Party launches Đổi Mới, opening the economy to private business and foreign investment."
+      }
+    ]
+  },
+  "capital_note": "Hanoi sits in the north of the country on the Red River, about 120 km from the coast of the Gulf of Tonkin. It was the capital of Vietnamese states from the 1000s and became the capital of North Vietnam in 1954 and the whole country in 1976.",
+  "trivia": [
+    "Vietnam has about 102 million people, more than any other country in mainland Southeast Asia.",
+    "It is the world's second-largest coffee producer, and most of its coffee is grown in the central highlands around Buôn Ma Thuột.",
+    "Vietnamese is written in the Latin alphabet, using a system called chữ Quốc ngữ that was developed by Portuguese and French missionaries in the 1600s.",
+    "The Sơn Đoòng cave in Phong Nha–Kẻ Bàng national park is the largest known cave in the world: a river runs through it, and parts are tall enough to fit a 40-storey building.",
+    "Hạ Long Bay contains about 1,600 limestone islands and islets, most too steep to live on, many hollowed out by caves.",
+    "Vietnam has one of the world's highest rates of motorbike use: Hanoi has roughly five million motorbikes for about seven to eight million people."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Vietnam",
+    "https://en.wikipedia.org/wiki/Vietnam",
+    "https://en.wikipedia.org/wiki/History_of_Vietnam"
+  ]
+}

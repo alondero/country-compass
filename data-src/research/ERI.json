@@ -1,0 +1,97 @@
+{
+  "cca3": "ERI",
+  "flag_story": {
+    "summary": "Eritrea's flag has a red triangle pointing from the pole, with green above and blue below and a gold olive wreath at the hoist. It was adopted in 1995, two years after independence, and blends the design of the independence movement's flag with a symbol from the country's first flag of 1952.",
+    "timeline": [
+      {
+        "year": "1952",
+        "title": "The blue flag of the federation",
+        "image": "idx:2",
+        "story": "In 1952 the United Nations joined Eritrea to Ethiopia in a federation. Eritreans chose a light blue flag with three olive branches for the new self-governing state, but it was never fully accepted by everyone."
+      },
+      {
+        "year": "1962",
+        "title": "The flag is banned",
+        "image": "idx:2",
+        "story": "Emperor Haile Selassie of Ethiopia dissolved the federation in 1962 and outlawed the blue flag, replacing it with the Ethiopian flag. Eritrean nationalists kept the blue flag as a symbol, and the ban helped spark a war for independence that lasted 30 years."
+      },
+      {
+        "year": "1977",
+        "title": "The EPLF's own flag",
+        "image": "idx:5",
+        "story": "The Eritrean People's Liberation Front (EPLF), one of the independence movements, adopted its own flag in 1977: a red triangle with green and blue corners and a yellow star. The star stood for unity, liberation, justice, democracy and progress."
+      },
+      {
+        "year": "1993",
+        "title": "Independence, and a new design",
+        "image": "idx:3",
+        "story": "Eritrea became independent on 24 May 1993 after a referendum. The EPLF's flag became the national flag, but its yellow star was replaced by a gold olive wreath taken from the 1952 blue flag."
+      },
+      {
+        "year": "1995",
+        "title": "The flag today",
+        "image": "current",
+        "story": "On 5 December 1995 the flag was tidied up: the wreath was fixed at 30 leaves, one for each year of the independence struggle, and the shape was changed from 2:3 to a longer 1:2. That version is still used."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag's three colours recall the land, the sea and the war for independence, while the olive wreath comes from the country's first flag.",
+      "elements": [
+        {
+          "part": "Red triangle",
+          "meaning": "Stands for the blood shed in the 30-year struggle for independence. Its shape roughly matches the outline of Eritrea."
+        },
+        {
+          "part": "Green",
+          "meaning": "Stands for the country's farming and livestock, which most Eritreans depend on."
+        },
+        {
+          "part": "Blue",
+          "meaning": "Stands for the riches of the sea, along Eritrea's long Red Sea coast."
+        },
+        {
+          "part": "Gold wreath and branch",
+          "meaning": "An upright olive branch inside a wreath of 30 leaves, one for each year of the independence war. The olive branch was borrowed from the 1952 flag."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Eritrea's Red Sea coast was an important trading area for centuries, and the highlands were home to farming communities. Italy founded the colony of Eritrea in 1890, and after the Second World War Britain ran the territory for a time. In 1952 the United Nations made Eritrea an autonomous part of Ethiopia, but Ethiopia dissolved the arrangement in 1962 and annexed the country. A 30-year war of independence followed. The Eritrean People's Liberation Front took control in 1991, a referendum in April 1993 voted for independence, and Eritrea became independent on 24 May 1993. A border war with Ethiopia from 1998 to 2000 ended with a peace agreement.",
+    "moments": [
+      {
+        "year": "1890",
+        "event": "Italy founds the colony of Eritrea on the Red Sea coast."
+      },
+      {
+        "year": "1952",
+        "event": "The United Nations federates Eritrea with Ethiopia; Eritrea keeps its own parliament and flag."
+      },
+      {
+        "year": "1962",
+        "event": "Ethiopia dissolves the federation and annexes Eritrea, starting a long independence war."
+      },
+      {
+        "year": "1993",
+        "event": "A referendum backs independence, and Eritrea becomes independent on 24 May."
+      },
+      {
+        "year": "1998–2000",
+        "event": "A border war with Ethiopia ends with a peace agreement."
+      }
+    ]
+  },
+  "capital_note": "Asmara sits on the high plateau in the centre of the country, about 2,300 metres above sea level, which gives it a cool climate in a hot region. It became the colonial capital in 1897 and stayed the capital at independence.",
+  "trivia": [
+    "Asmara's 1930s buildings are a UNESCO World Heritage Site, praised as an unusual collection of early modernist architecture in Africa.",
+    "At about 2,300 metres, Asmara is one of the highest capital cities in Africa.",
+    "The Dahlak Archipelago, off the Red Sea coast, contains more than 100 islands and is known for its coral reefs.",
+    "Eritrea's railway to the coast was built in the early 1900s, damaged in the independence war and later rebuilt, including the steep climb from the port of Massawa.",
+    "Eritrea has three working languages: Tigrinya, Arabic and English. Most people in the highlands speak Tigrinya."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Eritrea",
+    "https://en.wikipedia.org/wiki/Eritrea",
+    "https://en.wikipedia.org/wiki/History_of_Eritrea"
+  ]
+}

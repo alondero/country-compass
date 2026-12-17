@@ -1,0 +1,93 @@
+{
+  "cca3": "PRK",
+  "flag_story": {
+    "summary": "North Korea's flag is a wide red band between thin white lines and blue stripes, with a red star in a white circle near the flagpole. It was adopted in 1948, replacing the taegukgi that Koreans had used since 1883, and its proportions were changed in 2026.",
+    "timeline": [
+      {
+        "year": "1945–1947",
+        "title": "The taegukgi still flies",
+        "image": "idx:12",
+        "story": "When Japan surrendered in 1945, Korea was divided into two occupation zones, with Soviet troops in the north. For two years the north went on using the taegukgi, the white flag with the red and blue circle and black trigrams that Koreans had flown since 1883."
+      },
+      {
+        "year": "1948",
+        "title": "A new flag for a new state",
+        "image": "idx:1",
+        "story": "In 1947 Soviet officials began urging a new flag. After a design debate, the red, white and blue flag with a star in a white disc was introduced on 10 July 1948 and adopted in the new constitution on 8 September 1948, days before the Democratic People's Republic of Korea was proclaimed."
+      },
+      {
+        "year": "1992",
+        "title": "Proportions set in law",
+        "image": "idx:1",
+        "story": "For decades the flag's only ruling was a line in the constitution. On 22 October 1992 a national flag law set exact measurements: a ratio of 1:2, six vertical sections, and the star exactly one-third of the way along the flag. The design itself did not change."
+      },
+      {
+        "year": "2026",
+        "title": "A shorter flag",
+        "image": "current",
+        "story": "On 23 March 2026 North Korea changed the flag's proportions from 1:2 to 1:1.65 in a revision of its constitution. The same amendment rewrote the official explanation of the white circle and stripes, which had spoken of purity and a single Korean people."
+      }
+    ],
+    "meaning": {
+      "intro": "Different sources explain the flag in different ways. North Korea's own account, published in 2013, gives these meanings to the colours.",
+      "elements": [
+        {
+          "part": "Red band",
+          "meaning": "The blood shed by Korean patriots in the struggle against Japan, and the strength of a people united behind the republic."
+        },
+        {
+          "part": "Red star in a white disc",
+          "meaning": "The star is the communist symbol of the Workers' Party and the revolution. The white disc around it stands for purity."
+        },
+        {
+          "part": "White stripes",
+          "meaning": "In the official account, the single bloodline, land, language and culture of the Korean people."
+        },
+        {
+          "part": "Blue stripes",
+          "meaning": "The blue of the seas on either side of the peninsula, and, in the North Korean explanation, the spirit of the people working for peace and progress."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Korea was one country for centuries, ruled by the Joseon dynasty and then from 1910 by Japan. When Japan surrendered in 1945, Soviet troops occupied the north of the peninsula and American troops the south, divided at the 38th parallel. In 1948 the north set up the Democratic People's Republic of Korea under Kim Il Sung, and the south set up its own republic. In June 1950 northern forces crossed into the south and the Korean War began; a United Nations force led by the United States fought for the south and China sent troops to help the north. An armistice in July 1953 left the peninsula divided. Kim Il Sung ruled until 1994, then his son Kim Jong Il, and since 2011 his grandson Kim Jong Un.",
+    "moments": [
+      {
+        "year": "1948",
+        "event": "The Democratic People's Republic of Korea is proclaimed on 9 September, with Kim Il Sung as premier."
+      },
+      {
+        "year": "1950–1953",
+        "event": "The Korean War is fought across the peninsula; an armistice in July 1953 leaves the two sides divided near the 38th parallel."
+      },
+      {
+        "year": "1972",
+        "event": "A new socialist constitution is adopted, naming Juche — 'self-reliance' — as the country's guiding idea."
+      },
+      {
+        "year": "1994",
+        "event": "Kim Il Sung dies after 46 years in power; his son Kim Jong Il takes over."
+      },
+      {
+        "year": "2011",
+        "event": "Kim Jong Il dies and his son Kim Jong Un becomes leader."
+      }
+    ]
+  },
+  "capital_note": "Pyongyang lies in the west of the country on the Taedong River, about 110 km from its mouth on the Yellow Sea. It was the capital of the old kingdom of Goguryeo and has been the seat of government since 1948; its name is often said to mean 'flat land'.",
+  "trivia": [
+    "North Korea changed its clocks in 2015, putting the country 30 minutes behind South Korea on 'Pyongyang Time'. In 2018 it switched back so that both Koreas share the same time.",
+    "North Korea has about 1.2 million people in its armed forces, one of the largest standing armies in the world relative to its population of around 26 million.",
+    "The North Korean flag cannot legally be flown in South Korea under its National Security Act, though exceptions are made for films, television and sports events.",
+    "The border between the two Koreas is marked by a 4 km-wide strip of land, the Demilitarised Zone, which has been fenced and mined since 1953.",
+    "Roughly 80% of North Korea is mountains and uplands, so most of its people live on the narrow plains of the west coast.",
+    "The Arirang Mass Games in Pyongyang, held in the stadium there, uses tens of thousands of performers, and each one holds a coloured card to make giant pictures."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_North_Korea",
+    "https://en.wikipedia.org/wiki/North_Korea",
+    "https://en.wikipedia.org/wiki/History_of_North_Korea",
+    "https://en.wikipedia.org/wiki/Time_in_North_Korea"
+  ]
+}

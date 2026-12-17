@@ -1,0 +1,104 @@
+{
+  "cca3": "TLS",
+  "flag_story": {
+    "summary": "Timor-Leste's flag is red with a yellow and a black triangle pointing in from the flagpole, and a white star on the black. It was raised when the country declared independence in 1975, survived 24 years of Indonesian rule, and was officially restored in 2002.",
+    "timeline": [
+      {
+        "year": "1702–1975",
+        "title": "The flag of Portuguese Timor",
+        "image": "idx:17",
+        "story": "Portugal claimed the island's eastern half in the 1500s and set up a government there in 1702, ruling it for more than 400 years, apart from a brief spell of Japanese occupation. As in other colonies, the Portuguese national flag was the only official flag flown."
+      },
+      {
+        "year": "1974",
+        "title": "FRETILIN chooses a flag",
+        "image": "idx:8",
+        "story": "When Portugal's dictatorship fell in 1974, political parties formed in East Timor. FRETILIN, the left-wing independence movement, chose a flag with black, yellow, red and white, with a white star in a black triangle. It was designed by Natalino Leitão and became the model for the national flag."
+      },
+      {
+        "year": "1975",
+        "title": "Independence, for nine days",
+        "image": "idx:4",
+        "story": "On 28 November 1975 FRETILIN declared the Democratic Republic of Timor-Leste independent and adopted its flag as the national flag. Nine days later, on 7 December, Indonesian forces invaded. The flag was banned but went on flying in the mountains with the resistance."
+      },
+      {
+        "year": "1976",
+        "title": "A province of Indonesia",
+        "image": "idx:20",
+        "story": "In 1976 Indonesia declared East Timor its 27th province, Timor Timur. The Indonesian flag and the province's orange flag replaced the black, yellow and red one. The United Nations never accepted the annexation, and a long resistance war continued."
+      },
+      {
+        "year": "1999–2002",
+        "title": "Under the United Nations",
+        "image": "idx:25",
+        "story": "In August 1999, nearly four in five voters chose independence in a UN-organised referendum. Violence broke out afterwards, and an international peacekeeping force restored order. The UN then ran the territory as UNTAET until independence, and its blue flag flew alongside the East Timorese one."
+      },
+      {
+        "year": "2002",
+        "title": "The flag is raised again",
+        "image": "current",
+        "story": "On 20 May 2002 Timor-Leste became a fully independent state, and the 1975 flag was raised in Dili as the national flag. The new constitution describes it in detail, and the colours are given new meanings for the independent country."
+      }
+    ],
+    "meaning": {
+      "intro": "The 2002 constitution sets out the flag's parts and their meanings. The design is a set of triangles pointing from the flagpole across a red field.",
+      "elements": [
+        {
+          "part": "Black triangle",
+          "meaning": "The darkness that must be overcome — the years of colonial rule, in the first explanation given in 1975."
+        },
+        {
+          "part": "Yellow triangle",
+          "meaning": "The wealth of the country. In 1975 the yellow was said to stand for the traces of colonialism and the struggle for freedom."
+        },
+        {
+          "part": "Red field",
+          "meaning": "The blood of the people and the struggle for national liberation."
+        },
+        {
+          "part": "White star",
+          "meaning": "'The light that guides' — hope and peace. It has five points and one points toward the top left corner of the flag."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The island of Timor lies at the eastern end of the Indonesian archipelago and traded in sandalwood with China and the Malay world for centuries. Portugal set up a colony on the eastern half in the 1700s, while the Dutch took the west. After Portugal's dictatorship fell in 1974, FRETILIN declared independence on 28 November 1975, and Indonesia invaded nine days later. Indonesia declared East Timor its 27th province in 1976, but the United Nations never accepted this and a resistance movement fought on. In 1999, in a referendum run by the UN, nearly four in five voters chose independence. After violence and three years of UN administration, Timor-Leste became independent on 20 May 2002.",
+    "moments": [
+      {
+        "year": "1702",
+        "event": "Portugal establishes a governor and a permanent settlement in East Timor; the Dutch hold the western half of the island."
+      },
+      {
+        "year": "1975",
+        "event": "FRETILIN declares independence on 28 November; Indonesian troops invade on 7 December."
+      },
+      {
+        "year": "1976",
+        "event": "Indonesia declares East Timor its 27th province, a move the United Nations refuses to recognise."
+      },
+      {
+        "year": "1999",
+        "event": "In a UN-run referendum, 78.5% of voters choose independence; violence follows and an international force restores order."
+      },
+      {
+        "year": "2002",
+        "event": "Timor-Leste becomes independent on 20 May, one of the first new states of the 21st century."
+      }
+    ]
+  },
+  "capital_note": "Dili sits on the north coast of the island, in a small bay facing the Ombai Strait. It has been the capital since Portuguese times and is the main port; almost all of the country's trade passes through it.",
+  "trivia": [
+    "Timor-Leste's name is a repetition: 'timur' means east in Malay and 'leste' means east in Portuguese, so the country's name means 'East East'.",
+    "It is one of only two countries in Southeast Asia where Roman Catholicism is the majority religion; the other is the Philippines.",
+    "The country has two separate pieces of land: the eastern half of Timor island, and an enclave called Oecusse on the north coast of the Indonesian half, surrounded by Indonesia except where it meets the sea.",
+    "The country's highest mountain, Mount Ramelau, rises to 2,963 metres and is a national symbol; its summit has a statue of the Virgin Mary.",
+    "Timor-Leste is one of the world's youngest countries, independent since 2002, and more than half its people are under 30.",
+    "Almost all of the country's income now comes from oil and gas fields in the Timor Sea, which are being used to build up a sovereign wealth fund for the future."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Timor-Leste",
+    "https://en.wikipedia.org/wiki/Timor-Leste",
+    "https://en.wikipedia.org/wiki/History_of_Timor-Leste"
+  ]
+}

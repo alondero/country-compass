@@ -1,0 +1,98 @@
+{
+  "cca3": "MMR",
+  "flag_story": {
+    "summary": "Myanmar's flag is a tricolour of yellow, green and red with a large white star in the middle. It was adopted in 2010, replacing a red flag with 14 white stars that had been used since 1974. The three colours go back to the struggle for independence in the 1930s.",
+    "timeline": [
+      {
+        "year": "1939",
+        "title": "The British colony's blue ensign",
+        "image": "idx:12",
+        "story": "Britain ruled Burma as part of British India from 1886, and separately from 1937. Its flag was the British Blue Ensign with a badge showing a peacock, the old royal symbol of Burma, on a roundel. It was lowered for the last time when independence came in 1948."
+      },
+      {
+        "year": "1943",
+        "title": "Yellow, green and red with a peacock",
+        "image": "idx:15",
+        "story": "Students' groups fighting British rule had adopted a yellow, green and red tricolour in 1930 and added a peacock in 1935. When Japan occupied Burma in the Second World War, the State of Burma, set up under Japanese sponsorship in 1943, took this tricolour with its dancing peacock as its national flag."
+      },
+      {
+        "year": "1948",
+        "title": "A red flag with a big white star",
+        "image": "idx:14",
+        "story": "Burma became independent on 4 January 1948. Its new flag, designed by Maung Win, was red with a blue corner holding one large white star and five smaller ones. The red and the star came from the resistance flag flown against the Japanese, and the five small stars stood for the country's ethnic groups."
+      },
+      {
+        "year": "1974",
+        "title": "Fourteen stars and a cogwheel",
+        "image": "idx:29",
+        "story": "In 1974 the army government's new constitution turned the country into a one-party socialist state. The flag kept the red field and blue corner but replaced the stars with 14 small stars around a cogwheel and an ear of rice, standing for workers, peasants and the 14 states and regions."
+      },
+      {
+        "year": "2010",
+        "title": "The tricolour returns",
+        "image": "current",
+        "story": "A new constitution in 2008 called for a new flag, and on 21 October 2010 Myanmar adopted the yellow, green and red tricolour with a white star. The government ordered old flags to be burned. The new design was the same as the flag the government-in-exile had used, and it honours the tricolour of the independence movement."
+      }
+    ],
+    "meaning": {
+      "intro": "The current flag was described in the Union Flag Law of 2010. Its three stripes are the colours of the independence movement, and the star stands for the union of the country's peoples.",
+      "elements": [
+        {
+          "part": "Yellow",
+          "meaning": "Unity and wisdom, and the unity of the national races. It is also linked to happiness and goodwill."
+        },
+        {
+          "part": "Green",
+          "meaning": "Fertility and peacefulness — a green and pleasant country, in the wording of the flag law."
+        },
+        {
+          "part": "Red",
+          "meaning": "Bravery and decisiveness. The same three colours were flown by students and independence fighters from 1930."
+        },
+        {
+          "part": "White star",
+          "meaning": "Purity, honesty and power. A single star also gives the flag its common Burmese name, 'yellow-green-red'."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The first great Burmese kingdom was at Bagan, which from 1044 ruled the Irrawaddy valley and built thousands of temples. In the 1500s and 1700s new dynasties, Toungoo and then Konbaung, reunited the country. Britain took Burma in three wars between 1824 and 1885 and ruled it, first as part of British India and from 1937 on its own. Burma became independent on 4 January 1948. In 1962 General Ne Win seized power and turned the country into an isolated one-party state; in 1989 the government changed the English name to Myanmar. After protests in 1988 and a disputed election in 1990, the army began limited reforms in 2011. In February 2021 it took power again.",
+    "moments": [
+      {
+        "year": "1044",
+        "event": "King Anawrahta unites the Irrawaddy valley and founds the Bagan Empire."
+      },
+      {
+        "year": "1885",
+        "event": "Britain wins the Third Anglo-Burmese War and makes Burma a province of British India."
+      },
+      {
+        "year": "1948",
+        "event": "Burma becomes independent from Britain on 4 January, with a civilian government under U Nu."
+      },
+      {
+        "year": "1962",
+        "event": "General Ne Win takes power in a coup and begins 26 years of army rule and socialist isolation."
+      },
+      {
+        "year": "2021",
+        "event": "The army seizes power again on 1 February, saying an election result was fraudulent; protests and civil conflict follow."
+      }
+    ]
+  },
+  "capital_note": "Naypyidaw lies in the middle of the country, in a dry valley between the Bago mountains and the Shan hills, about 320 km north of Yangon. It is a planned city built from empty ground; the government began moving there from Yangon in 2005.",
+  "trivia": [
+    "In 1989 the government changed the country's English name from Burma to Myanmar. Both names come from the same word, and many people still say Burma.",
+    "Myanmar is the largest country in mainland Southeast Asia, covering about 676,000 square kilometres.",
+    "The Shwedagon Pagoda in Yangon is said to be more than 2,500 years old and its main stupa is covered in gold leaf.",
+    "The temple plain at Bagan has more than 2,000 surviving brick pagodas and temples, most built between the 1000s and 1200s.",
+    "Myanmar's government recognises 135 different ethnic groups, and several large groups, such as the Shan and Karen, have their own languages and armies.",
+    "Naypyidaw was built in secret in the early 2000s; its 20-lane main road is one of the widest in the world and is usually almost empty."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Myanmar",
+    "https://en.wikipedia.org/wiki/Myanmar",
+    "https://en.wikipedia.org/wiki/History_of_Myanmar"
+  ]
+}

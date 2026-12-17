@@ -1,0 +1,97 @@
+{
+  "cca3": "RWA",
+  "flag_story": {
+    "summary": "Rwanda's flag has a wide blue band above yellow and green stripes, with a golden sun in the top corner. It was adopted in 2001 to replace a red, yellow and green flag that had come to be linked with the 1994 genocide.",
+    "timeline": [
+      {
+        "year": "1890s",
+        "title": "Under the German flag",
+        "image": "idx:3",
+        "story": "After the Berlin Conference of 1884–85, the Kingdom of Rwanda became part of German East Africa. German flags were presented to the Rwandan king as a sign that his kingdom now fell under German protection."
+      },
+      {
+        "year": "1916",
+        "title": "Belgian rule",
+        "image": "idx:2",
+        "story": "Belgian troops took over Rwanda during the First World War, and Belgium governed it as part of Ruanda-Urundi. From then until independence, the Belgian flag was the official flag of the territory."
+      },
+      {
+        "year": "1961",
+        "title": "A republic is declared",
+        "image": "idx:6",
+        "story": "On 28 January 1961, after years of Hutu-led protests against the Tutsi monarchy, a coup at Gitarama abolished the kingdom and declared a republic. The new state adopted a vertical tricolour of red, yellow and green."
+      },
+      {
+        "year": "1961",
+        "title": "The letter R",
+        "image": "idx:5",
+        "story": "In September 1961 a black letter 'R' was added to the middle of the flag to tell it apart from other flags that used the same red, yellow and green stripes, such as Guinea's."
+      },
+      {
+        "year": "2001",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The government announced in 1999 that it wanted a new flag because the old one had become associated with the 1994 genocide. A new design by Alphonse Kirimobenecyo was adopted on 31 December 2001."
+      }
+    ],
+    "meaning": {
+      "intro": "The new flag replaced the old red-yellow-green design with colours that stand for peace, development and hope.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "Covers the top half of the flag and stands for peace and happiness."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "Stands for economic development and the country's hopes for growth."
+        },
+        {
+          "part": "Green",
+          "meaning": "Stands for hope for prosperity and for the country's farming and hills."
+        },
+        {
+          "part": "Golden sun",
+          "meaning": "A sun with 24 rays in the top corner stands for national unity, transparency and the enlightenment of the Rwandan people."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Kingdom of Rwanda was ruled by a Tutsi monarchy for centuries, with Hutu farmers and Twa hunter-gatherers making up most of the population. It became part of German East Africa in the 1890s and then passed to Belgium after the First World War. In 1959 a Hutu-led revolution began, and in 1961 the monarchy was abolished and a republic declared; Rwanda became independent on 1 July 1962. In 1994, after a civil war, the Rwandan genocide killed about 800,000 people in a hundred days, mostly Tutsi. The Rwandan Patriotic Front ended the killing and took power, and a new constitution in 2003 set up the system used today.",
+    "moments": [
+      {
+        "year": "1890s",
+        "event": "The Kingdom of Rwanda becomes part of German East Africa."
+      },
+      {
+        "year": "1961",
+        "event": "The monarchy is abolished and Rwanda is declared a republic."
+      },
+      {
+        "year": "1962",
+        "event": "Rwanda becomes independent from Belgium on 1 July."
+      },
+      {
+        "year": "1994",
+        "event": "The Rwandan genocide kills about 800,000 people; the Rwandan Patriotic Front takes power."
+      },
+      {
+        "year": "2003",
+        "event": "A new constitution is approved, with a president and an elected parliament."
+      }
+    ]
+  },
+  "capital_note": "Kigali sits in the middle of the country, spread over a group of hills at about 1,500 metres. It was founded by the Germans in 1907 and became the capital at independence in 1962.",
+  "trivia": [
+    "Rwanda is known as 'the land of a thousand hills' because of its steep green hills and mountains.",
+    "Rwanda has the highest share of women in parliament of any country in the world — more than 60% of its members are women.",
+    "Rwanda banned thin plastic bags in 2008, and visitors are often asked to hand them in at the airport.",
+    "On the last Saturday of every month, many Rwandans take part in umuganda, a morning of community work such as cleaning streets or planting trees.",
+    "Rwanda's Volcanoes National Park protects about a third of the world's mountain gorillas."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Rwanda",
+    "https://en.wikipedia.org/wiki/Rwanda",
+    "https://en.wikipedia.org/wiki/History_of_Rwanda"
+  ]
+}

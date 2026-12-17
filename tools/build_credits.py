@@ -1,0 +1,133 @@
+#!/usr/bin/env python3
+"""Write the image credits shown in the app's About screen.
+
+For every historical flag image the app bundles, ask Wikimedia Commons for the file's licence
+and author and store them next to the app. Also writes the static credits for the other data
+sources into the same file.
+
+Output: app/src/main/assets/credits.json
+"""
+import html
+import json
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SRC = ROOT / "data-src"
+UA = "WorldAtlasBuilder/1.0 (educational app; dev@example.org)"
+COMMONS = "https://commons.wikimedia.org/w/api.php"
+TAG = re.compile(r"<[^>]+>")
+
+
+def api(params):
+    qs = urllib.parse.urlencode(params)
+    req = urllib.request.Request(f"{COMMONS}?{qs}", headers={"User-Agent": UA})
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except Exception:  # noqa: BLE001
+            if attempt == 4:
+                raise
+            time.sleep(2.0 * (attempt + 1))
+    raise RuntimeError("unreachable")
+
+
+def clean(text):
+    if not text:
+        return ""
+    return re.sub(r"\s+", " ", html.unescape(TAG.sub("", text))).strip()
+
+
+def main():
+    base = json.loads((SRC / "base.json").read_text())
+    used = []  # (code, idx, title)
+    for code in sorted(base):
+        rp = SRC / "research" / f"{code}.json"
+        lp = SRC / "lab" / code / "index.json"
+        if not rp.exists() or not lp.exists():
+            continue
+        idx = {i["idx"]: i["title"] for i in json.loads(lp.read_text())}
+        timeline = (json.loads(rp.read_text()).get("flag_story") or {}).get("timeline", [])
+        for pos, t in enumerate(timeline):
+            im = t.get("image", "")
+            if im.startswith("idx:") and int(im[4:]) in idx:
+                # assemble.py names history images by their position in the timeline
+                used.append((code, pos + 1, idx[int(im[4:])]))
+
+    titles = sorted({t for _, _, t in used})
+    meta = {}
+    for i in range(0, len(titles), 40):
+        batch = titles[i:i + 40]
+        d = api({"action": "query", "titles": "|".join(batch), "prop": "imageinfo",
+                 "iiprop": "extmetadata|url", "format": "json", "formatversion": 2})
+        norm = {n["from"]: n["to"] for n in d.get("query", {}).get("normalized", [])}
+        for p in d.get("query", {}).get("pages", []):
+            ii = (p.get("imageinfo") or [None])[0]
+            if not ii:
+                continue
+            em = ii.get("extmetadata", {})
+            meta[p["title"]] = {
+                "author": clean(em.get("Artist", {}).get("value", ""))[:160],
+                "licence": clean(em.get("LicenseShortName", {}).get("value", ""))[:80],
+                "url": ii.get("descriptionurl", ""),
+            }
+        time.sleep(0.3)
+
+    images = []
+    for code, n, title in used:
+        m = meta.get(title, {})
+        images.append({
+            "country": code,
+            "file": f"history/{code}_{n}.png",
+            "title": title.replace("File:", ""),
+            "author": m.get("author") or "Wikimedia Commons contributor",
+            "licence": m.get("licence") or "Public domain",
+            "url": m.get("url") or f"https://commons.wikimedia.org/wiki/{urllib.parse.quote(title.replace(' ', '_'))}",
+        })
+    images.sort(key=lambda x: (x["country"], x["file"]))
+
+    out = {
+        "text": [
+            {
+                "title": "Country text",
+                "detail": "Flag histories, symbolism, formation stories, capital notes and trivia were "
+                          "written for this app from the English Wikipedia articles listed as sources for "
+                          "each country, and are shared under the Creative Commons Attribution-ShareAlike "
+                          "4.0 licence (CC BY-SA 4.0).",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            },
+            {
+                "title": "Map outlines",
+                "detail": "Made with Natural Earth 1:50m Admin 0 - Countries (public domain), simplified "
+                          "and projected with the Equal Earth projection.",
+                "url": "https://www.naturalearthdata.com/",
+            },
+            {
+                "title": "Current flags",
+                "detail": "Current national flags via flagcdn.com (public domain).",
+                "url": "https://flagcdn.com/",
+            },
+            {
+                "title": "Capitals, populations and currencies",
+                "detail": "Wikidata (CC0) and the mledoze/countries dataset (Open Database Licence).",
+                "url": "https://www.wikidata.org/",
+            },
+        ],
+        "images": images,
+    }
+    dest = ROOT / "app" / "src" / "main" / "assets" / "credits.json"
+    dest.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
+    lic = {}
+    for im in images:
+        lic[im["licence"]] = lic.get(im["licence"], 0) + 1
+    print(f"{len(images)} image credits -> {dest}")
+    print("licences:", dict(sorted(lic.items(), key=lambda kv: -kv[1])))
+
+
+if __name__ == "__main__":
+    sys.exit(main())

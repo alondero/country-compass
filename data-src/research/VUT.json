@@ -1,0 +1,95 @@
+{
+  "cca3": "VUT",
+  "flag_story": {
+    "summary": "Vanuatu's flag has a black triangle at the flagpole, a red band on top and a green band below, divided by a yellow Y shape with black edges. The design comes from the flag of the party that led the country to independence in 1980.",
+    "timeline": [
+      {
+        "year": "1889",
+        "title": "The short-lived Republic of Franceville",
+        "image": "idx:17",
+        "story": "British and French settlers on the island of Efate set up their own small state, Franceville, with a red and white flag and a blue square of stars. It lasted about a year. Britain and France were both competing for the islands, and neither wanted the other to take them alone."
+      },
+      {
+        "year": "1906",
+        "title": "Two flags over one colony",
+        "image": "idx:37",
+        "story": "In 1906 Britain and France agreed to share the New Hebrides as a condominium: two governments on one group of islands. Britain flew a blue flag with a badge of a boar's tusk and fern leaves, while France flew its blue, white and red tricolour. For 74 years there was no single flag of the country."
+      },
+      {
+        "year": "1977",
+        "title": "The colours of independence",
+        "image": "idx:38",
+        "story": "The pro-independence Vanua'aku Pati chose a flag of red, green, black and yellow in 1977. When it formed a provisional government, that flag flew over much of the country. Its colours and its yellow Y shape became the basis of the national flag."
+      },
+      {
+        "year": "1980",
+        "title": "Independence day",
+        "image": "current",
+        "story": "Vanuatu became independent on 30 July 1980, and the new flag was adopted on 18 February 1980. A parliamentary committee picked the final design from entries by local artists, based on the party flag. The first prime minister, Walter Lini, asked for the yellow and black edges to make the black stand out."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag's colours were chosen by the movement that won independence, and each one carries a message.",
+      "elements": [
+        {
+          "part": "Black",
+          "meaning": "The people of Vanuatu, known as ni-Vanuatu, and their Melanesian identity."
+        },
+        {
+          "part": "Red",
+          "meaning": "The blood that unites all human beings."
+        },
+        {
+          "part": "Green",
+          "meaning": "The rich land of the islands, with their forests and gardens."
+        },
+        {
+          "part": "Yellow Y shape",
+          "meaning": "The shape of the 80-odd islands when you look at a map of Vanuatu, and also the light of the Christian faith spreading across the Pacific."
+        },
+        {
+          "part": "Boar's tusk and namele leaves",
+          "meaning": "The emblem in the black triangle: a boar's tusk stands for wealth and tradition, and two namele (cycad) leaves stand for peace. The leaves have 39 leaflets, one for each of the first 39 members of parliament."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Vanuatu's islands were settled by Lapita voyagers about 3,000 years ago, making it one of the earliest settled places in the Pacific. The Spanish explorer Pedro Fernández de Quirós reached Espiritu Santo in 1606, and Captain James Cook named the group the New Hebrides in 1774. In the 1880s Britain and France both claimed parts of the islands, and from 1906 they governed them together as an Anglo-French condominium. An independence movement grew in the 1970s, and Vanuatu became independent on 30 July 1980.",
+    "moments": [
+      {
+        "year": "1300 BC",
+        "event": "Lapita settlers arrive; the Teouma burial site on Efate is one of the oldest in the Pacific."
+      },
+      {
+        "year": "1606",
+        "event": "Spanish explorer Pedro Fernández de Quirós lands on Espiritu Santo."
+      },
+      {
+        "year": "1906",
+        "event": "Britain and France begin ruling the New Hebrides together as a condominium."
+      },
+      {
+        "year": "1980",
+        "event": "Independence on 30 July, after a short rebellion on Espiritu Santo is put down."
+      },
+      {
+        "year": "1981",
+        "event": "Vanuatu joins the United Nations."
+      }
+    ]
+  },
+  "capital_note": "Port Vila sits on Mele Bay on the south-west coast of Efate, the country's most populated island. It has been the capital since independence in 1980 and is also the main port and airport hub, and the country's largest city.",
+  "trivia": [
+    "Vanuatu has 113 indigenous languages among a population of about 300,000 — more languages for its size than any other country in the world.",
+    "On Pentecost Island, men jump from tall wooden towers with vines tied to their ankles. The ritual, called land diving or naghol, is the ancestor of modern bungee jumping.",
+    "Mount Yasur on Tanna has been erupting almost continuously for hundreds of years, and you can walk to the edge of its crater.",
+    "The SS President Coolidge, a luxury liner turned troopship, sank off Espiritu Santo in 1942. It is one of the largest shipwrecks in the world that divers can reach.",
+    "The country's name comes from the words vanua ('land') and tu ('to stand'), meaning roughly 'our land that stands'.",
+    "Vanuatu, Fiji and other Pacific countries make up most of the world's kava supply. Kava is a drink made from a pepper plant root and is used in ceremonies across the islands."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Vanuatu",
+    "https://en.wikipedia.org/wiki/Vanuatu"
+  ]
+}

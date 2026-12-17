@@ -1,0 +1,120 @@
+{
+  "cca3": "ESP",
+  "flag_story": {
+    "summary": "Spain's flag is the red and yellow 'Rojigualda': three horizontal bands, the middle yellow one twice as wide, with the coat of arms set towards the flagpole. Its red-yellow colours were chosen in 1785 so that Spanish warships could be told apart at sea.",
+    "timeline": [
+      {
+        "year": "1496–1700s",
+        "title": "The Cross of Burgundy",
+        "image": "idx:2",
+        "story": "From the marriage of Joanna of Castile to Philip of Burgundy in 1496, Spanish armies fought under a red, jagged Cross of Burgundy on white. It stayed the main battle flag for more than two centuries, though it was never a national flag in the modern sense."
+      },
+      {
+        "year": "1701–1785",
+        "title": "White flags of the Bourbons",
+        "image": "idx:4",
+        "story": "When Philip V of the French Bourbon family became king in 1700, Spanish naval flags turned white with the royal coat of arms. So many other countries' ships also flew white flags that Spanish ships were often mistaken for them at sea."
+      },
+      {
+        "year": "1785",
+        "title": "Red and yellow chosen for the navy",
+        "image": "idx:6",
+        "story": "King Charles III asked his navy minister, Antonio Valdés, for a design that could be seen from far off against the sky and sea. Of twelve proposals he picked a red-yellow-red ensign, fixed by royal decree on 28 May 1785, with a wider yellow band to hold the coat of arms."
+      },
+      {
+        "year": "1843",
+        "title": "The whole army takes the navy's flag",
+        "image": "idx:6",
+        "story": "Soldiers had carried their own regimental colours since the 1500s. In 1843 Queen Isabella II ordered every corps of the army, navy and militia to use the same red-yellow-red flag, which is when it became Spain's national flag in practice."
+      },
+      {
+        "year": "1931–1939",
+        "title": "A purple stripe for the Republic",
+        "image": "idx:8",
+        "story": "When the monarchy was abolished on 14 April 1931, the Second Spanish Republic added a purple stripe at the bottom and put a new coat of arms in the centre. Purple was chosen to represent Castile, though historians argue about whether the old Castilian banner was really purple."
+      },
+      {
+        "year": "1939–1977",
+        "title": "Franco's eagle",
+        "image": "idx:10",
+        "story": "After the Civil War, General Franco's regime returned to red and yellow but added the black Eagle of Saint John behind the coat of arms, along with the motto 'Una, Grande y Libre' (One, Great and Free). The eagle stayed until after Franco's death in 1975."
+      },
+      {
+        "year": "1977–1981",
+        "title": "The eagle is modernised",
+        "image": "idx:11",
+        "story": "As Spain moved towards democracy, a 1977 decree redrew the eagle with wider wings and moved the motto above its head. This version was only used briefly, because many people wanted the Francoist symbols gone."
+      },
+      {
+        "year": "1981",
+        "title": "The coat of arms today",
+        "image": "current",
+        "story": "The 1978 Constitution fixed the red-yellow-red stripes and dropped the eagle. The present coat of arms, with the royal crown and the Pillars of Hercules, was adopted on 19 December 1981."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours come from the medieval crowns that joined to form Spain, and the coat of arms lists the kingdoms that made up the country.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "One of the two colours of the old Crown of Aragon, whose yellow flag bore four red stripes. Together with yellow it is now associated with Spain around the world."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "The colour of the Aragonese stripes, and traditionally called gualda, an old word for a yellow dye. The middle band is twice as wide so the coat of arms can be seen."
+        },
+        {
+          "part": "Coat of arms",
+          "meaning": "Its quarters show Castile (a castle), León (a lion), Aragon (red stripes) and Navarre (chains), plus Granada (a pomegranate) and the Bourbon lily at the centre."
+        },
+        {
+          "part": "Pillars of Hercules",
+          "meaning": "The two columns stand for the Strait of Gibraltar and the edges of the old world, with the motto 'Plus Ultra' — 'further beyond' — on a ribbon."
+        },
+        {
+          "part": "Royal crown",
+          "meaning": "Sits above the shield and shows that Spain is a constitutional monarchy, with the king as head of state."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Spain began as separate Christian kingdoms on the Iberian Peninsula. In 1469 the heirs of Castile and Aragon married, and by 1479 the two crowns were united under the Catholic Monarchs; their conquest of Granada in 1492 completed the union. Spain then built one of the largest empires in history. The Bourbon kings centralised the state in the 1700s, and in 1812 Spain wrote one of the world's first modern constitutions. The 19th century brought the loss of most American colonies and repeated political crises. A civil war from 1936 to 1939 was followed by Franco's dictatorship until 1975. The 1978 Constitution restored democracy, and Spain joined the European Community in 1986.",
+    "moments": [
+      {
+        "year": "1479",
+        "event": "Castile and Aragon are united under the Catholic Monarchs, often seen as the founding of Spain."
+      },
+      {
+        "year": "1492",
+        "event": "Granada, the last Muslim kingdom in Spain, falls, and Christopher Columbus reaches the Americas."
+      },
+      {
+        "year": "1812",
+        "event": "The Constitution of Cádiz, written during the war against Napoleon, sets out modern rights and a parliament."
+      },
+      {
+        "year": "1939",
+        "event": "The Civil War ends and General Franco establishes a dictatorship that lasts until 1975."
+      },
+      {
+        "year": "1978",
+        "event": "A new constitution creates a parliamentary monarchy and a system of autonomous communities."
+      }
+    ]
+  },
+  "capital_note": "Madrid sits almost exactly in the centre of the Iberian Peninsula, on a high plateau at about 650 metres, with the Sierra de Guadarrama mountains to its north-west. Philip II moved the royal court there in 1561, and its central position helped it become the permanent capital.",
+  "trivia": [
+    "Spain's royal anthem, the Marcha Real, is one of the few national anthems in the world with no official words.",
+    "El Teide, a volcano on Tenerife in the Canary Islands, rises to 3,715 metres and is the highest mountain in Spain.",
+    "Spain has two autonomous cities on the coast of North Africa: Ceuta and Melilla, which belong to Spain but border Morocco.",
+    "The Sagrada Família in Barcelona has been under construction since 1882 and is still not finished.",
+    "Spain is divided into 17 autonomous communities, each with its own parliament and its own flag and official language or languages.",
+    "Spain has around 50 UNESCO World Heritage sites, among the largest numbers of any country."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Spain",
+    "https://en.wikipedia.org/wiki/Spain",
+    "https://en.wikipedia.org/wiki/History_of_Spain"
+  ]
+}

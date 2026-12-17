@@ -1,0 +1,111 @@
+{
+  "cca3": "ZMB",
+  "flag_story": {
+    "summary": "Zambia's flag is green, with an orange African fish eagle flying above three vertical stripes of red, black and orange in the corner. It was adopted at independence in 1964 and slightly changed in 1996.",
+    "timeline": [
+      {
+        "year": "1864–1891",
+        "title": "The Kingdom of Barotseland",
+        "image": "idx:2",
+        "story": "Before colonial rule, the Barotse kingdom in the west of the country had its own flag: a red field crossed by a white diagonal stripe. It is one of the earliest recorded flags from the area that is now Zambia."
+      },
+      {
+        "year": "1891",
+        "title": "The British South Africa Company",
+        "image": "idx:10",
+        "story": "In 1891 the British South Africa Company, Cecil Rhodes's firm, took control of the region and named it Northern Rhodesia. Its flag was the Union Jack with the company's emblem in the middle."
+      },
+      {
+        "year": "1939",
+        "title": "Northern Rhodesia",
+        "image": "idx:4",
+        "story": "In 1924 the company handed over the territory to the British government. In 1939 the colony received its own blue ensign with a badge showing an African fish eagle holding a fish above six black-and-white wavy lines, and that eagle later appeared on the national flag."
+      },
+      {
+        "year": "1953",
+        "title": "The Federation flag",
+        "image": "idx:5",
+        "story": "From 1953 to 1963 Northern Rhodesia was joined with Southern Rhodesia and Nyasaland in the Federation of Rhodesia and Nyasaland. Many Zambians opposed the federation, and it was dissolved in 1963."
+      },
+      {
+        "year": "1964",
+        "title": "Independence",
+        "image": "idx:6",
+        "story": "Zambia became independent on 24 October 1964 under Kenneth Kaunda. The flag designed by Gabriel Ellison put the colours and symbols at the fly end in a corner: green, the eagle, and three stripes for the struggle (red), the people (black) and copper (orange)."
+      },
+      {
+        "year": "1996",
+        "title": "The flag today",
+        "image": "current",
+        "story": "In 1996 the flag was adjusted: the dark green was changed to a brighter, lighter green, and the eagle was redrawn to match the one on the country's coat of arms. That is the flag in use today."
+      }
+    ],
+    "meaning": {
+      "intro": "The green field and the three stripes stand for the land, the people and the copper that made the country rich.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "Stands for the country's farming and natural vegetation."
+        },
+        {
+          "part": "Red stripe",
+          "meaning": "Stands for the struggle for freedom and independence."
+        },
+        {
+          "part": "Black stripe",
+          "meaning": "Stands for the people of Zambia and all black Africans."
+        },
+        {
+          "part": "Orange stripe",
+          "meaning": "Stands for the country's copper and other mineral wealth."
+        },
+        {
+          "part": "Fish eagle",
+          "meaning": "The African fish eagle in flight stands for freedom and the people's ability to rise above their problems."
+        },
+        {
+          "part": "Stripes in the corner",
+          "meaning": "Unusually for a flag, the emblem sits at the fly end rather than the centre, leaving the green field clear."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The area of Zambia was farming and herding country, with the Barotse kingdom in the west and many other chiefdoms spread across the plateau. In 1891 Cecil Rhodes's British South Africa Company took control and named the region Northern Rhodesia; Britain took over in 1924 and the discovery of copper in the 1920s brought miners from many parts of Africa. From 1953 to 1963 Northern Rhodesia was joined to Southern Rhodesia and Nyasaland in a federation that many Zambians opposed. Zambia became independent on 24 October 1964 under Kenneth Kaunda, who ruled a one-party state until multi-party elections in 1991.",
+    "moments": [
+      {
+        "year": "1891",
+        "event": "The British South Africa Company takes control of Northern Rhodesia."
+      },
+      {
+        "year": "1924",
+        "event": "Britain takes over the territory as a crown colony."
+      },
+      {
+        "year": "1953",
+        "event": "Northern Rhodesia is joined to Southern Rhodesia and Nyasaland in the Federation of Rhodesia and Nyasaland."
+      },
+      {
+        "year": "1964",
+        "event": "Zambia becomes independent on 24 October under Kenneth Kaunda."
+      },
+      {
+        "year": "1991",
+        "event": "Zambia holds its first multi-party elections in over twenty years."
+      }
+    ]
+  },
+  "capital_note": "Lusaka sits in the south-central part of the country, about 1,300 metres above sea level. It replaced Livingstone as the capital in 1935 and grew quickly as the copper industry developed to its north.",
+  "trivia": [
+    "The flag's eagle and striped block are placed in the fly corner, at the right-hand side, rather than the centre — an unusual layout among national flags.",
+    "Victoria Falls, on the Zambezi river on the border with Zimbabwe, is about 1.7 km wide and 108 metres high.",
+    "Copper is Zambia's most important export, and the mining towns north of the capital are known as the Copperbelt.",
+    "Lake Kariba, on the Zambezi, is one of the largest man-made lakes in the world.",
+    "Zambia has more than 70 ethnic groups, and the country's main languages include Bemba, Nyanja, Tonga and Lozi."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Zambia",
+    "https://en.wikipedia.org/wiki/Zambia",
+    "https://en.wikipedia.org/wiki/History_of_Zambia"
+  ]
+}

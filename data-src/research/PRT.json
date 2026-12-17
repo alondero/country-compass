@@ -1,0 +1,103 @@
+{
+  "cca3": "PRT",
+  "flag_story": {
+    "summary": "Portugal's flag is green and red, with a yellow armillary sphere and a shield where the two colours meet. It replaced the blue-and-white royal flag after the revolution of 1910, and its green was a new colour that deliberately broke with the monarchy.",
+    "timeline": [
+      {
+        "year": "1495",
+        "title": "A rectangle instead of a banner",
+        "image": "idx:1",
+        "story": "Portuguese kings had used square, coat-of-arms banners since the country's founding. In 1495 King Manuel I made the flag a rectangle with the five-shield coat of arms in the middle, the shape used by most European flags from then on."
+      },
+      {
+        "year": "1578",
+        "title": "Seven castles and a closed crown",
+        "image": "idx:3",
+        "story": "King Sebastian fixed the number of castles on the red border at seven and changed the crown to a closed, three-arched one, a sign of stronger royal power. Soon afterwards Spain's king took the Portuguese throne, but Portugal kept its own flag."
+      },
+      {
+        "year": "1640",
+        "title": "Independence restored",
+        "image": "idx:4",
+        "story": "In 1640 Portuguese nobles rose against Spanish rule and crowned John IV of the House of Braganza. The national flag kept the white field and arms but made the shield round rather than pointed, showing the new dynasty's control of the country's symbols."
+      },
+      {
+        "year": "1707",
+        "title": "A baroque crown",
+        "image": "idx:6",
+        "story": "King John V, influenced by the court of Louis XIV in France, added an arch to the crown and a red cap beneath it, and changed the shape of the shield. This white flag with the royal arms lasted through most of the 1700s, while merchant ships used green-and-white stripes."
+      },
+      {
+        "year": "1830–1910",
+        "title": "Blue and white for the liberals",
+        "image": "idx:9",
+        "story": "During the Liberal Wars, the supporters of Queen Maria II chose a flag divided blue and white with the arms on the boundary, copying the colours of the old County of Portugal. It became the national flag in 1834 and stayed for the rest of the monarchy."
+      },
+      {
+        "year": "1911",
+        "title": "Green and red for the republic",
+        "image": "current",
+        "story": "After the monarchy was overthrown on 5 October 1910, a commission chose new colours. Green and red had been the colours of the Republican Party, and the royal arms were replaced by a shield on an armillary sphere, a medieval instrument used by navigators. The flag was approved on 30 June 1911."
+      }
+    ],
+    "meaning": {
+      "intro": "The republican flag replaced royal symbols with colours and devices linked to Portuguese history and to the sea.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "Chosen as the colour of the Republican Party, and said to represent hope for the nation. It takes up two-fifths of the flag."
+        },
+        {
+          "part": "Red",
+          "meaning": "The colour of the Republican Party and now said to stand for the blood of those who died defending the country. It fills the remaining three-fifths."
+        },
+        {
+          "part": "Armillary sphere",
+          "meaning": "A yellow model of the heavens used by Portuguese navigators in the Age of Discovery, a reminder of the voyages that built Portugal's empire."
+        },
+        {
+          "part": "Shield",
+          "meaning": "A white shield with five blue shields and seven golden castles, the arms of Portugal since the Middle Ages. The red border with castles recalls the castles taken from the Moors."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Portugal began as a county of the Kingdom of León. In 1139 Afonso Henriques won a battle at Ourique and declared himself king, and in 1143 the Treaty of Zamora recognised his title. By 1249, after Lisbon was taken from the Moors, the kingdom had roughly its present borders. In the 1400s and 1500s Portuguese navigators found sea routes to Africa, India and Brazil, creating a global empire. Portugal lost its independence to Spain in 1580 and regained it in 1640. The monarchy was overthrown in 1910, and from 1932 to 1968 António de Oliveira Salazar ruled as a dictator. A peaceful coup, the Carnation Revolution of 1974, restored democracy, and Portugal joined the European Community in 1986.",
+    "moments": [
+      {
+        "year": "1143",
+        "event": "The Treaty of Zamora recognises Portugal as an independent kingdom under Afonso Henriques."
+      },
+      {
+        "year": "1498",
+        "event": "Vasco da Gama reaches India by sea, opening a route that makes Portugal a world power."
+      },
+      {
+        "year": "1640",
+        "event": "Portuguese nobles overthrow Spanish rule and crown John IV, restoring independence."
+      },
+      {
+        "year": "1910",
+        "event": "The monarchy is overthrown and Portugal becomes a republic."
+      },
+      {
+        "year": "1974",
+        "event": "The Carnation Revolution ends the dictatorship and brings democracy."
+      }
+    ]
+  },
+  "capital_note": "Lisbon lies on the north bank of the River Tagus, where the river widens into a large estuary before reaching the Atlantic Ocean, about 20 km to the west. It is built on seven hills and became the capital in 1255; its old districts and 16th-century waterfront survive the 1755 earthquake.",
+  "trivia": [
+    "Portugal's land border with Spain has hardly changed since the Treaty of Alcanices in 1297, making it one of the most stable borders in Europe.",
+    "Portugal produces about half of the world's cork, harvested from the bark of cork oak trees in the south of the country.",
+    "Portuguese is spoken by more than 250 million people, including in Brazil, Angola, Mozambique and Cape Verde.",
+    "Cabo da Roca, west of Lisbon, is the westernmost point of mainland Europe.",
+    "The University of Coimbra, founded in 1290, is one of the oldest universities in the world and a UNESCO World Heritage site.",
+    "On 1 November 1755 a huge earthquake, followed by a tsunami and fires, destroyed much of Lisbon and was felt across Europe."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Portugal",
+    "https://en.wikipedia.org/wiki/Portugal"
+  ]
+}

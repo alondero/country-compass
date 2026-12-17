@@ -1,0 +1,105 @@
+{
+  "cca3": "ALB",
+  "flag_story": {
+    "summary": "Albania's flag is a black double-headed eagle on a deep red field. The design comes from the banner of the medieval leader Skanderbeg, was raised again at independence in 1912, and the single change since then was removing the communist star in 1992.",
+    "timeline": [
+      {
+        "year": "1443–1479",
+        "title": "Skanderbeg's eagle banner",
+        "image": "idx:17",
+        "story": "The Albanian lord Skanderbeg led a revolt against the Ottoman Empire and fought under a red banner with a black double-headed eagle, an ancient symbol used by Byzantine and Roman armies. The eagle also appeared on the coat of arms of his Kastrioti family."
+      },
+      {
+        "year": "1912",
+        "title": "Flag of the new state",
+        "image": "idx:16",
+        "story": "Albania declared independence from the Ottoman Empire on 28 November 1912 and raised a red flag with the black eagle in Vlorë. The exact first flag is uncertain, but the eagle on red became the national design and the Provisional Government used this version."
+      },
+      {
+        "year": "1914–1920",
+        "title": "Principality of Albania",
+        "image": "idx:2",
+        "story": "The new principality, recognised by the great powers in 1913, used the red field and black eagle. During the First World War several different local flags appeared as foreign armies occupied parts of the country."
+      },
+      {
+        "year": "1928–1939",
+        "title": "Eagle with a royal crown",
+        "image": "idx:4",
+        "story": "In 1928 the president Amet Zogu made himself King Zog I, and the eagle gained a crown above its head to show that the country was now a kingdom. The crown was redesigned in 1934 in a second royal version."
+      },
+      {
+        "year": "1939–1943",
+        "title": "Under Italian rule",
+        "image": "idx:6",
+        "story": "Italy invaded in 1939 and united Albania with its own kingdom. The eagle stayed, but a coat of arms with the Italian fasces (a bundle of rods that was the Fascist symbol) was added to the flag."
+      },
+      {
+        "year": "1946–1992",
+        "title": "A golden star for communism",
+        "image": "idx:8",
+        "story": "After the Second World War Albania became a communist state under Enver Hoxha. In 1946 a five-pointed golden star was placed above the eagle's head, a stock symbol of communist power; it stayed for 46 years."
+      },
+      {
+        "year": "1992",
+        "title": "The star is taken off",
+        "image": "current",
+        "story": "When the communist system collapsed, Albania's new parliament voted on 7 April 1992 to remove the star, restoring the plain red flag with the black eagle. A 2002 law standardised its exact shape and proportions."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag has only two elements, both older than the modern state: a deep red field and a black eagle.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Stands for bravery, strength and valour, and for the blood shed in Albania's long struggle for freedom. Described in law as 'blood red'."
+        },
+        {
+          "part": "Double-headed eagle",
+          "meaning": "Traditionally the symbol of the Albanian people, and now of the sovereign state. Its two heads are a very old image found on Roman and Byzantine battle standards."
+        },
+        {
+          "part": "Skanderbeg",
+          "meaning": "The eagle design is traced to Gjergj Kastrioti, called Skanderbeg, whose banner united Albanian lords in the 1400s and who is still seen as the national hero."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Albania lies on the Adriatic coast of the Balkans, where the mountains isolate valleys from each other. In 1444 the Albanian lords united in the League of Lezhë under Skanderbeg to fight the Ottoman Empire, but after his death the region was ruled by the Ottomans for some 400 years. Albanian nationalists revived the idea of an independent Albania in the 1800s, and on 28 November 1912 the country declared independence. The Treaty of London recognised it in 1913, and a republic was proclaimed in 1925. King Zog ruled from 1928 until Italy occupied the country in 1939; after the war Enver Hoxha's communist regime ruled until 1991. Albania adopted a parliamentary constitution in 1998.",
+    "moments": [
+      {
+        "year": "1444",
+        "event": "Albanian lords form the League of Lezhë under Skanderbeg, the first united Albanian state."
+      },
+      {
+        "year": "1912",
+        "event": "Albania declares independence from the Ottoman Empire on 28 November."
+      },
+      {
+        "year": "1913",
+        "event": "The Treaty of London recognises Albania as an independent principality."
+      },
+      {
+        "year": "1928",
+        "event": "Zog I is proclaimed king, and Albania becomes a monarchy."
+      },
+      {
+        "year": "1991",
+        "event": "The communist system collapses and a multiparty parliament takes power."
+      }
+    ]
+  },
+  "capital_note": "Tirana lies in the western lowlands, about 30 km inland from the Adriatic coast, with the Dajti mountain rising just to its east. It became the capital in 1920, when the Lushnjë congress moved the government there, and it is by far the largest city in the country.",
+  "trivia": [
+    "Under the communist leader Enver Hoxha, Albania built around 170,000 concrete bunkers on its beaches and mountain passes. Many are still scattered across the countryside today.",
+    "Albanian is an independent branch of the Indo-European language family, with no close living relatives among the other languages of Europe.",
+    "Mother Teresa, who won the Nobel Peace Prize in 1979, was born in Skopje in 1910 to an Albanian family.",
+    "Albania's highest point is Mount Korab at 2,764 metres, on the border with North Macedonia.",
+    "In 2023 the Vjosa River, one of the last free-flowing rivers in Europe, was made a wild river national park — the first of its kind on the continent."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Albania",
+    "https://en.wikipedia.org/wiki/Albania",
+    "https://en.wikipedia.org/wiki/History_of_Albania"
+  ]
+}

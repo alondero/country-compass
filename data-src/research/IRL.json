@@ -1,0 +1,97 @@
+{
+  "cca3": "IRL",
+  "flag_story": {
+    "summary": "Ireland's flag is a vertical tricolour of green, white and orange. Green stands for the Catholic majority, orange for the Protestant minority, and the white between them for a lasting peace. The design was first put together in 1830 and became the flag of the whole island's national movement after the Easter Rising of 1916.",
+    "timeline": [
+      {
+        "year": "1642",
+        "title": "The green harp",
+        "image": "idx:2",
+        "story": "In the 1640s the Irish Catholic Confederation used a green flag with a golden harp, and the harp on green became the badge of Irish identity. In the 1790s the United Irishmen, inspired by the French Revolution, flew it again as they planned a rebellion that would include Protestants and Catholics alike."
+      },
+      {
+        "year": "1830",
+        "title": "Green and orange side by side",
+        "image": "idx:1",
+        "story": "In 1830 a green-and-orange cockade was designed to show unity between Catholics and Protestants, and white was soon added between them. The Young Ireland movement took up the tricolour in 1848, and Thomas Francis Meagher said the white in the middle stood for 'a lasting truce between Orange and Green'."
+      },
+      {
+        "year": "1916",
+        "title": "The Easter Rising",
+        "image": "idx:8",
+        "story": "On Easter Monday 1916, rebels seized the General Post Office in Dublin and proclaimed an Irish Republic. A green flag with the words 'Irish Republic' was painted and flown over the building, while Gearóid O'Sullivan raised the tricolour on the other corner. The rising was defeated within a week, but the tricolour became the flag of the independence movement."
+      },
+      {
+        "year": "1919–1922",
+        "title": "Flag of the Republic and the Free State",
+        "image": "idx:1",
+        "story": "The Irish Republic declared in 1919 and the Irish Free State created by the treaty of 1921 both used the tricolour, and the new state kept it through the civil war of 1922–23. Northern Ireland, which stayed in the United Kingdom, continued to fly the Union Jack."
+      },
+      {
+        "year": "1937",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The Constitution of Ireland, adopted in 1937, states simply: 'The national flag is the tricolour of green, white and orange.' It is also flown by many nationalists in Northern Ireland, and by the Gaelic Athletic Association, whose teams represent the whole island."
+      }
+    ],
+    "meaning": {
+      "intro": "The Irish tricolour was designed as a peace treaty in cloth, with one colour for each of the island's two main religious communities and white between them.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "The colour of Irish nationalism for centuries, used on the green harp flag. It stands for the Roman Catholic majority."
+        },
+        {
+          "part": "White",
+          "meaning": "A lasting truce between the two traditions. It was put in the centre so that neither colour wins."
+        },
+        {
+          "part": "Orange",
+          "meaning": "The colour of Protestants who followed William of Orange, who won the Battle of the Boyne in 1690. It stands for the Protestant minority."
+        },
+        {
+          "part": "Vertical bands",
+          "meaning": "Green must be nearest the flagpole. The flag is 1:2, and it is often confused with the flag of Côte d'Ivoire, which has the same colours in the opposite order."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Ireland was settled by Celtic-speaking peoples in the last centuries BC. From the 9th century Vikings founded towns such as Dublin, and in 1169 Norman knights from England began to take over the island. English rule grew for centuries, and the Act of Union of 1801 abolished the Irish parliament and joined Ireland to Britain. A famine in the 1840s killed about a million people and sent many more abroad. The Easter Rising of 1916 and the war of independence that followed led to a treaty in 1921: the Irish Free State was founded in 1922, while six northern counties stayed in the United Kingdom. The state became a republic in 1949.",
+    "moments": [
+      {
+        "year": "1169",
+        "event": "Norman knights land in Ireland, beginning centuries of English rule."
+      },
+      {
+        "year": "1801",
+        "event": "The Act of Union ends the Irish parliament and joins Ireland to Great Britain."
+      },
+      {
+        "year": "1916",
+        "event": "The Easter Rising in Dublin is defeated, but it turns public opinion towards independence."
+      },
+      {
+        "year": "1922",
+        "event": "The Irish Free State is founded; Northern Ireland remains part of the United Kingdom."
+      },
+      {
+        "year": "1949",
+        "event": "Ireland is declared a republic and leaves the Commonwealth."
+      }
+    ]
+  },
+  "capital_note": "Dublin sits on the east coast at the mouth of the River Liffey, looking out on the Irish Sea. It was founded by Viking traders in the 9th century, and it has been the seat of Irish government since the Middle Ages.",
+  "trivia": [
+    "Ireland has no native snakes. Legend credits Saint Patrick with driving them out, but the island's cold waters kept snakes from ever arriving after the last Ice Age.",
+    "Ireland has two official languages: Irish, a Celtic language also called Gaeilge, and English.",
+    "The island has 32 counties: 26 in the Republic of Ireland and 6 in Northern Ireland.",
+    "The harp, not the shamrock, is Ireland's official symbol; it appears on the presidential flag and on Irish coins.",
+    "Saint Patrick's Day, 17 March, is a public holiday in the Republic of Ireland and is celebrated by Irish communities around the world."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Ireland",
+    "https://en.wikipedia.org/wiki/Republic_of_Ireland",
+    "https://en.wikipedia.org/wiki/History_of_Ireland"
+  ]
+}

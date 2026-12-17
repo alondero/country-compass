@@ -1,0 +1,103 @@
+{
+  "cca3": "EST",
+  "flag_story": {
+    "summary": "Estonia's flag is three equal horizontal bands of blue, black and white, known in Estonian as sinimustvalge, 'blue-black-white'. The colours began as the badge of an Estonian student society in the 1880s and became the flag of the independent republic in 1918. Banned for half a century under Soviet rule, the tricolour returned in 1989.",
+    "timeline": [
+      {
+        "year": "1881–1884",
+        "title": "Colours for a student society",
+        "image": "idx:1",
+        "story": "The Estonian Students' Society, the first student organisation to use the Estonian language, was founded at the University of Tartu in 1870. In 1881 it chose blue, black and white as its colours, and the first flag was made in 1884 and blessed at Otepää on 4 June. Unlike older student colours, each band was given a meaning."
+      },
+      {
+        "year": "1918",
+        "title": "From student flag to national flag",
+        "image": "idx:1",
+        "story": "By 1918 the blue-black-white tricolour was already the flag of the Estonian people. When the republic declared independence on 24 February 1918, the tricolour was the natural choice; the provisional government made it official on 21 November 1918, and it was raised on the Pikk Hermann tower in Tallinn that December."
+      },
+      {
+        "year": "1940",
+        "title": "Banned by the Soviet Union",
+        "image": "idx:7",
+        "story": "The Soviet army invaded in June 1940 and the occupation government banned the tricolour, making even its colours punishable. The flag was taken down from Pikk Hermann and replaced by the red flag of the Soviet Union. Estonia's diplomats abroad kept using it, and it flew over their offices throughout the occupation."
+      },
+      {
+        "year": "1953",
+        "title": "The Soviet republic's flag",
+        "image": "idx:8",
+        "story": "Soviet Estonia was given a flag of its own in 1940 and a new version in 1953: a red field with a hammer and sickle, a red star and a band of blue and white waves along the bottom. The waves were meant to suggest the Baltic Sea, but the Estonian tricolour stayed forbidden."
+      },
+      {
+        "year": "1988–1990",
+        "title": "The flag comes home",
+        "image": "idx:1",
+        "story": "In October 1988 the local authorities allowed the tricolour to be used again, and on 24 February 1989 it replaced the Soviet flag on Pikk Hermann on the anniversary of independence. On 7 August 1990 Estonia formally re-adopted the blue-black-white flag, a year before independence was restored."
+      },
+      {
+        "year": "1990",
+        "title": "The flag today",
+        "image": "current",
+        "story": "Estonia restored full independence in August 1991, and the blue-black-white flag has been its national flag since. The current Flag Act, passed in 2005, sets the exact shade of blue and requires the flag to be raised every morning on Pikk Hermann at sunrise."
+      }
+    ],
+    "meaning": {
+      "intro": "The Estonian name for the flag is sinimustvalge, simply 'blue-black-white'. The meanings of the three colours come from a popular poem about the flag by Martin Lipp.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "The blue sky above Estonia, in the interpretation made popular by Lipp's poem."
+        },
+        {
+          "part": "Black",
+          "meaning": "Attachment to the soil of the homeland: in Lipp's poem the black stands for the dark earth of Estonia."
+        },
+        {
+          "part": "White",
+          "meaning": "Purity, hard work and commitment, according to the same poem."
+        },
+        {
+          "part": "Three equal bands",
+          "meaning": "The flag has a ratio of 7:11 rather than the more common 1:2. It carries no coat of arms, so the same tricolour serves as both the national and the ethnic flag."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Estonians speak a Finnic language related to Finnish, and for centuries their land was ruled by outsiders. Danish and German crusaders arrived in the 1200s, Sweden ruled from the 1560s, and Russia took the country in 1710 after the Great Northern War. A national awakening among Estonian speakers in the 1800s grew into the independence declaration of 24 February 1918. The Soviet Union occupied Estonia in 1940 and again from 1944, and many Estonians were deported or fled abroad. In the late 1980s mass singing protests helped the country break free; independence was declared in August 1991.",
+    "moments": [
+      {
+        "year": "1219",
+        "event": "Danish crusaders land at Tallinn and begin conquering the land; Danish rule lasts until 1346."
+      },
+      {
+        "year": "1918",
+        "event": "Estonia declares independence on 24 February, and a war of independence against Soviet Russia follows."
+      },
+      {
+        "year": "1940",
+        "event": "The Soviet Union occupies Estonia, then Germany occupies it from 1941 to 1944."
+      },
+      {
+        "year": "1991",
+        "event": "Estonia restores its independence in August as the Soviet Union collapses."
+      },
+      {
+        "year": "2004",
+        "event": "Estonia joins the European Union and NATO."
+      }
+    ]
+  },
+  "capital_note": "Tallinn sits on the northern coast on the Gulf of Finland, about 80 km by sea from Helsinki. Its name is thought to come from Taani-linn, 'Danish castle', after the Danes built a fortress there in 1219.",
+  "trivia": [
+    "Estonia is one of the most online countries in the world; the makers of Skype built their service there, and nearly all public services are available on the internet.",
+    "Estonia has about 2,200 islands, the largest being Saaremaa and Hiiumaa.",
+    "Estonia was the first country to hold a nationwide vote over the internet, in 2005.",
+    "Estonian is closely related to Finnish but not to Latvian, which is a Baltic language.",
+    "More than half of Estonia is covered by forest, one of the highest proportions in Europe."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Estonia",
+    "https://en.wikipedia.org/wiki/Estonia",
+    "https://en.wikipedia.org/wiki/History_of_Estonia"
+  ]
+}

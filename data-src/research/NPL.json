@@ -1,0 +1,89 @@
+{
+  "cca3": "NPL",
+  "flag_story": {
+    "summary": "Nepal's flag is the only national flag in the world that is not a rectangle: it is made of two triangular pennants, red with a blue border, bearing a moon and a sun. The present design was written into the constitution on 16 December 1962.",
+    "timeline": [
+      {
+        "year": "1743",
+        "title": "Two pennants for a united country",
+        "image": "idx:2",
+        "story": "The Shah kings of Gorkha fought with triangular banners, as many South Asian rulers did. After Prithvi Narayan Shah conquered the valleys of Nepal and united them, the two pennants of the ruling family were joined into the double flag that became the country's standard."
+      },
+      {
+        "year": "1856",
+        "title": "Faces for the sun and moon",
+        "image": "idx:3",
+        "story": "Under the Rana prime ministers, who took power in 1846, the sun and moon on the flag were given human faces, said to honour the king's lunar dynasty and the Ranas' solar one. Flags of this period often had a green border instead of today's blue."
+      },
+      {
+        "year": "1962",
+        "title": "The flag used today",
+        "image": "current",
+        "story": "A new constitution on 16 December 1962 modernised the flag: the faces were removed from the sun and moon, the border became blue, and the exact shape was set out by law, so that the flag could be drawn correctly. It has not changed since."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag uses the symbols of an older Hindu and Buddhist tradition, with meanings that have been added over time:",
+      "elements": [
+        {
+          "part": "Crimson red",
+          "meaning": "The bravery of the Nepalese people, and the colour of the rhododendron, Nepal's national flower."
+        },
+        {
+          "part": "Blue border",
+          "meaning": "Peace and harmony, a colour that also appears on many Nepalese paintings and textiles."
+        },
+        {
+          "part": "Moon",
+          "meaning": "The calm and purity of the Himalayas, and the cool weather of the mountains. With the sun it shows the hope that Nepal will last as long as the sun and the moon."
+        },
+        {
+          "part": "Sun",
+          "meaning": "The fierce resolve of the Nepalese people, and the heat of the southern plains."
+        },
+        {
+          "part": "Two pennants",
+          "meaning": "The flag is shaped like two triangles joined side by side, following the old banner shapes of South Asia; one triangle is said to stand for Hinduism and the other for Buddhism."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Nepal lies along the southern slope of the Himalayas, and its history is tied to the mountains and to the Kathmandu Valley. Lumbini, in the south, is the birthplace of Siddhartha Gautama, the Buddha, born about 2,500 years ago. The valley was ruled by the Malla kings until 1768, when Prithvi Narayan Shah of Gorkha conquered it and united the country. After a war with Britain in 1814–16 Nepal kept its independence but lost some border land. From 1846 to 1951 the Rana family ruled as hereditary prime ministers under the kings. A people's movement in 1990 brought democracy, and a Maoist rebellion from 1996 led to the abolition of the monarchy in 2008; Nepal is now a federal republic.",
+    "moments": [
+      {
+        "year": "623 BC",
+        "event": "Siddhartha Gautama is born at Lumbini in the southern plains and later becomes the Buddha."
+      },
+      {
+        "year": "1768",
+        "event": "Prithvi Narayan Shah captures Kathmandu and unites the small kingdoms into one Nepal."
+      },
+      {
+        "year": "1846",
+        "event": "Jung Bahadur Rana seizes power and starts 105 years of Rana rule by hereditary prime ministers."
+      },
+      {
+        "year": "2008",
+        "event": "The constituent assembly abolishes the 240-year-old monarchy and declares a federal democratic republic."
+      },
+      {
+        "year": "2015",
+        "event": "A new constitution is adopted, setting Nepal up as a federal republic with seven provinces."
+      }
+    ]
+  },
+  "capital_note": "Kathmandu lies in a bowl-shaped valley about 1,400 metres above sea level, ringed by hills between the high Himalayas and the southern plains. The valley is home to three historic cities — Kathmandu, Patan and Bhaktapur — full of temples and palaces.",
+  "trivia": [
+    "Mount Everest, the highest mountain in the world at 8,849 metres, stands on Nepal's northern border with China. Nepalis call it Sagarmatha, 'forehead of the sky'.",
+    "Nepal has eight of the ten highest mountains in the world, including Everest, Kangchenjunga, Lhotse and Annapurna.",
+    "The flag is the only national flag in the world that is taller than it is wide, which makes it hard to print on a standard rectangular flagpole.",
+    "Nepal's time zone is five hours and 45 minutes ahead of GMT, one of the few time zones in the world set on a 45-minute offset.",
+    "Lumbini, the birthplace of the Buddha, is marked by a stone pillar put up by the Indian emperor Ashoka in 249 BC."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Nepal",
+    "https://en.wikipedia.org/wiki/Nepal",
+    "https://en.wikipedia.org/wiki/History_of_Nepal"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "cca3": "SLE",
+  "flag_story": {
+    "summary": "Sierra Leone's flag has three horizontal bands of green, white and blue. It replaced the British blue ensign in 1961, and its colours come straight from the new coat of arms designed for independence.",
+    "timeline": [
+      {
+        "year": "1808–1916",
+        "title": "The colony's blue ensign",
+        "image": "idx:2",
+        "story": "Britain founded Freetown in 1792 as a home for freed slaves and made the settlement a crown colony in 1808. Its flag was a blue ensign with a badge showing an elephant, a palm tree and mountains, marked with the letters S.L. for Sierra Leone."
+      },
+      {
+        "year": "1916–1961",
+        "title": "A coat of arms of its own",
+        "image": "idx:3",
+        "story": "In 1914 Sierra Leone was granted its own coat of arms, with a freed slave, a ship, an oil palm and a Union Jack across the top, and the badge on the blue ensign was changed to match. That flag flew until independence in 1961."
+      },
+      {
+        "year": "1961",
+        "title": "Green, white and blue",
+        "image": "current",
+        "story": "In 1960 the College of Arms in London drew up new arms for the coming independent country, and the three main colours of the arms — green, white and blue — were turned into the national flag. It was first hoisted at midnight on 27 April 1961, the day Sierra Leone became independent."
+      }
+    ],
+    "meaning": {
+      "intro": "Each band stands for something the country wants to be known for, and the colours match the coat of arms.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "Stands for the country's natural wealth, especially its farmland and its mountains."
+        },
+        {
+          "part": "White",
+          "meaning": "Stands for unity and justice, and for the hope that the different peoples of the country will live together in peace."
+        },
+        {
+          "part": "Blue",
+          "meaning": "Stands for the natural harbour of Freetown, one of the largest in the world, and for the wish to contribute to world peace."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Temne, Mende and Limba peoples lived in the area before Portuguese sailors arrived in the 1460s and named it Sierra Leone, 'lion mountains'. From the 1700s Bunce Island was a base for the trade in enslaved people, and in 1792 British abolitionists brought freed Africans, including Black Loyalists from Nova Scotia, to found Freetown. Britain made the coast a crown colony in 1808 and took over the inland protectorate in 1896. Sierra Leone became independent on 27 April 1961 and a republic in 1971. An eleven-year civil war began in 1991 and ended in 2002 with help from West African and British troops. It has held regular elections since and survived a severe Ebola outbreak in 2014.",
+    "moments": [
+      {
+        "year": "1792",
+        "event": "About 1,200 freed Black Loyalists from Nova Scotia arrive and settle the site of Freetown."
+      },
+      {
+        "year": "1896",
+        "event": "Britain declares the inland area a protectorate, making the present borders of Sierra Leone and Protectorate."
+      },
+      {
+        "year": "1961",
+        "event": "Sierra Leone becomes independent on 27 April, with Milton Margai as prime minister."
+      },
+      {
+        "year": "1971",
+        "event": "A new constitution makes Sierra Leone a republic and Siaka Stevens its first president."
+      },
+      {
+        "year": "1991–2002",
+        "event": "A rebel war devastates the country for eleven years before foreign troops help end it in 2002."
+      }
+    ]
+  },
+  "capital_note": "Freetown sits on the eastern shore of the Sierra Leone River estuary, at the foot of the mountains of the peninsula, one of the largest natural harbours in the world. It was founded in 1792 and is now home to about 1.2 million people.",
+  "trivia": [
+    "Sierra Leone is Portuguese for 'lion mountains', the name the explorer Pedro de Cintra gave to the hills around Freetown in the 1460s.",
+    "The Star of Sierra Leone, found in 1972, was a rough diamond of 968.9 carats, one of the largest ever found. It was cut into 17 stones, the largest 143.2 carats.",
+    "Freetown's famous Cotton Tree, said to have stood for more than two centuries, fell during a heavy storm in May 2023.",
+    "The highest point in the country is Mount Bintumani, 1,948 metres high, in the mountains of the north-east.",
+    "The Tacugama sanctuary near Freetown cares for rescued western chimpanzees, a species that now survives in only a few countries.",
+    "Sierra Leone is one of the few countries where Muslims and Christians make up most of the population together and celebrate each other's holidays."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Sierra_Leone",
+    "https://en.wikipedia.org/wiki/Sierra_Leone"
+  ]
+}

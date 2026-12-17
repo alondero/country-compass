@@ -1,0 +1,85 @@
+{
+  "cca3": "SAU",
+  "flag_story": {
+    "summary": "Saudi Arabia's flag is green with the Islamic declaration of faith, the shahada, in white Arabic script above a white sword. The colours and words go back to the first Saudi state in the 1700s; the present design was made official on 15 March 1973.",
+    "timeline": [
+      {
+        "year": "1921",
+        "title": "The shahada and the sword",
+        "image": "idx:11",
+        "story": "The Al Saud family used green banners with the shahada, the Islamic declaration of faith, from the 1700s. In 1921 Abdulaziz ibn Saud, who was building a new state in central Arabia, added a sword to the inscription, and this became the flag of his emirate of Nejd."
+      },
+      {
+        "year": "1938",
+        "title": "A flag for the new kingdom",
+        "image": "idx:2",
+        "story": "After Ibn Saud took the Hejaz and made the Kingdom of Saudi Arabia in 1932, the green flag with the shahada and sword became the national flag. By 1938 it looked nearly as it does today, though the sword was longer, more curved and took up more of the flag."
+      },
+      {
+        "year": "1973",
+        "title": "The flag used today",
+        "image": "current",
+        "story": "Before 1973 there were no exact rules for the flag, and many versions existed. On 15 March 1973 the government fixed one design: the shahada in flowing Thuluth script above a straight sword. Because the flag carries the name of God it is never flown at half-mast."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is one of the few national flags that carries a religious text:",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "The colour of Islam, and the traditional colour of the banners of the Prophet and his family."
+        },
+        {
+          "part": "The shahada",
+          "meaning": "The declaration of faith: 'There is no god but God, and Muhammad is the messenger of God', written in the ornate Thuluth style of Arabic calligraphy."
+        },
+        {
+          "part": "The sword",
+          "meaning": "Justice, strength and safety. It is straight and points to the left, in the direction the Arabic is read."
+        },
+        {
+          "part": "Two identical sides",
+          "meaning": "The flag is made with the writing printed the correct way round on both sides, so that the shahada can always be read properly from right to left."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Saudi Arabia was founded by the Al Saud family, rulers of the Nejd plateau in the centre of Arabia. In 1744 they made an alliance with the religious reformer Muhammad ibn Abd al-Wahhab, which gave them a shared mission and a powerful army. Their first state was destroyed by the Ottomans in 1818, but in 1902 Abdulaziz ibn Saud recaptured Riyadh and went on to take the Hejaz in 1925, giving him control of Mecca and Medina. In 1932 he united his lands as the Kingdom of Saudi Arabia. Oil was discovered in 1938 and made the country one of the richest in the world. Saudi Arabia is the birthplace of Islam and home to its two holiest cities.",
+    "moments": [
+      {
+        "year": "1744",
+        "event": "Muhammad ibn Saud and the preacher Muhammad ibn Abd al-Wahhab form the alliance that begins the first Saudi state."
+      },
+      {
+        "year": "1818",
+        "event": "Ottoman and Egyptian forces destroy the first Saudi capital at Diriyah, ending the state for a time."
+      },
+      {
+        "year": "1902",
+        "event": "Abdulaziz ibn Saud captures Riyadh with a small band of followers and begins rebuilding the Saudi state."
+      },
+      {
+        "year": "1932",
+        "event": "On 23 September the kingdom is unified as the Kingdom of Saudi Arabia, with Ibn Saud as its first king."
+      },
+      {
+        "year": "1938",
+        "event": "Oil is struck at Dammam; exports begin after the Second World War and transform the country."
+      }
+    ]
+  },
+  "capital_note": "Riyadh lies in the centre of the country on the plateau of the Nejd, far from both the Red Sea and the Persian Gulf. Its name comes from the Arabic word for gardens, and it has grown from a walled oasis town into a city of more than seven million people.",
+  "trivia": [
+    "The Saudi flag is never flown at half-mast, because lowering it would be seen as disrespectful to the shahada written on it.",
+    "The Rub al Khali, or Empty Quarter, is the largest continuous sand desert in the world and covers much of the south of the country.",
+    "The Ghawar field, near the Persian Gulf coast, is the largest conventional oil field in the world.",
+    "Mecca is the holiest city in Islam, and every Muslim who is able is expected to make the pilgrimage, the Hajj, there at least once; millions go each year.",
+    "Saudi Arabia has no permanent rivers or lakes, and its people rely on water from deep underground and from desalination plants on the coast."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Saudi_Arabia",
+    "https://en.wikipedia.org/wiki/Saudi_Arabia",
+    "https://en.wikipedia.org/wiki/History_of_Saudi_Arabia"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "cca3": "FSM",
+  "flag_story": {
+    "summary": "Micronesia's flag is light blue with four white five-pointed stars set in a circle, one for each of its four states. It grew out of the flag of the United Nations Trust Territory that the islands belonged to before independence.",
+    "timeline": [
+      {
+        "year": "1962",
+        "title": "Flag of the Trust Territory",
+        "image": "idx:8",
+        "story": "After the Second World War the islands were run by the United States for the United Nations as the Trust Territory of the Pacific Islands. Its 1962 flag had six white stars for six districts on a blue borrowed from the United Nations flag."
+      },
+      {
+        "year": "1978",
+        "title": "Four stars for four states",
+        "image": "idx:7",
+        "story": "Three of the six districts — Palau, the Marshall Islands and the Northern Marianas — chose to go their own way. The remaining four wrote a constitution, and on 30 November 1978 adopted a flag with four stars, adding a new state, Kosrae, which had split from Pohnpei."
+      },
+      {
+        "year": "1986",
+        "title": "Independence and a darker blue",
+        "image": "current",
+        "story": "On 3 November 1986 Micronesia became independent in free association with the United States. The light blue of the United Nations flag was replaced by a darker blue standing for the Pacific Ocean. The four stars have stayed the same ever since."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is a map of the country in symbols: four stars for four states, on a blue that stands for the sea around them.",
+      "elements": [
+        {
+          "part": "Blue field",
+          "meaning": "The Pacific Ocean, which covers far more of the country than its small islands do."
+        },
+        {
+          "part": "Four white stars",
+          "meaning": "The four states — Yap, Chuuk, Pohnpei and Kosrae — laid out as they lie geographically, from west to east."
+        },
+        {
+          "part": "Circle of stars",
+          "meaning": "The stars sit in a ring like the points of a compass, echoing the layout of the islands and the idea of a union."
+        },
+        {
+          "part": "Five-pointed shape",
+          "meaning": "Each star has five points and is turned so that no point faces the middle, a detail copied from United States flag practice."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Micronesia's islands were settled more than 4,000 years ago, and on Pohnpei the Saudeleur dynasty built the stone city of Nan Madol. Spain claimed the islands in the 1500s, sold them to Germany in 1899, and Japan took them in the First World War. After the Second World War the United States governed them for the United Nations as the Trust Territory of the Pacific Islands. In 1979 four districts — Yap, Chuuk, Pohnpei and Kosrae — agreed on a constitution, and in 1986 they became independent as the Federated States of Micronesia, tied to the United States by a Compact of Free Association.",
+    "moments": [
+      {
+        "year": "1000 BC",
+        "event": "Micronesian ancestors settle the Caroline Islands; later the Saudeleur dynasty rules Pohnpei from Nan Madol."
+      },
+      {
+        "year": "1899",
+        "event": "Spain sells the Caroline Islands to Germany after losing the Spanish–American War."
+      },
+      {
+        "year": "1947",
+        "event": "The islands become the Trust Territory of the Pacific Islands, run by the United States for the United Nations."
+      },
+      {
+        "year": "1979",
+        "event": "Four districts ratify a constitution and form the Federated States of Micronesia."
+      },
+      {
+        "year": "1986",
+        "event": "Independence in free association with the United States."
+      }
+    ]
+  },
+  "capital_note": "Palikir is a purpose-built capital on the island of Pohnpei, in the eastern half of the country. It was chosen in 1989 to replace Kolonia, the old administrative town on the same island.",
+  "trivia": [
+    "Micronesia has only about 702 square kilometres of land, but its ocean territory is nearly 3 million square kilometres — one of the largest in the world.",
+    "Nan Madol on Pohnpei is a city of about 100 artificial islets linked by canals, built from huge basalt logs. It is often called the Venice of the Pacific.",
+    "Yap is famous for stone money: giant limestone discs up to 4 metres across that are still used in some traditional payments.",
+    "The country has no armed forces. Under the Compact of Free Association, the United States is responsible for its defence, and Micronesians can serve in the US military.",
+    "Chuuk Lagoon is a huge natural harbour that was a Japanese naval base in the Second World War. Dozens of sunken ships there now make it a famous diving site."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_the_Federated_States_of_Micronesia",
+    "https://en.wikipedia.org/wiki/Federated_States_of_Micronesia"
+  ]
+}

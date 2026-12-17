@@ -1,0 +1,89 @@
+{
+  "cca3": "LBR",
+  "flag_story": {
+    "summary": "Liberia's flag has eleven red and white stripes and a single white star on a blue square, which is why it is called the Lone Star and why it looks so much like the United States flag. It was adopted in 1847, when the country declared independence, and has not changed since.",
+    "timeline": [
+      {
+        "year": "1827–1847",
+        "title": "The colony's flag",
+        "image": "idx:9",
+        "story": "Liberia began in 1822 as a colony for freed and free-born Black Americans sent by the American Colonization Society. In 1827 the colony adopted a flag copied from the United States flag, but with a white cross in place of the stars in the corner."
+      },
+      {
+        "year": "1847",
+        "title": "Eleven stripes and one star",
+        "image": "idx:1",
+        "story": "Liberia declared independence on 26 July 1847 and needed a flag of its own. A committee of seven women, headed by Susannah Elizabeth Lewis, redesigned and hand-stitched it, replacing the cross with a single white star, and it was adopted on 24 August 1847."
+      },
+      {
+        "year": "1847",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The design has survived 180 years without change: the 1980 coup that ended rule by the Americo-Liberian elite, two civil wars, and the election of new governments. In 1915 the country made 24 August a national holiday, Flag Day, to celebrate it."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag copies the shape of the United States flag on purpose, since the country was founded by people from the United States and the Caribbean.",
+      "elements": [
+        {
+          "part": "Eleven stripes",
+          "meaning": "The red and white stripes stand for the eleven men who signed Liberia's Declaration of Independence in 1847."
+        },
+        {
+          "part": "Red",
+          "meaning": "Stands for courage, and is also the colour of the stripes that give the flag its family resemblance to the United States flag."
+        },
+        {
+          "part": "White",
+          "meaning": "Stands for moral excellence, and appears both in the stripes and in the single star."
+        },
+        {
+          "part": "Blue square",
+          "meaning": "The blue canton in the corner stands for the continent of Africa."
+        },
+        {
+          "part": "White star",
+          "meaning": "The 'Lone Star' stands for Liberia itself, the first independent republic in Africa."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Liberia was created by the American Colonization Society, which from 1822 brought freed and free-born Black Americans to settle on the coast of West Africa. Their descendants, the Americo-Liberians, governed the country for over a century, and Liberia declared independence on 26 July 1847; the United States recognised it only in 1862. In 1980 a coup ended Americo-Liberian rule. Two civil wars followed, from 1989 to 1997 and 1999 to 2003, killing about 250,000 people and bringing in a UN peacekeeping mission. Ellen Johnson Sirleaf became Africa's first elected woman president in 2006, and the country has held regular elections since.",
+    "moments": [
+      {
+        "year": "1822",
+        "event": "The first settlers from the United States land on Cape Mesurado and found what becomes Monrovia."
+      },
+      {
+        "year": "1847",
+        "event": "Liberia declares independence on 26 July, with a constitution modelled on that of the United States."
+      },
+      {
+        "year": "1980",
+        "event": "A military coup led by Samuel Doe overthrows president William Tolbert and ends rule by the Americo-Liberian elite."
+      },
+      {
+        "year": "1989–2003",
+        "event": "Civil wars and a UN-brokered peace follow; Charles Taylor leaves office in 2003 and UN peacekeepers arrive."
+      },
+      {
+        "year": "2006",
+        "event": "Ellen Johnson Sirleaf takes office as Africa's first elected woman head of state."
+      }
+    ]
+  },
+  "capital_note": "Monrovia lies on Cape Mesurado, a small headland on the Atlantic coast, and was founded in 1822 by the first settlers. It is named after James Monroe, then president of the United States, and about 1.5 million people live in the city and its suburbs.",
+  "trivia": [
+    "Liberia is the oldest continuously independent republic in Africa, having declared independence in 1847; the United States recognised it only in 1862.",
+    "Eleven stripes stand for the eleven signatories of the Liberian Declaration of Independence, and the single white star gives the flag its nickname, the Lone Star.",
+    "Liberia is the world's second-biggest 'flag of convenience': about 1,700 ships owned by foreign companies sail under its flag, paying fees that are important government revenue.",
+    "Monrovia is named after James Monroe, the fifth president of the United States, who supported the colonisation society that sent settlers there.",
+    "Ellen Johnson Sirleaf, elected in 2005, was the first woman to be elected head of state in Africa.",
+    "Natural rubber has been a key export since the 1920s, when the Firestone company planted one of the largest rubber plantations in the world at Harbel."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Liberia",
+    "https://en.wikipedia.org/wiki/Liberia"
+  ]
+}

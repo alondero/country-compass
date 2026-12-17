@@ -1,0 +1,92 @@
+{
+  "cca3": "CYP",
+  "flag_story": {
+    "summary": "Cyprus's flag is white with a copper-orange outline of the island and two olive branches. It was designed in 1960 to look neutral: no blue or red, because those are the colours of Greece and Turkey, and no cross or crescent. It is one of the few national flags in the world that shows a map.",
+    "timeline": [
+      {
+        "year": "1881–1922",
+        "title": "British Cyprus",
+        "image": "idx:14",
+        "story": "Britain took over the island in 1878 and made it a crown colony in 1925. Like other British colonies, Cyprus flew a blue flag with the Union Jack in the corner and a badge for the colony on the other side."
+      },
+      {
+        "year": "1922–1960",
+        "title": "A red lion for the colony",
+        "image": "idx:15",
+        "story": "In 1922 the badge was replaced: the island used a blue ensign bearing the arms of the colony, a red English lion on a white shield. Cyprus was mainly a British naval base and provided soldiers for both world wars."
+      },
+      {
+        "year": "1960",
+        "title": "A flag for two communities",
+        "image": "idx:17",
+        "story": "Cyprus became independent on 16 August 1960 after agreements between Britain, Greece and Turkey. The constitution said the flag must have a neutral design with no blue, no red, no cross and no crescent, so a Turkish Cypriot artist, İsmet Güney, designed a copper island with two olive branches."
+      },
+      {
+        "year": "2006",
+        "title": "New shades and proportions",
+        "image": "current",
+        "story": "In April 2006 the flag was slightly redesigned: the olive branches were reshaped, new colour shades were fixed, and the proportions changed from 3:5 to 3:2. The design is otherwise the same as in 1960."
+      }
+    ],
+    "meaning": {
+      "intro": "Every element was chosen to avoid favouring either the Greek Cypriot or the Turkish Cypriot community.",
+      "elements": [
+        {
+          "part": "White",
+          "meaning": "Background colour of peace, chosen because it belongs to neither community and makes the island stand out clearly."
+        },
+        {
+          "part": "Copper-orange island",
+          "meaning": "The outline of Cyprus in the colour of copper, after the island's ancient copper mines. The Latin name of copper, cuprum, comes from 'aes Cyprium', metal of Cyprus."
+        },
+        {
+          "part": "Two olive branches",
+          "meaning": "Olive is the symbol of peace and the branches stand for the wish for harmony between Greek Cypriots and Turkish Cypriots."
+        },
+        {
+          "part": "No cross or crescent",
+          "meaning": "The constitution forbids religious and national emblems, so the flag carries neither the Christian cross nor the Islamic crescent and star."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Cyprus is an island in the eastern Mediterranean. It was ruled by many foreign powers, including Rome, Byzantium and Venice, before the Ottoman Empire took it in 1571; Britain took it over in 1878 and made it a crown colony in 1925. In the 1950s the EOKA campaign led by Greek Cypriots demanded union with Greece. In 1959 Britain, Greece and Turkey agreed on an independent Cyprus with a fixed power-sharing government, and the republic was proclaimed on 16 August 1960. The system broke down in 1963; in 1974 a coup backed by the Greek military government was followed by a Turkish military intervention, and the island has been divided since. Cyprus joined the European Union in 2004.",
+    "moments": [
+      {
+        "year": "1571",
+        "event": "The Ottoman Empire conquers Cyprus after the last Venetian stronghold, Famagusta, falls."
+      },
+      {
+        "year": "1878",
+        "event": "Britain takes over the administration of Cyprus under an agreement with the Ottoman Empire."
+      },
+      {
+        "year": "1960",
+        "event": "Cyprus becomes an independent republic on 16 August under the Zürich and London Agreements."
+      },
+      {
+        "year": "1974",
+        "event": "A coup backed by the Greek military government is followed by a Turkish military intervention, and the island is divided."
+      },
+      {
+        "year": "2004",
+        "event": "Cyprus joins the European Union; a United Nations reunification plan is rejected in a referendum."
+      }
+    ]
+  },
+  "capital_note": "Nicosia lies inland, in the middle of the broad Mesaoria plain between the Troodos mountains to the south-west and the Kyrenia range to the north. A United Nations buffer zone, the 'Green Line', runs through its old city, making it the last divided capital in Europe.",
+  "trivia": [
+    "Cyprus is the third-largest island in the Mediterranean, after Sicily and Sardinia.",
+    "The island gave its name to copper: the Romans called the metal aes Cyprium, 'metal of Cyprus'.",
+    "Two British Sovereign Base Areas, Akrotiri and Dhekelia, cover about 3% of the island and remain under British control.",
+    "Mount Olympus in the Troodos range rises to 1,952 metres — the highest point on the island.",
+    "Commandaria, a sweet wine made in the hills above Limassol, is described as one of the oldest named wines in the world, with roots in the Crusader era.",
+    "The flag of Cyprus is one of only a few national flags to show the outline of the country, and the only one that is copper-coloured."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Cyprus",
+    "https://en.wikipedia.org/wiki/Cyprus",
+    "https://en.wikipedia.org/wiki/History_of_Cyprus"
+  ]
+}

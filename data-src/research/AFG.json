@@ -1,0 +1,121 @@
+{
+  "cca3": "AFG",
+  "flag_story": {
+    "summary": "Afghanistan has changed its national flag more often than almost any other country. For most of the last century it flew a black, red and green tricolour; in 2021 the Taliban replaced it with a plain white flag bearing the shahada. Both designs are in use today.",
+    "timeline": [
+      {
+        "year": "1928",
+        "title": "The first black, red and green tricolour",
+        "image": "idx:10",
+        "story": "King Amanullah, back from a tour of Europe, replaced the old black banner with three stripes: black, red and green. He is thought to have borrowed the idea from the black-red-gold flag of the German Weimar Republic, which he had seen on his travels."
+      },
+      {
+        "year": "1928–1929",
+        "title": "Stripes turned vertical",
+        "image": "idx:13",
+        "story": "A month later Amanullah changed the design again. The stripes became vertical and the royal emblem was replaced by one showing the sun rising over snow-capped mountains and wheat, dropping religious and royal symbols for a modern-looking state."
+      },
+      {
+        "year": "1931–1973",
+        "title": "Four decades of the same flag",
+        "image": "idx:16",
+        "story": "After Amanullah was overthrown, Nadir Shah put the vertical tricolour back, now with an emblem of a mosque inside a wreath of wheat, a date and the country's name. It lasted through four decades and several constitutions, until the king was overthrown in 1973."
+      },
+      {
+        "year": "1974–1978",
+        "title": "A republic's golden eagle",
+        "image": "idx:19",
+        "story": "When the king's cousin Daoud Khan seized power in 1973 and declared a republic, the tricolour stayed but the emblem changed: a golden eagle with spread wings took the mosque's place, and the three colours were given new meanings."
+      },
+      {
+        "year": "1978–1980",
+        "title": "A red flag for a communist revolution",
+        "image": "idx:21",
+        "story": "In 1978 the army and the communist People's Democratic Party seized power in a coup called the Saur Revolution. They replaced the tricolour with an all-red flag like the Soviet one, with a gold emblem, a star and the words 'Saur Revolution'."
+      },
+      {
+        "year": "1992–2001",
+        "title": "The mujahideen add the shahada",
+        "image": "idx:26",
+        "story": "After the Soviet-backed government collapsed in 1992, the mujahideen set up an Islamic State. The tricolour came back with a new emblem that added the shahada (the Islamic declaration of faith) and crossed swords for their victory; this was the flag the United Nations recognised."
+      },
+      {
+        "year": "1997–2001",
+        "title": "The Taliban's plain white flag",
+        "image": "idx:27",
+        "story": "The Taliban, a hardline Islamic movement, took Kabul in 1996. In 1997 they introduced a plain white flag with the shahada in black, saying white stood for purity of faith. For a few years Afghanistan had one of only two single-colour national flags in the world."
+      },
+      {
+        "year": "2002–2013",
+        "title": "The tricolour returns",
+        "image": "idx:30",
+        "story": "After the Taliban were removed from power in late 2001, a grand assembly (loya jirga) brought back the black, red and green tricolour, now with a golden emblem. The 2004 constitution then fixed the design in detail."
+      },
+      {
+        "year": "2013",
+        "title": "The flag used today",
+        "image": "current",
+        "story": "The flag set out in the 2004 constitution, with its last detailed revision in 2013, is the one flown at the United Nations, at the Olympic Games and by Afghan embassies. The Taliban government uses a white flag with the shahada instead, so Afghanistan has two flags in use."
+      }
+    ],
+    "meaning": {
+      "intro": "The black, red and green tricolour has been Afghanistan's flag, on and off, since 1928. Each new government explained the colours slightly differently, but the most common reading is:",
+      "elements": [
+        {
+          "part": "Black",
+          "meaning": "The past, especially the difficult 19th century when the country was squeezed between the British and Russian empires."
+        },
+        {
+          "part": "Red",
+          "meaning": "The blood of those who fought for independence, above all in the Third Anglo-Afghan War of 1919, which left Afghanistan free to run its own foreign affairs."
+        },
+        {
+          "part": "Green",
+          "meaning": "Hope and prosperity for the future; many people also see it as the colour of Islam and of farmland."
+        },
+        {
+          "part": "The emblem",
+          "meaning": "A white mosque with a prayer niche and pulpit, framed by wheat sheaves for agriculture, with the year 1298 in the Afghan solar calendar (1919, the year of independence) and the country's name."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Afghanistan's modern identity dates from 1747, when Ahmad Shah Durrani, a Pashtun commander, was chosen king at Kandahar and built an empire stretching from Iran to India. In the 1800s the British and Russian empires competed for influence and Britain fought three wars there. From 1880 the Barakzai kings ruled under British protection, and a deal with British India in 1893 drew the Durand Line, still the frontier with Pakistan. Afghanistan won control of its foreign policy in 1919. A republic replaced the monarchy in 1973, a communist coup came in 1978 and Soviet troops intervened in 1979. After they left in 1989 civil war followed; the Taliban ruled from 1996 to 2001 and returned in 2021.",
+    "moments": [
+      {
+        "year": "1747",
+        "event": "Ahmad Shah Durrani is chosen as ruler at Kandahar, founding the Durrani Empire and the line of Afghan kings."
+      },
+      {
+        "year": "1893",
+        "event": "The Durand Line is agreed with British India, fixing a border that still separates Afghanistan from Pakistan."
+      },
+      {
+        "year": "1919",
+        "event": "The Third Anglo-Afghan War ends with the Treaty of Rawalpindi, and Afghanistan gains the right to conduct its own foreign affairs."
+      },
+      {
+        "year": "1978",
+        "event": "A communist coup, the Saur Revolution, sets up a one-party state allied with the Soviet Union; Soviet troops intervene the next year."
+      },
+      {
+        "year": "2001–2021",
+        "event": "A US-led invasion removes the Taliban in 2001; foreign troops leave in 2021 and the Taliban return to power in August that year."
+      }
+    ]
+  },
+  "capital_note": "Kabul sits in eastern Afghanistan, where the Kabul River runs between mountains of the Hindu Kush, about 1,790 metres above sea level. It has been a crossroads on the trade routes between Central Asia and India for centuries.",
+  "trivia": [
+    "Afghanistan has two official languages, Dari and Pashto, and many people also speak a third, such as Uzbek or Hazaragi.",
+    "The national sport is buzkashi, in which riders on horseback try to carry a headless goat or calf and drop it in a circle on the ground.",
+    "The Hindu Kush mountains cover roughly three-quarters of the country. Its highest peak, Noshaq, rises to 7,492 metres.",
+    "Afghanistan's cricket team is made up largely of players who learned the game in refugee camps in Pakistan; the team played its first World Cup in 2015.",
+    "Kabul, at about 1,790 metres above sea level, is one of the highest capital cities in the world; only a handful of national capitals sit higher."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Afghanistan",
+    "https://en.wikipedia.org/wiki/Afghanistan",
+    "https://en.wikipedia.org/wiki/History_of_Afghanistan"
+  ]
+}

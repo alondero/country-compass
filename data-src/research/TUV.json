@@ -1,0 +1,97 @@
+{
+  "cca3": "TUV",
+  "flag_story": {
+    "summary": "Tuvalu's flag is light blue with the Union Jack in the corner and nine yellow stars across the right-hand half. The nine stars stand for the nine islands of Tuvalu. The flag was raised at independence in 1978, briefly replaced in 1995, and then brought back.",
+    "timeline": [
+      {
+        "year": "1937",
+        "title": "Flag of the Gilbert and Ellice Islands",
+        "image": "idx:37",
+        "story": "Tuvalu was then called the Ellice Islands and was ruled together with the Gilbert Islands as one British colony. In 1937 the colony was granted a coat of arms, and a blue flag with that badge in the corner became its flag. Tuvalu flew it until the two groups of islands split."
+      },
+      {
+        "year": "1976",
+        "title": "A colony with its own flag",
+        "image": "idx:38",
+        "story": "In a 1974 vote the Ellice Islands chose to separate from the Gilbert Islands. The old colony ended on 1 October 1975, and on 3 December 1976 the new colony of Tuvalu was given its own coat of arms: a maneaba (a traditional meeting house) above blue and gold waves. Its blue ensign flew until independence."
+      },
+      {
+        "year": "1978",
+        "title": "Nine stars for nine islands",
+        "image": "idx:1",
+        "story": "Tuvalu became independent on 1 October 1978. Vione Natano's design was chosen from 40 proposals: the old blue flag, but with the coat of arms replaced by nine yellow stars laid out in the shape of the islands. Yellow stands for the sand, and the stars are the islands themselves."
+      },
+      {
+        "year": "1995",
+        "title": "A short-lived new flag",
+        "image": "idx:39",
+        "story": "In 1995 Prime Minister Kamuta Latasi's government replaced the flag with a design in red, white and blue, without the Union Jack, as a step away from the British monarchy. It showed a maneaba badge and eight stars — the country's name means 'eight standing together' — but many Tuvaluans disliked losing the old flag."
+      },
+      {
+        "year": "1997",
+        "title": "The independence flag comes back",
+        "image": "current",
+        "story": "After the 1996 election the new government of Bikenibeu Paeniu restored the 1978 flag on 11 April 1997. The nine-star flag has been the national flag ever since, and the Tuvalu National Flag Act now protects its design."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is a map of the country: nine stars in the sea, with the Union Jack in the corner for Tuvalu's links to Britain.",
+      "elements": [
+        {
+          "part": "Light blue field",
+          "meaning": "The Pacific Ocean that surrounds the islands and makes up most of Tuvalu's territory."
+        },
+        {
+          "part": "Nine yellow stars",
+          "meaning": "The nine islands of Tuvalu, placed to match how they lie on a map. North is towards the flagpole, so the stars run diagonally down the flag."
+        },
+        {
+          "part": "Union Jack",
+          "meaning": "Tuvalu's history as a British colony and its continuing membership of the Commonwealth."
+        },
+        {
+          "part": "Yellow and blue colours",
+          "meaning": "Yellow for the sand and the land, blue for the sea around it."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Polynesian voyagers from Samoa and Tonga settled the atolls of Tuvalu about 3,000 years ago. The Spanish explorer Álvaro de Mendaña was the first European to sail past in 1568, and in the 1800s the islands became known as the Ellice Islands. Britain made them a protectorate in 1892 and joined them to the Gilbert Islands as a colony in 1916. In 1974 the Ellice Islands voted to separate, and on 1 October 1978 Tuvalu became independent, with King Charles III as its head of state.",
+    "moments": [
+      {
+        "year": "1568",
+        "event": "Spanish explorer Álvaro de Mendaña sights Nui, the first European to reach the islands."
+      },
+      {
+        "year": "1892",
+        "event": "Britain declares a protectorate over the Ellice Islands and the Gilbert Islands."
+      },
+      {
+        "year": "1974",
+        "event": "A referendum votes for the Ellice Islands to have their own administration, separate from the Gilberts."
+      },
+      {
+        "year": "1978",
+        "event": "Tuvalu becomes independent on 1 October."
+      },
+      {
+        "year": "2000",
+        "event": "Tuvalu joins the United Nations as its 189th member."
+      }
+    ]
+  },
+  "capital_note": "Funafuti is not one island but an atoll: a ring of about 30 small islets around a huge lagoon. The capital, also called Funafuti, sits on the narrow Fongafale islet, which is only a few hundred metres wide in places and at its highest only about 5 metres above the sea.",
+  "trivia": [
+    "Tuvalu has about 11,000 people, making it one of the least populated countries in the world, and only 25 square kilometres of land in total.",
+    "Its name means 'eight standing together' in Tuvaluan, for the eight islands that were inhabited at the time. There are nine islands today, but the name stayed.",
+    "Tuvalu earns money from its internet domain, .tv, which television companies around the world pay to use.",
+    "Because the highest ground is only about 5 metres above the sea, Tuvalu is one of the countries most threatened by rising sea levels. A treaty signed with Australia in 2023 lets up to 280 Tuvaluans a year move there.",
+    "Tuvalu has no rivers and very little soil. Most food is imported, and fishing licences sold to foreign fleets are a major source of income.",
+    "Many Tuvaluans work as sailors on cargo ships around the world. The money they send home is one of the country's most important sources of income."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Tuvalu",
+    "https://en.wikipedia.org/wiki/Tuvalu"
+  ]
+}

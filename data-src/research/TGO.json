@@ -1,0 +1,95 @@
+{
+  "cca3": "TGO",
+  "flag_story": {
+    "summary": "Togo's flag has five green and yellow stripes and a red square with a white star in the corner. It was designed by the Togolese artist Paul Ahyi in 1960, replacing a green flag with two stars that the country had flown since 1956 under French trusteeship.",
+    "timeline": [
+      {
+        "year": "1884–1914",
+        "title": "Flag of the German protectorate",
+        "image": "idx:8",
+        "story": "In 1884 a German trader signed a treaty with a local chief at Togoville, and Germany declared the area a protectorate called Togoland. For thirty years the black, white and red flag of the German Empire was the only flag flown there, until British and French troops took the colony in 1914."
+      },
+      {
+        "year": "1916–1956",
+        "title": "Split between Britain and France",
+        "image": "idx:7",
+        "story": "After the First World War the League of Nations divided Togoland: Britain took the western strip and France the larger eastern part. The French tricolour became the flag of French Togoland, while British Togoland was run as if it were part of the Gold Coast."
+      },
+      {
+        "year": "1956–1960",
+        "title": "Two stars on a green field",
+        "image": "idx:2",
+        "story": "The United Nations, which oversaw Togo after 1945, pressed France to move the country towards self-government. In 1956 French Togoland became an autonomous republic and adopted a green flag with the French tricolour in the corner and two yellow stars, one for the northern savannas and one for the coastal south."
+      },
+      {
+        "year": "1960",
+        "title": "The flag of independence",
+        "image": "current",
+        "story": "Togo became independent on 27 April 1960, and the same day adopted its present flag, designed by the artist and sculptor Paul Ahyi. The new design dropped the French canton and put the Pan-African colours of green, yellow and red together with a white star on a red square."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag was designed as a whole by Paul Ahyi, and the president's office explains what each part stands for.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "Stands for the forests, for agriculture and for hope."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "Stands for the country's natural resources, for faith and for maturity."
+        },
+        {
+          "part": "Red square",
+          "meaning": "Stands for the blood of those who struggled for Togo's independence."
+        },
+        {
+          "part": "White star",
+          "meaning": "Stands for peace, intelligence and light."
+        },
+        {
+          "part": "Five stripes",
+          "meaning": "The five green and yellow stripes stand for the five regions of the country, from the coastal south to the northern savannas."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Ewe, Kabye and other peoples settled the area between the 1000s and 1500s. From the 1500s to the 1800s the coast was one of Europe's centres for the trade in enslaved people, called the Slave Coast. In 1884 Germany made Togoland a protectorate, its first small foothold in West Africa. After the First World War Britain and France divided the colony, and after 1945 the United Nations made both parts trusteeships. British Togoland voted to join Ghana in 1956, while French Togoland became self-governing and then independent on 27 April 1960 under Sylvanus Olympio. In 1967 Gnassingbé Eyadéma seized power and ruled for 38 years; his son Faure Gnassingbé has been president since 2005.",
+    "moments": [
+      {
+        "year": "1884",
+        "event": "Germany declares Togoland a protectorate, the first German colony in West Africa."
+      },
+      {
+        "year": "1922",
+        "event": "The League of Nations splits Togoland into British and French mandates."
+      },
+      {
+        "year": "1960",
+        "event": "French Togoland becomes independent on 27 April under Sylvanus Olympio."
+      },
+      {
+        "year": "1967",
+        "event": "Gnassingbé Eyadéma takes power in a coup and begins 38 years as president."
+      },
+      {
+        "year": "2022",
+        "event": "Togo joins the Commonwealth of Nations, although it was never a British colony."
+      }
+    ]
+  },
+  "capital_note": "Lomé sits on the Gulf of Guinea in the far south-west of the country, right against the border with Ghana. It was a small Ewe town that became the German colonial capital in 1897 and now has about 1.8 million people in its urban area.",
+  "trivia": [
+    "Togo is one of the narrowest countries in Africa, never more than 115 km wide but about 580 km long from north to south.",
+    "Togo joined the Commonwealth in 2022, even though it was a German and then a French colony and never part of the British Empire.",
+    "The Koutammakou region in the north is a World Heritage Site for its tata somba, two-storey mud tower houses with thatched roofs.",
+    "Togo's flag was designed by the artist Paul Ahyi, a sculptor who studied in Paris and taught art in Lomé; he died in 2010.",
+    "Mount Agou, at 986 metres, is the highest point in the country and shows on a clear day as a ridge of green hills inland from Lomé.",
+    "Togo is one of the world's larger producers of phosphate, dug from deposits near the coast and shipped out through its port."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Togo",
+    "https://en.wikipedia.org/wiki/Togo"
+  ]
+}

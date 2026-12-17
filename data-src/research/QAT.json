@@ -1,0 +1,87 @@
+{
+  "cca3": "QAT",
+  "flag_story": {
+    "summary": "Qatar's flag is maroon and white, divided by a line of nine white points at the pole. It began as a red flag with a white band, took on the nine points in 1932 and the deep maroon colour in 1936, and was adopted in its present form on 9 July 1971.",
+    "timeline": [
+      {
+        "year": "1860",
+        "title": "Red and white under a treaty",
+        "image": "idx:2",
+        "story": "Qatar's oldest flags were plain red. After Britain asked the Gulf rulers to mark their flags, Sheikh Mohammed bin Thani added a white band with a saw-tooth edge at the pole, and this red and white flag flew from the 1860s."
+      },
+      {
+        "year": "1932",
+        "title": "Nine points for the emirate",
+        "image": "idx:4",
+        "story": "In 1932 the British navy suggested that Qatar should have an official flag. The serrated edge was fixed at nine points, and the word Qatar and small diamonds were added. The number nine was said to stand for Qatar as the ninth emirate to sign a treaty with Britain."
+      },
+      {
+        "year": "1936",
+        "title": "The maroon colour",
+        "image": "idx:5",
+        "story": "The red cloth bought locally faded quickly in the hot sun and turned chocolate brown, so Qatar's flag makers began to use a darker purple-red. In 1936 that maroon was made the official colour, taken from the ancient purple dye industry of the Gulf."
+      },
+      {
+        "year": "1971",
+        "title": "The flag used today",
+        "image": "current",
+        "story": "The wording and diamonds were removed in the 1960s. On 9 July 1971, two months before independence on 3 September, the plain maroon and white flag with nine points was officially adopted, and its very long shape, 11:28, is unique in the world."
+      }
+    ],
+    "meaning": {
+      "intro": "The two colours and the points refer to Qatar's history as a small state that made treaties to survive:",
+      "elements": [
+        {
+          "part": "Maroon",
+          "meaning": "The deep purple-red dye that the Gulf coast has produced since ancient times, and the colour the flag took on after the red faded in the sun."
+        },
+        {
+          "part": "White",
+          "meaning": "Peace, and the treaties signed with Britain against piracy in the 1800s."
+        },
+        {
+          "part": "Nine points",
+          "meaning": "Qatar as the ninth emirate to sign the treaty of 1916, after Bahrain, Dubai, Abu Dhabi, Ajman, Fujairah, Sharjah, Ras Al Khaimah and Umm al-Quwain."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Qatar is a small peninsula sticking north into the Persian Gulf, and its people lived for centuries from pearl diving and trade. In 1847 Sheikh Mohammed bin Thani became its ruler, and in 1868 he signed a treaty with Britain; a second treaty in 1916 made Qatar a British protectorate. Oil was found at Dukhan in 1939, and after the Second World War the country was transformed. Qatar became independent on 3 September 1971. In 1995 Sheikh Hamad bin Khalifa took power from his father and pushed through rapid change, including the Al Jazeera news channel. Qatar hosted the football World Cup in 2022, the first held in an Arab country.",
+    "moments": [
+      {
+        "year": "1847",
+        "event": "Sheikh Mohammed bin Thani becomes ruler of Qatar and unites the tribes of the peninsula."
+      },
+      {
+        "year": "1916",
+        "event": "Qatar signs a treaty with Britain and becomes a British protectorate, joining the other Gulf sheikhdoms."
+      },
+      {
+        "year": "1971",
+        "event": "Britain withdraws from the Gulf and Qatar declares independence on 3 September."
+      },
+      {
+        "year": "1995",
+        "event": "Sheikh Hamad bin Khalifa takes over from his father and begins a rapid programme of modernisation."
+      },
+      {
+        "year": "2022",
+        "event": "Qatar hosts the men's football World Cup, the first to be held in an Arab or Muslim-majority country."
+      }
+    ]
+  },
+  "capital_note": "Doha lies on the east coast of the peninsula, on a bay beside the Persian Gulf. It grew from a small fishing and pearling town into a large modern city after oil and gas exports began, and the artificial island of the Pearl just offshore is built on land reclaimed from the sea.",
+  "trivia": [
+    "Qatar's flag is the only national flag in the world that is more than twice as wide as it is tall, with a ratio of 11:28.",
+    "The North Field, off Qatar's coast, is part of the largest natural gas field in the world, shared with Iran, which calls its part South Pars.",
+    "About nine in ten people living in Qatar are foreign nationals, one of the highest shares of any country in the world.",
+    "Al Jazeera, the Arabic news channel watched across the Middle East, began broadcasting from Doha in 1996.",
+    "Qatar has no permanent rivers; it gets its drinking water by desalinating seawater."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Qatar",
+    "https://en.wikipedia.org/wiki/Qatar",
+    "https://en.wikipedia.org/wiki/History_of_Qatar"
+  ]
+}

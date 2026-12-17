@@ -1,0 +1,101 @@
+{
+  "cca3": "MUS",
+  "flag_story": {
+    "summary": "Mauritius's flag is known as the Four Bands: four equal horizontal stripes of red, blue, yellow and green. It was adopted at independence in 1968 and has never changed, although its colours were chosen partly to represent the different political parties of that time.",
+    "timeline": [
+      {
+        "year": "1638",
+        "title": "The Dutch East India Company",
+        "image": "idx:6",
+        "story": "The Dutch made their first settlement on Mauritius in 1638 under the Dutch East India Company, whose flag was a Dutch tricolour with the company's letters in the middle. The Dutch left in 1710."
+      },
+      {
+        "year": "1715",
+        "title": "Isle de France",
+        "image": "idx:12",
+        "story": "France took possession in 1715 and renamed the island Isle de France. Its flag was the royal standard of the French king, a white field covered with golden fleurs-de-lis (stylised lilies)."
+      },
+      {
+        "year": "1869",
+        "title": "A badge for a British colony",
+        "image": "idx:3",
+        "story": "Britain captured Mauritius in 1810 and kept it under the Treaty of Paris in 1814. Like other British colonies, it flew the Union Jack until 1869, when it received its own blue ensign with a round badge so ships could tell it apart."
+      },
+      {
+        "year": "1923",
+        "title": "A new colonial badge",
+        "image": "idx:5",
+        "story": "In 1923 the colony's badge was redesigned with a new coat of arms, and this blue ensign flew until independence. The shield still shows a ship, palm trees and a key, with a dodo and a deer as supporters."
+      },
+      {
+        "year": "1968",
+        "title": "The flag today",
+        "image": "current",
+        "story": "Mauritius became independent on 12 March 1968, and the Four Bands were raised for the first time. The flag was designed by Gurudutt Moher, a retired schoolteacher, who was honoured for his design fifty years later."
+      }
+    ],
+    "meaning": {
+      "intro": "Each of the four bands has a meaning, and the colours were also chosen to represent the main political parties of 1968.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Stands for the struggle for freedom and independence. It was also the colour of the Labour Party."
+        },
+        {
+          "part": "Blue",
+          "meaning": "Stands for the Indian Ocean, in which Mauritius lies, and was the colour of one of the parties at independence."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "Stands for the light of freedom shining over the island."
+        },
+        {
+          "part": "Green",
+          "meaning": "Stands for the island's farming, which stays green all year round."
+        },
+        {
+          "part": "Four equal bands",
+          "meaning": "The stripes are all the same width, which is why the flag is called 'Les Quatre Bandes', the Four Bands."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Mauritius was uninhabited when Portuguese sailors first visited it around 1500 and the Dutch landed in 1598, naming the island after Maurits, Prince of Orange. The Dutch settled in 1638 but left in 1710; France then claimed the island in 1715 and called it Isle de France. Britain captured it in 1810 during the Napoleonic Wars and kept it by treaty in 1814. After slavery ended in 1835, large numbers of indentured workers arrived from India to work on the sugar plantations. Mauritius became independent on 12 March 1968 and a republic in 1992.",
+    "moments": [
+      {
+        "year": "1598",
+        "event": "Dutch sailors land and name the island after Prince Maurits of Orange."
+      },
+      {
+        "year": "1715",
+        "event": "France claims the island and renames it Isle de France."
+      },
+      {
+        "year": "1810",
+        "event": "Britain captures Mauritius; it is formally ceded in 1814."
+      },
+      {
+        "year": "1968",
+        "event": "Mauritius becomes independent on 12 March."
+      },
+      {
+        "year": "1992",
+        "event": "Mauritius becomes a republic while staying in the Commonwealth."
+      }
+    ]
+  },
+  "capital_note": "Port Louis lies on the north-west coast, between a horseshoe of mountains and the sea. It was founded by the French in 1735 and has stayed the capital ever since.",
+  "trivia": [
+    "Mauritius was the only home of the dodo, a large flightless bird that was extinct by the 1680s.",
+    "The island was uninhabited before the Dutch arrived; there was nobody living there when the first ships came.",
+    "Mauritius has no standing army. It abolished its armed forces in 1968 and keeps a police force and a coast guard instead.",
+    "Two sites in Mauritius are UNESCO World Heritage Sites: Aapravasi Ghat, where indentured workers from India arrived, and the mountain of Le Morne Brabant.",
+    "Sugar cane has covered much of the island for centuries and is still its main farm crop."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Mauritius",
+    "https://en.wikipedia.org/wiki/Mauritius",
+    "https://en.wikipedia.org/wiki/History_of_Mauritius"
+  ]
+}

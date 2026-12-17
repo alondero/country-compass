@@ -1,0 +1,92 @@
+{
+  "cca3": "LSO",
+  "flag_story": {
+    "summary": "Lesotho's flag is a horizontal tricolour of blue, white and green with a black mokorotlo, the Basotho straw hat, in the centre. Adopted on 4 October 2006, it replaced a flag that used a shield, spear and club, and returned to the peaceful colours of the first independence flag of 1966.",
+    "timeline": [
+      {
+        "year": "1868–1966",
+        "title": "The Union Jack over Basutoland",
+        "image": "idx:14",
+        "story": "In 1868 King Moshoeshoe I asked Britain to protect his people from Boer settlers, and the territory became the colony of Basutoland. It had no flag of its own, so the Union Jack was used until independence almost a century later."
+      },
+      {
+        "year": "1966–1987",
+        "title": "The mokorotlo appears",
+        "image": "idx:2",
+        "story": "Lesotho became independent on 4 October 1966 and raised its first flag: a blue field with narrow green and red stripes at the flagpole and a white mokorotlo, the conical straw hat worn by Basotho men. Blue stood for rain, white for peace, green for the land and red for faith."
+      },
+      {
+        "year": "1987–2006",
+        "title": "The military regime's flag",
+        "image": "idx:3",
+        "story": "After a military coup ended 20 years of rule by the Basotho National Party, a new flag was adopted on 20 January 1987. The hat was replaced by a brown shield, a spear and a club, laid across a diagonal band of white, blue and green."
+      },
+      {
+        "year": "2006",
+        "title": "The hat returns",
+        "image": "current",
+        "story": "On the 40th anniversary of independence, 4 October 2006, Lesotho adopted a flag based on the 1966 design but simpler: a blue, white and green tricolour with a black mokorotlo. The change was approved by 84 votes to 18 in parliament, partly because the old flag was linked to military rule."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag uses three calm colours with a single black symbol from everyday life: a hat that Basotho men wear and every Basotho child recognises.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "The top band, standing for the sky and for rain, which is precious in this mountainous country."
+        },
+        {
+          "part": "White",
+          "meaning": "The middle band, standing for peace, an idea linked to King Moshoeshoe I's way of ruling."
+        },
+        {
+          "part": "Green",
+          "meaning": "The bottom band, standing for prosperity and the land."
+        },
+        {
+          "part": "Mokorotlo",
+          "meaning": "A conical straw hat tied with a topknot, worn by Basotho men. It is a national symbol, and a black one stands for the black nation of Lesotho."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "In the 1820s, as wars swept southern Africa, Moshoeshoe I gathered many clans onto the mountain fortress of Thaba Bosiu and founded a kingdom that became Lesotho. Pressed by Boer settlers from the 1830s, he asked Britain for protection in 1868, and the territory became the colony of Basutoland. Britain first attached it to the Cape Colony, but in 1884 it became a separate colony. From the 1950s movements for self-rule grew, and Lesotho became independent on 4 October 1966 as a kingdom under Moshoeshoe II. The next three decades saw a succession of coups, including military rule from 1986 to 1993. Elections since 1993 have kept the king as head of state alongside an elected parliament.",
+    "moments": [
+      {
+        "year": "1820s",
+        "event": "Moshoeshoe I unites clans at Thaba Bosiu and founds the kingdom that becomes Lesotho."
+      },
+      {
+        "year": "1868",
+        "event": "Britain declares Basutoland a protectorate at Moshoeshoe's request."
+      },
+      {
+        "year": "1966",
+        "event": "Basutoland becomes independent on 4 October as the Kingdom of Lesotho, with Moshoeshoe II as king."
+      },
+      {
+        "year": "1986",
+        "event": "A military coup takes power; the military council governs until elections are held in 1993."
+      },
+      {
+        "year": "1993",
+        "event": "Lesotho holds its first multi-party elections in many years, returning the country to civilian rule."
+      }
+    ]
+  },
+  "capital_note": "Maseru sits on the Caledon River in the west of the country, right on the border with South Africa. It has been the capital since 1869 and is Lesotho's largest city, with most of its shopping and government offices.",
+  "trivia": [
+    "Lesotho is completely surrounded by South Africa, one of only three countries in the world enclosed by a single other country, along with San Marino and Vatican City.",
+    "There is no point in Lesotho lower than about 1,400 metres above sea level, giving it the highest 'lowest point' of any country in the world.",
+    "Its highest peak, Thabana Ntlenyana, rises to 3,482 metres in the Maloti mountains.",
+    "Lesotho's Highlands Water Project sends water from dams such as Katse to South Africa's industrial province of Gauteng through tunnels and river transfers.",
+    "The Letseng diamond mine in the mountains has produced several of the world's largest diamonds, including a 603-carat stone found in 2006.",
+    "Lesotho is one of the few African countries where you can ski, at a resort in the Maloti mountains near the border with South Africa."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Lesotho",
+    "https://en.wikipedia.org/wiki/Lesotho",
+    "https://en.wikipedia.org/wiki/History_of_Lesotho"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "cca3": "CHN",
+  "flag_story": {
+    "summary": "China's national flag, the 'Five-star Red Flag', has five golden stars on a red field. It replaced a set of flags that each marked a different government: an imperial dragon banner, the five-coloured flag of the first republic, and the blue-sky-white-sun flag of the Nationalists.",
+    "timeline": [
+      {
+        "year": "1862",
+        "title": "The first national flag: a yellow dragon",
+        "image": "idx:4",
+        "story": "The Qing emperors had no national flag until foreign governments asked how to recognise Chinese ships. In 1862 the court adopted a triangular yellow banner with a blue dragon and a red pearl. Yellow was the emperor's colour and the dragon stood for the emperor himself."
+      },
+      {
+        "year": "1889",
+        "title": "A rectangular dragon",
+        "image": "idx:5",
+        "story": "In 1889 the Qing court made the dragon flag rectangular, so that it matched the shape other countries used. Around this time private citizens also began to fly it on holidays, and it slowly turned into a true national flag."
+      },
+      {
+        "year": "1912",
+        "title": "Five stripes for five peoples",
+        "image": "idx:6",
+        "story": "The 1911 revolution overthrew the Qing dynasty and the Republic of China was founded on 1 January 1912. Its new flag had five horizontal stripes, red, yellow, blue, white and black, for Han, Manchu, Mongol, Hui and Tibetan people, an idea called 'Five Races Under One Union'."
+      },
+      {
+        "year": "1928",
+        "title": "Blue sky, white sun, red earth",
+        "image": "idx:15",
+        "story": "After the Nationalist (Kuomintang) party defeated the northern warlords in the Northern Expedition, it made its own flag official on 17 December 1928. Its red field carried a blue corner with a white sun of twelve rays, first designed by Lu Haodong in the 1890s."
+      },
+      {
+        "year": "1949",
+        "title": "The Five-star Red Flag",
+        "image": "current",
+        "story": "The civil war ended with the Communist victory, and the People's Republic of China was proclaimed on 1 October 1949. A call for flag designs drew about 3,000 entries; the winner was Zeng Liansong, a clerk from Wenzhou. His design was adopted on 27 September 1949 and raised at Tiananmen the next week."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is known in China as the Five-star Red Flag. Its elements are read as a picture of the people united under one leadership.",
+      "elements": [
+        {
+          "part": "Red field",
+          "meaning": "The official meaning is the Chinese Communist Revolution. Red is also a traditional Chinese colour of celebration and good fortune."
+        },
+        {
+          "part": "Large star",
+          "meaning": "Stands for the Communist Party of China, which led the revolution and the new state."
+        },
+        {
+          "part": "Four small stars",
+          "meaning": "Stand for the Chinese people. Mao Zedong had described four social classes as making up the people: workers, peasants, small business owners and national capitalists."
+        },
+        {
+          "part": "Yellow colour",
+          "meaning": "Yellow is the colour of the stars, so that they stand out boldly against the red. In the designer's own account it also recalled the 'yellow race'."
+        },
+        {
+          "part": "Shape of the stars",
+          "meaning": "The four small stars point towards the large one, a detail the official description presents as the people turning towards the Party."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "China takes its name from the Qin dynasty, which in 221 BCE united a group of warring states into one empire for the first time. Dynasties then rose and fell for more than 2,000 years, with the Han, Tang, Song, Ming and Qing each leaving a strong mark. The Qing, the last imperial dynasty, fell in 1911 and a republic was founded the following year, but it was weak and divided among warlords. In 1949 the civil war between Nationalists and Communists ended in a Communist victory. The People's Republic of China was proclaimed on 1 October 1949, and since the 1970s economic reforms have turned the country into one of the world's largest economies.",
+    "moments": [
+      {
+        "year": "221 BCE",
+        "event": "Qin Shi Huang defeats the last rival state and unites China, creating the first empire and standardising writing, money and weights."
+      },
+      {
+        "year": "1368",
+        "event": "The Ming dynasty overthrows the Yuan and takes power in 1368, with its capital at Nanjing. Beijing becomes the imperial capital only in 1421, after the Forbidden City is built."
+      },
+      {
+        "year": "1912",
+        "event": "The Qing dynasty collapses; the Republic of China is founded with Sun Yat-sen as its first president."
+      },
+      {
+        "year": "1949",
+        "event": "The Communist Party wins the civil war and proclaims the People's Republic of China in Beijing on 1 October."
+      },
+      {
+        "year": "1978",
+        "event": "Deng Xiaoping begins market reforms that open the economy and start decades of rapid growth."
+      }
+    ]
+  },
+  "capital_note": "Beijing lies in the north-east of China, on a plain ringed by mountains and about 150 km from the Bohai Sea. Kublai Khan made it the capital of the Mongol Yuan dynasty in the 1200s, and the Ming emperors rebuilt it from 1406 as the Forbidden City.",
+  "trivia": [
+    "China's flag was chosen from about 3,000 designs sent in by the public in 1949. The winner, Zeng Liansong, had added a hammer and sickle to his first sketch; that symbol was removed before it was adopted.",
+    "The Great Wall of China is not one wall but many. A survey by China's cultural heritage agency in 2012 measured all surviving sections together at 21,196 km.",
+    "China has 14 land neighbours, tying with Russia for the most of any country.",
+    "The whole country uses one time zone, Beijing time, although it stretches across what would naturally be five.",
+    "Giant pandas live in the wild only in China, mainly in the mountain forests of Sichuan, Shaanxi and Gansu.",
+    "Paper, printing, the compass and gunpowder were all invented in China, and are often called the Four Great Inventions."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_China",
+    "https://en.wikipedia.org/wiki/China",
+    "https://en.wikipedia.org/wiki/History_of_China"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "cca3": "BWA",
+  "flag_story": {
+    "summary": "Botswana's flag is light blue with a black stripe across the middle, edged in white. Adopted at independence in 1966, it replaced the British Union Jack and deliberately avoided the red, yellow and green colours that many other African flags use.",
+    "timeline": [
+      {
+        "year": "1885–1966",
+        "title": "The Union Jack over Bechuanaland",
+        "image": "idx:4",
+        "story": "Britain made the Bechuanaland Protectorate in 1885, and for 81 years the territory had no flag of its own: the Union Jack flew instead. When independence came in 1966 the new country needed a completely fresh design."
+      },
+      {
+        "year": "1966",
+        "title": "A design from a competition nobody won",
+        "image": "idx:1",
+        "story": "The Bechuanaland government held a competition for a national flag, but the judge, British administrator George Winstanley, called every entry 'hopeless' and designed the flag himself. It was first raised at midnight on 30 September 1966."
+      },
+      {
+        "year": "1966",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The flag has not changed since independence. Its black-and-white centre was a quiet statement against apartheid in neighbouring South Africa, and the blue stands for the rain that this dry country depends on."
+      }
+    ],
+    "meaning": {
+      "intro": "Botswana's flag is unusual among African flags: it uses no red, yellow or green, and its colours carry a message about water and equality.",
+      "elements": [
+        {
+          "part": "Light blue",
+          "meaning": "Stands for water and rain, which Botswana's farmers and wildlife depend on in a dry country. The Setswana word 'pula' means both 'rain' and 'let it rain'."
+        },
+        {
+          "part": "Black stripe",
+          "meaning": "A black band across the centre, standing for the black majority of the population."
+        },
+        {
+          "part": "White edging",
+          "meaning": "Thin white stripes on either side of the black band. Black and white together stand for racial harmony, a contrast to the apartheid system then in force in South Africa."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Before colonial rule, this dry region was home to Tswana chiefdoms such as the Bangwato, Bakwena and Bangwaketse, each led by a chief (kgosi) and speaking Setswana. In 1885, fearing raids from Boer settlers and German forces, the chiefs asked Britain for protection, and Britain declared the Bechuanaland Protectorate. In 1895 three chiefs travelled to London and persuaded Queen Victoria to keep the protectorate out of the British South Africa Company. Britain ruled through the chiefs, and the territory stayed poor and rural. Independence came on 30 September 1966, with Seretse Khama as first president. The discovery of diamonds at Orapa in 1967 then transformed the country's finances.",
+    "moments": [
+      {
+        "year": "1885",
+        "event": "Britain declares the Bechuanaland Protectorate at the request of Tswana chiefs, keeping the area out of Boer and German control."
+      },
+      {
+        "year": "1895",
+        "event": "Chiefs Khama III, Sebele I and Bathoen I visit Britain and win a promise that the protectorate will not be handed to a private company."
+      },
+      {
+        "year": "1966",
+        "event": "The Bechuanaland Protectorate becomes the Republic of Botswana on 30 September, with Seretse Khama as president."
+      },
+      {
+        "year": "1967",
+        "event": "Diamonds are discovered at Orapa, turning one of Africa's poorest countries into a major mineral exporter."
+      }
+    ]
+  },
+  "capital_note": "Gaborone lies in the south-east corner of Botswana, about 15 km from the South African border on the Notwane River. It was built from scratch in the 1960s because the old colonial capital, Mafikeng, was across the border in South Africa.",
+  "trivia": [
+    "Botswana's currency, the pula, is named after the Setswana word for rain, which is also the country's national motto.",
+    "The Okavango Delta is one of the world's largest inland river deltas. Its waters never reach the sea; they spread out and evaporate in the Kalahari.",
+    "Botswana has one of Africa's largest elephant populations, with roughly 130,000 elephants in the north of the country.",
+    "Botswana is about the same size as France, but it has only about 2.5 million people.",
+    "Almost all of Botswana's exports are diamonds or diamond products, mined at places such as Orapa and Jwaneng.",
+    "Botswana's coat of arms has two zebras holding a shield, and its national football team is nicknamed 'The Zebras'."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Botswana",
+    "https://en.wikipedia.org/wiki/Botswana",
+    "https://en.wikipedia.org/wiki/History_of_Botswana"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "cca3": "NER",
+  "flag_story": {
+    "summary": "Niger's flag has three horizontal bands of orange, white and green with an orange disc in the middle. It was adopted in November 1959, just before independence, and has never been changed, through five coups and several constitutions.",
+    "timeline": [
+      {
+        "year": "1900s–1959",
+        "title": "The French tricolour",
+        "image": "idx:2",
+        "story": "France took over the middle Niger valley in the 1890s after fighting the Tuareg and other rulers, and in 1922 created Niger as a separate colony. The years after 1930 brought terrible droughts that killed large numbers of people and animals, and the only official flag remained the French tricolour."
+      },
+      {
+        "year": "1959",
+        "title": "Orange, white and green",
+        "image": "idx:1",
+        "story": "In December 1958 Niger became a self-governing republic within the French Community. Its Territorial Assembly adopted a national flag on 23 November 1959, drawn up the year before, and it was kept when independence followed on 3 August 1960."
+      },
+      {
+        "year": "1959",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The flag has never been replaced. It flew through the single-party rule that ended in 1974, through military governments and Tuareg rebellions, and through the coup of July 2023 that removed president Mohamed Bazoum. The 2010 constitution was suspended after that coup, but the 2025 Transitional Charter still describes the same design."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag describes the country's zones from north to south, with the disc of the sun in the middle.",
+      "elements": [
+        {
+          "part": "Orange band",
+          "meaning": "Stands for the Sahara and the northern, desert part of the country."
+        },
+        {
+          "part": "White band",
+          "meaning": "Stands for the semi-desert Sahel zone across the middle of the country, where most people live."
+        },
+        {
+          "part": "Green band",
+          "meaning": "Stands for the fertile south, along the Niger River, where farming is possible."
+        },
+        {
+          "part": "Orange disc",
+          "meaning": "The round disc in the centre is usually explained as the sun, the source of life in a dry country."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The region was on the edge of several large states, including the Mali Empire, Songhai and Kanem-Bornu, while the sultanate of Agadez grew rich from the caravan trade across the Sahara. France conquered the area in the 1890s and made Niger a separate colony in 1922. It became self-governing in 1958 and independent on 3 August 1960 under Hamani Diori, whose government was overthrown in 1974. The country has had five military coups since, and uranium discovered in the 1960s made the north an important source of ore. The latest coup, in July 2023, brought a military government to power; in 2025 Niger left ECOWAS together with Mali and Burkina Faso.",
+    "moments": [
+      {
+        "year": "1500s",
+        "event": "The sultanate of Agadez becomes a centre for caravans crossing the Sahara and for the export of salt and livestock."
+      },
+      {
+        "year": "1922",
+        "event": "France creates Niger as a separate colony within French West Africa."
+      },
+      {
+        "year": "1960",
+        "event": "Niger becomes independent from France on 3 August."
+      },
+      {
+        "year": "2010",
+        "event": "A new constitution returns the country to civilian rule after a military coup the previous year."
+      },
+      {
+        "year": "2023",
+        "event": "Soldiers overthrow president Mohamed Bazoum; the new military government faces sanctions from its neighbours."
+      }
+    ]
+  },
+  "capital_note": "Niamey lies in the far south-west of the country, on the banks of the Niger River, close to the borders with Mali and Burkina Faso. It replaced Zinder as the colonial capital in 1926 and is now home to about 1.4 million people.",
+  "trivia": [
+    "Niger has the youngest population in the world: about half its people are under 15, and women on average have more than six children.",
+    "The historic centre of Agadez, with its tall mud-brick minaret, is a World Heritage Site and has been a meeting place for Tuareg caravans for centuries.",
+    "Niger's uranium mines at Arlit once supplied a large share of the fuel for France's power stations. After the 2023 coup the French company Orano lost its mining permit, and deliveries to Europe collapsed in 2024–25.",
+    "A dinosaur called Nigersaurus was found in Niger in the 1990s; it had more than 500 teeth in a wide, vacuum-cleaner-shaped mouth.",
+    "The country is named after the Niger River, which flows through its south-west corner, although most of Niger's land is desert.",
+    "The W National Park, shared with Benin and Burkina Faso, was named for the bends in the river and is home to lions, cheetahs and elephants."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Niger",
+    "https://en.wikipedia.org/wiki/Niger"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "cca3": "ATG",
+  "flag_story": {
+    "summary": "For centuries Antigua and Barbuda flew British flags. In 1967, the year the islands won self-government, a public competition produced a design of their own: a rising sun, a V for victory and a beach framed in red.",
+    "timeline": [
+      {
+        "year": "1956",
+        "title": "A blue ensign for the colony",
+        "image": "idx:2",
+        "story": "Britain let each of its colonies add a local badge to the blue ensign, and Antigua's coat of arms, in use since 1909, was put inside a white disc. The arms show an aloe plant on a beach with a sugar mill on a hill."
+      },
+      {
+        "year": "1962",
+        "title": "The badge loses its white disc",
+        "image": "idx:3",
+        "story": "When the West Indies Federation broke up in 1962, Antigua went back to being a separate British colony. The flag was tidied up at the same time: the coat of arms now sat straight on the blue field, with no white circle."
+      },
+      {
+        "year": "1967",
+        "title": "Self-government brings a new flag",
+        "image": "current",
+        "story": "Antigua and Barbuda became a self-governing state in 1967, free to run its own affairs. A public competition drew more than 600 entries, and Sir Reginald Samuel's design replaced the British blue ensign. The same flag was kept when the country became fully independent in 1981."
+      }
+    ],
+    "meaning": {
+      "intro": "The design works as one picture: a sun rising over sea and sand, squeezed into a red V.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "The energy and vitality of the people. The two red shapes also form a wide V, standing for victory."
+        },
+        {
+          "part": "Black",
+          "meaning": "The African ancestry of the people, and the soil of the islands."
+        },
+        {
+          "part": "Blue",
+          "meaning": "The Caribbean Sea, and the hope of the people for the future."
+        },
+        {
+          "part": "White",
+          "meaning": "The white sand of the islands' beaches."
+        },
+        {
+          "part": "Rising sun",
+          "meaning": "A yellow sun with seven points: the start of a new era, one point for each of the six parishes and one for Barbuda."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Antigua and Barbuda are two of the Leeward Islands in the eastern Caribbean. Indigenous peoples, including the Taíno and the Kalinago, lived there long before Christopher Columbus sighted Antigua in 1493. England settled both islands in the 1630s and built sugar plantations worked by enslaved Africans; slavery was abolished in 1834. The islands were run as part of the British Leeward Islands colony, joined the short-lived West Indies Federation in 1958, and in 1967 became an associated state with its own elected government. Full independence arrived on 1 November 1981, and the country is still a constitutional monarchy and a member of the Commonwealth.",
+    "moments": [
+      {
+        "year": "1493",
+        "event": "Christopher Columbus sights Antigua on his second voyage and names it Santa María de la Antigua, after a saint."
+      },
+      {
+        "year": "1632",
+        "event": "England establishes a colony on Antigua; sugar plantations soon make the islands profitable."
+      },
+      {
+        "year": "1834",
+        "event": "Slavery is abolished across the British Empire, and free Antiguans take up paid work and land."
+      },
+      {
+        "year": "1967",
+        "event": "Antigua and Barbuda becomes an associated state with its own government, while Britain keeps defence and foreign affairs."
+      },
+      {
+        "year": "1981",
+        "event": "The country becomes fully independent on 1 November."
+      }
+    ]
+  },
+  "capital_note": "Saint John's lies on the north-west coast of Antigua, the larger of the two main islands, around a sheltered harbour. It is the country's largest town and its main port and shopping centre.",
+  "trivia": [
+    "Antigua is said to have 365 beaches, one for every day of the year, and the slogan is used on tourist posters everywhere.",
+    "Nelson's Dockyard at English Harbour was a Royal Navy base in the 1700s and is now a UNESCO World Heritage Site.",
+    "Codrington Lagoon on Barbuda holds a large colony of frigate birds, which the islanders protect as a national symbol.",
+    "Cricket is the national sport: Antigua's Vivian Richards Stadium was one of the grounds for the 2007 Cricket World Cup.",
+    "Antigua is low and dry, with no large rivers, so the island relies on desalinated seawater and rainwater collected in tanks."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Antigua_and_Barbuda",
+    "https://en.wikipedia.org/wiki/History_of_Antigua_and_Barbuda",
+    "https://en.wikipedia.org/wiki/Antigua_and_Barbuda"
+  ]
+}

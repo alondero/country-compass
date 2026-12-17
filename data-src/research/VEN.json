@@ -1,0 +1,114 @@
+{
+  "cca3": "VEN",
+  "flag_story": {
+    "summary": "Venezuela's flag is a horizontal tricolour of yellow, blue and red with a curve of white stars, designed by Francisco de Miranda and first raised in 1806. The stars and the coat of arms have been changed several times, most recently in 2006.",
+    "timeline": [
+      {
+        "year": "1806–1811",
+        "title": "Miranda's tricolour",
+        "image": "idx:10",
+        "story": "The Venezuelan general Francisco de Miranda designed a yellow, blue and red tricolour for his attempt to free the country from Spain in 1806, and the independence congress of 1811 adopted it. Miranda may have copied the colours from a guard's flag he saw in Hamburg."
+      },
+      {
+        "year": "1817",
+        "title": "Seven stars for seven provinces",
+        "image": "idx:2",
+        "story": "Seven white stars were added to the blue band for the seven provinces whose representatives signed the declaration of independence. Simón Bolívar then added an eighth star in 1817 for the newly freed province of Guayana."
+      },
+      {
+        "year": "1836",
+        "title": "Three equal stripes",
+        "image": "idx:4",
+        "story": "The original flag had a yellow band wider than the other two. In 1836 the three bands were made equal and a coat of arms was placed in the corner, because the country wanted a symbol that was clearly its own rather than a copy of Miranda's."
+      },
+      {
+        "year": "1859",
+        "title": "Twenty stars",
+        "image": "idx:5",
+        "story": "In 1859, as the Federal War began, the flag was redesigned with a grid of twenty white stars in the blue band instead of the coat of arms, reflecting the growing number of provinces in the republic."
+      },
+      {
+        "year": "1863",
+        "title": "Seven stars in a circle",
+        "image": "idx:6",
+        "story": "The war ended in 1863 with the federalists victorious, and the flag was simplified again to seven stars in a circle, one for each of the provinces that declared independence in 1811."
+      },
+      {
+        "year": "1954",
+        "title": "The coat of arms returns",
+        "image": "idx:14",
+        "story": "On 17 February 1954 a new law added the national coat of arms to the upper corner of the state flag. Ordinary citizens and merchant ships kept flying the simpler version with stars only."
+      },
+      {
+        "year": "2006",
+        "title": "The eighth star comes back",
+        "image": "current",
+        "story": "President Hugo Chávez restored the eighth star in 2006, arguing that it fulfilled Bolívar's decree of 1817, and changed the horse on the coat of arms to gallop to the left. Flag Day was moved to 3 August, the date the flag first flew on Venezuelan soil."
+      }
+    ],
+    "meaning": {
+      "intro": "Venezuela's colours come from Francisco de Miranda's tricolour, which also inspired the flags of Colombia and Ecuador.",
+      "elements": [
+        {
+          "part": "Yellow",
+          "meaning": "The wealth of the land, including its gold, oil and fertile fields."
+        },
+        {
+          "part": "Blue",
+          "meaning": "The sea that separates Venezuela from Spain, and the courage of the people."
+        },
+        {
+          "part": "Red",
+          "meaning": "The blood shed by those who fought for independence."
+        },
+        {
+          "part": "Eight stars",
+          "meaning": "The seven provinces that signed the declaration of independence in 1811, plus Guayana, added by Bolívar in 1817 and restored in 2006."
+        },
+        {
+          "part": "Coat of arms",
+          "meaning": "Carried on the state flag in the top corner. It shows a white horse, a sheaf of wheat, weapons and laurel branches."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Venezuela lies on the northern coast of South America, facing the Caribbean Sea. Spain founded Caracas in 1567, and on 5 July 1811 the colony became the first in Spanish South America to declare independence. After a long war, Simón Bolívar secured victory in 1821. Venezuela was then part of Gran Colombia until it became a separate republic in 1830. The discovery of oil in the 1920s changed the country completely.",
+    "moments": [
+      {
+        "year": "1811",
+        "event": "On 5 July Venezuela declares independence from Spain, the first Spanish colony in South America to do so."
+      },
+      {
+        "year": "1821",
+        "event": "Simón Bolívar's victory at the Battle of Carabobo secures independence; Venezuela joins Gran Colombia."
+      },
+      {
+        "year": "1830",
+        "event": "Gran Colombia breaks apart and Venezuela becomes a separate republic."
+      },
+      {
+        "year": "1922",
+        "event": "A huge oil blowout at the Barroso well near Lake Maracaibo starts Venezuela's oil age."
+      },
+      {
+        "year": "1958",
+        "event": "After decades of military rule, civilian democracy is restored; a new constitution follows in 1961."
+      }
+    ]
+  },
+  "capital_note": "Caracas lies in a mountain valley in the north of the country, about 15 km from the Caribbean coast and about 900 m above sea level. It became the capital in 1577, when the country was a Spanish colony.",
+  "trivia": [
+    "Angel Falls, in the south-east of Venezuela, is the tallest waterfall in the world at 979 metres.",
+    "Lake Maracaibo is the largest lake in South America. Over its mouth one of the world's most frequent lightning storms occurs, often called the Catatumbo lightning.",
+    "Venezuela has the largest proven oil reserves of any country, about 300 billion barrels.",
+    "Spanish sailors named the country 'little Venice' because the stilt houses of the Warao people reminded them of Venice.",
+    "Venezuela's flag also has its own anthem, written in 1889, and a student oath recited on 3 August, Flag Day.",
+    "The country is named after its Gulf of Venezuela, which lies beside the entrance to Lake Maracaibo."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Venezuela",
+    "https://en.wikipedia.org/wiki/Venezuela",
+    "https://en.wikipedia.org/wiki/Caracas"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "cca3": "SVN",
+  "flag_story": {
+    "summary": "Slovenia's flag is white, blue and red with its coat of arms near the flagpole: Mount Triglav above two blue waves, with three golden stars above. The colours were first raised in 1848 as a symbol of Slovene national identity, and the arms were added when Slovenia became independent in 1991.",
+    "timeline": [
+      {
+        "year": "1848",
+        "title": "First raised in Ljubljana",
+        "image": "idx:10",
+        "story": "On 7 April 1848 a group of students led by the poet Lovro Toman raised a white-blue-red tricolour in Ljubljana, in answer to a German flag flown on the castle above the town. The Austrian government, which normally allowed its provinces only two colours, recognised it as the flag of Carniola, and it became the symbol of the idea of a united Slovenia."
+      },
+      {
+        "year": "1918–1945",
+        "title": "Inside the new Yugoslavia",
+        "image": "idx:10",
+        "story": "When the Habsburg Empire dissolved in 1918, Slovenia joined the new Kingdom of Serbs, Croats and Slovenes. The kingdom's official flag was blue-white-red, but the white-blue-red Slovene tricolour stayed the badge of the Slovene nation, and it was banned in the areas taken by Italy after the war."
+      },
+      {
+        "year": "1945",
+        "title": "The red star of socialist Yugoslavia",
+        "image": "idx:4",
+        "story": "After the Second World War Slovenia became one of the six republics of socialist Yugoslavia, and in 1945 a red star was placed in the middle of the white-blue-red flag. Slovene Partisans had used a red star during the war, while the anti-Communist Home Guard used the colours without one."
+      },
+      {
+        "year": "1991",
+        "title": "Independence and a new coat of arms",
+        "image": "idx:1",
+        "story": "Slovenia held an independence referendum in December 1990 and declared independence on 25 June 1991, followed by a short ten-day war. The red star was removed and a new coat of arms by the sculptor Marko Pogačnik was added; the flag was officially adopted on 27 June 1991."
+      },
+      {
+        "year": "1991",
+        "title": "The flag today",
+        "image": "current",
+        "story": "Slovenia's flag has stayed the same since 1991. Its coat of arms shows Mount Triglav, the highest peak, two wavy blue lines for the sea and the rivers, and three golden six-pointed stars, taken from the arms of the Counts of Celje."
+      }
+    ],
+    "meaning": {
+      "intro": "The three colours are older than the state, but the coat of arms in the corner is new, chosen when Slovenia became independent in 1991.",
+      "elements": [
+        {
+          "part": "White",
+          "meaning": "The top band. White, blue and red are usually called the pan-Slavic colours, but they also come from the medieval arms of the Duchy of Carniola."
+        },
+        {
+          "part": "Blue",
+          "meaning": "The middle band, and the main colour of the new coat of arms."
+        },
+        {
+          "part": "Red",
+          "meaning": "The bottom band. Red appears in the arms too, but Slovenia's flag carries the shield rather than a star."
+        },
+        {
+          "part": "Mount Triglav",
+          "meaning": "The white mountain in the shield is Triglav, at 2,864 metres the highest peak in Slovenia. Two wavy blue lines below it stand for the Adriatic Sea and the country's rivers."
+        },
+        {
+          "part": "Three golden stars",
+          "meaning": "Six-pointed stars taken from the arms of the Counts of Celje, a powerful noble family of the 1300s and 1400s."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Slavic peoples settled the area in the 6th century, and from 1335 the lands that are now Slovenia were ruled for six centuries by the Habsburgs. In 1848 Slovene writers and students put forward a plan for a united Slovenia, and the white-blue-red flag was raised for the first time. After the First World War Slovenia joined the Kingdom of Serbs, Croats and Slovenes, which became Yugoslavia. In the Second World War Germany, Italy and Hungary occupied the country, and Partisan forces fought them. In 1990 Slovenians voted for independence and declared it on 25 June 1991, after a ten-day war. Slovenia joined the EU and NATO in 2004 and adopted the euro in 2007.",
+    "moments": [
+      {
+        "year": "1335",
+        "event": "The Habsburgs take control of Carniola, beginning six centuries of their rule."
+      },
+      {
+        "year": "1918",
+        "event": "Slovenia joins the Kingdom of Serbs, Croats and Slovenes at the end of the First World War."
+      },
+      {
+        "year": "1990–1991",
+        "event": "A referendum backs independence, which is declared on 25 June 1991."
+      },
+      {
+        "year": "2004",
+        "event": "Slovenia joins the European Union and NATO."
+      },
+      {
+        "year": "2007",
+        "event": "Slovenia adopts the euro, the first of the 2004 EU members to do so."
+      }
+    ]
+  },
+  "capital_note": "Ljubljana sits in the centre of the country in a basin between the Alps and the Karst hills, on the Ljubljanica river near the Sava. It is the largest city in Slovenia by far, and it grew as a Habsburg market town.",
+  "trivia": [
+    "The olm, a blind salamander that lives in caves, is found in Slovenia; Postojna Cave is one of the best places to see it.",
+    "The Lipizzan horse breed began at Lipica in south-west Slovenia, where the stud farm was founded in 1580.",
+    "About 60% of Slovenia is covered by forest, and the Alps make up a large part of the north.",
+    "Slovenian is one of the few languages with a grammatical form for exactly two people and things, called the dual.",
+    "Slovenia has more than 2,000 churches for a population of about 2.1 million people."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Slovenia",
+    "https://en.wikipedia.org/wiki/Slovenia",
+    "https://en.wikipedia.org/wiki/History_of_Slovenia"
+  ]
+}

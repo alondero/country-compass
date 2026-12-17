@@ -1,0 +1,90 @@
+{
+  "cca3": "CIV",
+  "flag_story": {
+    "summary": "Ivory Coast's flag is a vertical tricolour of orange, white and green, chosen in 1959 as the country prepared for independence. It keeps the French tricolour's shape but swaps its colours for new ones, and it has stayed unchanged through several new constitutions.",
+    "timeline": [
+      {
+        "year": "1843–1958",
+        "title": "The French tricolour along the coast",
+        "image": "idx:6",
+        "story": "France made treaties with local rulers from 1843 and completed the conquest by 1893, when the area became a full colony. As in other French colonies, no separate local flag was allowed."
+      },
+      {
+        "year": "1958–1959",
+        "title": "Self-government, still the tricolour",
+        "image": "idx:6",
+        "story": "After a 1958 referendum Ivory Coast became an autonomous republic within the French Community. For the first time it could choose its own flag, and a search began for a design that would look clearly different from France's."
+      },
+      {
+        "year": "1959",
+        "title": "Orange, white and green",
+        "image": "idx:2",
+        "story": "The Legislative Assembly passed the new flag into law on 3 December 1959. The French commissioner had suggested a red, white and blue tricolour with stars, but deputies chose orange, white and green to move away from the old ruler. A 1960 proposal to make the orange band red was defeated, so the flag stood."
+      },
+      {
+        "year": "1959",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The 1959 tricolour is still Ivory Coast's flag. It was written into the 1960 constitution and kept in the constitutions of 2000 and 2016, which is unusual for a region where flags have often been changed after coups."
+      }
+    ],
+    "meaning": {
+      "intro": "The first official explanation was given to parliament in 1959, and the president's office still uses it.",
+      "elements": [
+        {
+          "part": "Orange",
+          "meaning": "The band at the flagpole stands for the land and for the struggles and blood of the Ivorian people."
+        },
+        {
+          "part": "White",
+          "meaning": "The middle band stands for peace and for order among the country's many different communities."
+        },
+        {
+          "part": "Green",
+          "meaning": "The band on the fly side stands for hope and for a better future; an extra, unofficial reading links it to the forests of the south."
+        },
+        {
+          "part": "The band order",
+          "meaning": "Orange, white and green in vertical bands also suggests young Ivorians marching forward together, because the colours run from the pole towards the future."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Before colonial rule the area held several states, including the Kong empire in the north and Baoulé and Gyaaman chiefdoms. French traders and soldiers moved in from the coast in the 1840s, and Ivory Coast became a colony in 1893. Félix Houphouët-Boigny led the country to independence in 1960 and ruled until his death in 1993, keeping it unusually stable while cocoa and coffee made it wealthy. Multi-party politics arrived in 1990, and a disputed election in 2010 ended in a short civil conflict settled in 2011. The country has had one of Africa's fastest-growing economies since, though it remains a major cocoa exporter.",
+    "moments": [
+      {
+        "year": "1843",
+        "event": "France signs treaties with coastal rulers, starting the takeover that becomes the colony of Ivory Coast in 1893."
+      },
+      {
+        "year": "1960",
+        "event": "Ivory Coast declares independence on 7 August under Félix Houphouët-Boigny."
+      },
+      {
+        "year": "1990",
+        "event": "Street protests and an economic crisis end 30 years of one-party rule and bring multi-party elections."
+      },
+      {
+        "year": "2002–07",
+        "event": "A rebellion splits the country in two; a peace deal and power-sharing government reunite it in 2007."
+      },
+      {
+        "year": "2011",
+        "event": "After a disputed 2010 election, fighting ends and the internationally recognised winner, Alassane Ouattara, takes office."
+      }
+    ]
+  },
+  "capital_note": "Yamoussoukro sits in the centre of the country, about 240 km north of the coastal city of Abidjan. It was the birthplace of president Houphouët-Boigny, who made it the official capital in 1983; most embassies and much business stay in Abidjan.",
+  "trivia": [
+    "Ivory Coast is the world's biggest cocoa producer, growing around 40% of the cocoa beans used for chocolate.",
+    "The flag looks like Ireland's, but the colours are the other way round: orange sits next to the pole here, while Ireland has green.",
+    "The Basilica of Our Lady of Peace in Yamoussoukro was built by president Houphouët-Boigny in his birthplace and consecrated by Pope John Paul II in 1990.",
+    "About 78 languages are spoken in the country. French is official, while Dyula and Baoulé are widely used as everyday languages.",
+    "Portuguese sailors named the coast for its ivory trade. The government now asks other countries to use the French name Côte d'Ivoire rather than translations of it."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Ivory_Coast",
+    "https://en.wikipedia.org/wiki/Ivory_Coast"
+  ]
+}

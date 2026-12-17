@@ -1,0 +1,86 @@
+{
+  "cca3": "PNG",
+  "flag_story": {
+    "summary": "Papua New Guinea's flag is split diagonally into red and black, with a bird-of-paradise in gold and the Southern Cross in white. It was designed by a 15-year-old schoolgirl in a national competition and adopted in 1971, four years before independence.",
+    "timeline": [
+      {
+        "year": "1884–1914",
+        "title": "The German black, white and red",
+        "image": "idx:15",
+        "story": "In 1884 Germany and Britain divided the island between them, Germany taking the north-east. German New Guinea flew the black-white-red flag of the German Empire with a bird-of-paradise badge, and the bird became a lasting symbol of the region."
+      },
+      {
+        "year": "1970",
+        "title": "A tricolour nobody liked",
+        "image": "idx:34",
+        "story": "Under Australian rule, the administration proposed a vertical tricolour of blue, yellow and green with a Southern Cross and bird-of-paradise. A flag is meant to unite, but this one was rejected as looking mechanical and artificial, so a new design was needed."
+      },
+      {
+        "year": "1971",
+        "title": "Susan Karike's diagonal flag",
+        "image": "current",
+        "story": "A nationwide competition in 1971 was won by Susan Karike, a 15-year-old student, who split the flag diagonally into red and black — colours long used by Papua New Guinean tribes — with a golden bird-of-paradise and the Southern Cross. Parliament made it official on 11 March 1971."
+      }
+    ],
+    "meaning": {
+      "intro": "The design mixes traditional tribal colours with two symbols that say where the country is in the world.",
+      "elements": [
+        {
+          "part": "Red and black",
+          "meaning": "Colours used in traditional art and dress by many Papua New Guinean tribes; black-white-red was also the German Empire's flag."
+        },
+        {
+          "part": "Bird-of-paradise",
+          "meaning": "The Raggiana bird-of-paradise, a bird famous for its courtship dance, standing for tribal culture and the nation's rise."
+        },
+        {
+          "part": "Southern Cross",
+          "meaning": "The five white stars that guide travellers in the southern sky, linking Papua New Guinea to Australia and other neighbours."
+        },
+        {
+          "part": "Diagonal split",
+          "meaning": "The flag is divided from corner to corner rather than into stripes or quarters, making it easy to recognise."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "People have lived in New Guinea for tens of thousands of years, and more than 800 languages are spoken there today. In 1884 Germany took the north-east of the island and Britain took the south-east; in 1906 Australia took over the British part, called Papua, and in 1914 it also took German New Guinea during the First World War. After the war both territories were administered by Australia, and in 1949 they were joined as one. Australia then prepared the country for self-government, and on 16 September 1975 Papua New Guinea became independent.",
+    "moments": [
+      {
+        "year": "1884",
+        "event": "Germany and Britain divide the island; Germany takes the north, Britain the south."
+      },
+      {
+        "year": "1906",
+        "event": "Britain hands its part of the island to Australia, which calls it the Territory of Papua."
+      },
+      {
+        "year": "1914",
+        "event": "Australia occupies German New Guinea at the start of the First World War."
+      },
+      {
+        "year": "1949",
+        "event": "The two territories are united as the Territory of Papua and New Guinea."
+      },
+      {
+        "year": "1975",
+        "event": "Papua New Guinea becomes independent on 16 September."
+      }
+    ]
+  },
+  "capital_note": "Port Moresby lies on the south coast of the mainland, on the shores of the Coral Sea. It is the largest city in the country and began as a small trading station, later growing into the capital.",
+  "trivia": [
+    "Papua New Guinea has more languages than any other country: over 800, most of them spoken by only a few thousand people.",
+    "The flag was designed by Susan Karike, a 15-year-old student, whose design won a national competition in 1971.",
+    "The Raggiana bird-of-paradise on the flag performs an elaborate courtship dance and appears on the national coat of arms too.",
+    "The island of New Guinea is the second-largest island in the world, after Greenland.",
+    "Mount Wilhelm in the central highlands is the highest point in the country at 4,509 metres.",
+    "Papua New Guinea is one of the world's most rural countries: only about one person in seven lives in a town."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Papua_New_Guinea",
+    "https://en.wikipedia.org/wiki/Papua_New_Guinea",
+    "https://en.wikipedia.org/wiki/Port_Moresby"
+  ]
+}

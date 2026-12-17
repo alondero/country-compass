@@ -1,0 +1,117 @@
+{
+  "cca3": "ZWE",
+  "flag_story": {
+    "summary": "Zimbabwe's flag has seven horizontal stripes of green, yellow, red and black, with a white triangle at the hoist holding a red star and a carved bird. It was adopted on 18 April 1980, when the country became independent and took the name Zimbabwe.",
+    "timeline": [
+      {
+        "year": "1890",
+        "title": "The British South Africa Company",
+        "image": "idx:8",
+        "story": "In 1890 the British South Africa Company took control of the region after the founding of Fort Salisbury. Its flag was the Union Jack with the company's emblem in the centre, and the territory was named Southern Rhodesia."
+      },
+      {
+        "year": "1924",
+        "title": "A self-governing colony",
+        "image": "idx:5",
+        "story": "Southern Rhodesia was given responsible government in 1923 and became a self-governing British colony. It adopted a blue ensign with a badge whose shield showed a red lion and a gold pickaxe, with the carved bird from Great Zimbabwe above it as the crest."
+      },
+      {
+        "year": "1953",
+        "title": "The Federation flag",
+        "image": "idx:4",
+        "story": "From 1953 to 1963 Southern Rhodesia was joined with Northern Rhodesia and Nyasaland in the Federation of Rhodesia and Nyasaland, which had its own flag. Many people in the three territories opposed the federation, and it was dissolved in 1963."
+      },
+      {
+        "year": "1964",
+        "title": "Rhodesia's light blue ensign",
+        "image": "idx:2",
+        "story": "After the federation broke up and Northern Rhodesia became independent Zambia, Southern Rhodesia took the shorter name Rhodesia in 1964. Its new flag was a light blue ensign with the colonial badge."
+      },
+      {
+        "year": "1968",
+        "title": "The bird on a new design",
+        "image": "idx:3",
+        "story": "The government had declared independence from Britain without agreement in November 1965. On 11 November 1968 it replaced the ensign with a green, white and green flag carrying the coat of arms and the Zimbabwe Bird."
+      },
+      {
+        "year": "1979",
+        "title": "Zimbabwe Rhodesia",
+        "image": "idx:7",
+        "story": "In 1979 the country was renamed Zimbabwe Rhodesia under an internal agreement. Its new flag used red, white, green and black stripes with the bird on a black stripe, but few people supported the change."
+      },
+      {
+        "year": "1980",
+        "title": "The flag today",
+        "image": "current",
+        "story": "At midnight on 17 April 1980 Britain granted independence and the country became Zimbabwe. The new flag, based on the colours of ZANU–PF, was designed by Cedric Herbert and adopted on 18 April 1980."
+      }
+    ],
+    "meaning": {
+      "intro": "The seven stripes use the colours of the liberation movement, and the bird and star recall the country's oldest history and its hopes for the future.",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "Stands for the agriculture and rural areas that most Zimbabweans live in."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "Stands for the country's minerals, especially gold."
+        },
+        {
+          "part": "Red",
+          "meaning": "Stands for the blood shed in the wars of liberation."
+        },
+        {
+          "part": "Black",
+          "meaning": "Stands for the heritage and identity of the black majority."
+        },
+        {
+          "part": "White triangle",
+          "meaning": "Stands for peace."
+        },
+        {
+          "part": "Zimbabwe Bird and red star",
+          "meaning": "The carved soapstone bird from Great Zimbabwe is the national symbol; the red star beneath it stands for the nation's aspirations for freedom and peace."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Great Zimbabwe, a city of stone walls built without mortar, was the centre of a powerful kingdom between about the 11th and 15th centuries. Later the Mutapa state ruled much of the region. In the 1890s Cecil Rhodes's British South Africa Company took control, and the colony of Southern Rhodesia was named after him. It became a self-governing British colony in 1923 and was joined in the Federation of Rhodesia and Nyasaland from 1953 to 1963. In 1965 the white-minority government declared independence from Britain without agreement. After a long war for majority rule and the Lancaster House Agreement of 1979, Zimbabwe became independent on 18 April 1980 with Robert Mugabe as prime minister.",
+    "moments": [
+      {
+        "year": "1890",
+        "event": "The British South Africa Company takes control and founds Salisbury."
+      },
+      {
+        "year": "1923",
+        "event": "Southern Rhodesia becomes a self-governing British colony."
+      },
+      {
+        "year": "1965",
+        "event": "The government declares independence from Britain without agreement."
+      },
+      {
+        "year": "1979",
+        "event": "The Lancaster House Agreement sets out a path to majority rule and independence."
+      },
+      {
+        "year": "1980",
+        "event": "Zimbabwe becomes independent on 18 April with Robert Mugabe as prime minister."
+      }
+    ]
+  },
+  "capital_note": "Harare sits on the high plateau in the north-east of the country, about 1,500 metres above sea level. It was founded in 1890 as Fort Salisbury and renamed Harare in 1982, after a Shona chief.",
+  "trivia": [
+    "The Great Zimbabwe ruins are a UNESCO World Heritage Site; the city's name means 'houses of stone' in Shona.",
+    "The soapstone birds on the flag were carved at Great Zimbabwe between the 11th and 15th centuries; eight of them were found at the site.",
+    "Zimbabwe has 16 official languages, more than almost any other country in Africa.",
+    "Hwange National Park, in the west, is home to one of Africa's largest herds of elephants.",
+    "Victoria Falls, which Zimbabwe shares with Zambia, is known locally as Mosi-oa-Tunya, 'the smoke that thunders'."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Zimbabwe",
+    "https://en.wikipedia.org/wiki/Zimbabwe",
+    "https://en.wikipedia.org/wiki/History_of_Zimbabwe"
+  ]
+}

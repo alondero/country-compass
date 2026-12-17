@@ -1,0 +1,104 @@
+{
+  "cca3": "KGZ",
+  "flag_story": {
+    "summary": "Kyrgyzstan's flag is red with a golden sun whose middle shows the roof of a yurt, the round tent of the country's nomads. Its forty rays stand for forty tribes. Adopted in 1992, it was altered in 2023 to straighten the sun's wavy rays.",
+    "timeline": [
+      {
+        "year": "1926–1936",
+        "title": "Flag of the Kyrgyz autonomous republic",
+        "image": "idx:14",
+        "story": "After the Bolsheviks took control of Central Asia, a Kirghiz Autonomous Soviet Socialist Republic was set up inside the Russian federation. Its flag followed the Soviet pattern: red with the hammer and sickle and the letters of the republic's name in the corner."
+      },
+      {
+        "year": "1936",
+        "title": "A union republic's own flag",
+        "image": "idx:16",
+        "story": "In December 1936 the Kirghiz SSR became a full republic of the Soviet Union. Its flag was red with the hammer and sickle and its name in Latin letters, because Soviet Central Asia had just switched from the Arabic alphabet to the Latin one."
+      },
+      {
+        "year": "1940",
+        "title": "Cyrillic lettering",
+        "image": "idx:15",
+        "story": "In 1940 the Soviet authorities moved the Central Asian languages from Latin to Cyrillic letters. The Kyrgyz flag's inscription changed with it, now reading 'Kirghiz SSR' in Cyrillic, with the hammer and sickle above."
+      },
+      {
+        "year": "1952",
+        "title": "Red, white and blue",
+        "image": "idx:19",
+        "story": "From 1952, as part of a redesign across the USSR, the flag gained a blue band through the middle and the hammer, sickle and star were outlined in gold. This was the flag of Soviet Kyrgyzstan for almost forty years, and it stayed up for seven months after independence."
+      },
+      {
+        "year": "1992",
+        "title": "A yurt roof and a golden sun",
+        "image": "idx:10",
+        "story": "Kyrgyzstan declared independence on 31 August 1991, but the old Soviet flag kept flying until a new one was ready. On 3 March 1992, the day after the country joined the United Nations, it adopted a red flag with a golden sun and a yurt's roof at its centre."
+      },
+      {
+        "year": "2023",
+        "title": "Straightening the rays",
+        "image": "current",
+        "story": "The sun's rays had been wavy, and in 2023 some members of parliament argued that they made the flag look like a sunflower, which in Kyrgyz tradition can stand for a person who changes loyalty for gain. Parliament voted to straighten the rays, and the change became law on 26 December 2023."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is a portrait of a nomadic nation: the red of valour, the sun over the mountains, and the roof opening of the family yurt at the centre.",
+      "elements": [
+        {
+          "part": "Red field",
+          "meaning": "Bravery and valour. It is also said to recall the red banner carried by Manas, the legendary hero who united the Kyrgyz tribes."
+        },
+        {
+          "part": "Golden sun",
+          "meaning": "Peace and prosperity. The sun stands over the Tian Shan mountains and the high pastures where Kyrgyz herders lived."
+        },
+        {
+          "part": "Forty rays",
+          "meaning": "The forty tribes that Manas is said to have united, and also the forty companions who rode with him."
+        },
+        {
+          "part": "Tündük (yurt roof)",
+          "meaning": "The square opening at the top of a yurt, drawn as two sets of crossing lines. It stands for home, and for the unity of the people and their history."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Kyrgyz were a nomadic people of the Tian Shan mountains. Their epic poem says their hero Manas united forty tribes, and in the 800s a Kyrgyz khaganate on the Yenisei River was briefly a great power. In 1876 the Russian Empire took control of the region, and a major uprising in 1916 was put down with heavy loss of life. Under Soviet rule the Kirghiz became an autonomous republic in 1926 and a full union republic in 1936. Kyrgyzstan declared independence on 31 August 1991 and later joined the Eurasian Economic Union. It has had two revolutions since: in 2005 and 2010, both of which toppled governments.",
+    "moments": [
+      {
+        "year": "840",
+        "event": "The Yenisei Kyrgyz defeat the Uyghur Khaganate and form a khaganate that lasts about 200 years."
+      },
+      {
+        "year": "1876",
+        "event": "The Russian Empire annexes the region; Russian rule meets repeated revolts, and many Kyrgyz move to Afghanistan."
+      },
+      {
+        "year": "1936",
+        "event": "The Kirghiz SSR becomes a full union republic of the Soviet Union."
+      },
+      {
+        "year": "1991",
+        "event": "Kyrgyzstan declares independence from the Soviet Union on 31 August."
+      },
+      {
+        "year": "2010",
+        "event": "After the Tulip Revolution of 2005 toppled one president, a second revolution forces another from power."
+      }
+    ]
+  },
+  "capital_note": "Bishkek lies in the north of the country, in the Chuy Valley at the foot of the snowy Kyrgyz Ala-Too range and about 25 km from the border with Kazakhstan. It grew from a Silk Road fortress and the town of Pishpek, and was renamed Bishkek in 1991.",
+  "trivia": [
+    "More than 80% of Kyrgyzstan is mountainous, and it is the country that lies farther from the sea than any other in the world.",
+    "Issyk-Kul, a vast lake ringed by mountains, is the second-largest mountain lake in the world after Lake Titicaca. It never freezes, even at 1,600 metres up.",
+    "The Epic of Manas is the longest epic poem known: about 500,000 lines, roughly twenty times the length of the Odyssey and Iliad put together. It is still sung by storytellers called manaschi.",
+    "The flag's sun once had wavy rays. They were straightened by a law of December 2023 after parliament decided the waves looked too much like a sunflower.",
+    "Kyrgyzstan's highest point, Jengish Chokusu, rises to 7,439 metres on the border with China, making it the northernmost peak over 7,000 metres.",
+    "The country's name is often explained as 'forty tribes', echoing the forty rays on its flag and the forty clans of the Manas legend."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Kyrgyzstan",
+    "https://en.wikipedia.org/wiki/Kyrgyzstan",
+    "https://en.wikipedia.org/wiki/Epic_of_Manas"
+  ]
+}

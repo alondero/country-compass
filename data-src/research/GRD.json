@@ -1,0 +1,100 @@
+{
+  "cca3": "GRD",
+  "flag_story": {
+    "summary": "Grenada's flag is built from triangles rather than stripes, so that it would not look like any other. It was designed for independence in 1974, but keeps one emblem from the earlier colonial flag: a sprig of nutmeg, the spice that made the island's name.",
+    "timeline": [
+      {
+        "year": "1875",
+        "title": "The first colonial badge",
+        "image": "idx:2",
+        "story": "As a British colony, Grenada flew a blue ensign. In 1875 it was given a badge of its own showing a ship and a beach, a scene of the island's busy harbour. Before that it had used the general Windward Islands flag."
+      },
+      {
+        "year": "1903",
+        "title": "A new badge for a new century",
+        "image": "idx:3",
+        "story": "In 1903 the badge was replaced with a new design showing a sailing ship in front of the island's hills. It was the badge Grenada kept for more than sixty years, until Britain began to grant its Caribbean colonies more control over their own affairs."
+      },
+      {
+        "year": "1967",
+        "title": "Associated state, and a flag of its own",
+        "image": "idx:4",
+        "story": "On 3 March 1967 Grenada became an associated state, running its own internal affairs. A new flag replaced the blue ensign: three horizontal bands of blue, yellow and green with a nutmeg on a white oval. It later became the basis for the national flag."
+      },
+      {
+        "year": "1974",
+        "title": "Independence and the triangle flag",
+        "image": "current",
+        "story": "For independence on 7 February 1974 the government chose a design by Anthony C. George of Soubise, who deliberately avoided stripes so that the flag could not be mistaken for another country's. He kept the nutmeg and framed the island's colours in a red border with six stars."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is a set of triangles: green for the land, yellow for the sun, red for courage, and the nutmeg in the middle of them.",
+      "elements": [
+        {
+          "part": "Red border",
+          "meaning": "Harmony, unity, courage and vitality; it also keeps the island's colours together in a frame of six stars."
+        },
+        {
+          "part": "Six yellow stars",
+          "meaning": "The six parishes of Grenada: St Patrick, St Mark, St John, St Andrew, St David and St George."
+        },
+        {
+          "part": "Green triangles",
+          "meaning": "The vegetation and farmland of the islands."
+        },
+        {
+          "part": "Yellow triangles",
+          "meaning": "The sun, and the warmth and wisdom of the people."
+        },
+        {
+          "part": "Central star on red disc",
+          "meaning": "The sister islands of Carriacou and Petite Martinique, which together count as the country's seventh parish."
+        },
+        {
+          "part": "Nutmeg",
+          "meaning": "A sprig of nutmeg, the island's main export and the reason Grenada is called the Isle of Spice. It is the one part of the design kept from the 1967 flag."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Grenada was home to Island Carib people when Christopher Columbus sighted it in 1498. Indigenous resistance kept Europeans out for 150 years, until French settlers took the island in 1650. Britain captured it in 1762 and kept it, apart from a brief French return in 1779–1783. In 1795 Julien Fédon led a large rebellion that was put down the next year. Slavery was abolished in 1834. Grenada joined the West Indies Federation in 1958, became an associated state in 1967 and independent on 7 February 1974. A 1979 revolution brought the New Jewel Movement to power; a US-led force intervened in October 1983, and elections followed in 1984.",
+    "moments": [
+      {
+        "year": "1650",
+        "event": "French settlers from Martinique defeat the Island Caribs and make Grenada a French colony."
+      },
+      {
+        "year": "1763",
+        "event": "The Treaty of Paris gives Grenada to Britain after the Seven Years' War."
+      },
+      {
+        "year": "1834",
+        "event": "Slavery is abolished, and the island's freed people turn to small farming."
+      },
+      {
+        "year": "1974",
+        "event": "Grenada becomes independent on 7 February, with Eric Gairy as prime minister."
+      },
+      {
+        "year": "1983",
+        "event": "After a power struggle in the government, a US-led Caribbean force intervenes; elections are held in 1984."
+      }
+    ]
+  },
+  "capital_note": "St. George's sits on the south-west coast, around a horseshoe-shaped harbour ringed by hills. It is the country's largest town and the port from which nutmeg, cocoa and bananas have long been shipped.",
+  "trivia": [
+    "Grenada is called the Isle of Spice: nutmeg and mace are its signature crops, and it is one of the world's largest nutmeg producers.",
+    "The Molinière Bay underwater sculpture park, opened in 2006, has more than 60 statues on the seabed that coral and fish have moved into.",
+    "Kick 'em Jenny, an underwater volcano about 8 km north of the island, is the most active submarine volcano in the eastern Caribbean.",
+    "The country is made up of the main island plus Carriacou and Petite Martinique, and the smaller islands together count as a seventh parish.",
+    "Grenada's national bird is the Grenada dove, found nowhere else and now one of the world's most endangered birds.",
+    "The island is only about 34 km long and 19 km wide, with around 115,000 people, and its highest point is Mount Saint Catherine at 840 metres."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Grenada",
+    "https://en.wikipedia.org/wiki/History_of_Grenada",
+    "https://en.wikipedia.org/wiki/Grenada"
+  ]
+}

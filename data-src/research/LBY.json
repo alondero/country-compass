@@ -1,0 +1,119 @@
+{
+  "cca3": "LBY",
+  "flag_story": {
+    "summary": "Libya's flag has red, black and green bands with a white crescent and star in the middle. It was the flag of the kingdom created in 1951, was swept away after Muammar Gaddafi's coup in 1969, and was brought back by the 2011 revolution.",
+    "timeline": [
+      {
+        "year": "1700s–1911",
+        "title": "Flags of Ottoman Tripoli",
+        "image": "idx:20",
+        "story": "Tripoli was an Ottoman province whose ships were famous — and feared — as the corsair fleet of the Barbary coast. Merchant ships from the regency flew a green flag with three white crescents, a design that mixed Ottoman and local symbols."
+      },
+      {
+        "year": "1911–1943",
+        "title": "Italian Libya",
+        "image": "idx:5",
+        "story": "Italy invaded in 1911 during the Italo-Turkish War and joined Tripolitania and Cyrenaica into one colony, Italian Libya, in 1934. The Italian tricolour, then with the royal shield, was the flag of the colony. Italy was driven out in 1943, and Britain and France administered the country until 1951."
+      },
+      {
+        "year": "1949–1951",
+        "title": "The Emirate of Cyrenaica",
+        "image": "idx:2",
+        "story": "After Italy lost its colony in the Second World War, Britain governed Tripolitania and Cyrenaica and France governed Fezzan. In 1949 the emir of Cyrenaica, Idris, declared his region independent under a black flag with a white crescent and star, the banner of his Senussi family."
+      },
+      {
+        "year": "1951–1969",
+        "title": "Flag of the Kingdom of Libya",
+        "image": "idx:7",
+        "story": "The United Nations helped the three regions agree to become one country, and Libya became independent on 24 December 1951. Omar Faiek Shennib designed the new flag of red, black and green with the crescent and star in the black band, and King Idris approved it."
+      },
+      {
+        "year": "1969–1972",
+        "title": "The Arab Liberation flag",
+        "image": "idx:8",
+        "story": "On 1 September 1969 officers led by Muammar Gaddafi overthrew King Idris. The kingdom's flag was abolished and replaced by the red, white and black stripes of the Arab Liberation flag, which Egypt had made famous in 1952."
+      },
+      {
+        "year": "1972–1977",
+        "title": "Hawk of the Arab union",
+        "image": "idx:9",
+        "story": "In 1972 Libya joined Egypt and Syria in a plan for a Federation of Arab Republics. A golden hawk was added to the white band, but the union was never put into practice and Libya left it in 1977."
+      },
+      {
+        "year": "1977–2011",
+        "title": "One colour only",
+        "image": "idx:10",
+        "story": "In 1977 Libya became a 'jamahiriya', a state of the masses run through people's committees, and adopted a plain green flag with nothing on it. Green was Gaddafi's chosen colour of Islam and of his own political ideas, and for 34 years the flag had no other symbol."
+      },
+      {
+        "year": "2011",
+        "title": "The 1951 flag returns",
+        "image": "current",
+        "story": "Protesters against Gaddafi's rule raised the old kingdom flag in February 2011, and the National Transitional Council adopted it on 3 August 2011. After Gaddafi was killed in October 2011 the flag became the national flag again, carrying a memory of independence rather than of the monarchy."
+      }
+    ],
+    "meaning": {
+      "intro": "The three colours were chosen by Omar Faiek Shennib to recall both the struggle against Italian rule and the three historic regions of the country.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Stands for the blood sacrificed for Libya's freedom, and is also the colour linked with the region of Fezzan."
+        },
+        {
+          "part": "Black",
+          "meaning": "Stands for the dark years of Italian colonial rule, and for the black banner of the Senussi family of King Idris, linked with Cyrenaica."
+        },
+        {
+          "part": "Green",
+          "meaning": "Stands for agriculture, the country's main hoped-for wealth, and for the future; green is linked with Tripolitania."
+        },
+        {
+          "part": "Crescent and star",
+          "meaning": "Symbols of Islam taken from the Senussi flag. The crescent is a reminder of the Islamic calendar and the star stands for hope and the light of belief."
+        },
+        {
+          "part": "The wide black band",
+          "meaning": "The middle band is twice the width of the other two, so the black and the crescent stand out from a distance."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Berbers have lived in the region since ancient times, and the coast was settled by Phoenicians, Greeks and Romans. Arab armies brought Islam in the 600s. In 1551 it became an Ottoman province, and Tripoli was for centuries a centre of Mediterranean piracy. Italy conquered it in 1911 and ruled until the Second World War, when British and French forces took over. In 1951 Libya became an independent kingdom under Idris, the first country created by a United Nations decision. A coup led by Muammar Gaddafi in 1969 ended the monarchy, and he ruled until 2011, when a civil war ended his government. Since then the country has been divided between rival authorities in the west and east.",
+    "moments": [
+      {
+        "year": "1551",
+        "event": "Ottoman forces take Tripoli, and the province becomes a base for corsair ships for three centuries."
+      },
+      {
+        "year": "1911",
+        "event": "Italy invades and takes the area from the Ottoman Empire, later uniting it as the colony of Italian Libya."
+      },
+      {
+        "year": "1951",
+        "event": "Libya becomes an independent kingdom on 24 December under King Idris I."
+      },
+      {
+        "year": "1969",
+        "event": "A military coup led by Muammar Gaddafi overthrows the king and sets up a republic."
+      },
+      {
+        "year": "2011",
+        "event": "A revolution, part of the Arab Spring, ends Gaddafi's 42-year rule and a transitional council takes power."
+      }
+    ]
+  },
+  "capital_note": "Tripoli sits on the Mediterranean coast in the north-west, on a small peninsula that forms a natural harbour. It was founded by Phoenician traders around 600 BC and is home to more than a million of the country's seven million people.",
+  "trivia": [
+    "Libya is the fourth-largest country in Africa, but about 90% of it is desert and most people live in a strip along the coast.",
+    "From 1977 to 2011 Libya's flag was plain green with no design at all, the only national flag of its kind in the world at that time.",
+    "Libya holds the largest proven oil reserves in Africa, and oil and natural gas make up most of its exports.",
+    "Leptis Magna, a Roman city on the coast east of Tripoli, is one of the best-preserved Roman ruins in the world and a World Heritage Site.",
+    "For 90 years Libya was credited with the world's highest recorded temperature, 58°C at Al Aziziyah in 1922, until the World Meteorological Organization withdrew the record in 2013 as unreliable.",
+    "The name Libya comes from the ancient Greek word for the peoples of North Africa, and was used for the whole region long before it became the name of a country."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Libya",
+    "https://en.wikipedia.org/wiki/Libya"
+  ]
+}

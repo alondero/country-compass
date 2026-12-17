@@ -1,0 +1,101 @@
+{
+  "cca3": "KWT",
+  "flag_story": {
+    "summary": "Kuwait's flag is green, white and red with a black trapezium at the pole. Before 1961 Kuwait used red flags with Arabic writing, like other Gulf ports; the present pan-Arab design was adopted on 7 September 1961.",
+    "timeline": [
+      {
+        "year": "1752–1871",
+        "title": "The Sulaimi flag",
+        "image": "idx:11",
+        "story": "When the Al Sabah family settled on Kuwait Bay, its ships flew the Sulaimi flag, a red banner with a white saw-tooth ribbon near the mast, common along the western coast of the Gulf."
+      },
+      {
+        "year": "1903",
+        "title": "A red flag for a British visitor",
+        "image": "idx:3",
+        "story": "In 1903 Lord Curzon, the British Viceroy of India, visited Kuwait. Because Kuwait was under British protection but still part of the Ottoman Empire, Sheikh Mubarak raised a red flag with the words 'We trust in God' instead of the Ottoman flag."
+      },
+      {
+        "year": "1914",
+        "title": "Putting the name on the flag",
+        "image": "idx:6",
+        "story": "During the First World War Kuwait and the Ottoman Empire both used the same red crescent flag, and British ships mistook Kuwaiti boats for enemy ones. Kuwait therefore adopted a red flag with its own name, Kuwait, in Arabic script."
+      },
+      {
+        "year": "1921",
+        "title": "A creed and a slogan",
+        "image": "idx:7",
+        "story": "In 1921 Sheikh Ahmad Al-Jaber Al-Sabah added the shahada, the Islamic declaration of faith, to the flag. In 1940 he added a stylised falcon's claw as well, and this red flag with its white writing flew until independence."
+      },
+      {
+        "year": "1961",
+        "title": "The flag used today",
+        "image": "current",
+        "story": "Kuwait became fully independent on 19 June 1961. On 7 September that year the country adopted a completely new flag in the pan-Arab colours of green, white, red and black, with a black trapezium at the pole — the only national flag in the world with that shape."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours are the pan-Arab colours, and their meaning comes from a poem by the Iraqi poet Safi al-Din al-Hilli:",
+      "elements": [
+        {
+          "part": "Green",
+          "meaning": "Our lands — the colour of the desert after rain, and the traditional colour of Islam."
+        },
+        {
+          "part": "White",
+          "meaning": "Our deeds — the wish that the country's actions should be pure."
+        },
+        {
+          "part": "Red",
+          "meaning": "Our swords — courage and defence, and the red flags that Kuwaiti ships flew for centuries."
+        },
+        {
+          "part": "Black",
+          "meaning": "Our battles — the victories and hard times of the past, and the black banners of the Abbasid caliphs."
+        },
+        {
+          "part": "Black trapezium",
+          "meaning": "A five-sided shape at the pole, which makes Kuwait's flag unlike any other country's."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Kuwait was settled in the early 1700s by the Bani Utub, families from central Arabia who built a port town on the bay. In 1752 they chose Sabah I as their sheikh, the first of the Al Sabah family who still rule. In 1899 Kuwait signed a treaty making it a British protectorate, and in 1938 oil was found under the desert; after the Second World War the country became one of the world's richest small states. Britain ended the protectorate on 19 June 1961 and Kuwait became fully independent. In August 1990 Iraq invaded and occupied Kuwait; a US-led coalition drove Iraqi forces out in February 1991. Kuwait has had an elected parliament since 1962, and women gained the vote in 2005.",
+    "moments": [
+      {
+        "year": "1752",
+        "event": "The Al Sabah family becomes the ruling house of the small port town of Kuwait."
+      },
+      {
+        "year": "1899",
+        "event": "Sheikh Mubarak signs a treaty with Britain, making Kuwait a British protectorate and keeping the Ottomans at bay."
+      },
+      {
+        "year": "1938",
+        "event": "Oil is discovered at Burgan; exports begin after the Second World War and the country is transformed."
+      },
+      {
+        "year": "1961",
+        "event": "The British protectorate ends on 19 June and Kuwait becomes an independent state."
+      },
+      {
+        "year": "1990–1991",
+        "event": "Iraq invades Kuwait on 2 August 1990; a coalition of allies liberates the country in February 1991."
+      }
+    ]
+  },
+  "capital_note": "Kuwait City sits on the southern shore of Kuwait Bay, a natural harbour on the Persian Gulf. Most of the country's people live along this coast, while the desert inland is almost empty, and the city's tall Kuwait Towers have become its symbol.",
+  "trivia": [
+    "The Kuwaiti dinar is the highest-valued currency in the world; one dinar is worth about three US dollars.",
+    "In 2005 a kite the size of Kuwait's flag, 1,019 square metres, was flown in Kuwait and is still the largest kite ever flown.",
+    "Kuwait has no permanent rivers or lakes; its water comes from the sea, cleaned in desalination plants, and from underground.",
+    "About 70 per cent of people living in Kuwait are foreign nationals, most of them from other Arab countries and from South Asia.",
+    "Kuwait has nine islands, the largest of which, Bubiyan, is almost uninhabited and lies near the Iraqi border."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Kuwait",
+    "https://en.wikipedia.org/wiki/Kuwait",
+    "https://en.wikipedia.org/wiki/History_of_Kuwait"
+  ]
+}

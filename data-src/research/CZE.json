@@ -1,0 +1,109 @@
+{
+  "cca3": "CZE",
+  "flag_story": {
+    "summary": "The Czech flag is the flag of former Czechoslovakia: white over red with a blue triangle at the flagpole. It was given the triangle in 1920 so that the new country would not be confused with Poland, and the Czech Republic kept the design when Czechoslovakia split in 1993.",
+    "timeline": [
+      {
+        "year": "1192",
+        "title": "The silver lion of Bohemia",
+        "image": "idx:19",
+        "story": "A coat of arms recorded in 1192 gave the rulers of Bohemia a silver lion with two tails on a red field. The white and red of that shield became the colours of the Czech lands, and the royal banner carrying the lion is the oldest symbol of the country."
+      },
+      {
+        "year": "1918",
+        "title": "Czechoslovakia borrows Bohemia's flag",
+        "image": "idx:1",
+        "story": "When Czechoslovakia was founded in October 1918 out of the ruins of Austria-Hungary, the new republic used the simple white-over-red flag of Bohemia. That caused a problem, because Poland adopted almost the same flag in 1919."
+      },
+      {
+        "year": "1920",
+        "title": "A blue triangle to tell them apart",
+        "image": "idx:6",
+        "story": "The new state asked designers for a flag that could be recognised at sea. A committee chose a design by Jaroslav Kursa, an archivist at the interior ministry: the white and red bands with a blue triangle reaching halfway across. The National Assembly approved it on 30 March 1920."
+      },
+      {
+        "year": "1939–1945",
+        "title": "The occupier's tricolour",
+        "image": "idx:10",
+        "story": "Germany occupied the Czech lands in March 1939 and the 1920 flag was banned. The Protectorate of Bohemia and Moravia, which Germany ran from Berlin, was given a horizontal tricolour of white, red and blue for the six years of the war."
+      },
+      {
+        "year": "1945",
+        "title": "The triangle returns",
+        "image": "idx:6",
+        "story": "When Czechoslovakia was liberated in May 1945, the 1920 flag came back. The Communist Party took power in 1948 but did not change it, so for forty years the country flew a socialist flag with no star and no coat of arms on it."
+      },
+      {
+        "year": "1990–1992",
+        "title": "A short red-and-white spell",
+        "image": "idx:1",
+        "story": "After the Velvet Revolution the federation was loosened, and the Czech republic inside Czechoslovakia went back to the plain white-over-red flag in 1990 while Slovakia used its own tricolour. It lasted only until the two states separated."
+      },
+      {
+        "year": "1993",
+        "title": "Kept by the new republic",
+        "image": "current",
+        "story": "On 1 January 1993 the Czech Republic and Slovakia became separate states. The break-up law said neither could use the symbols of Czechoslovakia, but the Czech parliament kept the flag with the blue triangle, and it is still the national flag."
+      }
+    ],
+    "meaning": {
+      "intro": "Two of the colours come from the medieval coat of arms of Bohemia. The blue triangle was added for a practical reason, to make the new state's flag different from Poland's.",
+      "elements": [
+        {
+          "part": "White",
+          "meaning": "The traditional colour of Bohemia, taken from the silver lion of its medieval coat of arms. In the official explanation it stands for the sky."
+        },
+        {
+          "part": "Red",
+          "meaning": "The red field behind the Bohemian lion. Official descriptions say it also stands for the blood shed for the country's freedom."
+        },
+        {
+          "part": "Blue",
+          "meaning": "Chosen at first to represent Slovakia, the eastern half of Czechoslovakia. It now stands for honesty and sovereignty."
+        },
+        {
+          "part": "The blue triangle",
+          "meaning": "It starts at the flagpole and reaches halfway across the flag. Many Czechs draw it by hand too short; the law and the construction sheet put the point exactly at the middle."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Czech lands appear in history as part of Great Moravia in the 9th century. From the 10th century Prague was the seat of the Přemyslid dukes of Bohemia, and in 1212 Bohemia became a kingdom within the Holy Roman Empire. The Hussite wars of the 1400s and rule by the Habsburgs from 1526 shaped the country. Czechoslovakia was created out of Austria-Hungary in 1918. Germany took the borderlands in 1938 and occupied the rest in 1939, and a communist government took power in 1948. The Velvet Revolution ended communist rule in 1989, and on 1 January 1993 the country split peacefully into the Czech Republic and Slovakia.",
+    "moments": [
+      {
+        "year": "1212",
+        "event": "The Golden Bull of Sicily confirms Bohemia as a hereditary kingdom inside the Holy Roman Empire."
+      },
+      {
+        "year": "1526",
+        "event": "Ferdinand of Habsburg is elected king of Bohemia, beginning almost 400 years of Habsburg rule."
+      },
+      {
+        "year": "1918",
+        "event": "Czechoslovakia declares independence on 28 October as Austria-Hungary collapses."
+      },
+      {
+        "year": "1989",
+        "event": "The Velvet Revolution ends communist rule without a shot being fired."
+      },
+      {
+        "year": "1993",
+        "event": "Czechoslovakia divides into the Czech Republic and Slovakia on 1 January."
+      }
+    ]
+  },
+  "capital_note": "Prague lies in the western half of the country on the River Vltava, which runs north to join the Elbe. It was the seat of Bohemian kings and of Holy Roman emperors, and it forms its own region surrounded by Central Bohemia.",
+  "trivia": [
+    "Czechs drink more beer per person than any other nation, roughly 130 litres a year.",
+    "The word 'robot' was invented by the Czech writer Karel Čapek for his play R.U.R., published in 1920.",
+    "Charles University in Prague, founded in 1348, is one of the oldest universities in Europe still working.",
+    "Prague Castle covers about 70,000 square metres and is listed as the largest ancient castle complex in the world.",
+    "The highest point in the country is Sněžka in the Krkonoše mountains, at 1,603 metres."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Czechia",
+    "https://en.wikipedia.org/wiki/Czech_Republic",
+    "https://en.wikipedia.org/wiki/History_of_the_Czech_lands"
+  ]
+}

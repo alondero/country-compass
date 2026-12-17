@@ -1,0 +1,94 @@
+{
+  "cca3": "MDA",
+  "flag_story": {
+    "summary": "Moldova's flag has three vertical bands of blue, yellow and red with an eagle holding a shield in the middle. The colours are those of Romania, with which Moldova shares its language and history, but the eagle and the aurochs on its shield are much older symbols of Moldavia.",
+    "timeline": [
+      {
+        "year": "1400s–1800s",
+        "title": "The aurochs of Moldavia",
+        "image": "idx:9",
+        "story": "The medieval Principality of Moldavia, founded in the 1300s, used banners bearing a golden aurochs — a wild ox that lived in Europe until the 1600s — with a star between its horns. The symbol is linked to Prince Stephen the Great, who ruled from 1457 to 1504, and it is still on Moldova's coat of arms."
+      },
+      {
+        "year": "1917–1918",
+        "title": "Flag of a short-lived republic",
+        "image": "idx:29",
+        "story": "As the Russian Empire collapsed in 1917, the Sfatul Țării (a national council) in Chișinău proclaimed the Moldavian Democratic Republic. It flew a horizontal blue-yellow-red tricolour; the state lasted only months before voting to join Romania in 1918."
+      },
+      {
+        "year": "1952–1990",
+        "title": "The Soviet flag",
+        "image": "idx:22",
+        "story": "The Soviet Union annexed Bessarabia in 1940 and created the Moldavian Soviet Socialist Republic. From 1952 its flag was the red Soviet flag with a green stripe, a gold hammer and sickle, and a red star — the standard design for Soviet republics."
+      },
+      {
+        "year": "1990",
+        "title": "The tricolour returns",
+        "image": "idx:10",
+        "story": "As the Soviet Union began to break up, the republic adopted a blue-yellow-red vertical tricolour with the coat of arms on 27 April 1990. The colours and order copied Romania's flag, reflecting the two countries' shared language and history, but a slightly different shade of blue was chosen to tell them apart."
+      },
+      {
+        "year": "2010",
+        "title": "Colours and reverse side fixed",
+        "image": "current",
+        "story": "A new law that came into force on 26 November 2010 defined the flag's exact colours as Berlin blue, chrome yellow and vermilion red, and stated that the back of the flag is a mirror image of the front. Before that, the reverse had simply been described as having no coat of arms."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag joins modern Romanian colours with the medieval symbols of Moldavia.",
+      "elements": [
+        {
+          "part": "Blue, yellow and red",
+          "meaning": "The national colours of Romania, used by Moldovan nationalists since the 1800s. Moldova's blue is a darker, slightly greenish shade than Romania's."
+        },
+        {
+          "part": "Eagle",
+          "meaning": "A golden eagle holding a Christian cross in its beak and an olive branch in its claws, a symbol of peace and of the country's Orthodox faith."
+        },
+        {
+          "part": "Aurochs shield",
+          "meaning": "The shield on the eagle's chest shows a golden aurochs head with a star between its horns, a rose on one side and a crescent on the other — the old arms of the Principality of Moldavia."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Moldova's history is tied to the Principality of Moldavia, founded in the 1300s and strong under Stephen the Great in the late 1400s. In 1812 the eastern part of Moldavia, called Bessarabia, was ceded to the Russian Empire. Bessarabia declared itself a republic in 1917 and then joined Romania in 1918, but the Soviet Union took it back in 1940 and made it the Moldavian SSR. Moldova declared independence on 27 August 1991. A short war in 1992 left the eastern strip of Transnistria outside the government's control, and it remains unrecognised by most countries. Moldova adopted its constitution in 1994 and became an EU candidate in 2022.",
+    "moments": [
+      {
+        "year": "1359",
+        "event": "The Principality of Moldavia is founded, with its capital at Suceava."
+      },
+      {
+        "year": "1812",
+        "event": "The Treaty of Bucharest gives Bessarabia to the Russian Empire."
+      },
+      {
+        "year": "1940",
+        "event": "The Soviet Union annexes Bessarabia and creates the Moldavian SSR."
+      },
+      {
+        "year": "1991",
+        "event": "Moldova declares independence from the Soviet Union on 27 August."
+      },
+      {
+        "year": "1992",
+        "event": "A short war with the breakaway region of Transnistria ends with a ceasefire but no settlement."
+      }
+    ]
+  },
+  "capital_note": "Chișinău lies in the middle of the country on the small Bîc river, among rolling hills and orchards. It was first mentioned in 1436, became the capital of the short-lived Moldavian Democratic Republic in 1917, and was rebuilt after the Second World War.",
+  "trivia": [
+    "Moldova's flag is almost the same as Romania's. The coat of arms in the middle and a darker shade of blue are what let you tell them apart.",
+    "The wine cellars at Mileștii Mici, near Chișinău, run for about 200 km underground and hold more than a million bottles — the largest wine collection in the world according to Guinness World Records.",
+    "Moldova is landlocked, and about 90% of its surface is hilly farmland and orchards.",
+    "The cave monastery at Orheiul Vechi was carved into limestone cliffs above a river bend and was used by monks for centuries.",
+    "Moldova's national dish, mămăligă, is a yellow maize porridge served with cheese and sour cream, much like Italian polenta.",
+    "The breakaway region of Transnistria, on the eastern edge of Moldova, has run its own affairs since 1992 but is not recognised by the United Nations."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Moldova",
+    "https://en.wikipedia.org/wiki/Moldova",
+    "https://en.wikipedia.org/wiki/History_of_Moldova"
+  ]
+}

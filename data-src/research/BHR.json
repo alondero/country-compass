@@ -1,0 +1,93 @@
+{
+  "cca3": "BHR",
+  "flag_story": {
+    "summary": "Bahrain's flag is red with a white band at the pole, divided from the red by a saw-tooth line. It began as a plain red flag, gained its white band in 1820 through a treaty with Britain, and its serrated edge was added in 1932 to tell it apart from its neighbours.",
+    "timeline": [
+      {
+        "year": "before 1820",
+        "title": "A plain red flag",
+        "image": "idx:5",
+        "story": "For centuries the flags of Bahrain were plain red, a common colour for the ships and rulers of the Gulf. The Al Khalifa family, who have ruled the islands since 1783, used it as their standard."
+      },
+      {
+        "year": "1820",
+        "title": "A white band for a treaty",
+        "image": "idx:2",
+        "story": "In 1820 Bahrain signed a maritime treaty with Britain promising to stop raiding ships. As a sign of the agreement, and to mark out friendly fleets, a white stripe was added at the pole."
+      },
+      {
+        "year": "1932",
+        "title": "An edge to tell it apart",
+        "image": "idx:3",
+        "story": "Neighbouring sheikhdoms used flags that looked almost identical to Bahrain's. In 1932 a serrated (saw-tooth) edge was added to the white band; at first it had 28 points."
+      },
+      {
+        "year": "1972",
+        "title": "Eight points after independence",
+        "image": "idx:4",
+        "story": "Bahrain became independent from Britain in August 1971. The next year the number of white points was cut from 28 to eight, making the pattern simpler to print and sew."
+      },
+      {
+        "year": "2002",
+        "title": "Five points for the pillars of Islam",
+        "image": "current",
+        "story": "In 2002 Bahrain became a kingdom under a new constitution. The king reduced the points to five, one for each of the Five Pillars of Islam, and the flag has stayed that way ever since."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is one of the simplest in the world, with only two colours and one shape:",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "The blood of the martyrs and the battles fought by Bahrain over the centuries."
+        },
+        {
+          "part": "White",
+          "meaning": "Peace, and the treaty of friendship with Britain that first brought the colour to the flag."
+        },
+        {
+          "part": "Five white triangles",
+          "meaning": "The Five Pillars of Islam, the main duties of a Muslim: declaring faith, prayer, charity, fasting and pilgrimage."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Bahrain's islands were home to the Dilmun civilisation, a trading hub between Mesopotamia and the Indus Valley around 2000 BC. Since 1783 the islands have been ruled by the Al Khalifa family, who came from central Arabia. A treaty with Britain in 1820, followed by later agreements, made Bahrain a British-protected sheikhdom. In 1932 the first oil well on the Arab side of the Gulf was struck there, and the islands became a modern oil and banking centre. Bahrain became fully independent in August 1971 instead of joining the United Arab Emirates. A parliament elected in 1973 was suspended in 1975; in 2002 the country became a constitutional kingdom with a new parliament and votes for women.",
+    "moments": [
+      {
+        "year": "2000 BC",
+        "event": "The Dilmun civilisation controls Bahrain's islands, a key stop on trade routes between Mesopotamia and the Indus Valley."
+      },
+      {
+        "year": "1783",
+        "event": "The Al Khalifa family, from central Arabia, takes control of the islands and begins the dynasty that still rules."
+      },
+      {
+        "year": "1932",
+        "event": "Oil is struck at Jabal Dukhan, the first oil found on the Arab side of the Persian Gulf."
+      },
+      {
+        "year": "1971",
+        "event": "Bahrain declares independence from Britain on 15 August rather than join the new United Arab Emirates."
+      },
+      {
+        "year": "2002",
+        "event": "A new constitution makes Bahrain a kingdom, restores an elected parliament and gives women the vote."
+      }
+    ]
+  },
+  "capital_note": "Manama sits at the northern tip of Bahrain's main island, facing the Gulf. It grew as a pearl-trading port and is now the country's financial centre; a 25 km causeway connects it to Saudi Arabia.",
+  "trivia": [
+    "The Tree of Life is a lone tree in the Bahraini desert, about 400 years old, that survives with no visible supply of water.",
+    "Bahrain held the first Formula One Grand Prix in the Middle East in 2004, and the race has been held every year since.",
+    "Pearl diving was the main industry until oil arrived; Bahraini pearls were famous from ancient Rome to India.",
+    "The King Fahd Causeway, opened in 1986, carries a road over the sea to Saudi Arabia and is about 25 km long.",
+    "Bahrain is made up of 33 natural islands, and land has been reclaimed from the sea to build new ones, adding about a quarter to the country's area."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Bahrain",
+    "https://en.wikipedia.org/wiki/Bahrain",
+    "https://en.wikipedia.org/wiki/History_of_Bahrain"
+  ]
+}

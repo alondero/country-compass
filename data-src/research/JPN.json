@@ -1,0 +1,88 @@
+{
+  "cca3": "JPN",
+  "flag_story": {
+    "summary": "Japan's flag is a red sun on a white field, the Hinomaru, or 'circle of the sun'. The sun has been linked to the emperor and the Shinto sun goddess Amaterasu since the 600s, but the flag was only written into law in 1999.",
+    "timeline": [
+      {
+        "year": "1854–1870",
+        "title": "Ships need a flag",
+        "image": "idx:4",
+        "story": "Sun banners were old in Japan: a court chronicle records one at a New Year ceremony in 701. But the country had no national flag until 1854, when the Tokugawa government told ships to fly the Hinomaru so foreign vessels could tell them apart. In 1870 the new Meiji government made it official for merchant ships, then for the navy."
+      },
+      {
+        "year": "1870–1945",
+        "title": "The rising sun of the army and navy",
+        "image": "idx:17",
+        "story": "Alongside the simple sun disc, the Meiji government gave its army and navy a 'rising sun' flag with rays spreading from the disc. As Japan built an empire and went to war in Asia and the Pacific, that rayed flag became one of the best-known — and most feared — symbols of the country."
+      },
+      {
+        "year": "1945–1949",
+        "title": "Restricted under occupation",
+        "image": "idx:2",
+        "story": "After Japan surrendered in 1945, Allied troops occupied the country and people needed permission from the Allied commander to fly the Hinomaru. Japanese merchant ships used a special blue, red and white ensign instead. The restrictions were lifted in 1949."
+      },
+      {
+        "year": "1999",
+        "title": "The flag becomes law",
+        "image": "current",
+        "story": "Japan had never had a law naming its flag. That changed on 13 August 1999, when the Act on National Flag and Anthem made the Hinomaru and the anthem Kimigayo official. The law also fixed the flag's proportions at 2:3; the 1870 version had been 7:10."
+      }
+    ],
+    "meaning": {
+      "intro": "The design reads as a picture of the sun: a red disc centred on white. Its name and meaning come from Shinto beliefs about the sun and the imperial family.",
+      "elements": [
+        {
+          "part": "Red disc",
+          "meaning": "The sun. Japan lies east of the Asian mainland, so it sees the sunrise first, and Japanese called their country 'the land of the rising sun'."
+        },
+        {
+          "part": "White field",
+          "meaning": "A plain white ground that makes the sun stand out. Some older Japanese banners reversed the colours, red with a gold disc, and belonged to rival clans."
+        },
+        {
+          "part": "Name Hinomaru",
+          "meaning": "Literally 'circle of the sun'. The official name, Nisshōki, means 'flag of the sun', but Hinomaru is the word almost everyone uses."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Japan has had an emperor since at least the 600s, but for most of its history the real power lay elsewhere. From 1192 military leaders called shoguns governed in the emperor's name, and from 1603 the Tokugawa shoguns kept Japan closed to almost all foreign contact for over 200 years. In 1868 a group of young leaders restored the emperor's power in the Meiji Restoration and began copying Western industry, schooling and law. Japan built an empire and fought the Second World War as an Axis power, surrendering in 1945. A new constitution in 1947 made the country a democracy with an emperor who holds no political power, and Japan has since built one of the world's largest economies.",
+    "moments": [
+      {
+        "year": "1192",
+        "event": "Minamoto no Yoritomo becomes the first shogun, beginning centuries in which military rulers govern in the emperor's name."
+      },
+      {
+        "year": "1603",
+        "event": "Tokugawa Ieyasu founds the Tokugawa shogunate, which rules from Edo (now Tokyo) and closes Japan to most foreign trade."
+      },
+      {
+        "year": "1868",
+        "event": "The Meiji Restoration ends shogunate rule and returns power to the emperor; Japan starts industrialising rapidly."
+      },
+      {
+        "year": "1945",
+        "event": "Japan surrenders at the end of the Second World War and is occupied by Allied forces led by the United States."
+      },
+      {
+        "year": "1947",
+        "event": "A new constitution makes Japan a parliamentary democracy and declares that the emperor is a symbol with no political power."
+      }
+    ]
+  },
+  "capital_note": "Tokyo sits on the Pacific coast of Japan's largest island, Honshu, on a bay that opens to the ocean. It was called Edo until 1868, when Emperor Meiji moved his court there from Kyoto and renamed the city Tokyo, meaning 'eastern capital'.",
+  "trivia": [
+    "Japan is made up of 14,125 islands, according to a recount by the national mapping agency in 2023. Four of them — Honshu, Hokkaido, Kyushu and Shikoku — hold almost all the population.",
+    "The oldest surviving Hinomaru is kept at Unpō-ji, a Buddhist temple in Yamanashi Prefecture. Legend says Emperor Go-Reizei gave it to the temple in the 11th century.",
+    "About three-quarters of Japan is mountainous, so most people live on a narrow strip of coastal plain. Tokyo's city proper has around 14 million residents.",
+    "The Shinkansen bullet train opened in 1964, just before the Tokyo Olympics. On its busiest line, trains run up to 16 times an hour in each direction.",
+    "Japan still has 47 prefectures, a system of local government set up in 1871 to replace several hundred samurai-run domains.",
+    "Japan's population has fallen for more than a decade: from about 128 million in 2008 to around 123 million in 2026."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Japan",
+    "https://en.wikipedia.org/wiki/Japan",
+    "https://en.wikipedia.org/wiki/History_of_Japan"
+  ]
+}

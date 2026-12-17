@@ -1,0 +1,114 @@
+{
+  "cca3": "KAZ",
+  "flag_story": {
+    "summary": "Kazakhstan's flag is turquoise, with a golden sun, a soaring steppe eagle and a strip of traditional ornament along the flagpole. It was designed in a hurry after independence in 1991 and adopted on 4 June 1992, replacing the flag of the Soviet republic.",
+    "timeline": [
+      {
+        "year": "1916",
+        "title": "A revolt banner",
+        "image": "idx:12",
+        "story": "When the Russian Empire called up Central Asians to labour for the First World War, Kazakhs rose in the Central Asian Revolt. A banner linked to the leader Amankeldy Imanov was red, with a blue crescent and weapons and a line of Arabic-script text naming him a hero."
+      },
+      {
+        "year": "1918",
+        "title": "The Alash yurt flag",
+        "image": "idx:2",
+        "story": "After the 1917 revolution, Kazakh leaders set up the Alash Autonomy and argued over a flag. One design, reported as approved in June 1918, showed a golden yurt — the felt tent of the steppe — on white. The autonomy was crushed by the Bolsheviks in 1920."
+      },
+      {
+        "year": "1920–1936",
+        "title": "First flag of Soviet Kazakhstan",
+        "image": "idx:4",
+        "story": "Soviet power brought the Kazakh Autonomous Soviet Socialist Republic inside the Russian federation. Its flag was red, with the letters for 'Kazakh SSR' and 'Russian Federation' in yellow in the corner, following the pattern used by other Soviet republics."
+      },
+      {
+        "year": "1937",
+        "title": "A union republic, a new flag",
+        "image": "idx:5",
+        "story": "In 1936 Kazakhstan was raised to a full union republic of the USSR, and in 1937 it received a flag of its own: red with the hammer and sickle and the republic's name in Kazakh and Russian. The Kazakh name was written in Latin letters, because the writing system had just changed from Arabic."
+      },
+      {
+        "year": "1953",
+        "title": "Red with a blue stripe",
+        "image": "idx:8",
+        "story": "In 1953 the Soviet Union reorganised the flags of all its republics. Kazakhstan's new flag added a light blue band near the bottom of the red field, below the hammer, sickle and star. That stripe was a local touch, chosen for the republic's wide skies and lakes."
+      },
+      {
+        "year": "1991–1992",
+        "title": "Independence, but the old flag",
+        "image": "idx:8",
+        "story": "Kazakhstan was the last Soviet republic to declare independence, on 16 December 1991. There was no agreed national flag ready, so the Soviet-era red and blue flag went on flying for several months while a competition for a new design was held."
+      },
+      {
+        "year": "1992",
+        "title": "Sun, eagle and ornament",
+        "image": "current",
+        "story": "On 4 June 1992 Kazakhstan adopted a new flag designed by Shaken Niyazbekov, at that time an artist and a member of the Supreme Soviet. His ornament was first red; in July 1992 it was changed to gold, and the turquoise has been the national colour ever since."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is built from images of the steppe and from Kazakh craft: sky, sun, eagle and the curling horn pattern woven into carpets.",
+      "elements": [
+        {
+          "part": "Turquoise blue",
+          "meaning": "Stands for the endless sky and for water, and for the Turkic peoples' old reverence for blue. It also quietly recalls the turquoise stripe on the Soviet-era flag."
+        },
+        {
+          "part": "Golden sun",
+          "meaning": "A source of life, warmth and energy. Its 32 rays are shaped like grains of wheat, a symbol of harvest and plenty."
+        },
+        {
+          "part": "Steppe eagle",
+          "meaning": "Freedom, strength and the flight of the future. Eagles have appeared on the banners of Kazakh tribes for centuries."
+        },
+        {
+          "part": "Gold ornament at the pole",
+          "meaning": "'Koshkar-muiiz', meaning ram's horns. It is a traditional decorative pattern found on Kazakh carpets and felt, and it runs down the side nearest the flagpole."
+        },
+        {
+          "part": "Gold colour",
+          "meaning": "The gold of the sun, eagle and ornament echoes the hammer and sickle of the old Soviet flag, which had used the same hue."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The steppe of Kazakhstan was home to nomadic Saka, Hun and Turkic peoples, and it first became one state in the 1460s, when the Kazakh Khanate formed after the Mongol Golden Horde broke up. In the 1700s the khanate split into three tribal groups, and Russia absorbed the territory step by step until the whole area was under Russian rule by the mid-1800s. After the 1917 revolution it became a Soviet republic, and millions of people were moved there under Stalin. Kazakhstan declared independence in December 1991, the last Soviet republic to do so, then gave up the huge nuclear arsenal left on its land.",
+    "moments": [
+      {
+        "year": "1465",
+        "event": "Kazakh sultans break away from the Uzbek khanate and form the Kazakh Khanate on the steppe."
+      },
+      {
+        "year": "1731",
+        "event": "The Junior Jüz, one of the three Kazakh tribal divisions, swears loyalty to the Russian emperor; the other two follow within decades."
+      },
+      {
+        "year": "1936",
+        "event": "Kazakhstan becomes a full union republic of the Soviet Union after years as an autonomous republic within Russia."
+      },
+      {
+        "year": "1991",
+        "event": "Kazakhstan declares independence on 16 December, the last Soviet republic to do so."
+      },
+      {
+        "year": "1997",
+        "event": "The government moves the capital from Almaty, in the mountains, to Astana in the northern steppe."
+      }
+    ]
+  },
+  "capital_note": "Astana stands on the Ishim River in the open steppe of north-central Kazakhstan, about 300 km south of the Russian border. It became the capital in 1997, was called Nur-Sultan from 2019 to 2022, and is the second-coldest national capital in the world, after Ulaanbaatar in Mongolia.",
+  "trivia": [
+    "Kazakhstan is the largest landlocked country in the world and the ninth-largest country overall, yet only about 8 people live in each square kilometre.",
+    "The first artificial satellite, Sputnik 1, and the first human in space, Yuri Gagarin, both left from Baikonur in Kazakhstan in 1957 and 1961. Russia still leases the launch site.",
+    "The wild ancestor of the world's cultivated apples grows in the mountains around Almaty; the city's name is often translated as 'father of apples'.",
+    "Lake Balkhash is split in two: its western half is fresh water and its eastern half is salty, because of how much salt the rivers bring in.",
+    "When the Soviet Union broke up, Kazakhstan briefly had one of the world's largest nuclear arsenals. It removed the weapons and closed the Semipalatinsk test site by 2000.",
+    "Kazakhstan produced 60% of all Central Asia's economic output in recent years, mostly from oil, gas and metals."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Kazakhstan",
+    "https://en.wikipedia.org/wiki/Kazakhstan",
+    "https://en.wikipedia.org/wiki/History_of_Kazakhstan"
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "cca3": "KEN",
+  "flag_story": {
+    "summary": "Kenya's flag is a black, red and green tricolour separated by thin white lines, with a Maasai shield and two crossed spears at the centre. It was adopted at independence in 1963 and combines designs from the two political parties that competed for power just before independence.",
+    "timeline": [
+      {
+        "year": "1888",
+        "title": "A company's flag",
+        "image": "idx:4",
+        "story": "In 1888 the Imperial British East Africa Company took charge of trade in the region. Like other British companies, it flew the Union Jack with its own badge, and this was the first flag used over the area that became Kenya."
+      },
+      {
+        "year": "1895",
+        "title": "East Africa Protectorate",
+        "image": "idx:2",
+        "story": "The company ran out of money, so in 1895 the British government took over and created the East Africa Protectorate. Its flag was a British blue ensign with a red lion badge for the protectorate."
+      },
+      {
+        "year": "1921",
+        "title": "The Colony of Kenya",
+        "image": "idx:3",
+        "story": "In 1920 the territory was made a colony, and in 1921 it adopted a new blue ensign. The badge showed a red lion; the shield and crossed spears came later, from the Kenya African Union flag of 1951, and reached the national flag in 1963."
+      },
+      {
+        "year": "1951",
+        "title": "The first black and red flag",
+        "image": "idx:19",
+        "story": "The Kenya African Union (KAU) introduced a black and red flag with a shield and arrow on 3 September 1951. It was the first time African campaigners for self-rule had a flag of their own, and it became a symbol of the independence movement."
+      },
+      {
+        "year": "1960",
+        "title": "KANU's tricolour",
+        "image": "idx:5",
+        "story": "In 1960 the Kenya African National Union (KANU), led by Jomo Kenyatta, adopted a black, red and green tricolour. Black stood for the people, red for their blood and green for the land."
+      },
+      {
+        "year": "1960",
+        "title": "A rival party's flag",
+        "image": "idx:11",
+        "story": "A month later the Kenya African Democratic Union (KADU) was formed and adopted a similar flag, but with white in the middle instead of red. The two parties' flags were the models for the national flag."
+      },
+      {
+        "year": "1963",
+        "title": "The flag today",
+        "image": "current",
+        "story": "Kenya became independent on 12 December 1963. A committee led by Kenyatta combined the KANU and KADU flags, added thin white lines and put back the shield and crossed spears from the old KAU flag."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours come from the flags of Kenya's independence parties, and the shield and spears stand for defence of the country.",
+      "elements": [
+        {
+          "part": "Black",
+          "meaning": "Stands for the people of Kenya and the African continent."
+        },
+        {
+          "part": "Red",
+          "meaning": "Stands for the blood shed during the struggle for independence."
+        },
+        {
+          "part": "Green",
+          "meaning": "Stands for the country's land and natural wealth."
+        },
+        {
+          "part": "White lines",
+          "meaning": "The thin white stripes stand for peace and unity, and separate the main colours."
+        },
+        {
+          "part": "Maasai shield and spears",
+          "meaning": "A red, white and black Maasai shield with two crossed white spears stands for the defence of the country and its freedom."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Kenya's coast was home to Swahili trading cities such as Mombasa and Malindi, visited by Arab, Persian and Portuguese traders from the 1400s. Inland, dozens of different peoples lived by farming and herding. Britain took control through the Imperial British East Africa Company in 1888 and made the East Africa Protectorate in 1895, then built the railway from Mombasa to Lake Victoria. Kenya became a colony in 1920, and African protests against land loss and taxes grew into the Mau Mau rebellion of 1952–1960. Kenya became independent on 12 December 1963 with Jomo Kenyatta as prime minister, and a republic in 1964. A new constitution in 2010 set up the current system of 47 counties.",
+    "moments": [
+      {
+        "year": "1895",
+        "event": "Britain takes over from the East Africa Company and creates the East Africa Protectorate."
+      },
+      {
+        "year": "1920",
+        "event": "Kenya becomes a British colony."
+      },
+      {
+        "year": "1952–1960",
+        "event": "The Mau Mau rebellion leads to a state of emergency and pushes Britain towards independence talks."
+      },
+      {
+        "year": "1963",
+        "event": "Kenya becomes independent on 12 December, with Jomo Kenyatta as leader."
+      },
+      {
+        "year": "2010",
+        "event": "A new constitution devolves power to 47 counties and strengthens the courts."
+      }
+    ]
+  },
+  "capital_note": "Nairobi sits in the south of the country on a high plateau about 1,700 metres above sea level, near the edge of the Rift Valley. It began in 1899 as a railway depot and became the capital in 1907.",
+  "trivia": [
+    "Kenya is named after Mount Kenya, its highest mountain at 5,199 metres, which is a dormant volcano.",
+    "Lake Turkana, in the north, is the largest permanent desert lake in the world.",
+    "Kenya is one of the world's biggest tea producers and the largest in Africa.",
+    "The word harambee means 'pull together' in Swahili and became the country's motto after independence.",
+    "Kenya's high-altitude training camps, such as Iten, are used by long-distance runners from all over the world."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Kenya",
+    "https://en.wikipedia.org/wiki/Kenya",
+    "https://en.wikipedia.org/wiki/History_of_Kenya"
+  ]
+}

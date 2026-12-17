@@ -1,0 +1,90 @@
+{
+  "cca3": "CRI",
+  "flag_story": {
+    "summary": "Costa Rica's flag began as the blue-and-white of the Central American federation. In 1848, swept up by the French revolution, the president's wife suggested adding a red stripe, and the five stripes have flown ever since.",
+    "timeline": [
+      {
+        "year": "1823",
+        "title": "Blue and white of Central America",
+        "image": "idx:13",
+        "story": "After independence from Spain in 1821, Costa Rica joined the United Provinces of Central America. The new federation's flag had blue and white stripes, copied from Argentina's design, with an emblem in the middle. Costa Rica flew it until it left the federation in 1838."
+      },
+      {
+        "year": "1840",
+        "title": "White, blue, white",
+        "image": "idx:7",
+        "story": "Once the federation fell apart, Costa Rica needed a flag of its own. Officials simplified the old design to three stripes, white-blue-white, with a small seal in the centre. It was a first step towards a national flag, but it lasted only a couple of years."
+      },
+      {
+        "year": "1848",
+        "title": "The red stripe of 1848",
+        "image": "current",
+        "story": "In 1848, as Costa Rica declared itself a republic, the French revolution of that year was in the news. Pacífica Fernández Oreamuno, wife of President José María Castro Madriz, suggested adding a red stripe between the blues and whites, and the double-width red band in the centre has stayed ever since. A coat of arms was added to the state flag in 1906 and revised in 1964 and 1998, but the stripes never changed."
+      }
+    ],
+    "meaning": {
+      "intro": "The five stripes take their colours from the French revolution of 1848 and mean liberty, equality and brotherhood.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "The sky over Costa Rica, and the ideals of freedom and clear thinking."
+        },
+        {
+          "part": "White",
+          "meaning": "Peace, wisdom and happiness, and the calm of a country without an army."
+        },
+        {
+          "part": "Red",
+          "meaning": "The warmth and generosity of Costa Ricans, and the blood shed in the fight for freedom."
+        },
+        {
+          "part": "Wide red band",
+          "meaning": "The red band in the centre is twice the width of the others, making the middle of the flag look like a sunrise."
+        },
+        {
+          "part": "Coat of arms",
+          "meaning": "Shown only on the state flag: three volcanoes, two seas with ships, and seven stars for the seven provinces."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Costa Rica was a poor, thinly populated province of the Spanish empire for nearly 300 years. On 15 September 1821 it joined the other Central American provinces in declaring independence from Spain. It was briefly part of the Mexican Empire, then joined the United Provinces of Central America. Costa Rica left that federation in 1838 and declared itself a republic in 1848. Coffee, planted from the late 1700s, brought wealth to a small group of families and helped build a competitive political system. In 1948 a disputed election set off a 44-day civil war; the winning side abolished the army, and the 1949 constitution created a democracy with no standing military.",
+    "moments": [
+      {
+        "year": "1821",
+        "event": "Central America declares independence from Spain on 15 September; the news reaches Costa Rica in October."
+      },
+      {
+        "year": "1823",
+        "event": "Republican forces win the Battle of Ochomogo, keeping Costa Rica out of the Mexican Empire."
+      },
+      {
+        "year": "1848",
+        "event": "President José María Castro Madriz declares Costa Rica a republic, separate from the Central American federation."
+      },
+      {
+        "year": "1948",
+        "event": "A disputed election sparks a 44-day civil war; the victorious junta then abolishes the army."
+      },
+      {
+        "year": "1949",
+        "event": "A new constitution makes Costa Rica a democracy without a standing army and guarantees voting rights for all."
+      }
+    ]
+  },
+  "capital_note": "San José sits in the Central Valley, a high plateau ringed by mountains, about 1,200 metres above sea level. Founded in 1738, it is the country's largest city and houses nearly a third of Costa Ricans in its metro area.",
+  "trivia": [
+    "Costa Rica abolished its army in 1948 and has spent the money on schools, hospitals and parks instead; only about 20 countries have no military at all.",
+    "The country holds roughly 5% of the world's plant and animal species, on less than 0.1% of the world's land.",
+    "More than a quarter of Costa Rica is protected as national parks or reserves, and its forest cover has grown from about a quarter of the land in the 1980s to over half today.",
+    "'Pura vida' (pure life) is a greeting Costa Ricans use for hello, goodbye and thank you, and it has become a motto for the whole country.",
+    "Almost all of the country's electricity comes from renewable sources, mostly hydroelectric dams and geothermal steam from volcanoes.",
+    "Costa Rica means 'rich coast' in Spanish, though the first settlers found little gold and struggled to make a living."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Costa_Rica",
+    "https://en.wikipedia.org/wiki/History_of_Costa_Rica",
+    "https://en.wikipedia.org/wiki/Costa_Rica"
+  ]
+}

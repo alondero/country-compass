@@ -1,0 +1,91 @@
+{
+  "cca3": "BRN",
+  "flag_story": {
+    "summary": "Brunei's flag is a yellow field crossed by a white and a black diagonal stripe, with the red national emblem at its centre. The yellow and the stripes date from the 1906 agreement with Britain; the emblem was added in 1959, when Brunei wrote its first constitution.",
+    "timeline": [
+      {
+        "year": "1888–1906",
+        "title": "A plain yellow banner",
+        "image": "idx:3",
+        "story": "Before Brunei had a single national flag, the Sultan and his chief ministers each flew their own banner. From 1888, when Brunei became a British protectorate, the country was represented by a plain yellow flag. Yellow was the traditional colour of royalty in the region."
+      },
+      {
+        "year": "1906",
+        "title": "Two stripes join the yellow",
+        "image": "idx:2",
+        "story": "In 1906 a British Resident was appointed to advise the Sultan, and the flag gained a white stripe above a black one, running corner to corner. The three colours stood for the three signatories of the agreement of that year: the Sultan and his two chief ministers."
+      },
+      {
+        "year": "1959",
+        "title": "The emblem is added",
+        "image": "current",
+        "story": "On 29 September 1959 Brunei adopted its first written constitution, which gave the Sultan control of the country's internal affairs again. To mark it, a red national emblem was placed at the centre of the flag. The design, by Pengiran Muhammad Yusuf, is still the national flag today."
+      }
+    ],
+    "meaning": {
+      "intro": "Every part of the flag refers to Brunei's monarchy and its traditional system of government, which the Sultan still heads.",
+      "elements": [
+        {
+          "part": "Yellow field",
+          "meaning": "The colour of royalty in Brunei and across Southeast Asia. It stands for the Sultan and the crown."
+        },
+        {
+          "part": "White stripe",
+          "meaning": "The purity of the wazirs, the Sultan's senior ministers. It is slightly wider than the black stripe and stands for the First Minister."
+        },
+        {
+          "part": "Black stripe",
+          "meaning": "Strength and determination. It stands for the Second Minister, who traditionally handled foreign affairs."
+        },
+        {
+          "part": "Red emblem",
+          "meaning": "Bravery and unity. The crescent stands for Islam, the parasol for the monarchy, and the two hands for the government's care for its people."
+        },
+        {
+          "part": "Motto on the crescent",
+          "meaning": "Yellow Arabic calligraphy reads 'Always render service with God's guidance'. Below it is the country's name, Brunei Darussalam, meaning 'Brunei, the Abode of Peace'."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Brunei was a Muslim trading kingdom on the north coast of Borneo, and in the 1500s it controlled much of the coast of the island. As the spice trade shifted, the empire shrank: in the 1800s it lost Sarawak and Sabah to British-backed adventurers and companies. In 1888 Britain made Brunei a protectorate, and from 1906 a British Resident advised the Sultan on almost everything. Oil, found near Seria in 1929, changed the country's fortunes and paid for the welfare state that exists today. A 1959 constitution restored the Sultan's control of home affairs, and Brunei became fully independent on 1 January 1984.",
+    "moments": [
+      {
+        "year": "1400s",
+        "event": "Brunei becomes a Muslim sultanate and grows into a trading power under Sultan Bolkiah (reigned 1485–1528)."
+      },
+      {
+        "year": "1888",
+        "event": "Brunei signs a treaty with Britain and becomes a British protectorate; Britain takes charge of its foreign affairs."
+      },
+      {
+        "year": "1929",
+        "event": "Oil is discovered at Seria, giving the small state the income that still funds its government today."
+      },
+      {
+        "year": "1959",
+        "event": "A written constitution is adopted, returning control of internal affairs to the Sultan."
+      },
+      {
+        "year": "1984",
+        "event": "The British protectorate ends on 1 January and Brunei joins ASEAN as an independent state."
+      }
+    ]
+  },
+  "capital_note": "Bandar Seri Begawan lies on the Brunei River in the north-west of the country, in the larger of Brunei's two separate pieces of land. The smaller eastern exclave, Temburong, is now joined to the rest of Brunei by a bridge that opened in 2020.",
+  "trivia": [
+    "Brunei is the only country in the world that lies entirely on the island of Borneo. The rest of the island is divided between Malaysia and Indonesia.",
+    "The Sultan's official residence, Istana Nurul Iman, has 1,788 rooms and 257 bathrooms. It was finished in 1984, the year Brunei became independent.",
+    "About 72% of Brunei is still covered by forest, far more than most of its neighbours on Borneo.",
+    "Brunei has one of the highest rates of car ownership on Earth: roughly one private car for every two people.",
+    "The Brunei dollar and the Singapore dollar are interchangeable at a fixed rate of one to one, an agreement the two countries signed in 1967.",
+    "Brunei celebrates its National Day on 23 February, although full independence from Britain came on 1 January 1984."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Brunei",
+    "https://en.wikipedia.org/wiki/Brunei",
+    "https://en.wikipedia.org/wiki/History_of_Brunei",
+    "https://en.wikipedia.org/wiki/Istana_Nurul_Iman"
+  ]
+}

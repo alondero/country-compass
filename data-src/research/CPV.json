@@ -1,0 +1,85 @@
+{
+  "cca3": "CPV",
+  "flag_story": {
+    "summary": "Cape Verde's flag is deep blue with a thin red stripe, edged in white, across the lower part, and a ring of ten yellow stars. It replaced the 1975 flag based on the colours of the independence party, a change made in 1992 to mark the move from one-party rule to democracy.",
+    "timeline": [
+      {
+        "year": "1462–1975",
+        "title": "Portuguese rule",
+        "image": "idx:9",
+        "story": "The islands were empty until Portuguese settlers arrived in 1462 and built one of the first European towns in the tropics. For five centuries the flag over Cape Verde was Portugal's: a blue-and-white royal flag for most of that time, since the green-and-red design dates only from 1911. The colony had no flag of its own."
+      },
+      {
+        "year": "1975",
+        "title": "Independence flag",
+        "image": "idx:1",
+        "story": "After Portugal's 1974 Carnation Revolution, Cape Verde became independent on 5 July 1975. The new flag was based on that of the PAIGC, the party that had fought for independence in both Cape Verde and Guinea-Bissau: red, yellow and green with a black star, corn and a seashell."
+      },
+      {
+        "year": "1992",
+        "title": "A flag for a democracy",
+        "image": "current",
+        "story": "The one-party system ended in 1991 and a new flag was chosen by public competition the next year. Architect Pedro Gregório wanted a design that could not be mistaken for Guinea-Bissau's, whose flag had nearly the same colours; it became official on 25 September 1992."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours and stars were chosen by the government in 1992 to match an island nation that is spread out at sea.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "The large blue fields stand for the sky and the Atlantic Ocean that surrounds and connects the islands."
+        },
+        {
+          "part": "White stripes",
+          "meaning": "The two thin white lines on either side of the red stripe stand for the Cape Verdeans' wish for peace."
+        },
+        {
+          "part": "Red stripe",
+          "meaning": "The thin red band stands for the effort Cape Verdeans put into building their nation, and for a road across the sea towards the future."
+        },
+        {
+          "part": "Ten yellow stars",
+          "meaning": "The ring of ten five-pointed stars stands for the ten islands of the archipelago. Arranged in a circle, they also suggest the islands' unity."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Nobody lived on Cape Verde until Portuguese explorers reached the empty volcanic islands in 1462. The Portuguese built the first town in the tropics, Ribeira Grande, and used the islands as a base for the trade in enslaved Africans; that trade made the islands rich and then, as it faded, poor. Long droughts pushed many Cape Verdeans to emigrate. In 1956 the PAIGC was founded to win freedom for Cape Verde and Portuguese Guinea together, and after Portugal's 1974 revolution independence came on 5 July 1975. The country was a one-party state until 1991 and has been one of Africa's steadiest democracies since.",
+    "moments": [
+      {
+        "year": "1462",
+        "event": "Portuguese sailors settle the uninhabited islands and found Ribeira Grande, now Cidade Velha."
+      },
+      {
+        "year": "1956",
+        "event": "Amílcar Cabral helps found the PAIGC, which campaigns for independence for Cape Verde and Guinea-Bissau."
+      },
+      {
+        "year": "1975",
+        "event": "Cape Verde becomes independent on 5 July, with the PAIGC as the only legal party."
+      },
+      {
+        "year": "1980",
+        "event": "A coup in Guinea-Bissau ends plans to unite the two countries; Cape Verde's party continues alone as the PAICV."
+      },
+      {
+        "year": "1991",
+        "event": "The first multi-party election is won by the opposition Movement for Democracy, and power changes hands peacefully."
+      }
+    ]
+  },
+  "capital_note": "Praia lies on the south coast of Santiago, the largest island, in the dry south of the archipelago. It took over as capital from nearby Cidade Velha in the 1770s and is the country's largest city, with about 138,000 people.",
+  "trivia": [
+    "Nine of the ten islands are inhabited; Santa Luzia, the smallest, has had no permanent residents for centuries and is a nature reserve.",
+    "The country is named after Cap-Vert in Senegal, the westernmost point of mainland Africa, which lies about 600 km to the east.",
+    "Pico do Fogo, the volcano on Fogo island, reaches 2,829 metres and last erupted in 2014, when villagers were moved off the slopes.",
+    "More Cape Verdeans live abroad than at home: the diaspora in the United States, Portugal and the Netherlands far outnumbers the roughly 530,000 people on the islands.",
+    "Morna, the slow, sad music of the islands made famous by singer Cesária Évora, joined UNESCO's list of intangible cultural heritage in 2019.",
+    "Cidade Velha on Santiago, settled in the 1460s, was the first European colonial town built in the tropics and is now a World Heritage Site."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Cape_Verde",
+    "https://en.wikipedia.org/wiki/Cape_Verde"
+  ]
+}

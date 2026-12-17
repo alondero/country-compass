@@ -1,0 +1,109 @@
+{
+  "cca3": "EGY",
+  "flag_story": {
+    "summary": "Egypt's flag is red, white and black with the golden Eagle of Saladin in the white band. The three-colour design comes from the 1952 revolution, and the eagle in its present form was fixed in 1984; Egypt's flags before 1952 were red or green and centred on a crescent and stars.",
+    "timeline": [
+      {
+        "year": "1844–1882",
+        "title": "Muhammad Ali's red flag",
+        "image": "idx:2",
+        "story": "Muhammad Ali, who seized power in 1805, made Egypt practically independent while still part of the Ottoman Empire. His red flag with a white crescent and star was deliberately close to Ottoman designs because he hoped to take the Ottoman throne himself."
+      },
+      {
+        "year": "1882–1922",
+        "title": "Three crescents under British occupation",
+        "image": "idx:3",
+        "story": "After the Urabi Revolt in 1882, British troops occupied Egypt and ruled it behind its own rulers. A red flag with three crescents and three stars was used in this period, and in 1914 Egypt was made a British protectorate and a sultanate."
+      },
+      {
+        "year": "1922–1953",
+        "title": "Green flag of the kingdom",
+        "image": "idx:4",
+        "story": "Britain granted formal independence in 1922, and King Fuad chose a new flag: green with a white crescent and three white stars. The green stood for the Nile valley and delta, and the stars were said to represent the three faiths of Egypt or its three regions."
+      },
+      {
+        "year": "1952–1958",
+        "title": "The revolution's flag",
+        "image": "idx:5",
+        "story": "When the Free Officers overthrew King Farouk in July 1952 they introduced a red, white and black flag with an eagle in the middle. Red stood for the blood shed against colonial rule, white for purity and black for the darkness that was being overcome."
+      },
+      {
+        "year": "1958–1972",
+        "title": "Two stars for a union",
+        "image": "idx:11",
+        "story": "Egypt and Syria merged in 1958 as the United Arab Republic, and two green stars were added to the white band to stand for the two partners. Syria left in 1961, but Egypt kept the name and the flag until 1971."
+      },
+      {
+        "year": "1972–1984",
+        "title": "The Golden Hawk",
+        "image": "idx:6",
+        "story": "In 1972 Egypt joined a new loose union with Libya and Syria, and the eagle was replaced by a golden hawk with a scroll. The union never worked, but the hawk stayed on the flag for twelve years."
+      },
+      {
+        "year": "1984",
+        "title": "The Eagle of Saladin",
+        "image": "current",
+        "story": "On 4 October 1984 Egypt changed the emblem back to the Eagle of Saladin, the eagle linked to the medieval ruler who united Egypt and Syria. This plain red, white and black tricolour with its golden eagle is the flag flown today."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours were given their meaning by the officers who led the 1952 revolution, and the eagle looks back to Egypt's medieval history.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Stands for the blood of Egyptians shed in the struggle against colonial rule."
+        },
+        {
+          "part": "White",
+          "meaning": "Stands for the purity of the Egyptians' hearts and for hope for a peaceful future."
+        },
+        {
+          "part": "Black",
+          "meaning": "Stands for the darkness of the past, and for the way it is overcome."
+        },
+        {
+          "part": "Eagle of Saladin",
+          "meaning": "A golden eagle shown with head turned to the side. It is named after Saladin, the 12th-century leader who took Egypt and became a symbol of strength and Arab unity."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Ancient Egypt grew up along the Nile around 3100 BC, when Upper and Lower Egypt were first united under one king. It was ruled by pharaohs for nearly 3,000 years, then by Persians, Greeks and Romans, before Arab armies brought Islam in 641. Cairo was founded in 969 and later became an Ottoman province in 1517. In 1805 Muhammad Ali built a modern state that was practically independent; his dynasty ruled until 1952. Britain occupied the country in 1882 and granted independence in 1922, but the Free Officers' revolution of 1952 turned Egypt into a republic. Mass protests in 2011 ended the long rule of President Hosni Mubarak.",
+    "moments": [
+      {
+        "year": "3100 BC",
+        "event": "Upper and Lower Egypt are united under the first pharaoh, beginning almost 3,000 years of pharaonic rule."
+      },
+      {
+        "year": "641",
+        "event": "Arab armies conquer Egypt, starting the gradual spread of Islam and Arabic."
+      },
+      {
+        "year": "1805",
+        "event": "Muhammad Ali takes power and founds a dynasty that rules Egypt until 1952."
+      },
+      {
+        "year": "1952",
+        "event": "The Free Officers overthrow King Farouk; Egypt becomes a republic and later takes the Suez Canal under state control."
+      },
+      {
+        "year": "2011",
+        "event": "Mass protests in Cairo's Tahrir Square bring down president Hosni Mubarak after 30 years in power."
+      }
+    ]
+  },
+  "capital_note": "Cairo stands where the Nile splits into the many channels of its delta, about 170 km south of the Mediterranean. Founded in 969 by the Fatimid caliphs, it has been the capital ever since and is the largest city in Africa, with about 22 million people in its wider metropolitan area.",
+  "trivia": [
+    "The Great Pyramid of Giza, built around 2560 BC, is the only one of the Seven Wonders of the Ancient World that still stands.",
+    "Egypt's red, white and black stripes became the 'Arab Liberation colours', later used by Iraq, Sudan, Yemen, Libya and Syria.",
+    "The Suez Canal, opened in 1869, is 193 km long and lets ships travel from the Mediterranean to the Red Sea without going round Africa.",
+    "Nearly all Egyptians live on about 5% of the country's land, squeezed along the Nile and its delta, while the rest is desert.",
+    "The Aswan High Dam, finished in 1970, created Lake Nasser, a reservoir about 550 km long that stretches into Sudan.",
+    "Egypt is the most populous country in the Arab world and the third most populous in Africa, with more than 107 million people."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Egypt",
+    "https://en.wikipedia.org/wiki/Egypt"
+  ]
+}

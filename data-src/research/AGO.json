@@ -1,0 +1,90 @@
+{
+  "cca3": "AGO",
+  "flag_story": {
+    "summary": "Angola's flag is half red and half black with a yellow emblem of a machete, half a cogwheel and a star. It was raised at midnight on 11 November 1975, when the country became independent from Portugal, and was modelled on the flag of the MPLA movement that took power.",
+    "timeline": [
+      {
+        "year": "1911–1975",
+        "title": "Under the flag of Portugal",
+        "image": "idx:9",
+        "story": "For nearly 400 years Angola was a Portuguese colony, and the flag that flew over it was Portugal's own: green and red with a golden armillary sphere and shield. It was lowered in Luanda at noon on 10 November 1975, hours before independence."
+      },
+      {
+        "year": "1956–1975",
+        "title": "The MPLA's red and black flag",
+        "image": "idx:4",
+        "story": "The People's Movement for the Liberation of Angola (MPLA) was founded in 1956 and fought Portugal in the independence war that began in 1961. Its flag was red over black with a yellow star, and the MPLA later copied that design for the new national flag."
+      },
+      {
+        "year": "1975",
+        "title": "A new flag at midnight",
+        "image": "current",
+        "story": "At midnight on 11 November 1975 the MPLA proclaimed the People's Republic of Angola and raised a flag based on its own: black for Africa, red for the blood shed in the struggle, and a yellow emblem of a machete, half a cogwheel and a star."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag combines the colours of the ruling MPLA movement with an emblem of work and struggle. Some of the explanations were reworded after 1975 to speak for the whole country.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "The upper half. It stands for the blood shed by Angolans during colonisation, the independence war and later conflicts."
+        },
+        {
+          "part": "Black",
+          "meaning": "The lower half, representing the African continent and the African people."
+        },
+        {
+          "part": "Machete",
+          "meaning": "A farming knife used to cut crops. It stands for peasants, agriculture and the armed struggle for independence."
+        },
+        {
+          "part": "Half cogwheel",
+          "meaning": "The half gear wheel stands for workers and industry, joining farms and factories in a single emblem."
+        },
+        {
+          "part": "Star",
+          "meaning": "A five-pointed star for international solidarity and progress. Together the three symbols echo the hammer and sickle of the Soviet flag."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Angola was home to the Kingdom of Kongo and the Kingdom of Ndongo before Portuguese explorers arrived in the 1480s. Portugal built a colony around the port of Luanda, and by the 1600s it was shipping enslaved Africans across the Atlantic, making this coast one of the largest sources of enslaved people in the Americas. Resistance to colonial rule grew in the 1900s, and in 1961 the Angolan War of Independence began. Portugal's Carnation Revolution of 1974 ended that war, and independence came on 11 November 1975. The MPLA then fought a long civil war against UNITA and other groups until 2002, when peace allowed rebuilding to begin.",
+    "moments": [
+      {
+        "year": "1482",
+        "event": "Portuguese explorer Diogo Cão reaches the Angolan coast; Portuguese traders and missionaries build ties with the Kingdom of Kongo."
+      },
+      {
+        "year": "1576",
+        "event": "Portugal founds Loanda (Luanda), which becomes the centre of its colony and the hub of the Atlantic slave trade from this coast."
+      },
+      {
+        "year": "1961",
+        "event": "The Angolan War of Independence begins as several movements take up arms against Portuguese rule."
+      },
+      {
+        "year": "1975",
+        "event": "Portugal withdraws, the MPLA declares independence on 11 November, and a civil war begins between rival movements."
+      },
+      {
+        "year": "2002",
+        "event": "The civil war ends after the death of UNITA leader Jonas Savimbi, opening the way for peace and reconstruction."
+      }
+    ]
+  },
+  "capital_note": "Luanda is Angola's capital and largest city, built around a natural harbour on the Atlantic coast in the north-west of the country. The Portuguese founded it in 1576, making it one of the oldest European-founded cities in sub-Saharan Africa.",
+  "trivia": [
+    "Angola includes Cabinda, a small province separated from the rest of the country by a narrow strip of the Democratic Republic of the Congo.",
+    "The Kalandula Falls on the Lucala River are about 105 metres high and 400 metres wide, one of the largest waterfalls in Africa.",
+    "The name Angola comes from 'ngola', the title of the rulers of the Ndongo kingdom, which Portuguese traders took for the name of the region.",
+    "Angola's currency, the kwanza, is named after the Kwanza River. One kwanza is divided into 100 cêntimos.",
+    "Angola is the largest Portuguese-speaking country in Africa, and the second-largest in the world after Brazil.",
+    "The giant sable antelope lives only in Angola's central highlands. It was feared extinct during the civil war but was rediscovered in 2006."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Angola",
+    "https://en.wikipedia.org/wiki/Angola",
+    "https://en.wikipedia.org/wiki/History_of_Angola"
+  ]
+}

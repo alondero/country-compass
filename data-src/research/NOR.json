@@ -1,0 +1,103 @@
+{
+  "cca3": "NOR",
+  "flag_story": {
+    "summary": "Norway's flag is red with a dark blue cross edged in white. The cross is the same Nordic pattern as Denmark's, but the colours were picked in 1821 by a member of parliament, Fredrik Meltzer, who wanted the colours of other free countries. A union mark with Sweden was added in 1844 and removed in 1905.",
+    "timeline": [
+      {
+        "year": "1537–1814",
+        "title": "The Danish flag for Norway",
+        "image": "idx:2",
+        "story": "Norway and Denmark were ruled by one king from 1380, and from 1537 to 1814 Norway used the Danish Dannebrog as its merchant flag; a 1748 decree made the Dannebrog the only legal flag for Norwegian ships. Norway had no national flag of its own."
+      },
+      {
+        "year": "1814",
+        "title": "A Danish flag with a Norwegian corner",
+        "image": "idx:9",
+        "story": "In 1814 Norway broke with Denmark and wrote its own constitution at Eidsvoll on 17 May. It briefly adopted the Danish flag with the Norwegian lion in the corner, but later that year Norway was forced into a union with Sweden, and in 1815 a common war flag with a Swedish-Norwegian badge was introduced."
+      },
+      {
+        "year": "1821",
+        "title": "Meltzer's cross",
+        "image": "idx:4",
+        "story": "The Storting member Fredrik Meltzer designed a red flag with a blue cross edged in white, and both chambers adopted it in May 1821. Meltzer said the red, white and blue were colours that 'now denote freedom', seen in the Dutch, French, American and British flags. The king refused to sign the law, so it was only approved for civilian use."
+      },
+      {
+        "year": "1844",
+        "title": "The union mark",
+        "image": "idx:15",
+        "story": "In 1844 a badge combining the Norwegian and Swedish colours was placed in the corner of both countries' flags to show that the two kingdoms were equal partners in one union. Norwegians nicknamed the jumble of colours 'the herring salad'."
+      },
+      {
+        "year": "1899",
+        "title": "A pure Norwegian flag",
+        "image": "idx:1",
+        "story": "As the union with Sweden grew unpopular, the Storting voted in 1898 to remove the union mark from the national and merchant flags, although the king refused to sign the law. The 'pure' red-white-blue cross was first flown in 1899, but the navy had to keep the union mark."
+      },
+      {
+        "year": "1905",
+        "title": "The flag today",
+        "image": "current",
+        "story": "The union with Sweden was dissolved in 1905 and Norway became fully independent. On 9 June 1905 the union mark was removed from the navy's flag too, so every Norwegian flag became the red field with the blue-and-white cross."
+      }
+    ],
+    "meaning": {
+      "intro": "The Norwegian flag is a Nordic cross in red, white and blue, and it shares its shape with the flag of Denmark but not its colours.",
+      "elements": [
+        {
+          "part": "Red field",
+          "meaning": "The background of the flag, and the colour of the old Norwegian royal banner, which showed a golden lion on red."
+        },
+        {
+          "part": "Blue cross",
+          "meaning": "In 1821 blue was a new colour for a Norwegian flag. Fredrik Meltzer chose red, white and blue because they were the colours of other countries he saw as free."
+        },
+        {
+          "part": "White edging",
+          "meaning": "The white border keeps the blue cross separate from the red field, so the cross stands out clearly even from a distance."
+        },
+        {
+          "part": "The Nordic cross",
+          "meaning": "The cross reaches the edges of the flag and its upright bar sits nearer the flagpole, the pattern shared with Denmark, Sweden, Finland and Iceland."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Norway's Viking Age kingdoms were united by Harald Fairhair, by tradition in 872. In the 1200s Norway ruled Iceland and Greenland, but in 1380 it fell into union with Denmark and stayed under Denmark until 1814. After the Napoleonic Wars Denmark was forced to hand Norway to the king of Sweden. Norwegians wrote a constitution at Eidsvoll on 17 May 1814 and were then pushed into a union with Sweden that lasted until 1905. Norway stayed neutral in the First World War but was occupied by Germany from 1940 to 1945. Since the 1970s North Sea oil and gas have made it one of the world's richest countries, and Norwegians voted against joining the European Union in 1972 and 1994.",
+    "moments": [
+      {
+        "year": "872",
+        "event": "Harald Fairhair wins the battle of Hafrsfjord and becomes the first king of a united Norway."
+      },
+      {
+        "year": "1397",
+        "event": "The Kalmar Union joins Norway, Denmark and Sweden under one queen."
+      },
+      {
+        "year": "1814",
+        "event": "Norway adopts a constitution at Eidsvoll on 17 May, and is then placed in union with Sweden."
+      },
+      {
+        "year": "1905",
+        "event": "The union with Sweden is dissolved and Norway chooses its own king."
+      },
+      {
+        "year": "1969",
+        "event": "Oil is discovered in the North Sea, changing the country's economy."
+      }
+    ]
+  },
+  "capital_note": "Oslo lies at the head of the Oslofjord in the south-east of the country. It was founded around 1050, and it was renamed Christiania in 1624 before taking back the name Oslo in 1925.",
+  "trivia": [
+    "Norway has a longer coastline than almost any country in Europe, about 100,000 km if all its islands and fjords are counted.",
+    "In Tromsø, north of the Arctic Circle, the sun does not set for about two months in summer.",
+    "The Nobel Peace Prize is awarded in Oslo each December; the other Nobel prizes are given in Stockholm.",
+    "Norway's oil fund, set up in 1990, is one of the largest sovereign wealth funds in the world.",
+    "Norwegians voted against joining the European Union in 1972 and again in 1994, even though Norway is part of the single market through the EEA."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Norway",
+    "https://en.wikipedia.org/wiki/Norway",
+    "https://en.wikipedia.org/wiki/History_of_Norway"
+  ]
+}

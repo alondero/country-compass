@@ -1,0 +1,94 @@
+{
+  "cca3": "HND",
+  "flag_story": {
+    "summary": "Honduras took its blue and white stripes from the Central American federation. Five blue stars were added in 1866 for the five countries that had once been part of it. The exact shade of blue has been argued over for decades: turquoise in 1949, navy in practice, turquoise again in 2022, then navy again in 2026.",
+    "timeline": [
+      {
+        "year": "1839",
+        "title": "Blue and white, plain",
+        "image": "idx:2",
+        "story": "Honduras left the Central American federation in 1838 and became an independent state in 1839. It kept the federation's blue-white-blue flag, with no badge in the middle, as a simple national banner."
+      },
+      {
+        "year": "1866",
+        "title": "Five stars are added",
+        "image": "idx:4",
+        "story": "President José María Medina ordered a new flag by decree on 16 February 1866. He kept the stripes and added five blue stars in the white band, arranged like the five spots on a die. They stand for the five states of the old federation: Costa Rica, El Salvador, Guatemala, Honduras and Nicaragua."
+      },
+      {
+        "year": "1949",
+        "title": "Turquoise on paper, navy in practice",
+        "image": "idx:5",
+        "story": "A decree of 1949 settled the stars' positions and named turquoise as the correct blue. But nobody enforced it: printers and the army went on making navy blue flags for the next 70 years, so the country's flag existed in two different shades."
+      },
+      {
+        "year": "2022",
+        "title": "Turquoise for the flag again",
+        "image": "idx:8",
+        "story": "After researchers at the National Autonomous University of Honduras studied the 1866 and 1949 laws, the government of President Xiomara Castro began using turquoise flags from her inauguration on 27 January 2022, arguing that navy blue had never been the legal colour."
+      },
+      {
+        "year": "2026",
+        "title": "Navy blue returns",
+        "image": "current",
+        "story": "On 27 January 2026 Honduras changed back to navy blue for its national flag, four years after the turquoise switch. Both shades have their supporters, since the 1949 decree says turquoise while navy is the blue most people have known all their lives."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag is a map in stripes: two seas, the land between them, and five stars for a federation that might have been.",
+      "elements": [
+        {
+          "part": "Blue bands",
+          "meaning": "The Pacific Ocean and the Caribbean Sea, the two waters on either side of Honduras, and the blue sky above."
+        },
+        {
+          "part": "White band",
+          "meaning": "The land between the two seas, and the peace, purity and prosperity the country hopes for."
+        },
+        {
+          "part": "Five stars",
+          "meaning": "Costa Rica, El Salvador, Guatemala, Honduras and Nicaragua, the five countries of the old Central American federation, and the hope that they may one day unite again."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Honduras was home to Maya, Lenca and other peoples before Spanish settlers arrived in the 1520s. The colony was poor and thinly settled until silver mines at Tegucigalpa brought it attention. On 15 September 1821 Honduras declared independence from Spain, joined Mexico, then became part of the United Provinces of Central America. It broke away in 1838 and was independent by 1839. From the 1890s American fruit companies built banana plantations on the north coast, and their power gave rise to the term 'banana republic'. A brief war with El Salvador in 1969, the coup of 2009 and Hurricane Mitch in 1998 all shook the country, which has held regular elections since 1981.",
+    "moments": [
+      {
+        "year": "1502",
+        "event": "Christopher Columbus reaches the Honduran coast on his fourth voyage."
+      },
+      {
+        "year": "1821",
+        "event": "Honduras declares independence from Spain on 15 September."
+      },
+      {
+        "year": "1839",
+        "event": "Honduras becomes a fully independent state after the Central American federation collapses."
+      },
+      {
+        "year": "1969",
+        "event": "The brief 'Football War' with El Salvador breaks out after a disputed match and years of border and migration tension."
+      },
+      {
+        "year": "2009",
+        "event": "The military removes President Manuel Zelaya on 28 June, setting off a long political crisis."
+      }
+    ]
+  },
+  "capital_note": "Tegucigalpa lies in a bowl of hills in the southern highlands, about 1,000 metres above sea level. It has been the capital since 1880, and together with its twin city Comayagüela it forms one capital district.",
+  "trivia": [
+    "Honduras means 'depths' in Spanish, probably from the deep anchorages Columbus's sailors found off the coast.",
+    "Copán, near the western border, was a great Maya city whose hieroglyphic stairway records the history of its kings in 1,250 stone blocks.",
+    "The Bay Islands of Roatán, Utila and Guanaja sit on the Mesoamerican Reef, the second-largest barrier reef in the world.",
+    "In the town of Yoro, people have long reported 'lluvia de peces': fish appearing on the ground after heavy rain, which locals put down to waterspouts.",
+    "Honduras has coast on both sides: a short strip on the Pacific in the Gulf of Fonseca and a much longer shore on the Caribbean.",
+    "Hurricane Mitch in October 1998 dropped so much rain that landslides and floods killed thousands and destroyed a third of the country's roads."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Honduras",
+    "https://en.wikipedia.org/wiki/History_of_Honduras",
+    "https://en.wikipedia.org/wiki/Honduras"
+  ]
+}

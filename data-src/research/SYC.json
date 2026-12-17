@@ -1,0 +1,105 @@
+{
+  "cca3": "SYC",
+  "flag_story": {
+    "summary": "Seychelles' flag is made of five diagonal bands of blue, yellow, red, white and green spraying out from one corner. It was adopted in 1996, replacing a red, white and green flag that had been used since 1977.",
+    "timeline": [
+      {
+        "year": "1903",
+        "title": "A colony of its own",
+        "image": "idx:2",
+        "story": "Seychelles had been governed from Mauritius, but on 31 August 1903 it became a separate British colony. It was given a blue ensign with a badge showing a coco-de-mer palm and a giant tortoise, designed by General Charles Gordon."
+      },
+      {
+        "year": "1961",
+        "title": "A new badge",
+        "image": "idx:3",
+        "story": "In 1961 the colony's badge was replaced by a new design by Patricia McEwen of Toronto, showing a giant tortoise under a palm tree. This flag flew until independence."
+      },
+      {
+        "year": "1976",
+        "title": "Independence",
+        "image": "idx:4",
+        "story": "Seychelles became independent on 29 June 1976. Its first national flag had triangles of red and blue divided by a white diagonal cross, a design similar to the flags of the two main political parties."
+      },
+      {
+        "year": "1977",
+        "title": "A coup, and a new flag",
+        "image": "idx:5",
+        "story": "In June 1977 France-Albert René overthrew the first president, James Mancham. The government was now run by the Seychelles People's United Party, and the flag changed to red and green with a wavy white band for the party's colours."
+      },
+      {
+        "year": "1996",
+        "title": "The flag today",
+        "image": "current",
+        "story": "After multi-party elections returned in 1993, opposition parties complained that the flag was too closely tied to one party. A national competition produced a new design by Philip Uzice, which Parliament approved, and it was adopted on 8 January 1996."
+      }
+    ],
+    "meaning": {
+      "intro": "The five bands spray out from the bottom corner like rays of light, and their colours were chosen to represent both the country and its two main parties.",
+      "elements": [
+        {
+          "part": "Blue",
+          "meaning": "Stands for the sky and the sea that surrounds the islands."
+        },
+        {
+          "part": "Yellow",
+          "meaning": "Stands for the sun, which gives light and life."
+        },
+        {
+          "part": "Red",
+          "meaning": "Stands for the people and their determination to work for the future in unity."
+        },
+        {
+          "part": "White",
+          "meaning": "Stands for social justice and harmony between people."
+        },
+        {
+          "part": "Green",
+          "meaning": "Stands for the land and the natural environment."
+        },
+        {
+          "part": "Five diagonal bands",
+          "meaning": "The bands spread out from one point like a fan, a design meant to suggest a country moving forward into the future."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Seychelles was uninhabited when French settlers arrived in 1770. France named the islands after Jean Moreau de Séchelles, its finance minister. Britain took the islands during the Napoleonic Wars and was given them by the Treaty of Paris in 1814, ruling them as a dependency of Mauritius until 1903, when they became a separate colony. Seychelles became independent on 29 June 1976. A year later France-Albert René took power in a coup and ran a one-party state until 1993, when multi-party elections were held and a new constitution came into force.",
+    "moments": [
+      {
+        "year": "1770",
+        "event": "French settlers establish the first permanent settlement on the islands."
+      },
+      {
+        "year": "1814",
+        "event": "Britain is given Seychelles by the Treaty of Paris."
+      },
+      {
+        "year": "1903",
+        "event": "Seychelles becomes a separate British colony instead of part of Mauritius."
+      },
+      {
+        "year": "1976",
+        "event": "Seychelles becomes independent on 29 June."
+      },
+      {
+        "year": "1993",
+        "event": "A new constitution brings back multi-party elections."
+      }
+    ]
+  },
+  "capital_note": "Victoria sits on the north-east coast of Mahé, the largest island. It is one of Africa's smallest capitals and was named after Queen Victoria in the 1800s.",
+  "trivia": [
+    "Seychelles is the smallest country in Africa, both by area and by population.",
+    "The country is made up of about 115 islands, scattered over a large stretch of the Indian Ocean.",
+    "The coco-de-mer, which grows wild only in Seychelles, bears the heaviest seed of any plant, sometimes weighing over 20 kg.",
+    "The Aldabra Atoll is a UNESCO World Heritage Site and is home to more than 100,000 giant tortoises.",
+    "The name Seychelles comes from Jean Moreau de Séchelles, a French finance minister when the islands were claimed by France."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Seychelles",
+    "https://en.wikipedia.org/wiki/Seychelles",
+    "https://en.wikipedia.org/wiki/History_of_Seychelles"
+  ]
+}

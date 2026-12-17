@@ -1,0 +1,92 @@
+{
+  "cca3": "SGP",
+  "flag_story": {
+    "summary": "Singapore's flag is red over white, with a white crescent and five stars in the red corner. It was designed in 1959 for a newly self-governing island, when Singapore was still a British colony, and has not changed since.",
+    "timeline": [
+      {
+        "year": "1867–1946",
+        "title": "Flag of the Straits Settlements",
+        "image": "idx:29",
+        "story": "Singapore was governed as part of the Straits Settlements, with Penang and Malacca, under a British governor in Singapore. Their flag was a British Blue Ensign with a red diamond holding three gold crowns, one for each settlement."
+      },
+      {
+        "year": "1959",
+        "title": "A flag for a self-governing Singapore",
+        "image": "idx:1",
+        "story": "Singapore became self-governing on 3 June 1959. A committee led by deputy prime minister Toh Chin Chye wanted a flag that could unite a Chinese majority, Malay and Indian communities. Early ideas were rejected for looking too communist or too Islamic, so a crescent and stars were combined on red and white."
+      },
+      {
+        "year": "1963–1965",
+        "title": "Two years inside Malaysia",
+        "image": "idx:31",
+        "story": "In September 1963 Singapore joined the new federation of Malaysia, and the Malaysian flag flew over the island. Singapore's own flag was kept for the state's internal use, and it returned as the national flag in 1965."
+      },
+      {
+        "year": "1965",
+        "title": "The flag of an independent republic",
+        "image": "current",
+        "story": "Singapore left Malaysia on 9 August 1965 and became a republic, keeping the 1959 flag as its national flag. On 1 August 2023 a new National Symbols Act set modern rules for its use, allowing citizens to display it on clothing and in art all year round."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag's designer said the colours and symbols were chosen to make a flag for all the races of Singapore, not just one community.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "Universal brotherhood and equality of human beings. Red is also a colour that many cultures associate with good fortune."
+        },
+        {
+          "part": "White",
+          "meaning": "Purity and virtue — a clean, honest and orderly society, in the official description."
+        },
+        {
+          "part": "Crescent",
+          "meaning": "A young nation on the rising path, and a symbol that also speaks to Singapore's Malay and Muslim communities."
+        },
+        {
+          "part": "Five stars",
+          "meaning": "Five national ideals: democracy, peace, progress, justice and equality. They are arranged in a circle as a sign of equality."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Singapore was a small trading island when Stamford Raffles of the British East India Company set up a trading post there in 1819. Its free port grew quickly into the busiest entrepôt in the region, and in 1867 it became the capital of the Crown Colony of the Straits Settlements. Japan occupied the island from 1942 to 1945. After the war Singapore became a separate colony, and in 1959 it gained self-government under Lee Kuan Yew. In 1963 it joined Malaysia, but was forced out two years later and became independent on 9 August 1965. Since then it has grown into one of the world's great ports and financial centres.",
+    "moments": [
+      {
+        "year": "1819",
+        "event": "Stamford Raffles signs a treaty with the Temenggong of Johor and founds a British trading post on the island."
+      },
+      {
+        "year": "1942",
+        "event": "Japan captures Singapore in February; the island is renamed Syonan-to and occupied until 1945."
+      },
+      {
+        "year": "1959",
+        "event": "Singapore becomes self-governing within the British Empire; Lee Kuan Yew becomes its first prime minister."
+      },
+      {
+        "year": "1963",
+        "event": "Singapore joins the Federation of Malaysia on 16 September."
+      },
+      {
+        "year": "1965",
+        "event": "Singapore is expelled from Malaysia and becomes an independent republic on 9 August."
+      }
+    ]
+  },
+  "capital_note": "Singapore is both a country and a city: the island lies at the southern tip of the Malay Peninsula, separated from Johor by the narrow Johor Strait. The city grew around the Singapore River, where the old port and government buildings stand beside one another.",
+  "trivia": [
+    "Singapore is one of the smallest countries in the world, only about 730 square kilometres, and its land area grows by about one square kilometre a year through land reclamation.",
+    "The country has four official languages — English, Malay, Mandarin and Tamil — but Malay is the national language, used for the national anthem and army commands.",
+    "Singapore's flag dates from 1959 and has never been changed, surviving self-government, union with Malaysia and independence in 1965.",
+    "The name Singapore comes from the Sanskrit 'Simhapura', meaning 'lion city'. A lion is said to have been seen on the island by a prince in the 1300s, and a lion still appears on the national coat of arms.",
+    "Since 1992 Singapore has banned the sale of chewing gum, except for medical reasons, to help keep its streets and public transport clean.",
+    "Singapore's port is one of the busiest in the world, handling around 40 million shipping containers a year — more than one every second."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Singapore",
+    "https://en.wikipedia.org/wiki/Singapore",
+    "https://en.wikipedia.org/wiki/History_of_Singapore"
+  ]
+}

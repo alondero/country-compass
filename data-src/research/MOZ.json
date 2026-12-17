@@ -1,0 +1,99 @@
+{
+  "cca3": "MOZ",
+  "flag_story": {
+    "summary": "Mozambique's flag has green, black and yellow stripes with a red triangle at the hoist, and inside the triangle sit a star, a book, a hoe and an AK-47 rifle. It was adopted in 1983, adapted from the flag of FRELIMO, the movement that won independence from Portugal.",
+    "timeline": [
+      {
+        "year": "1974",
+        "title": "FRELIMO's flag in the transition",
+        "image": "idx:2",
+        "story": "After a revolution in Portugal in 1974, the colonial war ended and Portugal agreed to hand over power. During the transition Mozambique flew Portugal's flag beside the flag of FRELIMO, which already had the green, black and yellow stripes and red triangle but no emblem."
+      },
+      {
+        "year": "1975",
+        "title": "Independence",
+        "image": "idx:3",
+        "story": "Mozambique became independent on 25 June 1975 under FRELIMO. Its new flag used diagonal stripes and a white cogwheel charged with a red star, an AK-47, a hoe and an open book — slogans of the new one-party state."
+      },
+      {
+        "year": "1983",
+        "title": "The cogwheel goes",
+        "image": "idx:4",
+        "story": "In April 1983 the flag was changed to match FRELIMO's design: horizontal stripes and a red triangle. For a few weeks the old emblem, including the cogwheel, sat on a large gold star inside the triangle."
+      },
+      {
+        "year": "1983",
+        "title": "The flag today",
+        "image": "current",
+        "story": "On 1 May 1983 the cogwheel was removed and the emblem settled into its present form. The design has not changed since, though many people have called for the rifle to be taken off the flag."
+      }
+    ],
+    "meaning": {
+      "intro": "The colours stand for the land, the people and the struggle for independence, while the symbols stand for education, work and defence.",
+      "elements": [
+        {
+          "part": "Red triangle",
+          "meaning": "Stands for resistance against colonial rule and for the defence of the country."
+        },
+        {
+          "part": "Green",
+          "meaning": "Stands for the soil and the land that Mozambicans farm."
+        },
+        {
+          "part": "Black",
+          "meaning": "Stands for the African continent."
+        },
+        {
+          "part": "Golden-yellow",
+          "meaning": "Stands for the minerals and other wealth beneath the soil."
+        },
+        {
+          "part": "White stripes",
+          "meaning": "Stand for peace and for the justice of the Mozambican people's struggle."
+        },
+        {
+          "part": "Star, book, hoe and rifle",
+          "meaning": "The star stands for international solidarity. The book means education, the hoe means farming and production, and the AK-47 rifle means defence."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Bantu-speaking farmers and ironworkers settled the region by around 400 CE, and by the 1400s Swahili traders ran ports such as Sofala on the coast. The Portuguese explorer Vasco da Gama reached Mozambique in 1498, and Portugal slowly built a colony, taking full control in the early 1900s. In 1964 FRELIMO (the Mozambique Liberation Front) began an armed struggle for independence. After Portugal's 1974 revolution, the war ended and Mozambique became independent on 25 June 1975. A long civil war between FRELIMO and the RENAMO movement followed, lasting until a peace agreement in 1992. A new constitution in 1990 introduced multi-party elections.",
+    "moments": [
+      {
+        "year": "1498",
+        "event": "Vasco da Gama reaches Mozambique on his way to India, and Portuguese trade posts follow."
+      },
+      {
+        "year": "1964–1974",
+        "event": "FRELIMO fights an armed campaign for independence from Portugal."
+      },
+      {
+        "year": "1975",
+        "event": "Mozambique becomes independent on 25 June."
+      },
+      {
+        "year": "1977–1992",
+        "event": "A civil war between FRELIMO and RENAMO causes widespread suffering."
+      },
+      {
+        "year": "1992",
+        "event": "A peace agreement ends the civil war and leads to multi-party elections."
+      }
+    ]
+  },
+  "capital_note": "Maputo sits in the far south of the country on Maputo Bay, close to the borders with South Africa and Eswatini. It was called Lourenço Marques until 1976, when it was renamed after a local chief.",
+  "trivia": [
+    "Mozambique's flag is the only national flag in the world with a modern rifle on it.",
+    "The country is named after the island of Mozambique, whose name probably comes from Musa al-Biq, an Arab trader who lived there.",
+    "The Cahora Bassa dam on the Zambezi river is one of Africa's largest hydroelectric dams and supplies electricity to several countries.",
+    "Mozambique's coastline along the Indian Ocean is about 2,500 km long.",
+    "The Island of Mozambique, a former Portuguese trading base, is a UNESCO World Heritage Site with a fortress begun in the 1500s."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Mozambique",
+    "https://en.wikipedia.org/wiki/Mozambique",
+    "https://en.wikipedia.org/wiki/History_of_Mozambique"
+  ]
+}

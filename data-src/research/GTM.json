@@ -1,0 +1,94 @@
+{
+  "cca3": "GTM",
+  "flag_story": {
+    "summary": "Guatemala's blue and white come from the Central American federation that first held the region together. In 1851 a conservative government replaced them with the red and yellow of Spain; twenty years later a liberal revolution brought the blue and white back as vertical stripes.",
+    "timeline": [
+      {
+        "year": "1823",
+        "title": "The colours of Central America",
+        "image": "idx:35",
+        "story": "After independence from Spain in 1821, Guatemala joined the United Provinces of Central America. The new union's flag was blue and white, copied from Argentina's flag, and Guatemala used it, with a badge in the middle, until the federation fell apart."
+      },
+      {
+        "year": "1851",
+        "title": "Spanish red and yellow",
+        "image": "idx:15",
+        "story": "In 1851 a faction that looked back to Spain took power. The blue and white flag was dropped and replaced by a design using the Spanish colours of red and yellow. It was meant to show that Guatemala's future lay with its Spanish past rather than with the federal experiment."
+      },
+      {
+        "year": "1871",
+        "title": "Blue and white return, standing upright",
+        "image": "current",
+        "story": "On 17 August 1871 the Liberal Revolution brought down the conservatives, and the old colours were restored, now as vertical stripes so the flag could not be confused with others in the region. A new coat of arms went in the white band: a quetzal, the date 15 September 1821, bay laurel, crossed rifles and swords. The arms were redrawn in 1968 and again in 1997, the version used today; earlier variants added ribbons."
+      }
+    ],
+    "meaning": {
+      "intro": "The flag takes the blue and white of the old Central American union, with a coat of arms that packs in the country's history.",
+      "elements": [
+        {
+          "part": "Sky blue",
+          "meaning": "Strength, justice, truth and loyalty. The colour is officially called 'Maya blue'."
+        },
+        {
+          "part": "White",
+          "meaning": "Purity, integrity, firmness and light; it sits in the middle so that the two blues frame it."
+        },
+        {
+          "part": "Quetzal",
+          "meaning": "The resplendent quetzal, Guatemala's national bird, standing for liberty. Its long green tail feathers were once used as money."
+        },
+        {
+          "part": "Scroll and date",
+          "meaning": "A parchment scroll carries the date of Central America's independence from Spain: 15 September 1821."
+        },
+        {
+          "part": "Rifles and swords",
+          "meaning": "Crossed rifles show that the country is ready to defend itself, and crossed swords stand for honour."
+        },
+        {
+          "part": "Laurel crown",
+          "meaning": "A crown of bay leaves, the classical symbol of victory."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Spanish rule in Guatemala began with Pedro de Alvarado's conquest in 1524 and lasted almost 300 years. On 15 September 1821 the province declared independence from Spain, briefly joined Mexico, and then became part of the Federal Republic of Central America. When that federation broke up in 1841 Guatemala was fully independent. Rafael Carrera's conservatives held power until the Liberal Revolution of 1871, which began a long period of Liberal rule. In 1944 a revolution started a decade of reform that ended with a US-backed coup in 1954. A civil war from 1960 to 1996 caused great suffering, including genocide against Maya communities; peace accords in 1996 ended it and democracy was restored.",
+    "moments": [
+      {
+        "year": "1524",
+        "event": "Pedro de Alvarado begins the Spanish conquest of Guatemala."
+      },
+      {
+        "year": "1821",
+        "event": "Guatemala and the other Central American provinces declare independence from Spain on 15 September."
+      },
+      {
+        "year": "1871",
+        "event": "The Liberal Revolution ends conservative rule and redraws the flag with vertical stripes."
+      },
+      {
+        "year": "1954",
+        "event": "A US-backed coup removes President Jacobo Árbenz, ending ten years of reform."
+      },
+      {
+        "year": "1996",
+        "event": "Peace accords end the 36-year civil war and democratic politics is restored."
+      }
+    ]
+  },
+  "capital_note": "Guatemala City lies in a high valley of the central highlands, about 1,500 metres above sea level. It was built in 1776 after earthquakes wrecked the old capital, Antigua Guatemala, and is now the largest city in Central America.",
+  "trivia": [
+    "The name Guatemala comes from a Nahuatl word meaning 'land of many trees', a name given by Mexica allies who came with the Spanish.",
+    "Tikal, one of the largest Maya cities, is in the northern forest of Petén and is a UNESCO World Heritage Site; its main temple rises 70 metres.",
+    "Lake Atitlán, ringed by three volcanoes, is the deepest lake in Central America at about 340 metres.",
+    "The quetzal gives its name to the country's currency, and the bird on the flag is so treasured that killing one has long been taboo.",
+    "Guatemala is the world's largest exporter of cardamom, the pod spice used in curries and coffee; it grows in the highlands of Alta Verapaz.",
+    "Guatemala is the most populous country in Central America, with about 17 million people, and a little over half of them have Maya or other Indigenous roots."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Guatemala",
+    "https://en.wikipedia.org/wiki/History_of_Guatemala",
+    "https://en.wikipedia.org/wiki/Guatemala"
+  ]
+}

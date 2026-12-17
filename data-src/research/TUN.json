@@ -1,0 +1,97 @@
+{
+  "cca3": "TUN",
+  "flag_story": {
+    "summary": "Tunisia's flag is red with a white disc holding a red crescent and star. The design goes back to the 1830s, when the bey created a flag for his navy that would not be confused with the plain red flags of other Mediterranean states; it has been the national flag since independence.",
+    "timeline": [
+      {
+        "year": "1200s–1574",
+        "title": "Flag of the Hafsid dynasty",
+        "image": "idx:2",
+        "story": "The Hafsids, a Berber family who ruled Ifriqiya from Tunis, chose a yellow flag with a white crescent. As caliphs they used a banner that was recognised across the Mediterranean, and their dynasty lasted until the Ottoman conquest of 1574."
+      },
+      {
+        "year": "1574–1831",
+        "title": "Beys of Tunis and their striped banners",
+        "image": "idx:13",
+        "story": "After 1574 Tunis was an Ottoman province, and from 1705 the local Husainid family ruled as beys with growing independence. Their ships flew banners of blue, red and green stripes with rounded ends; many Muslim states on the Mediterranean used plain red flags at sea instead."
+      },
+      {
+        "year": "1831",
+        "title": "The red flag with a crescent",
+        "image": "idx:7",
+        "story": "At the Battle of Navarino in 1827 the Tunisian fleet was destroyed while helping the Ottoman side. Bey Hussein II then ordered a new flag so his ships could be recognised: red, with a white disc carrying a red crescent and star. It was formally approved around 1831."
+      },
+      {
+        "year": "1959",
+        "title": "The flag of the republic",
+        "image": "idx:5",
+        "story": "Tunisia became independent in 1956 and a republic in 1957. The old bey's flag was kept, and on 1 June 1959 it was written into the constitution as the state flag. Under French rule from 1881 it had continued to fly, though for a few years France's flag was added in one corner."
+      },
+      {
+        "year": "1999",
+        "title": "The flag today",
+        "image": "current",
+        "story": "A law of 30 June 1999 fixed the exact proportions of the white disc, crescent and star. The design is otherwise the same one used since the 1830s, which makes Tunisia's flag one of the oldest designs still in use in Africa."
+      }
+    ],
+    "meaning": {
+      "intro": "The crescent and star come from the Ottoman world that ruled the region for centuries, and the red field has a long history of its own.",
+      "elements": [
+        {
+          "part": "Red",
+          "meaning": "A colour used by the beys and their armies, and now linked to the resistance and sacrifice of Tunisians in the struggle for independence."
+        },
+        {
+          "part": "White disc",
+          "meaning": "A white circle that makes the crescent and star stand out clearly against the red, and is often read as a sign of peace and purity."
+        },
+        {
+          "part": "Crescent and star",
+          "meaning": "Symbols of Islam, linked to the Ottoman Empire, which ruled Tunisia from 1574."
+        },
+        {
+          "part": "The flag's shape",
+          "meaning": "The 1999 law set the ratio at 2:3 and placed the disc at the centre, so that the flag looks the same from both sides."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Berbers lived in Tunisia long before Phoenician traders founded Carthage in 814 BC. Carthage became a great sea power before Rome destroyed it in 146 BC, and Rome then ruled the region for centuries. Arab armies arrived in the 600s, and Kairouan became a holy city. The Ottomans took over in 1574, and from 1705 the Husainid beys ruled in their name, acting ever more independently. France made Tunisia a protectorate in 1881 and held it until independence on 20 March 1956 under Habib Bourguiba, who made it a republic a year later. Protests that began in Sidi Bouzid in December 2010 forced president Ben Ali to flee, and Tunisia became the first Arab Spring country to hold free elections.",
+    "moments": [
+      {
+        "year": "814 BC",
+        "event": "Phoenician settlers found Carthage, which grows into Rome's greatest rival in the western Mediterranean."
+      },
+      {
+        "year": "670",
+        "event": "Arab armies found Kairouan, the first Islamic city in North Africa; the takeover of the region is completed by about 698."
+      },
+      {
+        "year": "1881",
+        "event": "France declares a protectorate over Tunisia, keeping the bey as a figurehead."
+      },
+      {
+        "year": "1956",
+        "event": "Tunisia becomes independent on 20 March after years of nationalist campaigning led by Habib Bourguiba."
+      },
+      {
+        "year": "2011",
+        "event": "Protests that began in December 2010 force president Ben Ali to flee on 14 January, starting the Arab Spring."
+      }
+    ]
+  },
+  "capital_note": "Tunis sits at the head of the Gulf of Tunis in the north-east of the country, beside the ruins of Carthage and its old harbour at La Goulette. It became the capital of the Hafsid caliphs in the 1200s and has been the seat of government ever since, with about 2.5 million people in its wider city.",
+  "trivia": [
+    "Tunisia contains the northernmost point of Africa, Cape Angela, on the coast near Bizerte.",
+    "Carthage was founded in 814 BC, and its general Hannibal crossed the Alps with war elephants in 218 BC to attack Rome.",
+    "Film-makers used southern Tunisia as the desert world of Tatooine in Star Wars, and the town of Tataouine gave the planet its name.",
+    "The revolution of 2010–11, which toppled president Ben Ali and spread across the Arab world, began after a street vendor, Mohamed Bouazizi, set himself on fire in Sidi Bouzid on 17 December 2010.",
+    "The amphitheatre at El Jem, built in the 200s, held up to 35,000 spectators and is one of the largest Roman amphitheatres in the world.",
+    "Tunisia banned polygamy outright in 1956, one of the first Muslim-majority countries to do so."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Tunisia",
+    "https://en.wikipedia.org/wiki/Tunisia"
+  ]
+}
