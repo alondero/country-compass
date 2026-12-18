@@ -8,7 +8,9 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.produceState
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -53,9 +55,11 @@ object AssetImages {
 @Composable
 fun rememberAssetImage(path: String, reqWidth: Int): ImageBitmap? {
     val context = LocalContext.current
-    return produceState<ImageBitmap?>(initialValue = null, path, reqWidth) {
-        value = withContext(Dispatchers.IO) { AssetImages.load(context.assets, path, reqWidth) }
-    }.value
+    val image = remember(path, reqWidth) { mutableStateOf<ImageBitmap?>(null) }
+    LaunchedEffect(path, reqWidth) {
+        image.value = withContext(Dispatchers.IO) { AssetImages.load(context.assets, path, reqWidth) }
+    }
+    return image.value
 }
 
 /**

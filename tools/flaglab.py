@@ -127,13 +127,13 @@ def download(url, dest):
 
 def load_index(code):
     p = LAB / code / "index.json"
-    return json.loads(p.read_text()) if p.exists() else []
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
 
 
 def save_index(code, idx):
     d = LAB / code
     d.mkdir(parents=True, exist_ok=True)
-    (d / "index.json").write_text(json.dumps(idx, indent=1, ensure_ascii=False))
+    (d / "index.json").write_text(json.dumps(idx, indent=1, ensure_ascii=False), encoding="utf-8")
 
 
 def font(size):

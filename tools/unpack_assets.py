@@ -21,8 +21,8 @@ DEST = ROOT / "app" / "src" / "main"
 
 def main() -> int:
     src = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / ".assets-branch" / "assets"
-    manifest = json.loads((src / "manifest.json").read_text())
-    b64 = "".join((src / f"chunk_{n:03d}.txt").read_text() for n in range(manifest["chunks"]))
+    manifest = json.loads((src / "manifest.json").read_text(encoding="utf-8"))
+    b64 = "".join((src / f"chunk_{n:03d}.txt").read_text(encoding="utf-8") for n in range(manifest["chunks"]))
     archive = base64.b64decode(b64)
     if hashlib.sha256(archive).hexdigest() != manifest["sha256"]:
         print("assets archive checksum mismatch", file=sys.stderr)

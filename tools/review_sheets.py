@@ -43,17 +43,17 @@ def wrap(draw, text, fnt, width):
 def main():
     # Read straight from the research sources (not the assembled bundle) so the sheets always
     # reflect the latest content.
-    base = json.loads((ROOT / "data-src" / "base.json").read_text())
+    base = json.loads((ROOT / "data-src" / "base.json").read_text(encoding="utf-8"))
     data = []
     for code, b in sorted(base.items()):
         rp = ROOT / "data-src" / "research" / f"{code}.json"
         if not rp.exists():
             continue
-        r = json.loads(rp.read_text())
+        r = json.loads(rp.read_text(encoding="utf-8"))
         idx = {}
         lp = ROOT / "data-src" / "lab" / code / "index.json"
         if lp.exists():
-            idx = {i["idx"]: i for i in json.loads(lp.read_text())}
+            idx = {i["idx"]: i for i in json.loads(lp.read_text(encoding="utf-8"))}
         tl = []
         for t in (r.get("flag_story") or {}).get("timeline", []):
             im = t.get("image", "")

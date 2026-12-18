@@ -33,9 +33,9 @@ def shrink(src: Path, dest: Path, max_w=330):
 
 
 def main():
-    base = json.loads((SRC / "base.json").read_text())
-    flags_manifest = json.loads((SRC / "flags" / "manifest.json").read_text())
-    snapped = json.loads((SRC / "capitals_snapped.json").read_text())
+    base = json.loads((SRC / "base.json").read_text(encoding="utf-8"))
+    flags_manifest = json.loads((SRC / "flags" / "manifest.json").read_text(encoding="utf-8"))
+    snapped = json.loads((SRC / "capitals_snapped.json").read_text(encoding="utf-8"))
     (ASSETS / "flags").mkdir(parents=True, exist_ok=True)
     # Clear only today's country flag images; keep the former-state flag images built by
     # tools/build_history.py in the same folder.
@@ -59,7 +59,7 @@ def main():
 
         rp = SRC / "research" / f"{code}.json"
         if rp.exists():
-            r = json.loads(rp.read_text())
+            r = json.loads(rp.read_text(encoding="utf-8"))
         else:
             r = {}
             missing_content.append(code)
@@ -67,7 +67,7 @@ def main():
         lab_idx = {}
         lp = SRC / "lab" / code / "index.json"
         if lp.exists():
-            lab_idx = {i["idx"]: i for i in json.loads(lp.read_text())}
+            lab_idx = {i["idx"]: i for i in json.loads(lp.read_text(encoding="utf-8"))}
 
         story = r.get("flag_story") or {}
         timeline = []
@@ -125,7 +125,9 @@ def main():
 
     countries.sort(key=lambda c: c["name"].lower())
     (ASSETS / "countries.json").write_text(
-        json.dumps({"version": 1, "countries": countries}, ensure_ascii=False, separators=(",", ":")))
+        json.dumps({"version": 1, "countries": countries}, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
     n_hist = len(list((ASSETS / "history").glob("*.png")))
     size = sum(p.stat().st_size for p in ASSETS.rglob("*") if p.is_file())
     print(f"{len(countries)} countries; {n_hist} history images; assets {size/1e6:.1f} MB")

@@ -23,9 +23,19 @@ val releaseKeyPassword = System.getenv("RELEASE_KEY_PASSWORD") ?: keystoreProps.
 
 // Version comes from -PappVersion=0.1.0 (the release workflow passes the version being released).
 val appVersion = (project.findProperty("appVersion") as String?) ?: "0.1.0"
+val appIdSuffix = (project.findProperty("applicationIdSuffix") as String?)
+    ?: System.getenv("COUNTRY_COMPASS_APPLICATION_ID_SUFFIX")
+    ?: ""
 val appVersionCode = appVersion.split(".")
     .map { it.takeWhile(Char::isDigit).toIntOrNull() ?: 0 }
     .let { parts -> parts.getOrElse(0) { 0 } * 10000 + parts.getOrElse(1) { 0 } * 100 + parts.getOrElse(2) { 0 } }
+
+val robolectricAndroidAll = configurations.create("robolectricAndroidAll")
+val robolectricJarsDir = rootProject.layout.buildDirectory.dir("robolectric-jars")
+val robolectricJars = tasks.register<Sync>("robolectricJars") {
+    from(robolectricAndroidAll)
+    into(robolectricJarsDir)
+}
 
 android {
     namespace = "com.countrycompass.app"
@@ -34,6 +44,9 @@ android {
 
     defaultConfig {
         applicationId = "com.countrycompass.app"
+        if (appIdSuffix.isNotEmpty()) {
+            applicationIdSuffix = appIdSuffix
+        }
         minSdk = 26
         targetSdk = 35
         versionCode = appVersionCode
@@ -77,10 +90,14 @@ android {
             isReturnDefaultValues = true
             all {
                 it.maxHeapSize = "1g"
-                // Robolectric's Android runtime jar is kept in the project so the tests never
-                // depend on Maven Central being reachable.
+                it.dependsOn(robolectricJars)
+                // Robolectric's Android runtime jar is resolved into the build directory so the tests
+                // never depend on Maven Central being reachable at test time.
                 it.systemProperty("robolectric.offline", "true")
-                it.systemProperty("robolectric.dependency.dir", rootProject.file(".robolectric").absolutePath)
+                it.systemProperty(
+                    "robolectric.dependency.dir",
+                    robolectricJarsDir.get().asFile.absolutePath,
+                )
             }
         }
     }
@@ -103,6 +120,8 @@ tasks.configureEach {
 }
 
 dependencies {
+    add("robolectricAndroidAll", "org.robolectric:android-all-instrumented:15-robolectric-12650502-i7")
+
     val composeBom = platform("androidx.compose:compose-bom:2024.10.01")
     implementation(composeBom)
     implementation("androidx.core:core-ktx:1.15.0")

@@ -48,7 +48,7 @@ def main() -> int:
     for old in OUT.glob("chunk_*.txt"):
         old.unlink()
     for n, chunk in enumerate(chunks):
-        (OUT / f"chunk_{n:03d}.txt").write_text(chunk)
+        (OUT / f"chunk_{n:03d}.txt").write_text(chunk, encoding="utf-8")
     files = sum(1 for p in SRC.rglob("*") if p.is_file())
     manifest = {
         "format": "base64 chunks of a tar.gz of app/src/main/assets",
@@ -58,7 +58,7 @@ def main() -> int:
         "chunks": len(chunks),
         "chunk_size": CHUNK,
     }
-    (OUT / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n")
+    (OUT / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n", encoding="utf-8")
     print(f"{files} files, {len(archive) / 1e6:.1f} MB -> {len(chunks)} chunks in {OUT}")
     print(f"sha256 {manifest['sha256']}")
     return 0

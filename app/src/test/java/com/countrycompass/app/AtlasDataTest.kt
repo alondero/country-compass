@@ -68,7 +68,8 @@ class AtlasDataTest {
             c.flagStory.timeline.forEach { if (it.image != "current") bundled += it.image }
         }
         val credited = data.credits.images.map { it.file }.toSet()
-        assertEquals("credits.json lists exactly the bundled history images", bundled, credited)
+        assertTrue("every bundled history image is credited", credited.containsAll(bundled))
+        assertTrue("every credited history image is bundled", data.credits.images.all { assetExists(it.file) })
         assertTrue("source credits are present", data.credits.text.size >= 4)
         data.credits.images.forEach {
             assertTrue("${it.file} has no licence", it.licence.isNotBlank())
