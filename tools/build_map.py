@@ -181,11 +181,11 @@ def natural_earth() -> dict:
         req = urllib.request.Request(NE_URL, headers={"User-Agent": "CountryCompassBuilder/1.0"})
         with urllib.request.urlopen(req, timeout=300) as r:
             path.write_bytes(r.read())
-    return json.loads(path.read_text())
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def main():
-    base = json.loads((SRC / "base.json").read_text())
+    base = json.loads((SRC / "base.json").read_text(encoding="utf-8"))
     covered = set(base)
     ne = natural_earth()
 
@@ -327,7 +327,7 @@ def main():
             # would put it on the wrong island, so keep the true position and let the pin sit
             # in the sea beside the island.
             snapped[t["code"]] = {"lat": lat, "lon": lon, "moved_km": 0.0, "offshore": True}
-    (SRC / "capitals_snapped.json").write_text(json.dumps(snapped, indent=1))
+    (SRC / "capitals_snapped.json").write_text(json.dumps(snapped, indent=1), encoding="utf-8")
     moved = {k: v["moved_km"] for k, v in snapped.items() if v["moved_km"] > 0}
     print(f"capitals moved onto their country outline: {len(moved)} (max {max(moved.values(), default=0)} km)")
 
@@ -335,7 +335,7 @@ def main():
     (SRC / "map_summary.json").write_text(json.dumps({
         "countries": n_cov, "others": n_oth, "rings": n_rings, "points": n_pts, "bytes": size,
         "largest": sorted(((t["ringCount"], t["code"]) for t in table), reverse=True)[:12],
-    }, indent=1))
+    }, indent=1), encoding="utf-8")
     print(f"wrote {out} ({size/1024:.0f} KB): {n_cov} countries, {n_oth} other territories, "
           f"{n_rings} rings, {n_pts} points")
     print("missing:", sorted(missing))

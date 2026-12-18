@@ -55,7 +55,7 @@ def main():
     # while the app keeps the tricolour of the internationally recognised government and explains
     # the white flag in the flag story.
     exclude = set(sys.argv[sys.argv.index("--exclude") + 1].split(",")) if "--exclude" in sys.argv else set()
-    base = json.loads((SRC / "base.json").read_text())
+    base = json.loads((SRC / "base.json").read_text(encoding="utf-8"))
     out_dir = SRC / "flags-commons"
     out_dir.mkdir(exist_ok=True)
     report = []
@@ -94,11 +94,11 @@ def main():
         time.sleep(0.15)
 
     manifest_path = SRC / "flags" / "manifest.json"
-    manifest = json.loads(manifest_path.read_text())
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     for code, what, _ in report:
         if apply and what.startswith("differs") and code in manifest and code not in exclude:
             manifest[code]["source"] = "commons"
-    manifest_path.write_text(json.dumps(manifest, indent=1))
+    manifest_path.write_text(json.dumps(manifest, indent=1), encoding="utf-8")
 
     print(f"{len(base)} countries checked; {len(report)} need attention")
     for code, what, _ in report:

@@ -44,7 +44,7 @@ def errs_for(code, d, base):
     idx = {}
     p = LAB / code / "index.json"
     if p.exists():
-        idx = {i["idx"]: i for i in json.loads(p.read_text())}
+        idx = {i["idx"]: i for i in json.loads(p.read_text(encoding="utf-8"))}
     for n, t in enumerate(tl):
         if not t.get("year"):
             e.append(f"timeline[{n}] missing year")
@@ -119,7 +119,7 @@ def main():
     ap.add_argument("codes", nargs="*")
     ap.add_argument("--all", action="store_true")
     a = ap.parse_args()
-    base = json.loads(BASE.read_text()) if BASE.exists() else {}
+    base = json.loads(BASE.read_text(encoding="utf-8")) if BASE.exists() else {}
     codes = sorted(p.stem for p in RES.glob("*.json")) if a.all else [c.upper() for c in a.codes]
     bad = 0
     for code in codes:
@@ -129,7 +129,7 @@ def main():
             bad += 1
             continue
         try:
-            d = json.loads(p.read_text())
+            d = json.loads(p.read_text(encoding="utf-8"))
         except json.JSONDecodeError as ex:
             print(f"{code}: INVALID JSON: {ex}")
             bad += 1

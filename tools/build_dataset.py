@@ -182,7 +182,7 @@ def mledoze_countries() -> list:
         req = urllib.request.Request(COUNTRIES_URL, headers={"User-Agent": "CountryCompassBuilder/1.0"})
         with urllib.request.urlopen(req, timeout=300) as r:
             path.write_bytes(r.read())
-    return json.loads(path.read_text())
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def main():
@@ -295,7 +295,7 @@ def main():
             "wiki_title": titles[code],
         }
 
-    (SRC / "base.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+    (SRC / "base.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     bad = [k for k, v in out.items() if not v["population"] or not v["capital_coord"]]
     print("wrote", len(out), "countries; incomplete:", bad, file=sys.stderr)
     for k in ("FRA", "JPN", "ZAF", "BOL", "LKA", "VAT", "PSE", "TUV"):

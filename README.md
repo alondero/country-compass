@@ -49,24 +49,31 @@ The `.aab` in the same release is the bundle to upload to Google Play.
 
 ## Build and test
 
-The project needs a JDK 17, Gradle 8.11.1 and the Android SDK (platform 35, build-tools 35.0.0).
-There is no Gradle wrapper in the repository; run `gradle wrapper` once if you want one.
+The project needs a JDK 17 or newer and the Android SDK (platform 35, build-tools 35.0.0).
+The Gradle wrapper runs the required Gradle 8.11.1.
 
 The flag images and the map are binary files that are not kept on `main`. Restore them from the
-`assets` branch first:
+`assets` branch first. This archive pipeline assumes Git Bash or another POSIX-compatible shell;
+on Windows, use Git Bash because Windows PowerShell 5.1 can corrupt binary data piped between
+native programs:
 
 ```
-git worktree add .assets-branch assets
+mkdir -p .assets-branch
+git archive origin/assets assets | tar -x -C .assets-branch
 python3 tools/unpack_assets.py
 ```
 
 Then:
 
 ```
-gradle :app:assembleDebug                 # debug APK
-gradle :app:testDebugUnitTest             # unit + Robolectric screen tests
-gradle :app:assembleRelease :app:bundleRelease -PappVersion=0.1.0
+./gradlew :app:assembleDebug                 # debug APK
+./gradlew :app:testDebugUnitTest             # unit + Robolectric screen tests
+./gradlew :app:assembleRelease :app:bundleRelease -PappVersion=0.1.0
 ```
+
+Pass `-PapplicationIdSuffix=.wt1` (or set `COUNTRY_COMPASS_APPLICATION_ID_SUFFIX`) to install a
+worktree-specific debug copy of the app side by side with the normal one. Release builds always use
+the normal application ID.
 
 The tests load the real asset bundle: they check that all 195 countries have their key facts,
 that every timeline image exists and is credited, that the map covers every country, that tapping
@@ -74,8 +81,8 @@ a point on the map finds the right country (including enclaves), that capitals s
 country, that north is up and that dragging moves the map with the finger, and they render the real
 screens to `app/build/screenshots/`.
 
-Robolectric's Android runtime jar is kept in `.robolectric/` (about 200 MB, git-ignored) so the
-tests never depend on Maven Central being reachable.
+Gradle resolves Robolectric's Android runtime jar into `build/robolectric-jars/` before the
+tests, and the tests then run offline.
 
 ## Releases
 
@@ -151,7 +158,7 @@ python3 tools/assemble.py
 python3 tools/build_history.py        # historical maps, former-state pages and flags
 python3 tools/build_credits.py
 python3 tools/pack_assets.py          # if the binary assets changed
-gradle :app:testDebugUnitTest
+./gradlew :app:testDebugUnitTest
 ```
 
 ## Sources and licences

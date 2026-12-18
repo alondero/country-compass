@@ -48,7 +48,7 @@ def commons_flag(name):
 
 
 def main():
-    base = json.loads((SRC / "base.json").read_text())
+    base = json.loads((SRC / "base.json").read_text(encoding="utf-8"))
     OUT.mkdir(parents=True, exist_ok=True)
     manifest = {}
     failed = []
@@ -85,7 +85,7 @@ def main():
             continue
         im = Image.open(dest)
         manifest[code] = {"file": dest.name, "source": src, "width": im.width, "height": im.height}
-    (OUT / "manifest.json").write_text(json.dumps(manifest, indent=1))
+    (OUT / "manifest.json").write_text(json.dumps(manifest, indent=1), encoding="utf-8")
     print(f"{len(manifest)}/195 flags ready; failed: {failed}")
     return 1 if failed else 0
 
