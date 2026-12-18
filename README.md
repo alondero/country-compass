@@ -53,7 +53,9 @@ The project needs a JDK 17 or newer and the Android SDK (platform 35, build-tool
 The Gradle wrapper runs the required Gradle 8.11.1.
 
 The flag images and the map are binary files that are not kept on `main`. Restore them from the
-`assets` branch first:
+`assets` branch first. This archive pipeline assumes Git Bash or another POSIX-compatible shell;
+on Windows, use Git Bash because Windows PowerShell 5.1 can corrupt binary data piped between
+native programs:
 
 ```
 mkdir -p .assets-branch
@@ -70,7 +72,8 @@ Then:
 ```
 
 Pass `-PapplicationIdSuffix=.wt1` (or set `COUNTRY_COMPASS_APPLICATION_ID_SUFFIX`) to install a
-worktree-specific copy of the app side by side with the normal one.
+worktree-specific debug copy of the app side by side with the normal one. Release builds always use
+the normal application ID.
 
 The tests load the real asset bundle: they check that all 195 countries have their key facts,
 that every timeline image exists and is credited, that the map covers every country, that tapping

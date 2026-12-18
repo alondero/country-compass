@@ -44,9 +44,6 @@ android {
 
     defaultConfig {
         applicationId = "com.countrycompass.app"
-        if (appIdSuffix.isNotEmpty()) {
-            applicationIdSuffix = appIdSuffix
-        }
         minSdk = 26
         targetSdk = 35
         versionCode = appVersionCode
@@ -66,6 +63,11 @@ android {
     }
 
     buildTypes {
+        debug {
+            if (appIdSuffix.isNotEmpty()) {
+                applicationIdSuffix = appIdSuffix
+            }
+        }
         release {
             isMinifyEnabled = true
             isShrinkResources = true
