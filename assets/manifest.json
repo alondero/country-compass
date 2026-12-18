@@ -1,8 +1,8 @@
 {
  "format": "base64 chunks of a tar.gz of app/src/main/assets",
- "sha256": "6223e5fa5721a12c86f21351de788fcf2842dc67c1234c1adae7e3ac6cc41472",
- "bytes": 7993166,
- "files": 968,
- "chunks": 36,
+ "sha256": "5a6b886d1257928e457c4b9c38b7d9916bb9013867512370d72edbda39d3db67",
+ "bytes": 8942971,
+ "files": 1003,
+ "chunks": 40,
  "chunk_size": 300000
 }
