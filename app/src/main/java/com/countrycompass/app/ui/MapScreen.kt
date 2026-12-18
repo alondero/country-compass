@@ -38,6 +38,8 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
+import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderDefaults
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -53,17 +55,23 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.countrycompass.app.data.AtlasData
 import com.countrycompass.app.data.Country
+import com.countrycompass.app.data.MapSnapshot
 import com.countrycompass.app.map.EqualEarth
 import com.countrycompass.app.map.MapController
 import com.countrycompass.app.map.Viewport
 import com.countrycompass.app.ui.theme.mapPalette
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
+import java.time.LocalDate
+import kotlin.math.roundToInt
 
 @Composable
 fun MapScreen(
@@ -91,33 +99,48 @@ fun MapScreen(
     var flyJob by remember { mutableStateOf<Job?>(null) }
     var query by rememberSaveable { mutableStateOf("") }
     var region by rememberSaveable { mutableStateOf<String?>(null) }
+    var snapshotIndex by rememberSaveable { mutableStateOf(data.snapshots.lastIndex) }
 
-    val names = remember(data) { data.countries.associate { it.code to it.name } }
-    val regions = remember(data) { data.countries.associate { it.code to it.region } }
-    val capitals = remember(data) {
-        data.countries.mapNotNull { c ->
+    val snapshot: MapSnapshot = data.snapshots.getOrElse(snapshotIndex) { data.snapshots.last() }
+    val activeWorld = snapshot.world
+    val names = snapshot.names
+    val selectable = remember(snapshot, data) {
+        activeWorld.covered.mapNotNull { shape ->
+            data.anyCountry(shape.code)?.let { shape.code to it }
+        }.toMap()
+    }
+    val regions = remember(snapshot, selectable) { selectable.mapValues { it.value.region } }
+    val capitals = remember(snapshot, selectable) {
+        selectable.values.mapNotNull { c ->
             val coord = c.capitalCoord ?: return@mapNotNull null
             val xy = FloatArray(2)
             EqualEarth.project(coord[1], coord[0], xy, 0)
             c.code to CapitalMarker(c.capital, xy[0], xy[1])
         }.toMap()
     }
-    val matches = remember(query, data) {
+    val matches = remember(query, snapshot, selectable) {
         val q = query.trim()
         if (q.isEmpty()) emptyList()
-        else data.countries
-            .filter { it.name.startsWith(q, ignoreCase = true) || it.name.contains(q, ignoreCase = true) }
-            .sortedBy { if (it.name.startsWith(q, ignoreCase = true)) 0 else 1 }
+        else selectable.values
+            .filter { c ->
+                val label = names[c.code] ?: c.name
+                label.startsWith(q, ignoreCase = true) || label.contains(q, ignoreCase = true) ||
+                    c.name.contains(q, ignoreCase = true) || c.officialName.contains(q, ignoreCase = true)
+            }
+            .sortedBy { c ->
+                val label = names[c.code] ?: c.name
+                if (label.startsWith(q, ignoreCase = true) || c.name.startsWith(q, ignoreCase = true)) 0 else 1
+            }
             .take(6)
     }
-    val selectedCountry: Country? = data.country(selected)
+    val selectedCountry: Country? = selected?.let { selectable[it] }
 
     fun focusCountry(country: Country) {
         selected = country.code
         query = ""
         focusManager.clearFocus()
-        val shape = data.world.byCode[country.code] ?: return
-        val bottomPad = with(density) { 150.dp.toPx() }
+        val shape = activeWorld.byCode[country.code] ?: return
+        val bottomPad = with(density) { 300.dp.toPx() }
         // Frame the country's main landmass, not its overseas territories on the far side of
         // the world, so looking a country up actually zooms in on it.
         val coord = country.capitalCoord
@@ -128,13 +151,13 @@ fun MapScreen(
 
     Box(modifier.fillMaxSize().background(palette.ocean)) {
         WorldMapView(
-            world = data.world,
+            world = activeWorld,
             names = names,
             regions = regions,
             capitals = capitals,
             palette = palette,
             controller = controller,
-            selected = selected,
+            selected = selectedCountry?.code,
             dimRegion = region,
             onTap = { code -> selected = code },
             onInteract = {
@@ -241,80 +264,166 @@ fun MapScreen(
             MapButton(Icons.Default.Public, "Show the whole world") { controller.reset() }
         }
 
-        AnimatedVisibility(
-            visible = !interacted && selectedCountry == null,
-            modifier = Modifier.align(Alignment.BottomCenter),
-            enter = fadeIn(),
-            exit = fadeOut(),
+        Column(
+            Modifier
+                .align(Alignment.BottomCenter)
+                .fillMaxWidth(),
+            horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Surface(
-                shape = RoundedCornerShape(20.dp),
-                tonalElevation = 3.dp,
-                shadowElevation = 3.dp,
-                modifier = Modifier.padding(16.dp),
+            AnimatedVisibility(
+                visible = !interacted && selectedCountry == null,
+                enter = fadeIn(),
+                exit = fadeOut(),
             ) {
-                Text(
-                    "Drag to move · pinch to zoom · tap a country",
-                    style = MaterialTheme.typography.labelLarge,
-                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 10.dp),
-                )
-            }
-        }
-
-        AnimatedVisibility(
-            visible = selectedCountry != null,
-            modifier = Modifier.align(Alignment.BottomCenter),
-            enter = slideInVertically { it } + fadeIn(),
-            exit = slideOutVertically { it } + fadeOut(),
-        ) {
-            selectedCountry?.let { c ->
                 Surface(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(12.dp),
                     shape = RoundedCornerShape(20.dp),
-                    tonalElevation = 6.dp,
-                    shadowElevation = 6.dp,
+                    tonalElevation = 3.dp,
+                    shadowElevation = 3.dp,
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 6.dp),
                 ) {
-                    Row(
-                        Modifier.padding(12.dp),
-                        verticalAlignment = Alignment.CenterVertically,
+                    Text(
+                        "Drag to move · pinch to zoom · tap a country",
+                        style = MaterialTheme.typography.labelLarge,
+                        modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
+                    )
+                }
+            }
+
+            AnimatedVisibility(
+                visible = selectedCountry != null,
+                enter = slideInVertically { it } + fadeIn(),
+                exit = slideOutVertically { it } + fadeOut(),
+            ) {
+                selectedCountry?.let { c ->
+                    Surface(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 12.dp, vertical = 4.dp),
+                        shape = RoundedCornerShape(20.dp),
+                        tonalElevation = 6.dp,
+                        shadowElevation = 6.dp,
                     ) {
-                        AssetImage(
-                            c.flag,
-                            "Flag of ${c.name}",
-                            Modifier.size(84.dp, 56.dp).clip(RoundedCornerShape(8.dp)),
-                        )
-                        Spacer(Modifier.width(12.dp))
-                        Column(Modifier.weight(1f)) {
-                            Text(
-                                c.name,
-                                style = MaterialTheme.typography.titleMedium,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis,
+                        Row(
+                            Modifier.padding(12.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            AssetImage(
+                                c.flag,
+                                "Flag of ${c.name}",
+                                Modifier.size(84.dp, 56.dp).clip(RoundedCornerShape(8.dp)),
                             )
-                            Text(
-                                summaryLine(c),
-                                style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                maxLines = 2,
-                                overflow = TextOverflow.Ellipsis,
-                            )
+                            Spacer(Modifier.width(12.dp))
+                            Column(Modifier.weight(1f)) {
+                                Text(
+                                    c.name,
+                                    style = MaterialTheme.typography.titleMedium,
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Ellipsis,
+                                )
+                                Text(
+                                    summaryLine(c),
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    maxLines = 2,
+                                    overflow = TextOverflow.Ellipsis,
+                                )
+                            }
+                            Spacer(Modifier.width(8.dp))
+                            Button(onClick = { onOpenCountry(c.code) }) { Text("Explore") }
                         }
-                        Spacer(Modifier.width(8.dp))
-                        Button(onClick = { onOpenCountry(c.code) }) { Text("Explore") }
                     }
                 }
             }
+
+            TimelineBar(
+                snapshots = data.snapshots,
+                index = snapshotIndex,
+                onIndexChange = { next ->
+                    val clamped = next.coerceIn(0, data.snapshots.lastIndex)
+                    if (clamped != snapshotIndex) {
+                        snapshotIndex = clamped
+                        val nextWorld = data.snapshots[clamped].world
+                        if (selected != null && nextWorld.byCode[selected]?.covered != true) {
+                            selected = null
+                        }
+                    }
+                },
+                modifier = Modifier.padding(horizontal = 12.dp),
+            )
+            Spacer(Modifier.height(12.dp))
         }
     }
 }
 
 private fun summaryLine(c: Country): String {
     val parts = mutableListOf<String>()
+    if (c.period.isNotBlank()) parts += c.period
     if (c.capital.isNotBlank()) parts += "Capital: ${c.capital}"
     if (c.population != null) parts += "${formatPopulation(c.population)} people"
     return parts.joinToString(" · ")
+}
+
+@Composable
+private fun TimelineBar(
+    snapshots: List<MapSnapshot>,
+    index: Int,
+    onIndexChange: (Int) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    if (snapshots.size < 2) return
+    val snapshot = snapshots.getOrElse(index) { snapshots.last() }
+    Surface(
+        modifier = modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(20.dp),
+        tonalElevation = 6.dp,
+        shadowElevation = 6.dp,
+    ) {
+        Column(Modifier.padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 6.dp)) {
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text(
+                        if (snapshot.isCurrent) "Today" else snapshot.label,
+                        style = MaterialTheme.typography.titleLarge,
+                    )
+                    Text(
+                        if (snapshot.isCurrent) "Present day · ${LocalDate.now().year}"
+                        else "Borders and names in ${snapshot.label}",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+                Text(
+                    "${index + 1} / ${snapshots.size}",
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            Slider(
+                value = index.toFloat(),
+                onValueChange = { onIndexChange(it.roundToInt()) },
+                valueRange = 0f..snapshots.lastIndex.toFloat(),
+                steps = (snapshots.size - 2).coerceAtLeast(0),
+                colors = SliderDefaults.colors(),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("timeline_slider")
+                    .semantics { contentDescription = "Timeline year" },
+            )
+            Row(Modifier.fillMaxWidth()) {
+                Text(
+                    snapshots.first().label,
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                Spacer(Modifier.weight(1f))
+                Text(
+                    snapshots.last().label,
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+    }
 }
 
 @Composable

@@ -118,7 +118,7 @@ private fun AtlasNavigation(data: AtlasData) {
                 arguments = listOf(navArgument("code") { type = NavType.StringType }),
             ) { entry ->
                 val code = entry.arguments?.getString("code")
-                val country = data.country(code)
+                val country = data.anyCountry(code)
                 if (country == null) {
                     Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                         Text("That country could not be found.")

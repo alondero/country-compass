@@ -1,0 +1,114 @@
+{
+  "code": "DDR",
+  "name": "East Germany",
+  "officialName": "German Democratic Republic",
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "period": "1949–1990",
+  "capital": "Berlin",
+  "otherCapitals": [],
+  "capitalCoord": [
+    52.52,
+    13.405
+  ],
+  "capitalNote": "East Berlin was the capital of the GDR, though the whole city of Berlin was formally divided into four occupation sectors. The Berlin Wall, built in 1961, separated East Berlin from West Berlin until 1989.",
+  "population": 16111000,
+  "populationYear": 1990,
+  "areaKm2": 108333,
+  "currency": {
+    "code": "DDM",
+    "name": "East German mark",
+    "symbol": "M"
+  },
+  "languages": [
+    "German",
+    "Sorbian"
+  ],
+  "neighbours": [
+    "FRG",
+    "POL",
+    "CSK"
+  ],
+  "flag": "File:Flag of East Germany.svg",
+  "flag_story": {
+    "summary": "East Germany first used the same black-red-gold tricolour as West Germany. In 1959 it added the hammer, compass and ring of rye to the centre to make the socialist state's flag clearly different.",
+    "timeline": [
+      {
+        "year": "1949",
+        "title": "One tricolour, two German states",
+        "image": "File:Flag of Germany.svg",
+        "story": "When the German Democratic Republic was founded in October 1949, it adopted the black-red-gold tricolour used by the Frankfurt Parliament of 1848 and by the Weimar Republic. West Germany chose the same flag the same year."
+      },
+      {
+        "year": "1959",
+        "title": "The hammer and compass",
+        "image": "File:Flag of East Germany.svg",
+        "story": "On 1 October 1959 the GDR added its state emblem to the centre of the flag: a hammer for workers, a compass for the intelligentsia and a ring of rye for farmers. West Germany regarded the new flag as a challenge to its claim to represent all Germans."
+      },
+      {
+        "year": "1990",
+        "title": "The flag is lowered",
+        "image": "current",
+        "story": "The Berlin Wall opened in November 1989 and the GDR held its first free elections in March 1990. On 3 October 1990 the five eastern states joined the Federal Republic of Germany and the flag with the hammer, compass and rye was retired."
+      }
+    ],
+    "meaning": {
+      "intro": "East Germany's flag started as a copy of the West German flag and became a socialist emblem in 1959.",
+      "elements": [
+        {
+          "part": "Black, red and gold",
+          "meaning": "The colours of the 1848 revolution and the Weimar Republic, which both German states claimed as their heritage."
+        },
+        {
+          "part": "Hammer",
+          "meaning": "Industrial workers, the core class of the socialist state."
+        },
+        {
+          "part": "Compass",
+          "meaning": "The intelligentsia, including scientists, engineers and artists."
+        },
+        {
+          "part": "Ring of rye",
+          "meaning": "Farmers and agriculture, completing the worker-peasant alliance celebrated by the state."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "East Germany was founded on 7 October 1949 from the Soviet occupation zone of post-war Germany. It was a one-party communist state led by the Socialist Unity Party and closely tied to the Soviet Union. The GDR built a planned economy and a large security apparatus; in 1961 it sealed off West Berlin with the Berlin Wall to stop its citizens fleeing west. Despite censorship and shortages, it became the most industrialised economy in the Soviet bloc and developed a distinct East German identity. Mass protests and the opening of the borders in 1989 led to free elections in 1990, and on 3 October 1990 the GDR joined the Federal Republic of Germany.",
+    "moments": [
+      {
+        "year": "1949",
+        "event": "The German Democratic Republic is proclaimed in East Berlin."
+      },
+      {
+        "year": "1953",
+        "event": "Workers' protests across East Germany are put down with Soviet troops."
+      },
+      {
+        "year": "1961",
+        "event": "The Berlin Wall is built, sealing the border between East and West Berlin."
+      },
+      {
+        "year": "1989",
+        "event": "Mass protests and the opening of the Berlin Wall end communist rule."
+      },
+      {
+        "year": "1990",
+        "event": "East Germany joins the Federal Republic of Germany on 3 October."
+      }
+    ]
+  },
+  "trivia": [
+    "East Germany had a population of about 16 million and an area of 108,333 square kilometres.",
+    "The Berlin Wall stood for 28 years, from August 1961 to November 1989.",
+    "The GDR's national anthem dropped its lyrics in the 1970s because the words about a united Germany were awkward for a divided state.",
+    "East Germany was admitted to the United Nations in 1973, the same year as West Germany.",
+    "Trabant cars, made in East Germany, had a plastic body and a two-stroke engine and often waited years on order."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/East_Germany",
+    "https://en.wikipedia.org/wiki/Flag_of_East_Germany",
+    "https://www.britannica.com/place/East-Germany"
+  ]
+}

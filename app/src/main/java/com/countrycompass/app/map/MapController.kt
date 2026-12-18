@@ -126,15 +126,19 @@ class MapController(private val world: WorldGeometry) {
      * The country under a screen point: first by outline, then (for countries too small to
      * see) by the nearest marker within [markerRadiusPx].
      */
-    fun hitTest(x: Float, y: Float, markerRadiusPx: Float): String? {
+    fun hitTest(x: Float, y: Float, markerRadiusPx: Float): String? =
+        hitTest(world, x, y, markerRadiusPx)
+
+    /** The selectable shape on [activeWorld] under a screen point. */
+    fun hitTest(activeWorld: WorldGeometry, x: Float, y: Float, markerRadiusPx: Float): String? {
         if (viewWidth <= 0f) return null
         val ux = unitX(x)
         val uy = unitY(y)
-        world.shapeAt(ux, uy)?.let { return it.code }
+        activeWorld.shapeAt(ux, uy)?.let { return it.code }
         val r = markerRadiusPx / viewport.scale
         var best: MapShape? = null
         var bestD = r * r
-        for (shape in world.covered) {
+        for (shape in activeWorld.covered) {
             val dx = shape.labelX - ux
             val dy = shape.labelY - uy
             val d = dx * dx + dy * dy

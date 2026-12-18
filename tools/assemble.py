@@ -37,9 +37,13 @@ def main():
     flags_manifest = json.loads((SRC / "flags" / "manifest.json").read_text())
     snapped = json.loads((SRC / "capitals_snapped.json").read_text())
     (ASSETS / "flags").mkdir(parents=True, exist_ok=True)
-    if (ASSETS / "history").exists():
-        shutil.rmtree(ASSETS / "history")
+    # Clear only today's country flag images; keep the former-state flag images built by
+    # tools/build_history.py in the same folder.
+    hist_codes = {p.stem for p in (SRC / "historical" / "countries").glob("*.json")}
     (ASSETS / "history").mkdir(parents=True, exist_ok=True)
+    for old in (ASSETS / "history").glob("*.png"):
+        if old.stem.split("_")[0] not in hist_codes:
+            old.unlink()
 
     countries = []
     missing_content = []

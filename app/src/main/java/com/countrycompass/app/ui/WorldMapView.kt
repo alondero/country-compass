@@ -125,7 +125,7 @@ fun WorldMapView(
                 detectTapGestures(
                     onTap = { p ->
                         onInteract()
-                        onTap(controller.hitTest(p.x, p.y, tapRadius))
+                        onTap(controller.hitTest(world, p.x, p.y, tapRadius))
                     },
                     onDoubleTap = { p ->
                         onInteract()
@@ -200,7 +200,9 @@ fun WorldMapView(
 
         // Country names, biggest countries first; a name is skipped when it would overlap one
         // that is already placed, so the map stays readable at every zoom level.
-        val labelCandidates = world.covered.sortedByDescending { it.bounds.width() * it.bounds.height() }
+        val labelCandidates = world.shapes
+            .filter { names.containsKey(it.code) }
+            .sortedByDescending { it.bounds.width() * it.bounds.height() }
         for (shape in labelCandidates) {
             val w = shape.bounds.width() * s
             val h = shape.bounds.height() * s
@@ -223,7 +225,7 @@ fun WorldMapView(
                     }
                 }
             }
-            if (!labelled && max(w, h) < markerBelow) {
+            if (shape.covered && !labelled && max(w, h) < markerBelow) {
                 // Too small to draw or label: show a dot so the country can still be found and tapped.
                 drawCircle(palette.labelHalo, radius = markerRadius * 1.4f, center = Offset(cx, cy))
                 drawCircle(palette.marker, radius = markerRadius, center = Offset(cx, cy))

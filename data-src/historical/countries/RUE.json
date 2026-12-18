@@ -1,0 +1,128 @@
+{
+  "code": "RUE",
+  "name": "Russian Empire",
+  "officialName": "Russian Empire",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "period": "1721–1917",
+  "capital": "Saint Petersburg",
+  "otherCapitals": [
+    "Moscow"
+  ],
+  "capitalCoord": [
+    59.9343,
+    30.3351
+  ],
+  "capitalNote": "Saint Petersburg, founded by Peter the Great in 1703, was the imperial capital for most of the empire's existence. The government moved to Moscow in 1918 after the revolution.",
+  "population": 170100000,
+  "populationYear": 1913,
+  "areaKm2": 22800000,
+  "currency": {
+    "code": "RUB",
+    "name": "Russian ruble",
+    "symbol": "₽"
+  },
+  "languages": [
+    "Russian",
+    "Polish",
+    "Finnish",
+    "Ukrainian",
+    "Belarusian",
+    "Tatar",
+    "Yiddish",
+    "Georgian"
+  ],
+  "neighbours": [
+    "FIN",
+    "POL",
+    "AUH",
+    "OTT",
+    "ROU",
+    "CHN",
+    "MNG",
+    "NOR",
+    "SWE"
+  ],
+  "flag": "File:Flag of Russia (1896–1917).svg",
+  "flag_story": {
+    "summary": "The Russian Empire used several flags. The black-yellow-white tricolour was the official imperial standard from 1858, while the white-blue-red tricolour became the national and state flag in 1896 and was later adopted by the Russian Federation.",
+    "timeline": [
+      {
+        "year": "1858",
+        "title": "Black, yellow and white",
+        "image": "File:Flag of the Russian Empire (black-yellow-white).svg",
+        "story": "Alexander II made a black-yellow-white tricolour the official flag of the empire. Its colours came from the imperial arms and were meant to stand for the Romanov dynasty rather than the nation."
+      },
+      {
+        "year": "1896",
+        "title": "The white-blue-red tricolour",
+        "image": "File:Flag of Russia (1896–1917).svg",
+        "story": "Nicholas II chose the white-blue-red flag, already used by Peter the Great's navy and by merchants, as the national flag. It remained the state flag until the monarchy fell in 1917."
+      },
+      {
+        "year": "1917",
+        "title": "Revolution and civil war",
+        "image": "current",
+        "story": "The February Revolution ended Romanov rule. The Provisional Government kept the white-blue-red flag, while the Bolsheviks later adopted a red flag with the initials of the Russian Soviet republic, and in 1922 the Soviet Union raised its own banner."
+      }
+    ],
+    "meaning": {
+      "intro": "The empire's last flag is the ancestor of today's Russian flag, but its colours carried different meanings in the imperial period.",
+      "elements": [
+        {
+          "part": "White",
+          "meaning": "In imperial heraldry white stood for the Tsar and for nobility; in the nineteenth-century tricolour it was also linked to the white of the Russian winter."
+        },
+        {
+          "part": "Blue",
+          "meaning": "A colour associated with the imperial crown and with the sky; in the merchant flag it was paired with the blue of Russian rivers and seas."
+        },
+        {
+          "part": "Red",
+          "meaning": "Red stood for the Russian people and in older usage for courage and the battlefield; it was the bottom stripe of the merchant flag."
+        },
+        {
+          "part": "Black and yellow",
+          "meaning": "The Romanov colours of the 1858 standard: black for the double-headed eagle and gold for the imperial field."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Russian Empire was proclaimed by Peter the Great in 1721 after Russia's victory over Sweden in the Great Northern War. It grew from the Tsardom of Muscovy into a vast state stretching from the Baltic and Black Seas to the Pacific Ocean. Its rulers built a navy and a modern capital at Saint Petersburg, expanded into Siberia, the Caucasus and Central Asia, and crushed Napoleon's invasion in 1812. By the late nineteenth century it was the world's largest country by area, with railways, heavy industry and a growing revolutionary movement. Defeats and food shortages in the First World War led to the February Revolution of 1917, the abdication of Nicholas II and the collapse of the empire.",
+    "moments": [
+      {
+        "year": "1721",
+        "event": "Peter the Great is proclaimed Emperor of All Russia after defeating Sweden."
+      },
+      {
+        "year": "1812",
+        "event": "Napoleon invades Russia and his army is destroyed during the retreat from Moscow."
+      },
+      {
+        "year": "1861",
+        "event": "Emperor Alexander II frees more than 20 million serfs."
+      },
+      {
+        "year": "1905",
+        "event": "The revolution of 1905 forces Nicholas II to agree to an elected Duma."
+      },
+      {
+        "year": "1917",
+        "event": "The February Revolution ends the monarchy; Nicholas II abdicates."
+      }
+    ]
+  },
+  "trivia": [
+    "In 1914 the Russian Empire covered about one-sixth of the land on Earth.",
+    "The Trans-Siberian Railway was completed in 1916, linking Moscow with Vladivostok across more than 9,000 km.",
+    "The empire sold Alaska to the United States in 1867 for 7.2 million dollars.",
+    "Saint Petersburg was renamed Petrograd in 1914 because 'burg' sounded German to wartime ears, then Leningrad in 1924, and back to Saint Petersburg in 1991.",
+    "The 1905 Bloody Sunday march in Saint Petersburg began a wave of strikes and uprisings across the empire."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Russian_Empire",
+    "https://en.wikipedia.org/wiki/Flag_of_Russia",
+    "https://www.britannica.com/place/Russian-Empire"
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "code": "CSK",
+  "name": "Czechoslovakia",
+  "officialName": "Czechoslovak Republic",
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "period": "1918–1992",
+  "capital": "Prague",
+  "otherCapitals": [
+    "Bratislava"
+  ],
+  "capitalCoord": [
+    50.0755,
+    14.4378
+  ],
+  "capitalNote": "Prague was the capital of Czechoslovakia and the largest city in the country. Bratislava became the seat of the Slovak government within the federation after 1968.",
+  "population": 15600000,
+  "populationYear": 1991,
+  "areaKm2": 127900,
+  "currency": {
+    "code": "CSK",
+    "name": "Czechoslovak koruna",
+    "symbol": "Kč"
+  },
+  "languages": [
+    "Czech",
+    "Slovak",
+    "Hungarian",
+    "German",
+    "Rusyn"
+  ],
+  "neighbours": [
+    "DEU",
+    "POL",
+    "SUN",
+    "HUN",
+    "AUT",
+    "ROU"
+  ],
+  "flag": "File:Flag of Czechoslovakia.svg",
+  "flag_story": {
+    "summary": "Czechoslovakia's flag joined the white and red of Bohemia with the blue of Slovakia in a design adopted in 1920. It stayed in use through the communist period and was kept by the Czech Republic after the country split in 1993.",
+    "timeline": [
+      {
+        "year": "1920",
+        "title": "A flag for a new republic",
+        "image": "File:Flag of Czechoslovakia.svg",
+        "story": "The new state needed a flag that was clearly not the Austrian black-and-gold or the Hungarian tricolour. The blue triangle at the hoist was added to the Bohemian white and red so the flag could be told apart from Poland's."
+      },
+      {
+        "year": "1948",
+        "title": "Socialist Czechoslovakia",
+        "image": "File:Flag of Czechoslovakia.svg",
+        "story": "After the communist takeover in 1948 the country kept its old flag. The communist-era constitution changed the state's name to the Czechoslovak Socialist Republic in 1960, but the white, red and blue flag stayed."
+      },
+      {
+        "year": "1993",
+        "title": "One flag, two states",
+        "image": "current",
+        "story": "Czechoslovakia split peacefully into the Czech Republic and Slovakia on 1 January 1993. Slovakia adopted its own white-blue-red flag, while the Czech Republic kept the Czechoslovak flag, including the blue triangle."
+      }
+    ],
+    "meaning": {
+      "intro": "The Czechoslovak flag is a carefully balanced mix of the symbols of its two main regions.",
+      "elements": [
+        {
+          "part": "White over red",
+          "meaning": "The colours of Bohemia, the western half of the country and its historic kingdom."
+        },
+        {
+          "part": "Blue triangle",
+          "meaning": "A colour chosen to represent Slovakia and to make the flag visibly different from the white-and-red flag of Poland."
+        },
+        {
+          "part": "Blue",
+          "meaning": "Blue also appears in the Slovak flag and was meant to tie the two halves of the republic together in one design."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Czechoslovakia was founded on 28 October 1918 as the Austro-Hungarian Empire collapsed at the end of the First World War. Tomáš Garrigue Masaryk and Edvard Beneš built the new state from the Czech lands of Bohemia, Moravia and Silesia and from Slovakia, which had been part of Hungary. It was one of the most industrialised countries in Europe and a functioning democracy between the wars. Nazi Germany forced it to give up the Sudetenland in 1938 and occupied the rest in 1939. After the Second World War the communists took power in 1948 and ruled until the Velvet Revolution of 1989. On 1 January 1993 the country peacefully divided into the Czech Republic and Slovakia.",
+    "moments": [
+      {
+        "year": "1918",
+        "event": "Czechoslovakia is proclaimed in Prague as Austria-Hungary collapses."
+      },
+      {
+        "year": "1938",
+        "event": "The Munich Agreement hands the Sudetenland to Nazi Germany."
+      },
+      {
+        "year": "1948",
+        "event": "The Communist Party takes power in a coup; Czechoslovakia joins the Soviet bloc."
+      },
+      {
+        "year": "1968",
+        "event": "The Prague Spring reforms are crushed by Warsaw Pact troops."
+      },
+      {
+        "year": "1989",
+        "event": "The Velvet Revolution ends communist rule; Václav Havel becomes president."
+      }
+    ]
+  },
+  "trivia": [
+    "In the 1930s Czechoslovakia was one of the most industrialised countries in the world, with large engineering and arms industries.",
+    "The distinctive blue triangle on its flag was designed by Jaroslav Kursa and adopted in 1920.",
+    "The country's peaceful break-up in 1993 is often called the Velvet Divorce.",
+    "Czechoslovak troops fought on several fronts in both world wars, including with the British and Soviet armies.",
+    "The word 'robot' was invented by the Czech writer Karel Čapek and appeared in his 1920 play R.U.R."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Czechoslovakia",
+    "https://en.wikipedia.org/wiki/Flag_of_Czechoslovakia",
+    "https://www.britannica.com/place/Czechoslovakia"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "code": "AUH",
+  "name": "Austria-Hungary",
+  "officialName": "Austro-Hungarian Monarchy",
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "period": "1867–1918",
+  "capital": "Vienna",
+  "otherCapitals": [
+    "Budapest"
+  ],
+  "capitalCoord": [
+    48.2082,
+    16.3738
+  ],
+  "capitalNote": "Vienna was the imperial capital and seat of the emperor, while Budapest was the co-capital of the Hungarian half of the monarchy. The two cities were joined by a shared monarch, army and foreign policy but little else.",
+  "population": 51390223,
+  "populationYear": 1914,
+  "areaKm2": 676615,
+  "currency": {
+    "code": "K",
+    "name": "Austro-Hungarian krone",
+    "symbol": "K"
+  },
+  "languages": [
+    "German",
+    "Hungarian",
+    "Czech",
+    "Polish",
+    "Serbo-Croatian",
+    "Romanian",
+    "Ukrainian",
+    "Italian"
+  ],
+  "neighbours": [
+    "DEU",
+    "RUE",
+    "ROU",
+    "SRB",
+    "MNE",
+    "ITA",
+    "CHE",
+    "LIE"
+  ],
+  "flag": "File:Flag of Austria-Hungary (1869-1918).svg",
+  "flag_story": {
+    "summary": "Austria-Hungary never had one flag that every part of the empire used. The black-and-gold colours of the Habsburgs stood for Austria, while Hungary kept red-white-green. At sea, ships flew a combined civil ensign that put the two coats of arms side by side, and that ensign is the flag most often used to represent the monarchy.",
+    "timeline": [
+      {
+        "year": "1867",
+        "title": "A compromise, and two flags",
+        "image": "File:Flag of Austria-Hungary (1869-1918).svg",
+        "story": "The Ausgleich of 1867 turned the Austrian Empire into a dual monarchy. Austria kept black and gold and Hungary kept red, white and green; the combined civil ensign, adopted in 1869, joined the two coats of arms on a red-white-red and red-white-green ground."
+      },
+      {
+        "year": "1914",
+        "title": "Flags of a multinational army",
+        "image": "File:Flag of Austria-Hungary (1869-1918).svg",
+        "story": "When the First World War began, regiments marched under their own regional colours as well as the imperial ones. The dual ensign made the empire's two halves visible at once, but it was never a single national flag taught in every school."
+      },
+      {
+        "year": "1918",
+        "title": "The empire's flags disappear",
+        "image": "current",
+        "story": "The monarchy collapsed in October and November 1918. Czechoslovakia, Poland, Yugoslavia and the new Austrian and Hungarian republics each adopted their own flags, and the Habsburg black-and-gold fell out of official use."
+      }
+    ],
+    "meaning": {
+      "intro": "The best-known Austro-Hungarian flag is a compromise between two kingdoms, so nearly every colour on it belongs to one half of the empire.",
+      "elements": [
+        {
+          "part": "Red, white and red",
+          "meaning": "The Austrian half of the monarchy, inherited from the red-white-red shield of the Babenberg dukes and used again by the Republic of Austria after 1918."
+        },
+        {
+          "part": "Red, white and green",
+          "meaning": "The Hungarian half of the monarchy, the colours of the Hungarian tricolour that became the national flag of Hungary."
+        },
+        {
+          "part": "The two shields",
+          "meaning": "The Austrian and Hungarian coats of arms are placed together as a visual reminder that one monarch ruled two separate states."
+        },
+        {
+          "part": "Black and gold",
+          "meaning": "The Habsburg dynastic colours. They appeared on the imperial banner and on the flags of the Austrian lands rather than on the joint ensign."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Austria-Hungary was created in 1867 when the Habsburg emperor Franz Joseph agreed to share power with Hungary after defeats in Italy and Germany. The empire was a patchwork of eleven recognised nationalities: Germans, Hungarians, Czechs, Poles, Ukrainians, Croats, Serbs, Slovaks, Romanians, Slovenes and Italians. It had one monarch, one army and one foreign ministry, but separate parliaments and budgets in Vienna and Budapest. The assassination of Archduke Franz Ferdinand at Sarajevo in June 1914 led it into the First World War, and military defeat and nationalist revolts broke it apart in 1918.",
+    "moments": [
+      {
+        "year": "1867",
+        "event": "The Ausgleich creates the dual monarchy of Austria-Hungary."
+      },
+      {
+        "year": "1878",
+        "event": "Austria-Hungary occupies Bosnia and Herzegovina, and formally annexes it in 1908."
+      },
+      {
+        "year": "1914",
+        "event": "Archduke Franz Ferdinand is assassinated at Sarajevo; the empire declares war on Serbia."
+      },
+      {
+        "year": "1916",
+        "event": "Emperor Franz Joseph dies after 68 years on the throne and is succeeded by Karl I."
+      },
+      {
+        "year": "1918",
+        "event": "The empire dissolves at the end of the First World War; successor states declare independence."
+      }
+    ]
+  },
+  "trivia": [
+    "Franz Joseph I ruled from 1848 to 1916, one of the longest reigns of any European monarch.",
+    "The empire's parliament in Vienna had so many languages that debates were routinely interrupted by translation and walkouts.",
+    "Before 1914 Austria-Hungary was the second-largest country in Europe by area, after the Russian Empire.",
+    "The name 'Austria-Hungary' was a shorthand: the state's full style mentioned the lands of the Hungarian crown and the Austrian imperial crown separately.",
+    "Bosnia and Herzegovina was run by a joint Austro-Hungarian finance ministry after 1878, which is one reason the region became a flashpoint."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Austria-Hungary",
+    "https://en.wikipedia.org/wiki/Flag_of_Austria-Hungary",
+    "https://www.britannica.com/place/Austria-Hungary"
+  ]
+}

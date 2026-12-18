@@ -117,6 +117,9 @@ fun DetailScreen(
                     if (country.subregion.isNotBlank()) {
                         AssistChip(onClick = {}, label = { Text(country.subregion) })
                     }
+                    if (country.period.isNotBlank()) {
+                        AssistChip(onClick = {}, label = { Text(country.period) })
+                    }
                 }
             }
 
@@ -165,7 +168,7 @@ private fun FlagStoryTab(country: Country, onZoom: (String) -> Unit) {
             }
         }
         if (story.meaning.elements.isNotEmpty()) {
-            SectionTitle("What today's flag means")
+            SectionTitle(if (country.isHistorical) "What the flag meant" else "What today's flag means")
             if (story.meaning.intro.isNotBlank()) {
                 Text(story.meaning.intro, style = MaterialTheme.typography.bodyLarge)
             }
@@ -285,7 +288,7 @@ private fun CountryTab(
 
         if (country.capital.isNotBlank()) {
             SectionTitle("Where the capital is")
-            CapitalMap(country, data.world, Modifier.fillMaxWidth().height(220.dp))
+            CapitalMap(country, data.worldForCountry(country.code), Modifier.fillMaxWidth().height(220.dp))
             if (country.capitalNote.isNotBlank()) {
                 Text(country.capitalNote, style = MaterialTheme.typography.bodyLarge)
             }
@@ -298,7 +301,7 @@ private fun CountryTab(
             }
         }
 
-        val neighbours = country.neighbours.mapNotNull { data.country(it) }
+        val neighbours = country.neighbours.mapNotNull { data.anyCountry(it) }
         if (neighbours.isNotEmpty()) {
             SectionTitle(if (neighbours.size == 1) "Neighbour" else "Neighbours")
             LazyRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
