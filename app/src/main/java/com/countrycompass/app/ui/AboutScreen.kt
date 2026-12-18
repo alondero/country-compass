@@ -32,6 +32,7 @@ import com.countrycompass.app.data.ImageCredit
 
 private val TIPS = listOf(
     "Map: drag to move, pinch or double-tap to zoom, tap a country, then tap Explore.",
+    "Time slider: drag the year bar at the bottom of the map from 1900 to today to see borders and names change. Former countries such as the Soviet Union, Yugoslavia and East Germany open their own pages too.",
     "Flags: search by country or capital, or filter by region.",
     "Flag story: every flag the country has used and why it changed, plus what today's flag means. Tap a flag to see it larger.",
     "Country: key facts, where the capital is, neighbours you can tap, and how the country formed.",

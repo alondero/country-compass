@@ -7,15 +7,19 @@ import android.graphics.Canvas
 import android.os.Looper
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.hasScrollAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.performTextInput
 import androidx.test.core.app.ApplicationProvider
 import com.countrycompass.app.data.AtlasData
@@ -36,6 +40,7 @@ import com.countrycompass.app.ui.FlagsScreen
 import com.countrycompass.app.ui.MapScreen
 import com.countrycompass.app.ui.theme.WorldAtlasTheme
 import kotlinx.coroutines.runBlocking
+import org.junit.Assert.assertEquals
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -134,6 +139,83 @@ class ScreenTest {
     }
 
     @Test
+    fun mapTimelineShowsHistoryAndOpensFormerCountries() {
+        val a = activity()
+        var opened: String? = null
+        a.setContent {
+            WorldAtlasTheme { MapScreen(data = data, onOpenCountry = { opened = it }) }
+        }
+        settle()
+        compose.onNodeWithTag("timeline_slider").assertExists()
+        compose.onAllNodesWithText("Today").assertCountEquals(2)
+
+        // 1900 is the first stop, and 1960 is the seventh stop on the slider (index 6).
+        compose.onNodeWithTag("timeline_slider").performSemanticsAction(SemanticsActions.SetProgress) { it(0f) }
+        settle()
+        compose.onNodeWithText("Borders and names in 1900").assertExists()
+        shot(a, "map_1900")
+
+        compose.onNodeWithTag("timeline_slider").performSemanticsAction(SemanticsActions.SetProgress) { it(6f) }
+        settle()
+        compose.onNodeWithText("Borders and names in 1960").assertExists()
+        shot(a, "map_1960")
+
+        compose.onNodeWithText("Search for a country").performTextInput("Soviet Union")
+        settle()
+        compose.onAllNodesWithText("Soviet Union")[1].performClick()
+        settleFrames()
+        compose.onNodeWithText("Explore").assertIsDisplayed()
+        compose.onNodeWithText("Capital: Moscow", substring = true).assertExists()
+        shot(a, "map_1960_ussr")
+
+        // Moving past the Soviet Union's existence clears the stale selection.
+        compose.onNodeWithTag("timeline_slider").performSemanticsAction(SemanticsActions.SetProgress) { it(7f) }
+        settle()
+        compose.onNodeWithText("Borders and names in 1994").assertExists()
+        compose.onAllNodesWithText("Explore").assertCountEquals(0)
+        compose.onNodeWithTag("timeline_slider").performSemanticsAction(SemanticsActions.SetProgress) { it(6f) }
+        settle()
+        compose.onNodeWithText("Search for a country").performTextInput("Soviet Union")
+        settle()
+        compose.onAllNodesWithText("Soviet Union")[1].performClick()
+        settleFrames()
+        compose.onNodeWithText("Explore").assertIsDisplayed()
+
+        compose.onNodeWithText("Explore").performClick()
+        settle()
+        assertEquals("SUN", opened)
+    }
+
+    @Test
+    fun detailScreenShowsFormerCountryPage() {
+        val a = activity()
+        val yugoslavia = data.historicalByCode.getValue("YUG")
+        a.setContent {
+            WorldAtlasTheme {
+                DetailScreen(country = yugoslavia, data = data, onBack = {}, onOpenCountry = {})
+            }
+        }
+        settle()
+        compose.onNodeWithText("What the flag meant").assertExists()
+        shot(a, "detail_yugoslavia_flag")
+
+        compose.onNodeWithText("Country").performClick()
+        settle()
+        compose.onNodeWithText("Key facts").assertExists()
+        compose.onNodeWithText("Where the capital is").assertExists()
+        compose.onNodeWithText("How the country formed").assertExists()
+        shot(a, "detail_yugoslavia_country")
+        compose.onNodeWithText("Where the capital is").performScrollTo()
+        settle()
+        shot(a, "detail_yugoslavia_capital")
+
+        compose.onNodeWithText("Trivia").performClick()
+        settle()
+        compose.onNodeWithText("Did you know?").assertExists()
+        shot(a, "detail_yugoslavia_trivia")
+    }
+
+    @Test
     fun capitalMapsShowTheCapitalInsideTheCountry() {
         val a = activity()
         val codes = listOf("FRA", "JPN", "IDN", "FJI", "RUS", "USA", "GBR", "BHS", "NZL", "CHL", "NOR", "IND")
@@ -156,6 +238,23 @@ class ScreenTest {
         }
         settle()
         shot(a, "capital_maps")
+    }
+
+    @Test
+    fun historicalCapitalMapRenders() {
+        val a = activity()
+        val yugoslavia = data.historicalByCode.getValue("YUG")
+        a.setContent {
+            WorldAtlasTheme {
+                CapitalMap(
+                    country = yugoslavia,
+                    world = data.worldForCountry(yugoslavia.code),
+                    modifier = Modifier.fillMaxWidth().height(300.dp),
+                )
+            }
+        }
+        settle()
+        shot(a, "capital_map_yugoslavia")
     }
 
     @Test

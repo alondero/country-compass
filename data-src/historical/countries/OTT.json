@@ -1,0 +1,125 @@
+{
+  "code": "OTT",
+  "name": "Ottoman Empire",
+  "officialName": "Sublime Ottoman State",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "period": "c. 1299–1922",
+  "capital": "Istanbul",
+  "otherCapitals": [
+    "Constantinople",
+    "Edirne",
+    "Bursa"
+  ],
+  "capitalCoord": [
+    41.0082,
+    28.9784
+  ],
+  "capitalNote": "Istanbul, called Constantinople in European languages until the twentieth century, was the Ottoman capital from 1453. It sat on the Bosphorus, linking the Balkans and Anatolia and controlling trade between the Black Sea and the Mediterranean.",
+  "population": 24000000,
+  "populationYear": 1914,
+  "areaKm2": 1800000,
+  "currency": {
+    "code": "TRL",
+    "name": "Ottoman lira",
+    "symbol": "£"
+  },
+  "languages": [
+    "Ottoman Turkish",
+    "Arabic",
+    "Greek",
+    "Armenian",
+    "Kurdish",
+    "Bulgarian",
+    "Serbo-Croatian"
+  ],
+  "neighbours": [
+    "RUE",
+    "IRN",
+    "IRQ",
+    "SYR",
+    "SAU",
+    "YEM",
+    "GRC",
+    "BGR",
+    "SRB"
+  ],
+  "flag": "File:Flag of the Ottoman Empire.svg",
+  "flag_story": {
+    "summary": "The Ottoman flag is red with a white crescent and star, a design that became standard in the nineteenth century and was later inherited by the Republic of Turkey. Red was a dynastic colour, while the crescent and star were older symbols used across the Islamic and Mediterranean world.",
+    "timeline": [
+      {
+        "year": "1844",
+        "title": "A standard red flag",
+        "image": "File:Flag of the Ottoman Empire.svg",
+        "story": "Tanzimat reforms regularised the army and the fleet. A red flag with a white crescent and star was adopted as the state ensign, replacing a confusing variety of flags flown by provincial governors and warships."
+      },
+      {
+        "year": "1908",
+        "title": "The Young Turk revolution",
+        "image": "File:Flag of the Ottoman Empire.svg",
+        "story": "Army officers of the Committee of Union and Progress forced Sultan Abdul Hamid II to restore the constitution. Marchers carried the red crescent-and-star flag as a symbol of a modern, constitutional Ottoman state."
+      },
+      {
+        "year": "1922",
+        "title": "The sultanate is abolished",
+        "image": "current",
+        "story": "After defeat in the First World War, the Grand National Assembly in Ankara abolished the sultanate in November 1922. The Republic of Turkey was proclaimed in 1923 and kept the crescent-and-star flag, which still flies today."
+      }
+    ],
+    "meaning": {
+      "intro": "The Ottoman flag's simple design outlived the empire and is still recognisable on the flag of Turkey.",
+      "elements": [
+        {
+          "part": "Red field",
+          "meaning": "A colour associated with Ottoman sovereignty and military banners; it was also widely used by Islamic dynasties in the region."
+        },
+        {
+          "part": "White crescent",
+          "meaning": "The crescent was used on Ottoman coins and banners for centuries and became a widely understood symbol of the state and of Islam."
+        },
+        {
+          "part": "White star",
+          "meaning": "The five-pointed star was added to the official design in the nineteenth century, giving the flag the form that Turkey later inherited."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Ottoman Empire began as a small Turkish principality in north-western Anatolia around 1300. It expanded into the Balkans, captured Constantinople in 1453 and became the leading Muslim power in the Mediterranean and the Middle East. At its height in the sixteenth and seventeenth centuries it ruled south-eastern Europe, Anatolia, the Levant, Egypt and the holy cities of Mecca and Medina. Slow decline in the eighteenth and nineteenth centuries was followed by reform, constitutional government and the loss of most European territory in the Balkan Wars. The empire joined the First World War on the side of Germany and Austria-Hungary, and its defeat led to the abolition of the sultanate in 1922 and the founding of the Turkish Republic in 1923.",
+    "moments": [
+      {
+        "year": "1453",
+        "event": "Mehmed II captures Constantinople, ending the Byzantine Empire."
+      },
+      {
+        "year": "1683",
+        "event": "The second siege of Vienna fails; Ottoman expansion into central Europe ends."
+      },
+      {
+        "year": "1839",
+        "event": "The Tanzimat reforms begin, modernising law, administration and the army."
+      },
+      {
+        "year": "1908",
+        "event": "The Young Turk revolution restores the constitution and parliament."
+      },
+      {
+        "year": "1922",
+        "event": "The sultanate is abolished; the Republic of Turkey is founded the following year."
+      }
+    ]
+  },
+  "trivia": [
+    "Istanbul was called Constantinople in most European languages until the early twentieth century.",
+    "The Ottoman Empire's first printing press using Arabic script was set up in Istanbul in 1727, nearly three centuries after Gutenberg.",
+    "Coffee houses in Ottoman cities were so popular that officials sometimes tried to close them as centres of gossip and dissent.",
+    "The empire lost almost all of its European territory in the Balkan Wars of 1912–1913, leaving eastern Thrace around Istanbul.",
+    "Mustafa Kemal Atatürk, the founder of the Turkish Republic, was an Ottoman army officer who won fame at Gallipoli in 1915."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ottoman_Empire",
+    "https://en.wikipedia.org/wiki/Flag_of_the_Ottoman_Empire",
+    "https://www.britannica.com/place/Ottoman-Empire"
+  ]
+}

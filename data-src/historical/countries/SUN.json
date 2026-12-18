@@ -1,0 +1,131 @@
+{
+  "code": "SUN",
+  "name": "Soviet Union",
+  "officialName": "Union of Soviet Socialist Republics",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "period": "1922–1991",
+  "capital": "Moscow",
+  "otherCapitals": [],
+  "capitalCoord": [
+    55.7558,
+    37.6173
+  ],
+  "capitalNote": "Moscow became the capital of the Russian Soviet republic in 1918 and of the Soviet Union in 1922. The Kremlin, the historic fortress on the Moskva River, housed the government and the Communist Party leadership.",
+  "population": 290938469,
+  "populationYear": 1989,
+  "areaKm2": 22402200,
+  "currency": {
+    "code": "SUR",
+    "name": "Soviet ruble",
+    "symbol": "₽"
+  },
+  "languages": [
+    "Russian",
+    "Ukrainian",
+    "Belarusian",
+    "Uzbek",
+    "Kazakh",
+    "Georgian",
+    "Azerbaijani",
+    "Lithuanian",
+    "Latvian",
+    "Estonian"
+  ],
+  "neighbours": [
+    "POL",
+    "FIN",
+    "NOR",
+    "TUR",
+    "IRN",
+    "AFG",
+    "CHN",
+    "MNG",
+    "PRK",
+    "CSK",
+    "HUN",
+    "ROU"
+  ],
+  "flag": "File:Flag of the Soviet Union.svg",
+  "flag_story": {
+    "summary": "The Soviet flag was red, the colour of the workers' revolution, and after 1923 it carried a gold hammer, sickle and star in the corner. It represented the union of fifteen republics and flew over the Kremlin for nearly seven decades.",
+    "timeline": [
+      {
+        "year": "1922–1923",
+        "title": "A red banner for the union",
+        "image": "File:Flag of the Soviet Union (1923–1955).svg",
+        "story": "The Soviet Union was formed in December 1922. Its first flags were red, some with the gold initials of the Russian Soviet republic in the corner; the unified design with hammer and sickle was fixed in 1923–1924."
+      },
+      {
+        "year": "1923–1955",
+        "title": "Hammer, sickle and star",
+        "image": "File:Flag of the Soviet Union (1923–1955).svg",
+        "story": "The hammer stood for industrial workers, the sickle for peasants and the star for the Communist Party. This version stayed until 1955, when a new statute lengthened the flag and adjusted the emblem."
+      },
+      {
+        "year": "1955–1991",
+        "title": "The final Soviet flag",
+        "image": "current",
+        "story": "The 1955 design flew until the union dissolved in December 1991. The red flag with the gold hammer and sickle became one of the most recognisable political symbols of the twentieth century."
+      }
+    ],
+    "meaning": {
+      "intro": "Every part of the Soviet flag had an official meaning tied to the communist state's founding ideas.",
+      "elements": [
+        {
+          "part": "Red field",
+          "meaning": "The colour of the Paris Commune and the workers' movement, and the colour of the revolution that brought the Bolsheviks to power in 1917."
+        },
+        {
+          "part": "Hammer",
+          "meaning": "Industrial workers, who were meant to lead the new society."
+        },
+        {
+          "part": "Sickle",
+          "meaning": "Peasant farmers, whose alliance with the working class was central to Soviet ideology."
+        },
+        {
+          "part": "Gold star",
+          "meaning": "The five-pointed star of the Communist Party, outlined in gold to stand out on the red field."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "The Soviet Union was founded in December 1922 by Vladimir Lenin's Bolshevik government, uniting Russia, Ukraine, Belarus and the Transcaucasian republics after the Russian Revolution and civil war. It was built as a one-party communist state with a planned economy and, under Joseph Stalin, became a major industrial and military power through rapid industrialisation and forced collectivisation. The USSR played the largest role in defeating Nazi Germany during the Second World War and emerged as one of the two superpowers of the Cold War. Its economy stagnated in the 1970s and 1980s, and reform programmes under Mikhail Gorbachev opened the way for nationalist movements. In December 1991 the fifteen republics dissolved the union and became independent states.",
+    "moments": [
+      {
+        "year": "1917",
+        "event": "The October Revolution brings the Bolsheviks to power in Russia."
+      },
+      {
+        "year": "1922",
+        "event": "The Union of Soviet Socialist Republics is founded with four founding republics."
+      },
+      {
+        "year": "1941–1945",
+        "event": "The Soviet Union fights Nazi Germany on the Eastern Front and loses more than 20 million people."
+      },
+      {
+        "year": "1957",
+        "event": "Sputnik 1 becomes the first artificial satellite to orbit Earth."
+      },
+      {
+        "year": "1991",
+        "event": "The Soviet Union is dissolved and its fifteen republics become independent."
+      }
+    ]
+  },
+  "trivia": [
+    "The Soviet Union covered about 22.4 million square kilometres, roughly one-sixth of the world's inhabited land.",
+    "The USSR had fifteen union republics at its end, and Russia was only one of them.",
+    "Soviet cosmonaut Yuri Gagarin became the first human in space in 1961.",
+    "The Battle of Stalingrad in 1942–1943 was one of the bloodiest battles in history and a turning point of the Second World War.",
+    "The Soviet Union was the first country to launch a satellite, send an animal into orbit and put a woman in space."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Soviet_Union",
+    "https://en.wikipedia.org/wiki/Flag_of_the_Soviet_Union",
+    "https://www.britannica.com/place/Soviet-Union"
+  ]
+}

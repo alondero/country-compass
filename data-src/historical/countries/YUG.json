@@ -1,0 +1,117 @@
+{
+  "code": "YUG",
+  "name": "Yugoslavia",
+  "officialName": "Socialist Federal Republic of Yugoslavia",
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "period": "1918–1992",
+  "capital": "Belgrade",
+  "otherCapitals": [],
+  "capitalCoord": [
+    44.7866,
+    20.4489
+  ],
+  "capitalNote": "Belgrade, at the meeting of the Sava and Danube rivers, was the capital of the Kingdom of Yugoslavia and later of the socialist federation. It was also the capital of Serbia before 1918 and again after 2006.",
+  "population": 23528230,
+  "populationYear": 1991,
+  "areaKm2": 255804,
+  "currency": {
+    "code": "YUM",
+    "name": "Yugoslav dinar",
+    "symbol": "дин"
+  },
+  "languages": [
+    "Serbo-Croatian",
+    "Slovene",
+    "Macedonian",
+    "Albanian",
+    "Hungarian"
+  ],
+  "neighbours": [
+    "ITA",
+    "AUT",
+    "HUN",
+    "ROU",
+    "BGR",
+    "GRC",
+    "ALB"
+  ],
+  "flag": "File:Flag of Yugoslavia (1946–1992).svg",
+  "flag_story": {
+    "summary": "Yugoslavia used a blue-white-red tricolour, the Pan-Slavic colours of the South Slavs. From 1946 a red star in the middle marked the communist federation; after 1992 Serbia and Montenegro kept a version of the tricolour without the star.",
+    "timeline": [
+      {
+        "year": "1918",
+        "title": "The Kingdom of Yugoslavia",
+        "image": "File:Flag of Yugoslavia (1918–1941).svg",
+        "story": "The blue-white-red tricolour was adopted when the Kingdom of Serbs, Croats and Slovenes was formed after the First World War. It became the flag of the Kingdom of Yugoslavia when the country was renamed in 1929."
+      },
+      {
+        "year": "1946",
+        "title": "A star in the middle",
+        "image": "File:Flag of Yugoslavia (1946–1992).svg",
+        "story": "After the Second World War, Josip Broz Tito's partisans founded a socialist federation of six republics. A gold-edged red star was added to the tricolour, and the flag stayed until the federation began to break apart."
+      },
+      {
+        "year": "1992",
+        "title": "The federation breaks up",
+        "image": "current",
+        "story": "Slovenia and Croatia declared independence in 1991, followed by Bosnia and Herzegovina in 1992. Serbia and Montenegro formed a new Yugoslavia in April 1992 and dropped the red star, while the old socialist flag disappeared."
+      }
+    ],
+    "meaning": {
+      "intro": "Yugoslavia's flag combined a shared South Slav colour scheme with a symbol of the communist federation.",
+      "elements": [
+        {
+          "part": "Blue, white and red",
+          "meaning": "The Pan-Slavic tricolour used by Serbia, Croatia and other South Slav movements in the nineteenth century."
+        },
+        {
+          "part": "Red star",
+          "meaning": "The symbol of the communist partisan movement and of the socialist republic that replaced the monarchy in 1945."
+        },
+        {
+          "part": "Gold border",
+          "meaning": "The star was outlined in gold so that it stood out against both the blue and white stripes."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "Yugoslavia was created in December 1918 as the Kingdom of Serbs, Croats and Slovenes, uniting Serbia, Montenegro and the South Slav lands of the former Austro-Hungarian Empire. It was renamed the Kingdom of Yugoslavia in 1929. Axis forces invaded in April 1941 and divided the country, but Tito's communist partisans fought a successful liberation war and founded a socialist federation of six republics in 1945. Yugoslavia stayed outside the Soviet bloc after its 1948 split with Stalin and became a leader of the Non-Aligned Movement. Economic crisis and nationalist tensions in the 1980s led to the secession of Slovenia, Croatia, Bosnia and Herzegovina and Macedonia in 1991–1992, leaving Serbia and Montenegro in a smaller Yugoslavia.",
+    "moments": [
+      {
+        "year": "1918",
+        "event": "The Kingdom of Serbs, Croats and Slovenes is proclaimed in Belgrade."
+      },
+      {
+        "year": "1941",
+        "event": "Axis forces invade and occupy Yugoslavia during the Second World War."
+      },
+      {
+        "year": "1945",
+        "event": "Tito's partisans liberate the country and proclaim a socialist federation."
+      },
+      {
+        "year": "1948",
+        "event": "Tito breaks with Stalin and Yugoslavia follows its own road to socialism."
+      },
+      {
+        "year": "1991–1992",
+        "event": "Slovenia, Croatia, Bosnia and Herzegovina and Macedonia declare independence."
+      }
+    ]
+  },
+  "trivia": [
+    "Yugoslavia means 'land of the South Slavs' and was adopted as the country's official name in 1929.",
+    "Tito's partisans fought a guerrilla war against occupying forces and were largely responsible for liberating the country in 1945.",
+    "Yugoslavia was a founding member of the Non-Aligned Movement and hosted its first summit in Belgrade in 1961.",
+    "The country had six republics and two autonomous provinces within Serbia: Vojvodina and Kosovo.",
+    "Belgrade is one of the oldest continuously inhabited cities in Europe, with settlements dating back thousands of years."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yugoslavia",
+    "https://en.wikipedia.org/wiki/Flag_of_Yugoslavia",
+    "https://www.britannica.com/place/Yugoslavia-former-country"
+  ]
+}

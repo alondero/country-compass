@@ -12,6 +12,12 @@ Everything is bundled in the app. It needs no internet connection and asks for n
   it, then tap *Explore*. Countries are coloured by region, names appear as you zoom in, capital
   cities appear at higher zoom, and countries too small to draw are shown as dots you can tap.
   Search jumps straight to a country; region chips mute everything outside that region.
+* **Time slider** – the bar at the bottom of the map runs from 1900 to today, with stops at 1900,
+  1914, 1920, 1930, 1938, 1945, 1960, 1994, 2000, 2010 and the present day. Each stop changes the
+  borders, country names, labels, search results and capital markers. Former states are selectable
+  and have their own full country pages: Austria-Hungary, the Ottoman Empire, the Russian Empire,
+  Czechoslovakia, the Soviet Union, Yugoslavia, East Germany and West Germany. Other historical
+  colonies and territories are drawn with their names for context.
 * **Flag grid** – all 195 flags, searchable by country or capital and filterable by region.
 * **Country page** with three tabs:
   * *Flag story* – a timeline of every flag the country has used (3–9 milestones, each with the
@@ -25,7 +31,10 @@ Everything is bundled in the app. It needs no internet connection and asks for n
   every historical flag image.
 
 The app covers the 193 UN member states plus the two observer states (Vatican City and Palestine).
-Other territories are drawn on the map for context but are not selectable.
+Eight former states (Austria-Hungary, the Ottoman Empire, the Russian Empire, Czechoslovakia, the
+Soviet Union, Yugoslavia, East Germany and West Germany) have their own pages on the historical
+maps. Other territories and historical colonies are drawn on the map for context but are not
+selectable.
 
 ## Install
 
@@ -125,6 +134,8 @@ with the real binaries on `main` and drop the branch.
 | Names, ISO codes, currencies, areas | `tools/build_dataset.py` (mledoze/countries) | `data-src/base.json` |
 | Population, capital coordinates, languages | `tools/build_dataset.py` (Wikidata) | `data-src/base.json` |
 | Map outlines | `tools/build_map.py` (Natural Earth 1:50m) | `app/src/main/assets/map.bin` |
+| Historical map snapshots (1900–2010) | `tools/build_history.py` (Historical Basemaps by André Ourednik, CC BY-SA 4.0) | `app/src/main/assets/histmaps/` |
+| Former-state pages and historical flags | `data-src/historical/countries/`, `tools/build_history.py` | `app/src/main/assets/historical.json`, `history/`, `histflags/` |
 | Current flags | `tools/fetch_flags.py`, `tools/check_current_flags.py` | `data-src/flags/` |
 | Flag history, symbolism, formation, trivia | researched per country with `tools/flaglab.py` | `data-src/research/<CCA3>.json` |
 | Schema and length checks | `tools/validate_research.py` | – |
@@ -137,6 +148,7 @@ To rebuild the content after editing anything under `data-src/`:
 ```
 python3 tools/build_map.py
 python3 tools/assemble.py
+python3 tools/build_history.py        # historical maps, former-state pages and flags
 python3 tools/build_credits.py
 python3 tools/pack_assets.py          # if the binary assets changed
 gradle :app:testDebugUnitTest
@@ -148,6 +160,11 @@ gradle :app:testDebugUnitTest
   `sources`, and shared under CC BY-SA 4.0.
 * **Map outlines** – Natural Earth (public domain), simplified and projected with the Equal Earth
   projection.
+* **Historical borders (1900–2010)** – Historical Basemaps by André Ourednik
+  (https://github.com/aourednik/historical-basemaps, CC BY-SA 4.0), simplified and projected with
+  the Equal Earth projection. The dataset is a work in progress with approximate borders at a
+  world-map scale. The historical country texts in `data-src/historical/countries/` were written
+  for this app from Wikipedia and standard historical references and are shared under CC BY-SA 4.0.
 * **Current flags** – flagcdn.com (public domain), replaced by the Wikimedia Commons version
   wherever the two differ.
 * **Historical flag images** – Wikimedia Commons. Most are public domain; the rest are CC BY-SA
@@ -162,3 +179,9 @@ gradle :app:testDebugUnitTest
 * The map is a 1:50m world map: very small islands are not drawn, so a few island capitals
   (Nassau, for example) are pinned in the sea beside their island.
 * Antarctica is not shown.
+* The time slider has eleven fixed stops (1900, 1914, 1920, 1930, 1938, 1945, 1960, 1994, 2000,
+  2010 and today) rather than showing every border change on its exact date. Historical borders
+  are simplified and approximate, and only the eight former states listed above have their own
+  pages; colonies and other historical territories are context shapes that are not selectable.
+* Former-state populations and areas are approximate figures for a stated year and should be read
+  as estimates.

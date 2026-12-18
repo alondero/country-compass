@@ -63,6 +63,10 @@ class AtlasDataTest {
         data.countries.forEach { c ->
             c.flagStory.timeline.forEach { if (it.image != "current") bundled += it.image }
         }
+        data.historicalCountries.forEach { c ->
+            bundled += c.flag
+            c.flagStory.timeline.forEach { if (it.image != "current") bundled += it.image }
+        }
         val credited = data.credits.images.map { it.file }.toSet()
         assertEquals("credits.json lists exactly the bundled history images", bundled, credited)
         assertTrue("source credits are present", data.credits.text.size >= 4)
@@ -77,6 +81,72 @@ class AtlasDataTest {
         val mapCodes = data.world.covered.map { it.code }.toSet()
         assertEquals(data.byCode.keys, mapCodes)
         assertTrue("other territories exist for context", data.world.others.isNotEmpty())
+    }
+
+    @Test
+    fun historicalSnapshotsRunFrom1900ToToday() {
+        val snapshots = data.snapshots
+        assertTrue("expected several historical snapshots", snapshots.size >= 5)
+        val dated = snapshots.filter { !it.isCurrent }
+        assertEquals(1900, dated.first().year)
+        assertEquals(dated.map { it.year }.sorted(), dated.map { it.year })
+        assertEquals(listOf(1900, 1914, 1920, 1930, 1938, 1945, 1960, 1994, 2000, 2010), dated.map { it.year })
+        assertEquals("Today", snapshots.last().label)
+        assertTrue("the current day is the final slider stop", snapshots.last().isCurrent)
+        snapshots.forEach { s ->
+            assertTrue("${s.label} has selectable countries", s.world.covered.isNotEmpty())
+            s.world.covered.forEach { shape ->
+                assertNotNull("${s.label} has no page for ${shape.code}", data.anyCountry(shape.code))
+            }
+        }
+        assertEquals("today's snapshot is today's map", data.world.covered.map { it.code }.toSet(), snapshots.last().world.covered.map { it.code }.toSet())
+    }
+
+    @Test
+    fun historicalBordersHitFormerStates() {
+        fun tap(year: Int, lon: Double, lat: Double): String? {
+            val snapshot = data.snapshots.first { it.year == year }
+            val controller = MapController(snapshot.world)
+            controller.onViewSize(1920f, 1080f)
+            controller.reset()
+            val xy = FloatArray(2)
+            EqualEarth.project(lon, lat, xy, 0)
+            return controller.hitTest(snapshot.world, controller.screenX(xy[0]), controller.screenY(xy[1]), 20f)
+        }
+        assertEquals("DDR", tap(1960, 13.405, 52.52))   // East Berlin
+        assertEquals("FRG", tap(1960, 7.0982, 50.7374)) // Bonn
+        assertEquals("SUN", tap(1960, 37.6173, 55.7558)) // Moscow
+        assertEquals("YUG", tap(1960, 20.4489, 44.7866)) // Belgrade
+        assertEquals("CSK", tap(1960, 14.4378, 50.0755)) // Prague
+        assertEquals("AUH", tap(1914, 16.3738, 48.2082)) // Vienna
+        assertEquals("OTT", tap(1914, 32.8541, 39.9334)) // central Anatolia
+        assertEquals("RUE", tap(1914, 30.3351, 59.9343)) // Saint Petersburg
+        assertEquals("DEU", tap(2010, 13.405, 52.52))
+        assertEquals("RUS", tap(2010, 37.6173, 55.7558))
+        assertEquals("CZE", tap(1994, 14.4378, 50.0755))
+    }
+
+    @Test
+    fun formerCountriesHaveFullDetailPages() {
+        assertEquals(setOf("AUH", "OTT", "RUE", "CSK", "SUN", "YUG", "DDR", "FRG"), data.historicalByCode.keys)
+        data.historicalCountries.forEach { c ->
+            assertTrue("${c.code} is marked historical", c.isHistorical)
+            assertTrue("${c.code} has no capital", c.capital.isNotBlank())
+            assertTrue("${c.code} has no capital coordinates", c.capitalCoord?.size == 2)
+            assertTrue("${c.code} has no population", (c.population ?: 0) > 0)
+            assertTrue("${c.code} has no currency", c.currency.name.isNotBlank())
+            assertTrue("${c.code} has no region", c.region.isNotBlank())
+            assertTrue("${c.code} has no flag asset", assetExists(c.flag))
+            assertTrue("${c.code} flag timeline has ${c.flagStory.timeline.size} entries", c.flagStory.timeline.size in 3..9)
+            c.flagStory.timeline.forEach { entry ->
+                if (entry.image != "current") assertTrue("${c.code}: ${entry.image} is missing", assetExists(entry.image))
+            }
+            assertTrue("${c.code} has no flag meaning", c.flagStory.meaning.elements.size >= 2)
+            assertTrue("${c.code} has no formation story", c.formation.summary.length > 100)
+            assertTrue("${c.code} has too few formation moments", c.formation.moments.size >= 3)
+            assertTrue("${c.code} has too little trivia", c.trivia.size >= 4)
+            assertNotNull("${c.code} has no historical map outline", data.worldForCountry(c.code).byCode[c.code])
+        }
     }
 
     @Test

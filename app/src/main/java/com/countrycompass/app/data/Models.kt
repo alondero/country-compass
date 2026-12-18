@@ -70,9 +70,13 @@ data class Country(
     val flagStory: FlagStory = FlagStory(),
     val formation: Formation = Formation(),
     val trivia: List<String> = emptyList(),
+    /** The years a former state existed, such as "1922–1991". Blank for today's countries. */
+    val period: String = "",
 ) {
     val hasContent: Boolean
         get() = flagStory.timeline.isNotEmpty() || formation.summary.isNotEmpty() || trivia.isNotEmpty()
+
+    val isHistorical: Boolean get() = period.isNotBlank()
 }
 
 @Serializable
@@ -101,5 +105,22 @@ data class CreditsFile(
 @Serializable
 data class CountryFile(
     val version: Int = 1,
+    val countries: List<Country> = emptyList(),
+)
+
+/** One point on the map's history slider. */
+@Serializable
+data class HistoricalSnapshot(
+    val year: Int = 0,
+    val label: String = "",
+    val map: String = "",
+    val names: Map<String, String> = emptyMap(),
+    val current: Boolean = false,
+)
+
+@Serializable
+data class HistoricalFile(
+    val version: Int = 1,
+    val snapshots: List<HistoricalSnapshot> = emptyList(),
     val countries: List<Country> = emptyList(),
 )

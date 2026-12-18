@@ -1,0 +1,117 @@
+{
+  "code": "FRG",
+  "name": "West Germany",
+  "officialName": "Federal Republic of Germany",
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "period": "1949–1990",
+  "capital": "Bonn",
+  "otherCapitals": [],
+  "capitalCoord": [
+    50.7374,
+    7.0982
+  ],
+  "capitalNote": "Bonn, a small city on the Rhine, became the provisional capital of the Federal Republic in 1949. The government moved to Berlin after reunification in 1990, though some ministries and offices remain in Bonn.",
+  "population": 63254000,
+  "populationYear": 1990,
+  "areaKm2": 248717,
+  "currency": {
+    "code": "DEM",
+    "name": "Deutsche Mark",
+    "symbol": "DM"
+  },
+  "languages": [
+    "German",
+    "Low German",
+    "Sorbian"
+  ],
+  "neighbours": [
+    "DDR",
+    "CSK",
+    "AUT",
+    "CHE",
+    "FRA",
+    "LUX",
+    "BEL",
+    "NLD",
+    "DNK"
+  ],
+  "flag": "File:Flag of Germany.svg",
+  "flag_story": {
+    "summary": "West Germany adopted the black-red-gold tricolour in 1949 as the flag of the Federal Republic. It stood for the democratic tradition of 1848 and the Weimar Republic, in deliberate contrast to the GDR's later hammer-and-compass flag.",
+    "timeline": [
+      {
+        "year": "1949",
+        "title": "A republic is founded",
+        "image": "File:Flag of Germany.svg",
+        "story": "The Federal Republic of Germany was proclaimed in May 1949 in Bonn. Its Basic Law and flag chose black-red-gold, the colours of the failed 1848 revolution and the Weimar Republic, to claim the democratic German past."
+      },
+      {
+        "year": "1955",
+        "title": "Sovereignty and the flag",
+        "image": "File:Flag of Germany.svg",
+        "story": "West Germany became a sovereign member of NATO in 1955. The black-red-gold flag flew over its embassies and armed forces, while East Germany added its own emblem in 1959."
+      },
+      {
+        "year": "1990",
+        "title": "One Germany again",
+        "image": "current",
+        "story": "After the Berlin Wall fell, the five eastern states joined the Federal Republic on 3 October 1990. The plain black-red-gold flag became the flag of a reunited Germany."
+      }
+    ],
+    "meaning": {
+      "intro": "West Germany's flag was not new in 1949: it revived the colours of the 1848 revolution and the Weimar Republic.",
+      "elements": [
+        {
+          "part": "Black",
+          "meaning": "In the student movement of the early 1800s black stood for the darkness of oppression; in the 1848 flag it was the top band of a united Germany."
+        },
+        {
+          "part": "Red",
+          "meaning": "A colour of the revolutionaries of 1848, associated with the blood shed in the struggle for freedom."
+        },
+        {
+          "part": "Gold",
+          "meaning": "The golden dawn of freedom. The German flag is officially black-red-gold, not black-red-yellow."
+        }
+      ]
+    }
+  },
+  "formation": {
+    "summary": "West Germany was founded on 23 May 1949 from the American, British and French occupation zones of post-war Germany. Its Basic Law created a parliamentary democracy with a strong federal system and a Constitutional Court, and Konrad Adenauer became its first chancellor. The 'economic miracle' of the 1950s rebuilt industry and made the Deutsche Mark one of Europe's strongest currencies. West Germany joined NATO in 1955 and was a founding member of the European Economic Community in 1957. It became the anchor of a reunited Germany on 3 October 1990, when the five eastern states joined the Federal Republic.",
+    "moments": [
+      {
+        "year": "1949",
+        "event": "The Federal Republic of Germany is founded in Bonn."
+      },
+      {
+        "year": "1955",
+        "event": "West Germany joins NATO and becomes fully sovereign."
+      },
+      {
+        "year": "1957",
+        "event": "West Germany is a founding member of the European Economic Community."
+      },
+      {
+        "year": "1961",
+        "event": "The Berlin Wall is built, dividing the city and sealing the inner-German border."
+      },
+      {
+        "year": "1990",
+        "event": "East Germany joins the Federal Republic on 3 October."
+      }
+    ]
+  },
+  "trivia": [
+    "Bonn served as West Germany's capital from 1949 to 1990, and parliament and several ministries moved to Berlin only in 1999.",
+    "The Deutsche Mark was introduced in 1948 and became a symbol of West Germany's post-war recovery.",
+    "West Germany hosted the 1974 FIFA World Cup and the 1972 Summer Olympics in Munich.",
+    "Konrad Adenauer was 73 when he became the first chancellor of the Federal Republic and served until 1963.",
+    "The Basic Law of 1949 was meant to be a temporary constitution until reunification, but it remains Germany's constitution today."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/West_Germany",
+    "https://en.wikipedia.org/wiki/Flag_of_Germany",
+    "https://www.britannica.com/place/Germany"
+  ]
+}

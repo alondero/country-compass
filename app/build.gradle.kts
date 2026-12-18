@@ -30,6 +30,7 @@ val appVersionCode = appVersion.split(".")
 android {
     namespace = "com.countrycompass.app"
     compileSdk = 35
+    buildToolsVersion = "35.0.0"
 
     defaultConfig {
         applicationId = "com.countrycompass.app"

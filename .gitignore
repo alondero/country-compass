@@ -28,6 +28,8 @@ data-src/flags/*.png
 data-src/flags-commons/
 data-src/review/
 data-src/ne_*.geojson
+data-src/historical/raw/
+data-src/historical/flags/
 data-src/capitals_snapped.json
 data-src/countries.json
 data-src/languages.json
