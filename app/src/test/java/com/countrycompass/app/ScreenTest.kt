@@ -176,6 +176,31 @@ class ScreenTest {
     }
 
     @Test
+    @Config(qualifiers = "w1280dp-h800dp-land-mdpi")
+    fun tabletLandscapeKeepsNavHostAndFlagsStateAcrossDetail() {
+        val a = activity()
+        val vm = AtlasViewModel(ApplicationProvider.getApplicationContext<Application>())
+        a.setContent { WorldAtlasTheme { AtlasApp(vm) } }
+        for (attempt in 0 until 20) {
+            settle()
+            if (compose.onAllNodesWithText("Map").fetchSemanticsNodes().isNotEmpty()) break
+        }
+        compose.onNodeWithText("Flags").performClick()
+        settle()
+        compose.onNodeWithText("Search flags, countries or capitals").performTextInput("Fra")
+        settle()
+        compose.onNodeWithText("1 country").assertExists()
+
+        compose.onNodeWithText("France").performClick()
+        settle()
+        compose.onNodeWithText("Flag story").assertIsDisplayed()
+
+        compose.onNodeWithContentDescription("Back").performClick()
+        settle()
+        compose.onNodeWithText("1 country").assertExists()
+    }
+
+    @Test
     fun flagsGridListsEveryCountry() {
         val a = activity()
         a.setContent { WorldAtlasTheme { FlagsScreen(data = data, onOpenCountry = {}) } }

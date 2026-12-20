@@ -100,8 +100,8 @@ private fun AtlasNavigation(data: AtlasData) {
             }
         },
     ) { padding ->
-        if (topLevel && useRail) {
-            Row(Modifier.fillMaxSize().padding(padding)) {
+        Row(Modifier.fillMaxSize().padding(padding)) {
+            if (topLevel && useRail) {
                 NavigationRail(Modifier.testTag("nav_rail")) {
                     TOP_DESTINATIONS.forEach { destination ->
                         NavigationRailItem(
@@ -112,10 +112,8 @@ private fun AtlasNavigation(data: AtlasData) {
                         )
                     }
                 }
-                AtlasNavHost(nav, data, Modifier.weight(1f).fillMaxHeight())
             }
-        } else {
-            AtlasNavHost(nav, data, Modifier.fillMaxSize().padding(padding))
+            AtlasNavHost(nav, data, Modifier.weight(1f).fillMaxHeight())
         }
     }
 }
