@@ -5,7 +5,13 @@ import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
 import android.os.Build
 import android.util.Log
-import java.io.File
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
+import androidx.lifecycle.LifecycleOwner
+import androidx.lifecycle.ProcessLifecycleOwner
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.suspendCancellableCoroutine
+import kotlin.coroutines.resume
 
 /** Wires the updater together for the running app. */
 object AppUpdate {
@@ -39,23 +45,55 @@ object AppUpdate {
 
     fun create(context: Context): AppUpdater {
         val version = currentVersion(context)
+        val installer = ApkInstaller(context)
         return AppUpdater(
             currentVersion = version,
             source = HttpUpdateSource(userAgent = "CountryCompass/$version"),
-            downloadDir = File(context.cacheDir, "updates"),
-            install = ApkInstaller(context)::install,
+            downloadDir = UpdateApkProvider.updateDir(context),
+            install = { apk ->
+                awaitForeground()
+                installer.install(apk)
+            },
         )
     }
 
     /** Runs at app start; failures are logged and never stop the atlas from opening. */
     suspend fun checkOnStart(context: Context): UpdateResult {
         if (!isEnabled(context)) return UpdateResult.UpToDate
+        return runCheck(create(context))
+    }
+
+    internal suspend fun runCheck(updater: AppUpdater): UpdateResult {
         val result = try {
-            create(context).checkAndUpdate()
+            updater.checkAndUpdate()
+        } catch (e: CancellationException) {
+            throw e
         } catch (e: Exception) {
             UpdateResult.Failed(e.message ?: e::class.java.simpleName)
         }
         if (result is UpdateResult.Failed) Log.w(TAG, "Update check failed: ${result.reason}")
         return result
+    }
+
+    /** Android 10+ blocks activity launches from the background, so wait until the app is visible. */
+    private suspend fun awaitForeground() {
+        val lifecycle = ProcessLifecycleOwner.get().lifecycle
+        if (lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)) return
+        suspendCancellableCoroutine { continuation ->
+            val observer = object : LifecycleEventObserver {
+                override fun onStateChanged(source: LifecycleOwner, event: Lifecycle.Event) {
+                    if (source.lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)) {
+                        source.lifecycle.removeObserver(this)
+                        if (continuation.isActive) continuation.resume(Unit)
+                    }
+                }
+            }
+            continuation.invokeOnCancellation { lifecycle.removeObserver(observer) }
+            lifecycle.addObserver(observer)
+            if (lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)) {
+                lifecycle.removeObserver(observer)
+                if (continuation.isActive) continuation.resume(Unit)
+            }
+        }
     }
 }

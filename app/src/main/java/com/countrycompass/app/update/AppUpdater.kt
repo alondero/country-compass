@@ -1,7 +1,10 @@
 package com.countrycompass.app.update
 
+import kotlinx.coroutines.CancellationException
 import java.io.File
 import java.io.IOException
+import java.nio.file.Files
+import java.nio.file.StandardCopyOption
 
 sealed interface UpdateResult {
     /** The installed version is the same as or newer than the latest release. */
@@ -19,13 +22,15 @@ class AppUpdater(
     private val currentVersion: String,
     private val source: UpdateSource,
     private val downloadDir: File,
-    private val install: (File) -> Boolean,
+    private val install: suspend (File) -> Boolean,
 ) {
     suspend fun checkAndUpdate(): UpdateResult {
         val current = AppVersion.parse(currentVersion)
             ?: return UpdateResult.Failed("Unknown installed version '$currentVersion'")
         val release = try {
             source.latestRelease()
+        } catch (e: CancellationException) {
+            throw e
         } catch (e: Exception) {
             return UpdateResult.Failed(e.message ?: e::class.java.simpleName)
         } ?: return UpdateResult.Failed("No installable release found")
@@ -44,16 +49,20 @@ class AppUpdater(
             if (!partial.isFile || partial.length() == 0L) {
                 throw IOException("The downloaded update was empty")
             }
-            apk.delete()
-            if (!partial.renameTo(apk)) {
-                partial.copyTo(apk, overwrite = true)
-                partial.delete()
+            if (release.apkSize > 0L && partial.length() != release.apkSize) {
+                throw IOException(
+                    "The downloaded update has ${partial.length()} bytes, expected ${release.apkSize}",
+                )
             }
+            Files.move(partial.toPath(), apk.toPath(), StandardCopyOption.REPLACE_EXISTING)
             if (install(apk)) {
                 UpdateResult.UpdateReady(latest.toString())
             } else {
                 UpdateResult.Failed("Could not open the package installer")
             }
+        } catch (e: CancellationException) {
+            partial.delete()
+            throw e
         } catch (e: Exception) {
             partial.delete()
             UpdateResult.Failed(e.message ?: e::class.java.simpleName)

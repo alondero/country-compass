@@ -14,43 +14,53 @@ class HttpUpdateSource(
     private val userAgent: String = "CountryCompass",
     private val connectTimeoutMs: Int = 15_000,
     private val readTimeoutMs: Int = 30_000,
+    private val openConnection: (URL) -> HttpURLConnection = { url ->
+        url.openConnection() as? HttpURLConnection ?: throw IOException("Unsupported URL: $url")
+    },
 ) : UpdateSource {
 
     override suspend fun latestRelease(): UpdateRelease? = withContext(Dispatchers.IO) {
-        val body = open(latestReleaseUrl, ACCEPT_JSON).bufferedReader().use { it.readText() }
+        val body = withResponse(latestReleaseUrl, ACCEPT_JSON) { input ->
+            input.bufferedReader().use { it.readText() }
+        }
         GitHubReleaseParser.parse(body)
     }
 
     override suspend fun download(url: String, destination: File): Unit = withContext(Dispatchers.IO) {
-        open(url, "application/octet-stream").use { input ->
+        withResponse(url, "application/octet-stream") { input ->
             destination.outputStream().use { output -> input.copyTo(output) }
         }
     }
 
-    /** Opens a response stream, following GitHub's redirect to its asset storage. */
-    private fun open(url: String, accept: String): InputStream {
+    /**
+     * Opens an HTTPS response, follows redirects, and always disconnects the connection.
+     * Every hop must stay on HTTPS so an executable download cannot be downgraded.
+     */
+    private fun <T> withResponse(url: String, accept: String, block: (InputStream) -> T): T {
         var current = URL(url)
         repeat(MAX_REDIRECTS + 1) {
-            val connection = (current.openConnection() as HttpURLConnection).apply {
-                connectTimeout = connectTimeoutMs
-                readTimeout = readTimeoutMs
-                instanceFollowRedirects = false
-                setRequestProperty("User-Agent", userAgent)
-                setRequestProperty("Accept", accept)
+            if (!current.protocol.equals("https", ignoreCase = true)) {
+                throw IOException("Refusing non-HTTPS URL: $current")
             }
-            val code = connection.responseCode
-            if (code in 300..399) {
-                val location = connection.getHeaderField("Location")
+            val connection = openConnection(current)
+            try {
+                connection.connectTimeout = connectTimeoutMs
+                connection.readTimeout = readTimeoutMs
+                connection.instanceFollowRedirects = false
+                connection.setRequestProperty("User-Agent", userAgent)
+                connection.setRequestProperty("Accept", accept)
+                val code = connection.responseCode
+                if (code in 300..399) {
+                    val location = connection.getHeaderField("Location")
+                    if (location.isNullOrBlank()) throw IOException("HTTP $code without Location")
+                    current = URL(current, location)
+                    return@repeat
+                }
+                if (code !in 200..299) throw IOException("HTTP $code from $current")
+                return block(connection.inputStream)
+            } finally {
                 connection.disconnect()
-                if (location.isNullOrBlank()) throw IOException("HTTP $code without Location")
-                current = URL(current, location)
-                return@repeat
             }
-            if (code !in 200..299) {
-                connection.disconnect()
-                throw IOException("HTTP $code from $current")
-            }
-            return connection.inputStream
         }
         throw IOException("Too many redirects for $url")
     }

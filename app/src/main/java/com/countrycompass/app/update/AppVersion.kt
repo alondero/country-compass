@@ -11,16 +11,17 @@ data class AppVersion(val major: Int, val minor: Int, val patch: Int) : Comparab
     override fun toString(): String = "$major.$minor.$patch"
 
     companion object {
-        /** Reads "1.2.3" or "v1.2.3"; returns null for anything that is not three numbers. */
+        /** Reads "1.2.3" or "v1.2.3"; returns null for pre-release tags or anything else. */
         fun parse(text: String): AppVersion? {
-            val cleaned = text.trim()
-                .removePrefix("v")
-                .removePrefix("V")
-                .substringBefore('-')
-                .substringBefore('+')
+            val trimmed = text.trim()
+            val cleaned = when {
+                trimmed.startsWith("v") || trimmed.startsWith("V") -> trimmed.substring(1)
+                else -> trimmed
+            }
             val parts = cleaned.split('.')
             if (parts.size != 3) return null
             val numbers = parts.map { part ->
+                if (part.isEmpty() || part.any { it !in '0'..'9' }) return null
                 part.toIntOrNull()?.takeIf { it >= 0 } ?: return null
             }
             return AppVersion(numbers[0], numbers[1], numbers[2])

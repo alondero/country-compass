@@ -140,6 +140,7 @@ app/src/main/java/com/countrycompass/app/
   data/      models and the repository that loads the bundled assets
   map/       Equal Earth projection, map decoder, pan/zoom controller
   ui/        Compose screens: map, flag grid, country page, capital map, about
+  update/    update check, APK download and installer handoff
 app/src/test/java/com/countrycompass/app/
   AtlasDataTest.kt   data, map and controller tests
   ScreenTest.kt      Robolectric screen tests that also save screenshots
