@@ -2,6 +2,7 @@ package com.countrycompass.app.ui
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -12,6 +13,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -43,42 +45,46 @@ private val TIPS = listOf(
 fun AboutScreen(data: AtlasData, modifier: Modifier = Modifier) {
     val credits = data.credits
     val uriHandler = LocalUriHandler.current
-    LazyColumn(
-        modifier = modifier.fillMaxSize(),
-        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 16.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp),
-    ) {
-        item {
-            Text("Country Compass", style = MaterialTheme.typography.headlineMedium)
-            Spacer(Modifier.height(6.dp))
-            Text(
-                "An atlas for exploring the countries of the world: how their flags changed, how they " +
-                    "formed, and what makes each one worth knowing about.",
-                style = MaterialTheme.typography.bodyLarge,
-            )
-        }
-        item { SectionTitle("How to use it") }
-        items(TIPS) { tip ->
-            Row(verticalAlignment = Alignment.Top) {
-                Text("•", style = MaterialTheme.typography.bodyLarge)
-                Spacer(Modifier.width(8.dp))
-                Text(tip, style = MaterialTheme.typography.bodyMedium)
-            }
-        }
-        item { SectionTitle("Where the information comes from") }
-        items(credits.text) { entry -> SourceCard(entry) { uriHandler.openUri(entry.url) } }
-        if (credits.images.isNotEmpty()) {
+    Box(modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
+        LazyColumn(
+            modifier = Modifier.widthIn(max = 840.dp).fillMaxSize(),
+            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
             item {
-                SectionTitle("Historical flag images")
-                Spacer(Modifier.height(4.dp))
+                Text("Country Compass", style = MaterialTheme.typography.headlineMedium)
+                Spacer(Modifier.height(6.dp))
                 Text(
-                    "${credits.images.size} images from Wikimedia Commons, each listed here with its " +
-                        "author and licence. Tap one to open its page on Commons.",
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    "An atlas for exploring the countries of the world: how their flags changed, how they " +
+                        "formed, and what makes each one worth knowing about.",
+                    style = MaterialTheme.typography.bodyLarge,
                 )
             }
-            items(credits.images, key = { it.file }) { image -> ImageCreditRow(image) { uriHandler.openUri(image.url) } }
+            item { SectionTitle("How to use it") }
+            items(TIPS) { tip ->
+                Row(verticalAlignment = Alignment.Top) {
+                    Text("•", style = MaterialTheme.typography.bodyLarge)
+                    Spacer(Modifier.width(8.dp))
+                    Text(tip, style = MaterialTheme.typography.bodyMedium)
+                }
+            }
+            item { SectionTitle("Where the information comes from") }
+            items(credits.text) { entry -> SourceCard(entry) { uriHandler.openUri(entry.url) } }
+            if (credits.images.isNotEmpty()) {
+                item {
+                    SectionTitle("Historical flag images")
+                    Spacer(Modifier.height(4.dp))
+                    Text(
+                        "${credits.images.size} images from Wikimedia Commons, each listed here with its " +
+                            "author and licence. Tap one to open its page on Commons.",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+                items(credits.images, key = { it.file }) { image ->
+                    ImageCreditRow(image) { uriHandler.openUri(image.url) }
+                }
+            }
         }
     }
 }

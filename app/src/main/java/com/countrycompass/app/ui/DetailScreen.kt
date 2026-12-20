@@ -18,6 +18,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
@@ -72,6 +73,7 @@ fun DetailScreen(
 ) {
     var tab by rememberSaveable(country.code) { mutableStateOf(0) }
     var zoomed by remember { mutableStateOf<String?>(null) }
+    val expanded = isExpandedLayout()
 
     Scaffold(
         topBar = {
@@ -85,60 +87,70 @@ fun DetailScreen(
             )
         },
     ) { padding ->
-        Column(
-            Modifier
-                .padding(padding)
-                .fillMaxSize()
-                .verticalScroll(rememberScrollState()),
+        Box(
+            Modifier.padding(padding).fillMaxSize(),
+            contentAlignment = Alignment.TopCenter,
         ) {
-            AssetImage(
-                path = country.flag,
-                contentDescription = "Flag of ${country.name}",
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .aspectRatio(3f / 2f)
-                    .clickable { zoomed = country.flag },
-                reqWidth = 640,
-            )
-            Column(Modifier.padding(horizontal = 16.dp, vertical = 14.dp)) {
-                Text(country.name, style = MaterialTheme.typography.headlineMedium)
-                if (country.officialName.isNotBlank() && country.officialName != country.name) {
-                    Text(
-                        country.officialName,
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+            Column(
+                Modifier
+                    .widthIn(max = if (expanded) 960.dp else 760.dp)
+                    .fillMaxSize()
+                    .verticalScroll(rememberScrollState()),
+            ) {
+                if (expanded) {
+                    Row(
+                        Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 16.dp),
+                        horizontalArrangement = Arrangement.spacedBy(24.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        AssetImage(
+                            path = country.flag,
+                            contentDescription = "Flag of ${country.name}",
+                            modifier = Modifier
+                                .width(360.dp)
+                                .aspectRatio(3f / 2f)
+                                .clip(RoundedCornerShape(16.dp))
+                                .clickable { zoomed = country.flag },
+                            reqWidth = 640,
+                        )
+                        CountryHeading(country, Modifier.weight(1f))
+                    }
+                } else {
+                    Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
+                        AssetImage(
+                            path = country.flag,
+                            contentDescription = "Flag of ${country.name}",
+                            modifier = Modifier
+                                .widthIn(max = 520.dp)
+                                .fillMaxWidth()
+                                .aspectRatio(3f / 2f)
+                                .clickable { zoomed = country.flag },
+                            reqWidth = 640,
+                        )
+                    }
+                    CountryHeading(
+                        country,
+                        Modifier.padding(horizontal = 16.dp, vertical = 14.dp),
                     )
                 }
-                Spacer(Modifier.height(8.dp))
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    if (country.region.isNotBlank()) {
-                        AssistChip(onClick = {}, label = { Text(country.region) })
-                    }
-                    if (country.subregion.isNotBlank()) {
-                        AssistChip(onClick = {}, label = { Text(country.subregion) })
-                    }
-                    if (country.period.isNotBlank()) {
-                        AssistChip(onClick = {}, label = { Text(country.period) })
+
+                TabRow(selectedTabIndex = tab) {
+                    TABS.forEachIndexed { index, title ->
+                        Tab(
+                            selected = tab == index,
+                            onClick = { tab = index },
+                            text = { Text(title) },
+                        )
                     }
                 }
-            }
 
-            TabRow(selectedTabIndex = tab) {
-                TABS.forEachIndexed { index, title ->
-                    Tab(
-                        selected = tab == index,
-                        onClick = { tab = index },
-                        text = { Text(title) },
-                    )
+                when (tab) {
+                    0 -> FlagStoryTab(country, expanded) { zoomed = it }
+                    1 -> CountryTab(country, data, onOpenCountry, expanded) { zoomed = it }
+                    else -> TriviaTab(country)
                 }
+                Spacer(Modifier.height(32.dp))
             }
-
-            when (tab) {
-                0 -> FlagStoryTab(country) { zoomed = it }
-                1 -> CountryTab(country, data, onOpenCountry) { zoomed = it }
-                else -> TriviaTab(country)
-            }
-            Spacer(Modifier.height(32.dp))
         }
     }
 
@@ -148,7 +160,33 @@ fun DetailScreen(
 }
 
 @Composable
-private fun FlagStoryTab(country: Country, onZoom: (String) -> Unit) {
+private fun CountryHeading(country: Country, modifier: Modifier = Modifier) {
+    Column(modifier) {
+        Text(country.name, style = MaterialTheme.typography.headlineMedium)
+        if (country.officialName.isNotBlank() && country.officialName != country.name) {
+            Text(
+                country.officialName,
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        Spacer(Modifier.height(8.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            if (country.region.isNotBlank()) {
+                AssistChip(onClick = {}, label = { Text(country.region) })
+            }
+            if (country.subregion.isNotBlank()) {
+                AssistChip(onClick = {}, label = { Text(country.subregion) })
+            }
+            if (country.period.isNotBlank()) {
+                AssistChip(onClick = {}, label = { Text(country.period) })
+            }
+        }
+    }
+}
+
+@Composable
+private fun FlagStoryTab(country: Country, wide: Boolean, onZoom: (String) -> Unit) {
     val story = country.flagStory
     Column(
         Modifier.padding(16.dp),
@@ -164,7 +202,7 @@ private fun FlagStoryTab(country: Country, onZoom: (String) -> Unit) {
         SectionTitle("How the flag changed")
         story.timeline.forEachIndexed { index, entry ->
             TimelineRow(year = entry.year, isLast = index == story.timeline.lastIndex) {
-                FlagEntryCard(entry, onZoom)
+                FlagEntryCard(entry, onZoom, wide)
             }
         }
         if (story.meaning.elements.isNotEmpty()) {
@@ -178,7 +216,7 @@ private fun FlagStoryTab(country: Country, onZoom: (String) -> Unit) {
 }
 
 @Composable
-private fun FlagEntryCard(entry: TimelineEntry, onZoom: (String) -> Unit) {
+private fun FlagEntryCard(entry: TimelineEntry, onZoom: (String) -> Unit, wide: Boolean) {
     val isCurrent = entry.image == "current"
     val path = if (isCurrent) "" else entry.image
     Card(
@@ -187,24 +225,51 @@ private fun FlagEntryCard(entry: TimelineEntry, onZoom: (String) -> Unit) {
         elevation = CardDefaults.cardElevation(defaultElevation = 0.dp),
         modifier = Modifier.fillMaxWidth(),
     ) {
-        Column(Modifier.padding(12.dp)) {
-            if (!isCurrent) {
+        if (wide && !isCurrent) {
+            Row(
+                Modifier.padding(12.dp),
+                horizontalArrangement = Arrangement.spacedBy(18.dp),
+                verticalAlignment = Alignment.Top,
+            ) {
                 AssetImage(
                     path = path,
                     contentDescription = entry.title,
                     modifier = Modifier
-                        .fillMaxWidth()
+                        .width(300.dp)
                         .aspectRatio(3f / 2f)
                         .clip(RoundedCornerShape(8.dp))
                         .clickable { onZoom(path) },
-                    reqWidth = 330,
+                    reqWidth = 400,
                 )
-                Spacer(Modifier.height(10.dp))
+                EntryText(entry, Modifier.weight(1f))
             }
-            Text(entry.title, style = MaterialTheme.typography.titleMedium)
-            Spacer(Modifier.height(4.dp))
-            Text(entry.story, style = MaterialTheme.typography.bodyMedium)
+        } else {
+            Column(Modifier.padding(12.dp)) {
+                if (!isCurrent) {
+                    AssetImage(
+                        path = path,
+                        contentDescription = entry.title,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .aspectRatio(3f / 2f)
+                            .clip(RoundedCornerShape(8.dp))
+                            .clickable { onZoom(path) },
+                        reqWidth = 330,
+                    )
+                    Spacer(Modifier.height(10.dp))
+                }
+                EntryText(entry)
+            }
         }
+    }
+}
+
+@Composable
+private fun EntryText(entry: TimelineEntry, modifier: Modifier = Modifier) {
+    Column(modifier) {
+        Text(entry.title, style = MaterialTheme.typography.titleMedium)
+        Spacer(Modifier.height(4.dp))
+        Text(entry.story, style = MaterialTheme.typography.bodyMedium)
     }
 }
 
@@ -233,6 +298,7 @@ private fun CountryTab(
     country: Country,
     data: AtlasData,
     onOpenCountry: (String) -> Unit,
+    wide: Boolean,
     onZoom: (String) -> Unit,
 ) {
     Column(
@@ -274,21 +340,28 @@ private fun CountryTab(
             "Languages" to country.languages.joinToString(", ").ifBlank { "Unknown" },
             "Region" to listOf(country.region, country.subregion).filter { it.isNotBlank() }.joinToString("\n"),
         )
-        facts.chunked(2).forEach { pair ->
+        val columns = if (wide) 3 else 2
+        facts.chunked(columns).forEach { row ->
             Row(
                 Modifier.fillMaxWidth().height(IntrinsicSize.Min),
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
             ) {
-                pair.forEach { (label, value) ->
+                row.forEach { (label, value) ->
                     FactTile(label, value, Modifier.weight(1f).fillMaxHeight())
                 }
-                if (pair.size == 1) Spacer(Modifier.weight(1f))
+                repeat(columns - row.size) {
+                    Spacer(Modifier.weight(1f))
+                }
             }
         }
 
         if (country.capital.isNotBlank()) {
             SectionTitle("Where the capital is")
-            CapitalMap(country, data.worldForCountry(country.code), Modifier.fillMaxWidth().height(220.dp))
+            CapitalMap(
+                country,
+                data.worldForCountry(country.code),
+                Modifier.fillMaxWidth().height(if (wide) 280.dp else 220.dp),
+            )
             if (country.capitalNote.isNotBlank()) {
                 Text(country.capitalNote, style = MaterialTheme.typography.bodyLarge)
             }
@@ -467,7 +540,7 @@ private fun FlagDialog(path: String, title: String, onDismiss: () -> Unit) {
                 AssetImage(
                     path = path,
                     contentDescription = "Flag of $title",
-                    modifier = Modifier.fillMaxWidth().height(260.dp),
+                    modifier = Modifier.fillMaxWidth().aspectRatio(3f / 2f),
                     reqWidth = 640,
                 )
                 Spacer(Modifier.height(8.dp))
