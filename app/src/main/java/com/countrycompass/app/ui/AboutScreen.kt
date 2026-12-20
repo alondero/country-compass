@@ -39,6 +39,7 @@ private val TIPS = listOf(
     "Flag story: every flag the country has used and why it changed, plus what today's flag means. Tap a flag to see it larger.",
     "Country: key facts, where the capital is, neighbours you can tap, and how the country formed.",
     "Everything works offline: all of the text, maps and flags are stored on the phone.",
+    "Updates: when the app starts it checks GitHub for a newer version, downloads it and opens Android's installer for you to confirm.",
 )
 
 @Composable
