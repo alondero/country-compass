@@ -1,6 +1,7 @@
 package com.countrycompass.app
 
 import android.app.Activity
+import android.app.Application
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.Canvas
@@ -15,6 +16,7 @@ import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performScrollTo
@@ -34,6 +36,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.countrycompass.app.ui.AboutScreen
+import com.countrycompass.app.ui.AtlasApp
+import com.countrycompass.app.ui.AtlasViewModel
 import com.countrycompass.app.ui.CapitalMap
 import com.countrycompass.app.ui.DetailScreen
 import com.countrycompass.app.ui.FlagsScreen
@@ -41,6 +45,7 @@ import com.countrycompass.app.ui.MapScreen
 import com.countrycompass.app.ui.theme.WorldAtlasTheme
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -101,6 +106,98 @@ class ScreenTest {
         val dir = File("build/screenshots")
         dir.mkdirs()
         File(dir, "$name.png").outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }
+    }
+
+    private fun density(): Float =
+        ApplicationProvider.getApplicationContext<Context>().resources.displayMetrics.density
+
+    private fun assertWidthAtMost(interaction: androidx.compose.ui.test.SemanticsNodeInteraction, dp: Int) {
+        val px = interaction.fetchSemanticsNode().boundsInRoot.width
+        assertTrue("width $px px is more than $dp dp", px <= dp * density())
+    }
+
+    private fun assertHeightAtMost(interaction: androidx.compose.ui.test.SemanticsNodeInteraction, dp: Int) {
+        val px = interaction.fetchSemanticsNode().boundsInRoot.height
+        assertTrue("height $px px is more than $dp dp", px <= dp * density())
+    }
+
+    @Test
+    @Config(qualifiers = "w1280dp-h800dp-land-mdpi")
+    fun tabletLandscapeFlagsGridIsDenser() {
+        val a = activity()
+        a.setContent { WorldAtlasTheme { FlagsScreen(data = data, onOpenCountry = {}) } }
+        settle()
+        // Nine flags fit on the first row, so the ninth country sits beside the first.
+        val first = compose.onNodeWithText("Afghanistan").fetchSemanticsNode().boundsInRoot
+        val ninth = compose.onNodeWithText("Australia").fetchSemanticsNode().boundsInRoot
+        assertEquals(first.top, ninth.top)
+        assertWidthAtMost(compose.onNodeWithText("Afghanistan"), 140)
+        shot(a, "tablet_flags")
+    }
+
+    @Test
+    @Config(qualifiers = "w1280dp-h800dp-land-mdpi")
+    fun tabletLandscapeDetailKeepsFlagAndTabsOnScreen() {
+        val a = activity()
+        val france = data.byCode.getValue("FRA")
+        a.setContent {
+            WorldAtlasTheme { DetailScreen(country = france, data = data, onBack = {}, onOpenCountry = {}) }
+        }
+        settle()
+        assertWidthAtMost(compose.onNodeWithContentDescription("Flag of France"), 560)
+        assertHeightAtMost(compose.onNodeWithContentDescription("Flag of France"), 400)
+        compose.onNodeWithText("Flag story").assertIsDisplayed()
+        shot(a, "tablet_detail")
+    }
+
+    @Test
+    @Config(qualifiers = "w1280dp-h800dp-land-mdpi")
+    fun tabletLandscapeMapControlsStayCompact() {
+        val a = activity()
+        a.setContent { WorldAtlasTheme { MapScreen(data = data, onOpenCountry = {}) } }
+        settle()
+        assertWidthAtMost(compose.onNodeWithTag("timeline_slider"), 740)
+        shot(a, "tablet_map")
+    }
+
+    @Test
+    @Config(qualifiers = "w1280dp-h800dp-land-mdpi")
+    fun tabletLandscapeUsesNavigationRail() {
+        val a = activity()
+        val vm = AtlasViewModel(ApplicationProvider.getApplicationContext<Application>())
+        a.setContent { WorldAtlasTheme { AtlasApp(vm) } }
+        for (attempt in 0 until 20) {
+            settle()
+            if (compose.onAllNodesWithText("Map").fetchSemanticsNodes().isNotEmpty()) break
+        }
+        compose.onNodeWithTag("nav_rail").assertExists()
+        compose.onNodeWithTag("nav_bar").assertDoesNotExist()
+        shot(a, "tablet_app")
+    }
+
+    @Test
+    @Config(qualifiers = "w1280dp-h800dp-land-mdpi")
+    fun tabletLandscapeKeepsNavHostAndFlagsStateAcrossDetail() {
+        val a = activity()
+        val vm = AtlasViewModel(ApplicationProvider.getApplicationContext<Application>())
+        a.setContent { WorldAtlasTheme { AtlasApp(vm) } }
+        for (attempt in 0 until 20) {
+            settle()
+            if (compose.onAllNodesWithText("Map").fetchSemanticsNodes().isNotEmpty()) break
+        }
+        compose.onNodeWithText("Flags").performClick()
+        settle()
+        compose.onNodeWithText("Search flags, countries or capitals").performTextInput("Fra")
+        settle()
+        compose.onNodeWithText("1 country").assertExists()
+
+        compose.onNodeWithText("France").performClick()
+        settle()
+        compose.onNodeWithText("Flag story").assertIsDisplayed()
+
+        compose.onNodeWithContentDescription("Back").performClick()
+        settle()
+        compose.onNodeWithText("1 country").assertExists()
     }
 
     @Test
