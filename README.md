@@ -4,7 +4,9 @@ An offline Android app that helps young teenagers (roughly 11–15) understand t
 world: where they are, how their flags changed through history and why, what their flag means
 today, how they formed, and a few surprising facts about each one.
 
-Everything is bundled in the app. It needs no internet connection and asks for no permissions.
+Everything is bundled in the app and works offline. The app checks GitHub for a newer release
+when it starts, which uses the internet permission; installing that release uses Android's package
+installer, which the user confirms (see [Automatic updates](#automatic-updates)).
 
 ## What is in it
 
@@ -111,6 +113,23 @@ keyPassword=...
 ```
 
 Keep the keystore: an update to an installed app must be signed with the same key.
+
+## Automatic updates
+
+When the published release app starts, it asks the GitHub releases API for the latest release
+(`https://api.github.com/repos/alondero/country-compass/releases/latest`). If the release's
+version is newer than the installed `versionName`, the app downloads its
+`country-compass-v<version>.apk` asset into the cache and opens it with Android's package
+installer, which asks the user to confirm the install. If the check fails or there is no newer
+release, the app starts normally.
+
+Debug builds and worktree copies (`applicationIdSuffix`) skip the check: Android only installs an
+update signed with the same key and package name as the installed app. Updates therefore use the
+release APK from the release workflow above, and the release's version must be higher than the
+installed one (for example `0.2.0` after `0.1.0`).
+
+The app declares `INTERNET` for the release check and download, and `REQUEST_INSTALL_PACKAGES` so
+Android will let the user allow installs from the app.
 
 ## Repository layout
 

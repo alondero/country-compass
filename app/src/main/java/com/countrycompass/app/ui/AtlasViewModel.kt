@@ -5,6 +5,8 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.countrycompass.app.data.AtlasData
 import com.countrycompass.app.data.AtlasRepository
+import com.countrycompass.app.update.AppUpdate
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -27,6 +29,9 @@ class AtlasViewModel(app: Application) : AndroidViewModel(app) {
             } catch (e: Exception) {
                 AtlasState.Failed(e.message ?: e::class.java.simpleName)
             }
+        }
+        viewModelScope.launch(Dispatchers.IO) {
+            AppUpdate.checkOnStart(getApplication())
         }
     }
 }
