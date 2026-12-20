@@ -4,13 +4,17 @@ import android.content.Context
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
 import android.os.Build
+import android.os.Handler
+import android.os.Looper
 import android.util.Log
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.ProcessLifecycleOwner
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.suspendCancellableCoroutine
+import kotlinx.coroutines.withContext
 import kotlin.coroutines.resume
 
 /** Wires the updater together for the running app. */
@@ -77,22 +81,34 @@ object AppUpdate {
 
     /** Android 10+ blocks activity launches from the background, so wait until the app is visible. */
     private suspend fun awaitForeground() {
-        val lifecycle = ProcessLifecycleOwner.get().lifecycle
-        if (lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)) return
-        suspendCancellableCoroutine { continuation ->
-            val observer = object : LifecycleEventObserver {
-                override fun onStateChanged(source: LifecycleOwner, event: Lifecycle.Event) {
-                    if (source.lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)) {
-                        source.lifecycle.removeObserver(this)
-                        if (continuation.isActive) continuation.resume(Unit)
+        awaitForeground(ProcessLifecycleOwner.get().lifecycle)
+    }
+
+    internal suspend fun awaitForeground(lifecycle: Lifecycle) {
+        withContext(Dispatchers.Main.immediate) {
+            if (lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)) return@withContext
+            suspendCancellableCoroutine { continuation ->
+                val mainHandler = Handler(Looper.getMainLooper())
+                val observer = object : LifecycleEventObserver {
+                    override fun onStateChanged(source: LifecycleOwner, event: Lifecycle.Event) {
+                        if (source.lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)) {
+                            source.lifecycle.removeObserver(this)
+                            if (continuation.isActive) continuation.resume(Unit)
+                        }
                     }
                 }
-            }
-            continuation.invokeOnCancellation { lifecycle.removeObserver(observer) }
-            lifecycle.addObserver(observer)
-            if (lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)) {
-                lifecycle.removeObserver(observer)
-                if (continuation.isActive) continuation.resume(Unit)
+                continuation.invokeOnCancellation {
+                    if (Looper.myLooper() == Looper.getMainLooper()) {
+                        lifecycle.removeObserver(observer)
+                    } else {
+                        mainHandler.post { lifecycle.removeObserver(observer) }
+                    }
+                }
+                lifecycle.addObserver(observer)
+                if (lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)) {
+                    lifecycle.removeObserver(observer)
+                    if (continuation.isActive) continuation.resume(Unit)
+                }
             }
         }
     }

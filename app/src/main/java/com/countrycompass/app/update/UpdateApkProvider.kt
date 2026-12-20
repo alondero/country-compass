@@ -4,8 +4,10 @@ import android.content.ContentProvider
 import android.content.ContentValues
 import android.content.Context
 import android.database.Cursor
+import android.database.MatrixCursor
 import android.net.Uri
 import android.os.ParcelFileDescriptor
+import android.provider.OpenableColumns
 import java.io.File
 import java.io.FileNotFoundException
 
@@ -31,7 +33,30 @@ class UpdateApkProvider : ContentProvider() {
         selection: String?,
         selectionArgs: Array<out String>?,
         sortOrder: String?,
-    ): Cursor? = null
+    ): Cursor? {
+        val context = context ?: return null
+        val file = try {
+            fileForUri(context, uri)
+        } catch (e: FileNotFoundException) {
+            return null
+        }
+        val columns: Array<String> = if (projection.isNullOrEmpty()) {
+            arrayOf(OpenableColumns.DISPLAY_NAME, OpenableColumns.SIZE)
+        } else {
+            Array(projection.size) { projection[it] }
+        }
+        return MatrixCursor(columns).apply {
+            addRow(
+                columns.map { column ->
+                    when (column) {
+                        OpenableColumns.DISPLAY_NAME -> file.name
+                        OpenableColumns.SIZE -> file.length()
+                        else -> null
+                    }
+                },
+            )
+        }
+    }
 
     override fun insert(uri: Uri, values: ContentValues?): Uri? = null
 
@@ -64,7 +89,9 @@ class UpdateApkProvider : ContentProvider() {
         }
 
         private fun fileForUri(context: Context, uri: Uri): File {
-            val name = uri.lastPathSegment ?: throw FileNotFoundException("Missing update file name")
+            val segments = uri.pathSegments
+            if (segments.size != 1) throw FileNotFoundException("Invalid update URI")
+            val name = segments.single()
             if (name == "." || name == ".." || name.contains('/') || name.contains('\\')) {
                 throw FileNotFoundException("Invalid update file name")
             }

@@ -5,6 +5,13 @@ import android.content.ContextWrapper
 import android.content.Intent
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
+import android.net.Uri
+import android.os.Looper
+import android.provider.OpenableColumns
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleObserver
+import androidx.lifecycle.LifecycleOwner
+import androidx.lifecycle.LifecycleRegistry
 import androidx.test.core.app.ApplicationProvider
 import com.countrycompass.app.update.ApkInstaller
 import com.countrycompass.app.update.AppUpdate
@@ -17,7 +24,11 @@ import com.countrycompass.app.update.UpdateRelease
 import com.countrycompass.app.update.UpdateResult
 import com.countrycompass.app.update.UpdateSource
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CompletableDeferred
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
 import org.junit.After
 import org.junit.Assert.assertArrayEquals
@@ -33,12 +44,14 @@ import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import java.io.ByteArrayInputStream
 import java.io.File
+import java.io.FileNotFoundException
 import java.io.IOException
 import java.io.InputStream
 import java.net.HttpURLConnection
 import java.net.URL
 import java.nio.file.Files
 import java.util.ArrayDeque
+import java.util.concurrent.CountDownLatch
 
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35])
@@ -277,8 +290,81 @@ class UpdateTest {
             bytes,
             context.contentResolver.openInputStream(uri)!!.use { it.readBytes() },
         )
+        val cursor = context.contentResolver.query(uri, null, null, null, null)
+        assertNotNull(cursor)
+        cursor!!.use {
+            assertTrue(it.moveToFirst())
+            assertEquals("test.apk", it.getString(it.getColumnIndexOrThrow(OpenableColumns.DISPLAY_NAME)))
+            assertEquals(bytes.size.toLong(), it.getLong(it.getColumnIndexOrThrow(OpenableColumns.SIZE)))
+        }
         assertTrue(intent.flags and Intent.FLAG_GRANT_READ_URI_PERMISSION != 0)
         assertTrue(intent.flags and Intent.FLAG_ACTIVITY_NEW_TASK != 0)
+    }
+
+    @Test
+    fun updateApkProviderRejectsExtraPathSegments() {
+        val context = ApplicationProvider.getApplicationContext<Application>()
+        val updatesDir = UpdateApkProvider.updateDir(context).apply { mkdirs() }
+        File(updatesDir, "test.apk").writeBytes(byteArrayOf(1))
+        val uri = Uri.parse("content://${context.packageName}.updates/extra/test.apk")
+
+        val error = runCatching { context.contentResolver.openInputStream(uri) }.exceptionOrNull()
+
+        assertTrue(error is FileNotFoundException)
+    }
+
+    @Test
+    fun awaitForegroundRunsLifecycleObserverOnMainAndWaitsForStarted() {
+        val lifecycle = TestLifecycle()
+        lifecycle.registry.currentState = Lifecycle.State.CREATED
+        val done = CompletableDeferred<Throwable?>()
+        val job = CoroutineScope(Dispatchers.IO).launch {
+            try {
+                AppUpdate.awaitForeground(lifecycle)
+                done.complete(null)
+            } catch (t: Throwable) {
+                done.complete(t)
+            }
+        }
+
+        pumpMainUntil { lifecycle.added.count == 0L }
+        Thread.sleep(20)
+        shadowOf(Looper.getMainLooper()).idle()
+        assertFalse("must wait while the app is not started", done.isCompleted)
+
+        lifecycle.registry.currentState = Lifecycle.State.STARTED
+        pumpMainUntil { lifecycle.removed.count == 0L && done.isCompleted }
+        assertNull(runBlocking { done.await() })
+        runBlocking { job.join() }
+    }
+
+    @Test
+    fun awaitForegroundCancellationRemovesObserverOnMain() {
+        val lifecycle = TestLifecycle()
+        lifecycle.registry.currentState = Lifecycle.State.CREATED
+        val done = CompletableDeferred<Throwable?>()
+        val scope = CoroutineScope(Dispatchers.IO)
+        val job = scope.launch {
+            try {
+                AppUpdate.awaitForeground(lifecycle)
+                done.complete(null)
+            } catch (e: CancellationException) {
+                done.complete(e)
+                throw e
+            } catch (t: Throwable) {
+                done.complete(t)
+            }
+        }
+
+        pumpMainUntil { lifecycle.added.count == 0L }
+        assertFalse(done.isCompleted)
+
+        val canceller = scope.launch { job.cancel() }
+        pumpMainUntil { lifecycle.removed.count == 0L && done.isCompleted }
+        runBlocking { canceller.join() }
+        val error = runBlocking { done.await() }
+        assertTrue(error is CancellationException)
+        assertTrue(job.isCancelled)
     }
 
     @Test
@@ -465,6 +551,40 @@ class UpdateTest {
         assertTrue(error is IOException)
         assertTrue(error!!.message!!.contains("Too many redirects"))
         assertEquals(6, made)
+    }
+
+    private class TestLifecycle : Lifecycle(), LifecycleOwner {
+        val registry: LifecycleRegistry = LifecycleRegistry.createUnsafe(this)
+        val added = CountDownLatch(1)
+        val removed = CountDownLatch(1)
+        override val lifecycle: Lifecycle get() = this
+        override val currentState: State get() = registry.currentState
+
+        override fun addObserver(observer: LifecycleObserver) {
+            requireMainThread()
+            registry.addObserver(observer)
+            added.countDown()
+        }
+
+        override fun removeObserver(observer: LifecycleObserver) {
+            requireMainThread()
+            registry.removeObserver(observer)
+            removed.countDown()
+        }
+
+        private fun requireMainThread() {
+            assertEquals(Looper.getMainLooper().thread, Thread.currentThread())
+        }
+    }
+
+    private fun pumpMainUntil(condition: () -> Boolean) {
+        val deadline = System.currentTimeMillis() + 5_000L
+        while (!condition() && System.currentTimeMillis() < deadline) {
+            shadowOf(Looper.getMainLooper()).idle()
+            Thread.sleep(5)
+        }
+        shadowOf(Looper.getMainLooper()).idle()
+        assertTrue("timed out waiting for main thread", condition())
     }
 
     private class FakeSource(
