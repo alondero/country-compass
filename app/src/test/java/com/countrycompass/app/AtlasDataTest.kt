@@ -2,15 +2,18 @@ package com.countrycompass.app
 
 import android.content.Context
 import androidx.test.core.app.ApplicationProvider
+import android.graphics.RectF
 import com.countrycompass.app.data.AtlasData
 import com.countrycompass.app.data.AtlasRepository
 import com.countrycompass.app.map.EqualEarth
 import com.countrycompass.app.map.MapController
+import com.countrycompass.app.map.MapShape
 import com.countrycompass.app.ui.formatArea
 import com.countrycompass.app.ui.formatPopulation
 import com.countrycompass.app.ui.swatchFor
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -125,6 +128,72 @@ class AtlasDataTest {
         assertEquals("DEU", tap(2010, 13.405, 52.52))
         assertEquals("RUS", tap(2010, 37.6173, 55.7558))
         assertEquals("CZE", tap(1994, 14.4378, 50.0755))
+    }
+
+    @Test
+    fun overlappingOutlinesOfOneCountryDoNotCancelEachOther() {
+        // A country can be drawn by several source outlines. Filled with the even-odd rule, the
+        // overlap counted as "not the country", so two overlapping outlines cut each other away
+        // and a repeated outline made the whole country disappear.
+        fun square(x0: Float, y0: Float, x1: Float, y1: Float) =
+            floatArrayOf(x0, y0, x1, y0, x1, y1, x0, y1)
+
+        fun shape(rings: List<FloatArray>) = MapShape(
+            code = "TST",
+            covered = true,
+            rings = rings,
+            lonLat = emptyList(),
+            bounds = RectF(0f, 0f, 3f, 3f),
+            labelX = 0.5f,
+            labelY = 1.5f,
+        )
+
+        val overlapping = shape(
+            listOf(
+                square(0f, 0f, 2f, 2f),
+                square(1f, 1f, 3f, 3f),
+                square(0.2f, 0.2f, 0.6f, 0.6f), // a hole inside the first outline
+            ),
+        )
+        assertTrue("the overlap belongs to the country", overlapping.contains(1.5f, 1.5f))
+        assertTrue("so does the rest of the first outline", overlapping.contains(0.9f, 1.9f))
+        assertFalse("a hole is still not the country", overlapping.contains(0.4f, 0.4f))
+        assertFalse("and neither is the sea", overlapping.contains(2.5f, 0.5f))
+
+        val repeated = shape(listOf(square(0f, 0f, 2f, 2f), square(0f, 0f, 2f, 2f)))
+        assertTrue("an outline drawn twice is still the country", repeated.contains(1f, 1f))
+    }
+
+    @Test
+    fun historicalCountriesThatOverlapThemselvesStayOnTheMap() {
+        fun tap(year: Int, lon: Double, lat: Double): String? {
+            val world = data.snapshots.first { it.year == year }.world
+            val xy = FloatArray(2)
+            EqualEarth.project(lon, lat, xy, 0)
+            return world.shapeAt(xy[0], xy[1])?.code
+        }
+        // 1920: the USSR is drawn by three overlapping outlines.
+        assertEquals("SUN", tap(1920, 37.6173, 55.7558)) // Moscow
+        assertEquals("SUN", tap(1920, 60.60, 56.84)) // Yekaterinburg
+        // 1938: Qatar's outline is repeated in the source data.
+        assertEquals("QAT", tap(1938, 51.53, 25.29)) // Doha
+        // 1994 to 2010: Switzerland's outline is a sliver in the source data and Turkey's name
+        // was not in the alias list, so both were missing from these stops.
+        assertEquals("CHE", tap(1994, 7.45, 46.95)) // Bern
+        assertEquals("CHE", tap(2010, 7.45, 46.95))
+        assertEquals("TUR", tap(1994, 32.85, 39.93)) // Ankara
+        // Holes still cut: Lesotho stays outside South Africa.
+        assertEquals("LSO", tap(1960, 28.23, -29.61)) // Maseru
+    }
+
+    @Test
+    fun landTheDatasetLeavesUnnamedIsStillDrawn() {
+        // In 1900 the dataset draws the African landmass as a single unnamed feature, which the
+        // builder used to drop, so the continent was missing from the map.
+        val world = data.snapshots.first { it.year == 1900 }.world
+        val xy = FloatArray(2)
+        EqualEarth.project(17.45, 5.98, xy, 0)
+        assertTrue("central Africa is drawn in 1900", world.shapes.any { it.contains(xy[0], xy[1]) })
     }
 
     @Test

@@ -4,6 +4,7 @@
 Sources
   data-src/historical/raw/world_<year>.geojson   historical-basemaps (aourednik)
   data-src/historical/aliases.json               dataset name -> app country code
+  data-src/historical/repairs.json               snapshot -> outline to borrow from another year
   data-src/historical/countries/<CODE>.json      full detail pages for defunct states
 
 Outputs
@@ -11,6 +12,9 @@ Outputs
   app/src/main/assets/historical.json            snapshots + historical country detail pages
   app/src/main/assets/history/<CODE>_<n>.png     historical flag images
   app/src/main/assets/histflags/<CODE>.png       main flag of each historical country
+
+Pass --maps-only to rebuild the snapshot maps and names without fetching the flag images again;
+the former-state pages already in historical.json are kept as they are.
 """
 import html
 import json
@@ -40,6 +44,8 @@ YEARS = [1900, 1914, 1920, 1930, 1938, 1945, 1960, 1994, 2000, 2010]
 RAW_URL = "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/"
 UA = "CountryCompassBuilder/1.0 (educational app; dev@example.org)"
 TAG = re.compile(r"<[^>]+>")
+# Land the dataset leaves unnamed is filed under this key and drawn as one context shape.
+UNNAMED = "#unnamed"
 
 
 def clean(text):
@@ -126,7 +132,9 @@ def code_for(name: str, year: int, current_by_name: dict, aliases: dict, by_year
 
 
 def assign_context_codes(context_names: dict, used: set):
-    for i, name in enumerate(sorted(context_names), start=1):
+    # The unnamed landmass sorts first so it takes the lowest context code and is drawn
+    # beneath the other context shapes instead of hiding their borders.
+    for i, name in enumerate(sorted(context_names, key=lambda n: (n != UNNAMED, n)), start=1):
         code = "X" + base36(i).rjust(3, "0")
         while code in used:
             i += 1
@@ -135,18 +143,133 @@ def assign_context_codes(context_names: dict, used: set):
         used.add(code)
 
 
-def build_snapshot(year: int, code_map: dict, covered_codes: set):
-    raw = load_raw(year)
+def ring_key(ring):
+    """A ring's identity: the same outline in either direction has the same key."""
+    pts = [tuple(p) for p in ring]
+    return min(tuple(pts), tuple(reversed(pts)))
+
+
+def on_edge(pt, a, b):
+    (x, y), (x1, y1), (x2, y2) = pt, a, b
+    if min(x1, x2) - 1e-9 > x or max(x1, x2) + 1e-9 < x:
+        return False
+    if min(y1, y2) - 1e-9 > y or max(y1, y2) + 1e-9 < y:
+        return False
+    cross = (x2 - x1) * (y - y1) - (y2 - y1) * (x - x1)
+    return abs(cross) <= 1e-9 * max(1.0, math.hypot(x2 - x1, y2 - y1))
+
+
+def ring_covers(outer, pt):
+    """Whether pt lies inside the ring or on its edge."""
+    n = len(outer)
+    j = n - 1
+    for i in range(n):
+        if on_edge(pt, outer[i], outer[j]):
+            return True
+        j = i
+    return inside(pt, outer)
+
+
+def ring_covers_ring(outer, inner):
+    return all(ring_covers(outer, pt) for pt in inner)
+
+
+def prune_outlines(outlines, holes):
+    """Drop outlines that repeat another one, or that another outline already covers.
+
+    One country can be drawn by several source features, and the app fills a country's rings as
+    one path. A ring that repeats another, or that lies entirely inside another, would then cut
+    the country instead of adding to it. An outline inside one of the country's own holes is an
+    island in a lake, so it stays.
+    """
+    unique = []
+    seen = set()
+    for ring in outlines:
+        key = ring_key(ring)
+        if key not in seen:
+            seen.add(key)
+            unique.append(ring)
+    areas = [abs(ring_area(ring + [ring[0]])) for ring in unique]
+    kept = []
+    for index, ring in enumerate(unique):
+        # Two outlines that cover each other are the same land drawn twice. Only one of them may
+        # go, so an outline is dropped for being covered only when the outline covering it is
+        # larger, or the same size and earlier: the largest outline of a country always survives.
+        covered_by_kept = any(
+            other_index != index
+            and ring_covers_ring(other, ring)
+            and (areas[other_index] > areas[index]
+                 or (areas[other_index] == areas[index] and other_index < index))
+            for other_index, other in enumerate(unique)
+        )
+        in_a_hole = any(ring_covers_ring(hole, ring) for hole in holes)
+        if not covered_by_kept or in_a_hole:
+            kept.append(ring)
+    return kept
+
+
+def load_repairs():
+    path = HIST / "repairs.json"
+    if not path.exists():
+        return {}
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def is_antarctica(geom) -> bool:
+    """Whether a geometry is the Antarctic landmass, which the app never draws."""
+    polys = geom["coordinates"] if geom["type"] == "MultiPolygon" else [geom["coordinates"]]
+    lats = [pt[1] for poly in polys for ring in poly for pt in ring]
+    return bool(lats) and max(lats) < -60
+
+
+def feature_name(f):
+    """The name to file a feature under, or None when the app never draws it.
+
+    The dataset leaves some land unnamed - in 1900 the whole African landmass is a single
+    unnamed feature - so unnamed land is filed under UNNAMED and drawn as a context shape
+    instead of being dropped, which used to leave sea where the continent should be.
+    """
+    name = str(f["properties"].get("NAME") or "").strip()
+    if name == "Antarctica":
+        return None
+    if name and name != "None":
+        return name
+    geom = f.get("geometry")
+    if not geom or not geom.get("coordinates") or is_antarctica(geom):
+        return None
+    return UNNAMED
+
+
+def features_for(year: int, repairs: dict):
+    """The dataset's features as (name, geometry), with repaired outlines swapped in."""
+    swapped = (repairs.get("geometry") or {}).get(str(year), {})
+    donor = {}
+    out = []
+    for f in load_raw(year)["features"]:
+        name = str(f["properties"].get("NAME") or "").strip()
+        geom = f.get("geometry")
+        if name in swapped and geom and geom.get("coordinates"):
+            source = swapped[name]
+            if source not in donor:
+                donor[source] = {
+                    str(g["properties"].get("NAME") or "").strip(): g.get("geometry")
+                    for g in load_raw(source)["features"]
+                }
+            geom = donor[source].get(name)
+            if not geom or not geom.get("coordinates"):
+                raise RuntimeError(f"{year}: no {name} outline in {source} to repair it with")
+            print(f"{year}: using the {source} outline for {name}")
+        filed = feature_name(f)
+        if filed is None or not geom or not geom.get("coordinates"):
+            continue
+        out.append((filed, geom))
+    return out
+
+
+def build_snapshot(year: int, code_map: dict, covered_codes: set, repairs: dict = None):
     entries = {}
     names = {}
-    for f in raw["features"]:
-        p = f["properties"]
-        name = str(p.get("NAME") or "").strip()
-        if not name or name == "None" or name == "Antarctica":
-            continue
-        geom = f.get("geometry")
-        if not geom or not geom.get("coordinates"):
-            continue
+    for name, geom in features_for(year, repairs or {}):
         code = code_map[name]
         polys = geom["coordinates"] if geom["type"] == "MultiPolygon" else [geom["coordinates"]]
         e = entries.get(code)
@@ -157,7 +280,8 @@ def build_snapshot(year: int, code_map: dict, covered_codes: set):
         # Prefer the name of the feature that maps to a covered country, otherwise first seen.
         if code in covered_codes:
             e["name"] = name
-        names[code] = e["name"]
+        if name != UNNAMED:
+            names[code] = e["name"]
 
     table, rings, points = [], [], []
     total_points = 0
@@ -179,25 +303,36 @@ def build_snapshot(year: int, code_map: dict, covered_codes: set):
             if a > best_area:
                 best_area, best_ring = a, ext
         if best_ring is None:
+            if covered:
+                print(f"WARNING {year}: no usable outline for {e['code']} ({e['name']})", file=sys.stderr)
             continue
-        for ext, _a in kept:
-            q = quantize(simplify_ring(ext, tol))
-            if len(q) < 3:
-                continue
-            rings.append((total_points, len(q)))
-            total_points += len(q)
-            points.append(q)
+        hole_rings = []
+        seen_holes = set()
         for poly in e["polys"]:
             for hole in poly[1:]:
                 if abs(ring_area(hole + [hole[0]])) < 0.002 and not covered:
                     continue
                 q = quantize(simplify_ring(hole, tol))
-                if len(q) >= 3:
-                    rings.append((total_points, len(q)))
-                    total_points += len(q)
-                    points.append(q)
-        if len(rings) == ring_start:
+                if len(q) < 3:
+                    continue
+                key = ring_key(q)
+                if key not in seen_holes:
+                    seen_holes.add(key)
+                    hole_rings.append(q)
+        outlines = []
+        for ext, _a in kept:
+            q = quantize(simplify_ring(ext, tol))
+            if len(q) >= 3:
+                outlines.append(q)
+        outlines = prune_outlines(outlines, hole_rings)
+        if not outlines:
+            if covered:
+                print(f"WARNING {year}: no usable outline for {e['code']} ({e['name']})", file=sys.stderr)
             continue
+        for q in outlines + hole_rings:
+            rings.append((total_points, len(q)))
+            total_points += len(q)
+            points.append(q)
         allpts = [pt for r in points[ring_start:] for pt in r]
         xs = [p[0] / UNITS for p in allpts]
         ys = [p[1] / UNITS for p in allpts]
@@ -240,7 +375,7 @@ def build_snapshot(year: int, code_map: dict, covered_codes: set):
         "year": year,
         "label": str(year),
         "map": f"histmaps/{year}.bin",
-        "names": {t["code"]: names.get(t["code"], t["code"]) for t in table},
+        "names": {t["code"]: names[t["code"]] for t in table if t["code"] in names},
         "current": False,
     }
 
@@ -314,6 +449,8 @@ def main():
     aliases_doc = json.loads((HIST / "aliases.json").read_text(encoding="utf-8"))
     aliases = aliases_doc.get("names", {})
     by_year = aliases_doc.get("byYear", {})
+    repairs = load_repairs()
+    maps_only = "--maps-only" in sys.argv[1:]
 
     hist_codes = {p.stem for p in (HIST / "countries").glob("*.json")}
     covered_codes = current_codes | hist_codes
@@ -324,11 +461,10 @@ def main():
     year_names = {}
     all_used = set(used)
     for year in YEARS:
-        raw = load_raw(year)
         ns = []
-        for f in raw["features"]:
-            name = str(f["properties"].get("NAME") or "").strip()
-            if not name or name == "None" or name == "Antarctica":
+        for f in load_raw(year)["features"]:
+            name = feature_name(f)
+            if name is None:
                 continue
             ns.append(name)
             override = by_year.get(name, {}).get(str(year))
@@ -358,9 +494,14 @@ def main():
     if MAPS.exists():
         for old in MAPS.glob("*.bin"):
             old.unlink()
-    snapshots = [build_snapshot(year, code_maps[year], covered_codes) for year in YEARS]
+    snapshots = [build_snapshot(year, code_maps[year], covered_codes, repairs) for year in YEARS]
     snapshots.append({"year": 0, "label": "Today", "map": "", "names": {}, "current": True})
-    countries = build_countries()
+    dest = ASSETS / "historical.json"
+    if maps_only:
+        countries = json.loads(dest.read_text(encoding="utf-8")).get("countries", []) if dest.exists() else []
+        print(f"--maps-only: keeping the {len(countries)} former-state pages already in {dest.name}")
+    else:
+        countries = build_countries()
 
     # Sanity: every historical country must actually appear on at least one snapshot map.
     appeared = set()
@@ -371,7 +512,6 @@ def main():
         raise RuntimeError(f"historical country has no map shape: {missing_hist}")
 
     out = {"version": 1, "snapshots": snapshots, "countries": countries}
-    dest = ASSETS / "historical.json"
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"{len(snapshots)} snapshots; {len(countries)} historical countries -> {dest}")
