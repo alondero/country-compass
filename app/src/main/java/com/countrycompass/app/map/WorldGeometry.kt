@@ -10,8 +10,9 @@ import kotlin.math.cos
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.roundToInt
+import kotlin.math.sqrt
 
-/** Signed area of a lon/lat ring. */
+/** Signed area of a ring, positive when its points run counter-clockwise. */
 private fun ringArea(ring: FloatArray): Float {
     var a = 0f
     var j = ring.size - 2
@@ -55,6 +56,130 @@ private fun ringContains(ring: FloatArray, lon: Double, lat: Double): Boolean {
     return inside
 }
 
+private const val EDGE_TOLERANCE = 1e-6f
+
+private fun onEdge(x1: Float, y1: Float, x2: Float, y2: Float, x: Float, y: Float): Boolean {
+    if (x < min(x1, x2) - EDGE_TOLERANCE || x > max(x1, x2) + EDGE_TOLERANCE) return false
+    if (y < min(y1, y2) - EDGE_TOLERANCE || y > max(y1, y2) + EDGE_TOLERANCE) return false
+    val dx = x2 - x1
+    val dy = y2 - y1
+    val cross = dx * (y - y1) - dy * (x - x1)
+    return abs(cross) <= EDGE_TOLERANCE * max(1f, sqrt(dx * dx + dy * dy))
+}
+
+/** Whether [x], [y] lies inside the ring or on its edge. */
+private fun ringCovers(ring: FloatArray, x: Float, y: Float): Boolean {
+    var inside = false
+    var j = ring.size - 2
+    for (i in 0 until ring.size step 2) {
+        val xi = ring[i]
+        val yi = ring[i + 1]
+        val xj = ring[j]
+        val yj = ring[j + 1]
+        if (onEdge(xi, yi, xj, yj, x, y)) return true
+        if ((yi > y) != (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) inside = !inside
+        j = i
+    }
+    return inside
+}
+
+/** Whether every point of [inner] lies inside [outer] or on its edge, which makes [inner] nested. */
+private fun ringCoversRing(outer: FloatArray, inner: FloatArray): Boolean {
+    var l = Float.MAX_VALUE
+    var t = Float.MAX_VALUE
+    var r = -Float.MAX_VALUE
+    var b = -Float.MAX_VALUE
+    for (i in 0 until outer.size step 2) {
+        l = min(l, outer[i])
+        r = max(r, outer[i])
+        t = min(t, outer[i + 1])
+        b = max(b, outer[i + 1])
+    }
+    for (i in 0 until inner.size step 2) {
+        val x = inner[i]
+        val y = inner[i + 1]
+        if (x < l - EDGE_TOLERANCE || x > r + EDGE_TOLERANCE) return false
+        if (y < t - EDGE_TOLERANCE || y > b + EDGE_TOLERANCE) return false
+        if (!ringCovers(outer, x, y)) return false
+    }
+    return true
+}
+
+private fun ringEqualsReversed(a: FloatArray, b: FloatArray): Boolean {
+    if (a.size != b.size) return false
+    var i = 0
+    var j = b.size - 2
+    while (i < a.size) {
+        if (a[i] != b[j] || a[i + 1] != b[j + 1]) return false
+        i += 2
+        j -= 2
+    }
+    return true
+}
+
+private fun reversedRing(ring: FloatArray): FloatArray {
+    val out = FloatArray(ring.size)
+    var k = 0
+    var i = ring.size - 2
+    while (i >= 0) {
+        out[k] = ring[i]
+        out[k + 1] = ring[i + 1]
+        k += 2
+        i -= 2
+    }
+    return out
+}
+
+/**
+ * [rings] wound so that filling them with the non-zero rule draws the union of a country's
+ * outlines and still cuts its holes.
+ *
+ * A country's rings come from several source polygons, and two of them can overlap or repeat
+ * each other. Under the even-odd rule that overlap counts as "not the country", so the country
+ * loses the overlapping land and disappears altogether when an outline is repeated. Here a
+ * repeated outline is dropped, and every remaining ring is wound by how deeply it is nested
+ * inside the others: an outline nested an even number of times keeps its direction, while a
+ * hole (an enclave, say) nested an odd number of times is reversed, so overlapping outlines add
+ * up and holes still cut.
+ */
+fun woundRings(rings: List<FloatArray>): List<FloatArray> {
+    val unique = ArrayList<FloatArray>(rings.size)
+    for (ring in rings) {
+        val repeated = unique.any { it.size == ring.size && (it.contentEquals(ring) || ringEqualsReversed(it, ring)) }
+        if (!repeated) unique.add(ring)
+    }
+    return unique.mapIndexed { index, ring ->
+        var depth = 0
+        for ((other, candidate) in unique.withIndex()) {
+            if (other != index && ringCoversRing(candidate, ring)) depth++
+        }
+        val keepPositive = depth % 2 == 0
+        if ((ringArea(ring) > 0f) == keepPositive) ring else reversedRing(ring)
+    }
+}
+
+/** How many times [rings], wound by [woundRings], wrap around the point. */
+private fun winding(rings: List<FloatArray>, x: Float, y: Float): Int {
+    var winding = 0
+    for (ring in rings) {
+        var j = ring.size - 2
+        for (i in 0 until ring.size step 2) {
+            val xi = ring[i]
+            val yi = ring[i + 1]
+            val xj = ring[j]
+            val yj = ring[j + 1]
+            val cross = (xj - xi) * (y - yi) - (yj - yi) * (x - xi)
+            if (yi <= y) {
+                if (yj > y && cross > 0f) winding++
+            } else if (yj <= y && cross < 0f) {
+                winding--
+            }
+            j = i
+        }
+    }
+    return winding
+}
+
 /**
  * One country (or other territory) as a set of rings.
  *
@@ -70,11 +195,14 @@ class MapShape(
     val labelX: Float,
     val labelY: Float,
 ) {
+    /** [rings] wound so that overlapping outlines add up and holes still cut (see [woundRings]). */
+    private val wound: List<FloatArray> by lazy { woundRings(rings) }
+
     /** Cached outline in map units; draw it under a canvas scale. */
     val path: Path by lazy {
         val p = Path()
-        p.fillType = PathFillType.EvenOdd
-        for (ring in rings) {
+        p.fillType = PathFillType.NonZero
+        for (ring in wound) {
             p.moveTo(ring[0], ring[1])
             for (i in 2 until ring.size step 2) p.lineTo(ring[i], ring[i + 1])
             p.close()
@@ -126,25 +254,13 @@ class MapShape(
         return if (l <= r) RectF(l, t, r, b) else bounds
     }
 
-    /** Even-odd point-in-polygon over every ring (so enclaves cut holes correctly). */
+    /**
+     * Whether the point is on the country: inside one of its outlines and not inside a hole, so
+     * enclaves stay outside and overlapping outlines do not cancel each other out.
+     */
     fun contains(ux: Float, uy: Float): Boolean {
         if (ux < bounds.left || ux > bounds.right || uy < bounds.top || uy > bounds.bottom) return false
-        var inside = false
-        for (ring in rings) {
-            var j = ring.size - 2
-            for (i in 0 until ring.size step 2) {
-                val xi = ring[i]
-                val yi = ring[i + 1]
-                val xj = ring[j]
-                val yj = ring[j + 1]
-                if ((yi > uy) != (yj > uy)) {
-                    val xCross = (xj - xi) * (uy - yi) / (yj - yi) + xi
-                    if (ux < xCross) inside = !inside
-                }
-                j = i
-            }
-        }
-        return inside
+        return winding(wound, ux, uy) != 0
     }
 }
 

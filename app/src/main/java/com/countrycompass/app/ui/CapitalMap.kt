@@ -25,6 +25,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.countrycompass.app.data.Country
 import com.countrycompass.app.map.MapShape
+import com.countrycompass.app.map.woundRings
 import com.countrycompass.app.map.WorldGeometry
 import com.countrycompass.app.ui.theme.mapPalette
 import kotlin.math.cos
@@ -58,20 +59,25 @@ private fun buildLocalShape(country: Country, shape: MapShape): LocalShape? {
     val chosen = shape.ringsNear(refLon, refLat)
     if (chosen.isEmpty()) return null
 
-    val path = Path()
-    path.fillType = PathFillType.EvenOdd
+    val local = chosen.map { ring ->
+        FloatArray(ring.size) { i -> if (i % 2 == 0) unwrap(ring[i]) * cosLat else -ring[i] }
+    }
     var l = Float.MAX_VALUE
     var t = Float.MAX_VALUE
     var r = -Float.MAX_VALUE
     var b = -Float.MAX_VALUE
-    for (ring in chosen) {
+    for (ring in local) {
         for (i in ring.indices step 2) {
-            val x = unwrap(ring[i]) * cosLat
-            val y = -ring[i + 1]
-            if (i == 0) path.moveTo(x, y) else path.lineTo(x, y)
-            l = min(l, x); r = max(r, x)
-            t = min(t, y); b = max(b, y)
+            l = min(l, ring[i]); r = max(r, ring[i])
+            t = min(t, ring[i + 1]); b = max(b, ring[i + 1])
         }
+    }
+    // Wound like the world map, so overlapping outlines of one country do not cancel out.
+    val path = Path()
+    path.fillType = PathFillType.NonZero
+    for (ring in woundRings(local)) {
+        path.moveTo(ring[0], ring[1])
+        for (i in 2 until ring.size step 2) path.lineTo(ring[i], ring[i + 1])
         path.close()
     }
     return LocalShape(path, Rect(l, t, r, b), refLon.toFloat() * cosLat, -refLat.toFloat())

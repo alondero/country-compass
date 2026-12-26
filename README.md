@@ -161,7 +161,7 @@ with the real binaries on `main` and drop the branch.
 | Names, ISO codes, currencies, areas | `tools/build_dataset.py` (mledoze/countries) | `data-src/base.json` |
 | Population, capital coordinates, languages | `tools/build_dataset.py` (Wikidata) | `data-src/base.json` |
 | Map outlines | `tools/build_map.py` (Natural Earth 1:50m) | `app/src/main/assets/map.bin` |
-| Historical map snapshots (1900–2010) | `tools/build_history.py` (Historical Basemaps by André Ourednik, CC BY-SA 4.0) | `app/src/main/assets/histmaps/` |
+| Historical map snapshots (1900–2010) | `tools/build_history.py` (Historical Basemaps by André Ourednik, CC BY-SA 4.0), with unusable outlines listed in `data-src/historical/repairs.json` | `app/src/main/assets/histmaps/` |
 | Former-state pages and historical flags | `data-src/historical/countries/`, `tools/build_history.py` | `app/src/main/assets/historical.json`, `history/`, `histflags/` |
 | Current flags | `tools/fetch_flags.py`, `tools/check_current_flags.py` | `data-src/flags/` |
 | Flag history, symbolism, formation, trivia | researched per country with `tools/flaglab.py` | `data-src/research/<CCA3>.json` |
@@ -176,6 +176,7 @@ To rebuild the content after editing anything under `data-src/`:
 python3 tools/build_map.py
 python3 tools/assemble.py
 python3 tools/build_history.py        # historical maps, former-state pages and flags
+python3 tools/build_history.py --maps-only   # only the snapshot maps and names, keeping the flags
 python3 tools/build_credits.py
 python3 tools/pack_assets.py          # if the binary assets changed
 ./gradlew :app:testDebugUnitTest
@@ -210,5 +211,7 @@ python3 tools/pack_assets.py          # if the binary assets changed
   2010 and today) rather than showing every border change on its exact date. Historical borders
   are simplified and approximate, and only the eight former states listed above have their own
   pages; colonies and other historical territories are context shapes that are not selectable.
+  The source dataset does not draw every small state, so a few microstates are missing from
+  some of the stops.
 * Former-state populations and areas are approximate figures for a stated year and should be read
   as estimates.
