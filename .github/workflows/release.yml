@@ -60,6 +60,9 @@ jobs:
       - name: Restore the flag images and map
         run: python3 tools/unpack_assets.py .assets-branch/assets
 
+      - name: Historical maps match their source
+        run: python3 tools/check_history_assets.py
+
       - name: Work out the version
         id: version
         env:

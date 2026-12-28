@@ -1,8 +1,0 @@
-{
- "comment": "Upstream outlines that cannot be used, and the snapshot to borrow the outline from instead. In 1994, 2000 and 2010 the dataset draws Switzerland as a zero-area sliver, which would leave a hole in the map where the country is; its borders did not change between 1960 and 2010.",
- "geometry": {
-  "1994": {"Switzerland": 1960},
-  "2000": {"Switzerland": 1960},
-  "2010": {"Switzerland": 1960}
- }
-}
