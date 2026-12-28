@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 BUILT = ROOT / "app" / "src" / "main" / "assets" / "historical.json"
 SOURCES = [
     ROOT / "data-src" / "historical" / "borders.json",
+    ROOT / "tools" / "build_history.py",
     ROOT / "tools" / "history_map.py",
     ROOT / "tools" / "build_map.py",
 ]

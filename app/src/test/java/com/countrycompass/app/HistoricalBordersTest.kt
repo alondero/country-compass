@@ -294,4 +294,21 @@ class HistoricalBordersTest {
         assertEquals("British India", name(1938, "IND"))
         assertEquals("India", name(1960, "IND"))
     }
+
+    @Test
+    fun namesAndRulersDoNotRunAheadOfTheirTime() {
+        fun check(code: String, vararg expected: Pair<Int, String>) = expected.mapNotNull { (year, name) ->
+            val found = past.first { it.year == year }.names[code]
+            if (found == name) null else "$year $code: expected $name, map has $found"
+        }
+        val union = "Yugoslavia (Serbia and Montenegro)"
+        val wrong = check("SRB", 1900 to "Serbia", 1914 to "Serbia", 1994 to union, 2000 to union, 2010 to "Serbia") +
+            check("COG", 1900 to "French Congo (France)", 1914 to "Middle Congo (France)", 1945 to "Middle Congo (France)", 1960 to "Congo") +
+            check("TCD", 1914 to "Chad (France)", 1945 to "Chad (France)", 1960 to "Chad") +
+            check("YEM", 1920 to "Yemen", 1945 to "Yemen", 1960 to "Yemen", 1994 to "Yemen") +
+            check("PYF", 1900 to "French Oceania", 1945 to "French Oceania", 1960 to "French Polynesia") +
+            check("HMD", 1900 to "Heard Island (UK)", 1945 to "Heard Island (UK)", 1960 to "Heard Island (Australia)") +
+            check("NFK", 1900 to "Norfolk Island (UK)", 1914 to "Norfolk Island (Australia)")
+        assertTrue("names wrong for their date:\n${wrong.joinToString("\n")}", wrong.isEmpty())
+    }
 }

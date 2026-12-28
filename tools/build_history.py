@@ -171,14 +171,18 @@ def build_snapshots(current_names: dict, former_names: dict) -> list:
 def main():
     base = json.loads((SRC / "base.json").read_text(encoding="utf-8"))
     pages = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in (HIST / "countries").glob("*.json")}
+    dest = ASSETS / "historical.json"
+    maps_only = "--maps-only" in sys.argv[1:]
+    countries = []
+    if maps_only:
+        # Checked before any map is replaced: without its pages the app would lose the former states.
+        countries = json.loads(dest.read_text(encoding="utf-8")).get("countries", []) if dest.exists() else []
+        if {c["code"] for c in countries} != set(pages):
+            raise SystemExit(f"--maps-only keeps the former-state pages already in {dest}, but they are missing or "
+                             "incomplete. Restore the assets first, or run without --maps-only.")
     snapshots = build_snapshots({code: b["name"] for code, b in base.items()},
                                 {code: d["name"] for code, d in pages.items()})
-
-    dest = ASSETS / "historical.json"
-    if "--maps-only" in sys.argv[1:]:
-        countries = json.loads(dest.read_text(encoding="utf-8")).get("countries", []) if dest.exists() else []
-        print(f"--maps-only: keeping the {len(countries)} former-state pages already in {dest.name}")
-    else:
+    if not maps_only:
         countries = build_countries()
 
     # Sanity: every historical country must actually appear on at least one snapshot map.
