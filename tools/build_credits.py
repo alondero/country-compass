@@ -152,8 +152,9 @@ def main():
             },
             {
                 "title": "Historical borders and country pages",
-                "detail": "Historical map snapshots (1900–2010) use the Historical Basemaps dataset by André Ourednik, "
-                          "shared under CC BY-SA 4.0 and simplified for this app. Texts about former states were written "
+                "detail": "Historical maps (1900–2010) are made from Natural Earth outlines (public domain) and border "
+                          "changes compiled for this app. Some former borders follow the Historical Basemaps dataset by "
+                          "André Ourednik. Texts about former states were written "
                           "for this app from Wikipedia and other standard historical references, and are shared under CC BY-SA 4.0.",
                 "url": "https://github.com/aourednik/historical-basemaps",
             },

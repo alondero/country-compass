@@ -18,8 +18,9 @@ installer, which the user confirms (see [Automatic updates](#automatic-updates))
   1914, 1920, 1930, 1938, 1945, 1960, 1994, 2000, 2010 and the present day. Each stop changes the
   borders, country names, labels, search results and capital markers. Former states are selectable
   and have their own full country pages: Austria-Hungary, the Ottoman Empire, the Russian Empire,
-  Czechoslovakia, the Soviet Union, Yugoslavia, East Germany and West Germany. Other historical
-  colonies and territories are drawn with their names for context.
+  Czechoslovakia, the Soviet Union, Yugoslavia, East Germany and West Germany. Colonies that
+  later became countries keep their own outline and show who ruled them, such as *Gold Coast (UK)*.
+  Other historical territories are drawn with their names for context.
 * **Flag grid** – all 195 flags, searchable by country or capital and filterable by region.
 * **Country page** with three tabs:
   * *Flag story* – a timeline of every flag the country has used (3–9 milestones, each with the
@@ -161,7 +162,7 @@ with the real binaries on `main` and drop the branch.
 | Names, ISO codes, currencies, areas | `tools/build_dataset.py` (mledoze/countries) | `data-src/base.json` |
 | Population, capital coordinates, languages | `tools/build_dataset.py` (Wikidata) | `data-src/base.json` |
 | Map outlines | `tools/build_map.py` (Natural Earth 1:50m) | `app/src/main/assets/map.bin` |
-| Historical map snapshots (1900–2010) | `tools/build_history.py` (Historical Basemaps by André Ourednik, CC BY-SA 4.0), with unusable outlines listed in `data-src/historical/repairs.json` | `app/src/main/assets/histmaps/` |
+| Historical map snapshots (1900–2010) | `tools/build_history.py`, from today's outlines and the dated changes in `data-src/historical/borders.json` | `app/src/main/assets/histmaps/` |
 | Former-state pages and historical flags | `data-src/historical/countries/`, `tools/build_history.py` | `app/src/main/assets/historical.json`, `history/`, `histflags/` |
 | Current flags | `tools/fetch_flags.py`, `tools/check_current_flags.py` | `data-src/flags/` |
 | Flag history, symbolism, formation, trivia | researched per country with `tools/flaglab.py` | `data-src/research/<CCA3>.json` |
@@ -169,6 +170,17 @@ with the real binaries on `main` and drop the branch.
 | Review strips for checking captions against images | `tools/review_sheets.py` | `data-src/review/` |
 | Image credits | `tools/build_credits.py` | `app/src/main/assets/credits.json` |
 | Bundle | `tools/assemble.py` | `app/src/main/assets/` |
+
+Each historical map is today's map with every later border change undone. `borders.json` lists the
+changes, former names and colonial rulers with their dates, and the exact date each slider stop
+shows: 1 January 1900, 1 July 1914, and 31 December for the other years. A change only moves land
+between owners, and the build fails if any land is gained or lost. To correct a border, edit that
+file and add the place to `HistoricalBordersTest.kt`. The scripts need Python 3 with
+`pip install pillow shapely`.
+
+The maps live on the `assets` branch, so a border change needs a new asset pack there as well as a
+change on `main`. The release workflow stops if the two do not match
+(`tools/check_history_assets.py`).
 
 To rebuild the content after editing anything under `data-src/`:
 
@@ -188,9 +200,10 @@ python3 tools/pack_assets.py          # if the binary assets changed
   `sources`, and shared under CC BY-SA 4.0.
 * **Map outlines** – Natural Earth (public domain), simplified and projected with the Equal Earth
   projection.
-* **Historical borders (1900–2010)** – Historical Basemaps by André Ourednik
-  (https://github.com/aourednik/historical-basemaps, CC BY-SA 4.0), simplified and projected with
-  the Equal Earth projection. The dataset is a work in progress with approximate borders at a
+* **Historical borders (1900–2010)** – Natural Earth countries and provinces (public domain),
+  rearranged by the dated changes in `data-src/historical/borders.json`. Former borders that no
+  modern province follows, such as interwar Poland's, come from Historical Basemaps by André
+  Ourednik (https://github.com/aourednik/historical-basemaps) or are drawn approximately at a
   world-map scale. The historical country texts in `data-src/historical/countries/` were written
   for this app from Wikipedia and standard historical references and are shared under CC BY-SA 4.0.
 * **Current flags** – flagcdn.com (public domain), replaced by the Wikimedia Commons version

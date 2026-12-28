@@ -184,11 +184,29 @@ def natural_earth() -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def main():
-    base = json.loads((SRC / "base.json").read_text(encoding="utf-8"))
-    covered = set(base)
-    ne = natural_earth()
+def tolerances(span: float, covered: bool) -> tuple:
+    """How far an outline may be simplified and the smallest island kept, both in degrees."""
+    if not covered:
+        return 0.03, 0.02
+    tol = 0.004 if span < 1.0 else 0.012 if span < 6 else 0.03
+    min_area = 0.0 if span < 1.5 else 0.004 if span < 6 else 0.02
+    return tol, min_area
 
+
+def large_enough(polys: list, min_area: float) -> list:
+    """The polygons worth drawing: at least min_area, or the largest seen so far."""
+    kept, best = [], 0.0
+    for poly in polys:
+        a = abs(ring_area(poly[0] + [poly[0][0]]))
+        if a >= min_area or a >= best:
+            kept.append(poly)
+            best = max(best, a)
+    return kept
+
+
+def load_entries(covered: set) -> list:
+    """Today's countries and territories from Natural Earth, one entry per map code."""
+    ne = natural_earth()
     entries = []
     seen = set()
     for f in ne["features"]:
@@ -213,8 +231,6 @@ def main():
                 ent["polys"] += polys
                 continue
             seen.add(code)
-            tol = 0.004 if span < 1.0 else 0.012 if span < 6 else 0.03
-            min_area = 0.0 if span < 1.5 else 0.004 if span < 6 else 0.02
         else:
             code = code or "???"
             if code in seen:
@@ -222,31 +238,25 @@ def main():
                 ent["polys"] += polys
                 continue
             seen.add(code)
-            tol = 0.03
-            min_area = 0.02
-        entries.append({"code": code, "polys": polys, "tol": tol, "min_area": min_area,
+        tol, min_area = tolerances(span, code in covered)
+        entries.append({"code": code, "adm0": p.get("ADM0_A3"), "polys": polys, "tol": tol, "min_area": min_area,
                         "covered": code in covered})
+    return entries
 
-    missing = covered - {e["code"] for e in entries if e["covered"]}
-    if missing:
-        print("MISSING countries in geometry:", sorted(missing), file=sys.stderr)
 
+def write_map(entries: list, out: Path) -> tuple:
+    """Write entries (code, polys, tol, min_area, covered) as a map file; returns its table and points.
+
+    A deterministic file: the same entries always give the same bytes.
+    """
     table, rings, points = [], [], []
     total_points = 0
     for e in sorted(entries, key=lambda x: (not x["covered"], x["code"])):
         ring_start = len(rings)
-        best_ring, best_area = None, 0.0
-        kept = []
-        for poly in e["polys"]:
-            ext = poly[0]
-            a = abs(ring_area(ext + [ext[0]]))
-            if a < e["min_area"] and a < best_area:
-                continue
-            kept.append(ext)
-            if a > best_area:
-                best_area, best_ring = a, ext
-        if best_ring is None:
+        kept = [poly[0] for poly in large_enough(e["polys"], e["min_area"])]
+        if not kept:
             continue
+        best_ring = max(kept, key=lambda ext: abs(ring_area(ext + [ext[0]])))
         for ext in kept:
             q = quantize(simplify_ring(ext, e["tol"]))
             if len(q) < 3:
@@ -278,7 +288,6 @@ def main():
             "label": lab,
         })
 
-    out = ROOT / "app" / "src" / "main" / "assets" / "map.bin"
     out.parent.mkdir(parents=True, exist_ok=True)
     n_cov = sum(1 for t in table if t["covered"])
     n_oth = len(table) - n_cov
@@ -303,6 +312,23 @@ def main():
                     raise ValueError(f"delta overflow in {q[0]} -> {x},{y}")
                 fh.write(struct.pack("<2h", dx, dy))
                 prev = (x, y)
+    return table, points
+
+def main():
+    base = json.loads((SRC / "base.json").read_text(encoding="utf-8"))
+    covered = set(base)
+    entries = load_entries(covered)
+
+    missing = covered - {e["code"] for e in entries if e["covered"]}
+    if missing:
+        print("MISSING countries in geometry:", sorted(missing), file=sys.stderr)
+
+    out = ROOT / "app" / "src" / "main" / "assets" / "map.bin"
+    table, points = write_map(entries, out)
+    n_cov = sum(1 for t in table if t["covered"])
+    n_oth = len(table) - n_cov
+    n_rings = len(points)
+    n_pts = sum(len(q) for q in points)
     # Capitals on the simplified outline: a coastal capital can land just offshore once the
     # coastline is simplified, so move the pin to the nearest point that is inside the country.
     snapped = {}
